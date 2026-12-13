@@ -29,8 +29,9 @@ if (mounts.length === 1) {
         )
           throw Error()
       }
-      const data = valid(JSON.parse(new TextDecoder().decode(bytes)), platform)
-      if (controller === ctrl) createApp(App, { data, rev: match[2] }).mount(node)
+      let mediaIssue = false
+      const data = valid(JSON.parse(new TextDecoder().decode(bytes)), platform, false, () => { mediaIssue = true })
+      if (controller === ctrl) createApp(App, { data, rev: match[2], mediaIssue }).mount(node)
     } catch {
       if (controller !== ctrl) return
       node.textContent = '主板数据加载失败，请检查网络或刷新以获取最新版本。 '

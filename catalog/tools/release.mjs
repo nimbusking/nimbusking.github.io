@@ -5,13 +5,18 @@ import path from 'node:path'
 import { parseArgs } from 'node:util'
 import assert from 'node:assert/strict'
 import { root, read, platforms, buildData, sha } from './data.mjs'
+import { policy, digest, registry, verifyBinding, evidence, sourceFile, regular, inspectVariant } from './media-plan.mjs'
+import { preserve, physical, installSnapshot, recover } from './media-history.mjs'
 import { engine, valid } from '../src/catalog.ts'
 
 const {
-  values: { platform, media, check },
+  values: { platform, media, check, delivery: target, receipt, recover: restore },
 } = parseArgs({
   options: {
     check: { type: 'boolean' },
+    recover: { type: 'boolean' },
+    delivery: { type: 'string' },
+    receipt: { type: 'string' },
     platform: { type: 'string' },
     media: { type: 'string' },
   },
@@ -19,15 +24,43 @@ const {
 const live = path.resolve(root, '../source/motherboard')
 const exists = fs.existsSync,
   file = root + 'release.json'
-const old = exists(file) ? read('release') : null
-const modes = { ...old?.modes }
+if (restore) {
+  assert(!check && !platform && !media && !target && !receipt)
+  recover({ root, live, file, validate })
+  process.exit(0)
+}
+assert(!exists(root + '.work/release.pending'), '存在未完成切换，请检查后使用 --recover')
+const old = read('release')
+const previousHash = sha(fs.readFileSync(file))
+const modes = { ...old.modes }
+const delivery = old.delivery ? {...old.delivery} : Object.fromEntries(Object.entries(modes).map(
+  ([slug, m]) => [slug, m === 'approved' ? 'local' : 'none']))
+const rules = policy()
 if (!check) {
   assert(
     Object.hasOwn(platforms, platform) && ['off', 'approved'].includes(media),
     '请指定 --platform 和 --media',
   )
   modes[platform] = media
-} else assert(old && !media && !platform, '缺少当前发布清单')
+  delivery[platform] = target || (media === 'approved' ? 'local' : 'none')
+} else assert(!media && !platform && !target && !receipt, '检查模式禁止更改交付选项')
+const enabled = Object.keys(modes).filter(s => modes[s] === 'approved')
+const remote = enabled.filter(s => ['dual','remote'].includes(delivery[s]))
+const reg = enabled.length ? registry(enabled) : null
+const external = {}
+if (remote.length) {
+  assert(remote.length === enabled.length && new Set(remote.map(s => delivery[s])).size === 1, '外部对象须联合验收')
+  const key = receipt ?? old.receiptSha256
+  assert(key, '缺少成功清单')
+  const e = evidence('receipts', key)
+  Object.assign(external, { receiptSha256:key, planSha256:e.planSha256 })
+  const fresh = key !== old.receiptSha256
+  if (check) assert.deepEqual(external,{receiptSha256:old.receiptSha256,planSha256:old.planSha256})
+  verifyBinding(reg, {...external, parentReleaseSha256:fresh ? previousHash : old.parentReleaseSha256},
+    delivery[remote[0]],fresh)
+} else assert(!receipt, '本地模式不接收外部记录')
+if (rules.legacy === 'retire' && old.legacyPolicy !== 'retire')
+  assert(target === 'remote' && old.delivery?.[platform] === 'dual' && receipt, '必须先经过双份观察和单独审批')
 const save = (p, s) => {
   fs.mkdirSync(path.dirname(p), { recursive: true })
   fs.writeFileSync(p, s)
@@ -61,10 +94,10 @@ function validate(dir, r) {
   const files = scan(dir)
   assert.deepEqual(
     Object.keys(files).sort(),
-    Object.keys({ ...r.previous, ...r.current }).sort(),
+    Object.keys(physical(r)).sort(),
     '快照文件缺失或未登记',
   )
-  for (const [k, d] of Object.entries({ ...r.previous, ...r.current }))
+  for (const [k, d] of Object.entries(physical(r)))
     assert.deepEqual(files[k], d, '摘要不符 ' + k)
   const size = (re) => Object.entries(files).reduce((n, [k, v]) => n + (re.test(k) ? v.bytes : 0), 0)
   assert(size(/\.webp$/) <= 600000000, '图集超限')
@@ -78,8 +111,7 @@ function validate(dir, r) {
     }
   }
 }
-if (old) validate(live, old)
-else assert(!exists(live), '发现无清单的主板目录')
+validate(live, old)
 fs.mkdirSync(root + '.work', { recursive: true })
 const tmp = fs.mkdtempSync(root + '.work/snapshot-'),
   dir = tmp + '/site',
@@ -100,11 +132,11 @@ assert(fs.statSync(output + '/' + entry.file).size + fs.statSync(output + '/' + 
 save(output + '/assets/vue-license.txt', fs.readFileSync(root + 'node_modules/vue/LICENSE'))
 const entries = [],
   inputs = {}
+const imageHashes = new Map()
 for (const slug of Object.keys(modes).sort()) {
   assert(['off', 'approved'].includes(modes[slug]))
-  const imageHashes = new Map()
-  const content = buildData(slug, modes[slug] === 'approved', imageHashes)
-  const data = valid(JSON.parse(content), slug)
+  const content = buildData(slug, modes[slug] === 'approved', imageHashes, delivery[slug])
+  const data = valid(JSON.parse(content), slug, true)
   engine(data)
   const json = 'data/' + slug + '.' + sha(content).slice(0, 16) + '.json'
   inputs[slug] = data.source.sha256
@@ -112,21 +144,9 @@ for (const slug of Object.keys(modes).sort()) {
   for (const b of data.boards)
     for (const m of Object.values(b.media || {}))
       for (const pic of [m.thumb, m.large]) {
-        const src = root + 'platforms/' + slug + '/images/' + pic.file
-        const bytes = fs.readFileSync(src)
-        assert(
-          !fs.lstatSync(src).isSymbolicLink() &&
-            sha(bytes) === imageHashes.get(pic.file) &&
-            bytes.toString('ascii', 8, 12) === 'WEBP' &&
-            pic.w > 0 &&
-            pic.h > 0,
-        )
-        if (pic === m.large) {
-          assert(bytes.toString('ascii', 12, 16) === 'VP8L' && bytes[20] === 0x2f, '详情图必须无损')
-          const size = bytes.readUInt32LE(21)
-          assert.equal((size & 0x3fff) + 1, pic.w)
-          assert.equal(((size >>> 14) & 0x3fff) + 1, pic.h)
-        }
+        if (pic.source === 'r2-v1') continue // verified by the registry and the pinned receipt
+        const bytes = regular(sourceFile(slug,pic.file))
+        inspectVariant(bytes,{...pic,sha256:imageHashes.get(pic.file)},pic === m.large)
         const destination = output + '/images/' + pic.file
         if (!exists(destination)) save(destination, bytes)
       }
@@ -161,47 +181,16 @@ for (const slug of Object.keys(modes).sort()) {
 }
 save(dir + '/index.md', template('index', { entries: entries.join('\n\n') }))
 const current = scan(dir)
-const previous = {}
-const same = old && JSON.stringify(current) === JSON.stringify(old.current)
-if (old)
-  for (const [k, v] of Object.entries(same ? old.previous : old.current)) {
-    if (current[k] || !k.startsWith('static/') || k.endsWith('.webp')) continue
-    if (k.endsWith('.json')) {
-      const payload = JSON.parse(fs.readFileSync(live + '/' + k))
-      if (
-        payload.boards.some((b) =>
-          Object.values(b.media || {}).some((m) =>
-            [m.large, m.thumb].some((p) => !current['static/images/' + p.file]),
-          ),
-        )
-      )
-        continue
-    }
-    previous[k] = v
-    save(dir + '/' + k, fs.readFileSync(live + '/' + k))
-  }
-const release = { modes, inputs, current, previous }
-validate(dir, release)
-if (check) assert.deepEqual(release, old, '请同步子项目与发布快照')
-else if (!same || JSON.stringify(old) !== JSON.stringify(release)) {
-  save(tmp + '/release.json', JSON.stringify(release, null, 2) + '\n')
-  if (old) fs.renameSync(live, tmp + '/backup')
-  try {
-    fs.renameSync(dir, live)
-    validate(live, release)
-    fs.renameSync(tmp + '/release.json', file)
-  } catch (error) {
-    if (exists(live)) fs.renameSync(live, tmp + '/failed')
-    if (old) fs.renameSync(tmp + '/backup', live)
-    throw error
-  }
-}
-fs.rmSync(tmp, { recursive: true, force: true })
-console.log(
-  check ? '重建与快照一致' : '快照已同步',
-  modes,
-  Object.keys(current).length,
-  '份当前文件',
-  Object.keys(previous).length,
-  '份兼容文件',
-)
+
+const core = {modes, inputs, delivery, ...external, legacyPolicy:rules.legacy, withdrawalsSha256:digest(rules), current}
+const same = Object.keys(core).every(k => digest(core[k]) === digest(old[k] ?? null))
+if (remote.length && !same) assert(receipt && receipt !== old.receiptSha256,'引用变更须重新验真')
+const history = preserve({old, live, dir, current, same, delivery, rules, save})
+const release = { ...core, parentReleaseSha256:same ? old.parentReleaseSha256 : previousHash, ...history }
+validate(dir,release)
+if (check || same) assert.deepEqual(release,old,'请同步子项目与发布快照')
+else installSnapshot({root, live, dir, file, tmp, validate, release, previousHash})
+fs.rmSync(tmp, { recursive:true, force:true })
+console.log(check ? '重建与快照一致' : '快照已同步',delivery,
+  Object.keys(current).length,'份当前文件',Object.keys(history.previous).length,'份兼容文件',
+  Object.keys(history.legacy).length,'份受保护的历史文件')
