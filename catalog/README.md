@@ -4,7 +4,7 @@
 
 ## 平常写文章
 
-继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel 或转码图片。**
+继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel、转码图片或配置 R2 凭据。** 附件继续放在同名目录，重命名时同步正文引用并保留需要兼容的旧文件。主板媒体任务失败不影响文章使用已提交快照发布。
 
 从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录，`/motherboard/lga1700/` 才会加载 Vue、局部样式和一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
 
@@ -24,14 +24,14 @@ npm --prefix catalog run dev
 # 需要看图时可改用 MEDIA=approved npm --prefix catalog run dev
 ```
 
-开发入口在 Vite 输出的本机地址，默认展示 lga1700。正式主题效果以完整 Hexo 构建为准。根目录没有注册 Vue 插件。修改工程后重新生成发布快照，二选一。
+开发入口在 Vite 输出的本机地址，默认展示 lga1700。正式主题效果以完整 Hexo 构建为准。根目录没有注册 Vue 插件。G1 同源阶段修改工程后重新生成发布快照，以下命令分别生成无图版和同源图文版。外图启用后，后者会切回同源。
 
 ```bash
 npm --prefix catalog run release -- --platform lga1700 --media off
-npm --prefix catalog run release -- --platform lga1700 --media approved
+npm --prefix catalog run release -- --platform lga1700 --media approved --delivery local
 ```
 
-`release` 先检查工作区的现有清单，在 `catalog/.work/` 生成干净候选，检查后切换 `source/motherboard/` 和 [release.json](release.json)。只有当前文件和上一版必要的散列依赖进入清单。未登记文件、手改快照或损坏文件会阻止替换。先从同一已知版本找回对应文件和清单，再重建。不要直接编辑静态包。
+`release` 先检查工作区的现有清单，在 `catalog/.work/` 生成干净候选，检查后切换 `source/motherboard/` 和 [release.json](release.json)。清单区分当前文件、上版依赖和[冻结的历史资源](media/legacy.json)，同路径只保存一份。未登记文件、手改快照或损坏文件会阻止替换。先从同一已知版本找回对应文件和清单，再重建。不要直接编辑静态包。若切换中断并留下 `catalog/.work/release.pending`，先确认没有任务仍在运行，保留临时目录，执行 `npm --prefix catalog run release -- --recover` 后用 `check:release` 复核。
 
 ## 修改校订与更新原表
 
@@ -63,27 +63,39 @@ npm --prefix catalog run media -- --platform lga1700 --xlsx "$XLSX"
 
 `media-audit.json` 记录原始放置与异常。`media-candidate.json` 的 id 只说明锚点所在行。**禁止按锚点行或文件序号直接挂图。** 按实物丝印、内存版本、板型与后置接口逐项判定，将核实记录填入 [media.json](platforms/lga1700/media.json)。target 指向实际主板 ID，reason 写明证据，复制两个已核准变体到同级 images 目录。仅这些变体可进入发布目录。内容相同的变体共用文件名。
 
-图集在 `catalog/platforms/lga1700/images/` 保留已审输入，快照在 `source/motherboard/static/images/`。工作区有两份同内容文件，Git 按内容复用对象，Hexo 只部署快照。图集限 600 MB，整站限 900 MB。每次 Actions 仍会上传整站，图片会增加上传量。容量不足时优先暂缓新图片或使用无图快照，保留原尺寸无损要求。
+## 主板图片发布和恢复
 
-撤图时将 `items` 中的相应记录移入 `omitted`，保留 `ref`、`file`、`original`、原因和必要的候选 ID，清理无引用的输入变体，执行 `node catalog/tools/corrections.mjs`，更新样本后生成 approved 快照。紧急撤掉全部图片用 `--media off`。旧版清单不会保留被撤回的图或引用它们的 JSON。完整回退可从上一次通过测试的提交中恢复主板子项目、页面、清单及对应入口改动，保留此后新增的文章。不要用旧版整站 public 覆盖新站。
+**G1 仍全部同源。** 核准输入在 `catalog/platforms/lga1700/images/`。Hexo 只发布 `source/motherboard/` 快照。当前 `local` 使用 v1 JSON，缩略图和无损大图都在站内，保留两代旧应用的静态依赖。站内主板 WebP 上限 600,000,000 B，整站上限 900,000,000 B，均计入兼容文件。R2 另计。普通列表不请求图片。切换到 v2 后，缩略图仍留站内，主动放大才读 `https://img.nimbusk.cc/mb/full/<完整 SHA-256>.webp`。超时 15 秒、解码失败或尺寸不符时可保留预览、重试或关闭，参数不受影响。
+
+1. **准备。** 在干净副本执行 `npm --prefix catalog run check:media` 核验核准图和 RGBA，再用 `npm --prefix catalog run media:plan` 查看本地计划。两者均不上传。新增或替换按新内容摘要生成新键，禁止覆盖旧键。
+2. **后续 R2 启用。** 待独立的 `media-publish.yml` 合入后，仅由维护者在 GitHub Actions 选择 `main` 手动触发。写入只用限制到 main 的 `r2-media-production` 环境，未设置人工环境 reviewer。先运行 `plan`，核对工具与输入提交、前驱清单、计划摘要、公开授权及费用，再选择阶段并将 H 填入 `confirm`。工具固定桶 `nimbusk-media`，在环境配置变量 `R2_ACCOUNT_ID` 和机密 `R2_ACCESS_KEY_ID`、`R2_SECRET_ACCESS_KEY` 即可。首期按 `sample` 四图观察至少 24 小时，再运行 `batch-100`、`batch-400`、`batch-857`。分批和首轮 `complete`、`recheck` 须将紧邻的前序成功运行 ID 填入 `previous_run`（后两者均填 `batch-857` 的运行 ID）。同一计划须在工件有效期内操作，主线前进导致 H 改变时重新规划和验证。任一失败停止扩批，复核同一计划后重试。不要将凭据放入仓库或工件。
+3. **放行。** 首批 `complete` 逐一核验存储端和公开 HTTPS 的 857 个对象、954 条关联。样本及分批报告不能发布。用可信运行的计划、收据及核准输入复建候选，核对运行与摘要。首次激活须使用 24 小时内的有效收据，合并前在候选副本执行 `npm --prefix catalog run verify:public` 全量联网复验。通过回归并获准切换后，单独合并媒体 PR，由原 main 部署发布。媒体任务本身不部署。生产仍未启用外图，公网验收待执行。
+4. **兼容和回收。** `dual` 用外部大图并保留旧文件，节省空间为零。建议至少观察 30 天。默认维持 [retain](media/policy.json)。旧链接失效须另行批准并登记审批 issue，确认上一版没有本地依赖，再按 `retire` 策略重新验真、以独立 PR 切到 `remote`。仅新域名无法转发旧主站路径。不得直接清空 WebP、删除核准输入或自动清桶。
+5. **回退与撤图。** 在最新文章基线上用上方 `local` 命令重建获准同源图集。容量不足改用 `off`，已承诺的旧链仍计入预算。仍超限则停止发布，保留上一有效站点。单条撤图将记录从 `items` 移至 `omitted`，保留定位和原因，并在策略 `revokedRelations` 登记 `目标ID:图种`，共图的有效引用保留。全局禁止还须核查所有关联、缩略图和大图，登记 `revokedHashes`。同步校订记录和测试，复核被退役的旧 JSON。任何恢复都不得绕过撤权或覆盖新文章。外部对象清理、缓存处置另行审批。
+
+详见[发布与回退手册](../openspec/changes/integrate-r2-blog-media/runbook.md)和[数据契约](../openspec/changes/integrate-r2-blog-media/data-contract.md)。
 
 ## 验证和发布
 
 ```bash
 npm --prefix catalog test
+npm --prefix catalog run check:media
 npm --prefix catalog run check:release
 npm --prefix catalog run test:release
 # 若没有根项目依赖，可按只读检查工作流准备隔离安装
 mkdir -p catalog/.work/root
 cp package.json package-lock.json catalog/.work/root/
 npm --prefix catalog/.work/root install --replace-registry-host=always
+# 确认 origin/main 是已核实的 PR 对照基线，也可直接指定完整提交 SHA
+export CATALOG_BASE="$(git rev-parse origin/main)"
 npm --prefix catalog run check:site
 npm --prefix catalog run check:site -- --with-post
+npm --prefix catalog run check:site:media
 # 使用本机 Chrome 时可直接指定 CHROME_BIN，跳过下一行安装
 catalog/node_modules/.bin/playwright install chromium
 npm --prefix catalog run test:e2e
 ```
 
-`check:site` 从当前内容派生两份临时博客，仅移除对照组的主板页面、入口和直拷规则。两边用同一份博客依赖、占位配置和 `origin/customer_config` 模板。若缺少该远程引用，先获取 customer_config 分支或用 `CATALOG_TEMPLATE` 指定本地已核实的提交。`--with-post` 额外模拟同期新增文章。常规检查的候选站保存在 `catalog/.work/site/`，可用 `python3 -m http.server 4187 --bind 127.0.0.1 --directory catalog/.work/site` 查看。
+`check:site` 从当前内容派生两份临时博客，仅移除对照组的主板页面、入口和直拷规则。两边用同一份博客依赖、占位配置和 `origin/customer_config` 模板。若缺少该远程引用，先获取 customer_config 分支或用 `CATALOG_TEMPLATE` 指定本地已核实的提交。`--with-post` 额外模拟同期新增文章和附件变化。`check:site:media` 保持博客内容相同，分别装入指定基线和候选的主板快照，核对路由、媒体、容量与 tar 大小。常规检查的候选站保存在 `catalog/.work/site/`，可用 `python3 -m http.server 4187 --bind 127.0.0.1 --directory catalog/.work/site` 查看。
 
-将 `catalog/`、`source/motherboard/`、主菜单入口、直拷项和 [只读检查工作流](../.github/workflows/catalog-check.yml) 配套评审。首次发布可先生成 off 版再单独切换 approved 版。PR 检查不读取生产密钥，不上传 Pages。直接推送 main 仍会触发原部署且不会被该检查拦截。上线后应在同一提交对应的 GitHub Actions 记录核对 build、deploy 和模板版本，访问两个新路径、原文章及分享链接，复核搜索和筛选。详见[验收手册](../openspec/changes/add-motherboard-catalog/verification.md)。
+主板工程及生成快照一起评审，与文章和其他工作流分开提交。核对[只读检查](../.github/workflows/catalog-check.yml)实际已运行。直接推送 main 仍触发整站部署，无法替代 PR 校验。部署后核对提交、模板、Pages 运行、目录及分享页，并按[验收矩阵](../openspec/changes/integrate-r2-blog-media/verification.md)复验。

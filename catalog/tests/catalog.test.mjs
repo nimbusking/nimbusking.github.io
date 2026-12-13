@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { buildData, read, requireOriginal } from '../tools/data.mjs'
-import { valid, engine, initial, csv, encode, equal, val } from '../src/catalog.ts'
+import { valid, engine, initial, csv, encode, equal, val, imageUrl, largeImageUrl } from '../src/catalog.ts'
 const slug = 'lga1700'
 const data = valid(JSON.parse(buildData(slug)), slug)
 const { query, decode, fields } = engine(data)
@@ -108,7 +108,7 @@ test('CSV 文本、控制字符和转义', () => {
 })
 test('拒绝重复 ID、错误版本、外链与非法媒体路径', () => {
   for (const patch of [
-    (d) => (d.schemaVersion = 2),
+    (d) => (d.schemaVersion = 3),
     (d) => (d.boards[0].id = d.boards[1].id),
     (d) => delete d.boards[0].raw.model,
     (d) => (d.boards[0].links.product_page.url = 'javascript:1'),
@@ -116,12 +116,12 @@ test('拒绝重复 ID、错误版本、外链与非法媒体路径', () => {
   ]) {
     const d = structuredClone(data)
     patch(d)
-    assert.throws(() => valid(d, slug))
+    assert.throws(() => valid(d, slug, true))
   }
 })
 test('图集只有复核记录，图文版 ID、筛选和规格完全一致', () => {
   const hashes = new Map()
-  const d = valid(JSON.parse(buildData(slug, true, hashes)), slug)
+  const d = valid(JSON.parse(buildData(slug, true, hashes)), slug, true)
   const m = read('platforms/lga1700/media')
   assert.equal(hashes.size, 1714)
   for (const item of m.items)
@@ -150,4 +150,79 @@ test('图集只有复核记录，图文版 ID、筛选和规格完全一致', ()
   assert(m.items.every((p) => p.thumb.w <= 360 && p.thumb.h <= 320))
   for (const b of d.boards) delete b.media
   assert.deepEqual(d, data)
+})
+
+test('同源旧版可带完整摘要，双份和外置版仅公开受控的大图摘要', () => {
+  const hashes = new Map()
+  const local = JSON.parse(buildData(slug, true, hashes))
+  const dual = JSON.parse(buildData(slug, true, new Map(), 'dual'))
+  assert.equal(dual.schemaVersion, 2)
+  assert.deepEqual(dual, JSON.parse(buildData(slug, true, new Map(), 'remote')))
+  const unique = new Set()
+  for (const [i, b] of dual.boards.entries()) {
+    for (const [role, { thumb, large }] of Object.entries(b.media)) {
+      const old = local.boards[i].media[role]
+      assert.deepEqual(thumb, old.thumb)
+      assert.equal(imageUrl(thumb.file), '/motherboard/static/images/' + thumb.file)
+      const sha256 = hashes.get(old.large.file)
+      assert.deepEqual(large, { source: 'r2-v1', sha256, w: old.large.w, h: old.large.h })
+      const url = largeImageUrl(large)
+      assert.equal(url, 'https://img.nimbusk.cc/mb/full/' + sha256 + '.webp')
+      unique.add(url)
+      for (const file of [old.thumb, old.large]) file.sha256 = hashes.get(file.file)
+      assert.equal(largeImageUrl(old.large), imageUrl(old.large.file))
+    }
+  }
+  assert.equal(unique.size, 857)
+  assert.equal(valid(local, slug, true), local)
+  assert.equal(valid(dual, slug, true), dual)
+  const params = new URLSearchParams('v=1&gallery=1&view=compare&ids=lga1700-000001&ids=lga1700-000002')
+  assert.deepEqual(engine(dual).decode(params, 'new', assert.fail), engine(local).decode(params, 'old', assert.fail))
+  for (const board of dual.boards) delete board.media
+  assert.deepEqual(dual, { ...data, schemaVersion: 2 })
+})
+
+test('发布拒绝异常图种，客户端隔离该图且保留参数、同板其他图种与原始输入', () => {
+  const remote = JSON.parse(buildData(slug, true, new Map(), 'remote'))
+  const first = remote.boards[0]
+  const { board, rear_io } = first.media
+  const { large, thumb } = board
+  const check = (picture) => {
+    const candidate = { ...remote, boards: [{ ...first, media: { board: picture, rear_io } }] }
+    let warnings = 0
+    const browser = valid(candidate, slug, false, () => warnings++)
+    assert.equal(warnings, 1)
+    assert.deepEqual(browser.boards[0], { ...first, media: { rear_io } })
+    assert.throws(() => valid(candidate, slug, true), /图片/)
+  }
+  for (const extra of [
+    { source: 'local' }, { source: undefined }, { sha256: large.sha256.slice(0, 24) },
+    { sha256: large.sha256.toUpperCase() }, { sha256: '../' + large.sha256 },
+    { sha256: large.sha256 + '?x' }, { sha256: [large.sha256] },
+    { url: 'https://img.nimbusk.cc/' }, { revision: 'a'.repeat(40) },
+    { file: thumb.file }, { w: 0 }, { h: 1.5 }, { h: 20000 },
+  ]) {
+    const image = { ...large, ...extra }
+    check({ ...board, large: image })
+    assert.throws(() => largeImageUrl(image))
+  }
+  for (const file of ['../' + thumb.file, '//' + thumb.file, thumb.file + '#x', '%2f' + thumb.file, [thumb.file]]) {
+    check({ ...board, thumb: { ...thumb, file } })
+    assert.throws(() => imageUrl(file))
+  }
+  check(null)
+  check({ ...board, large: thumb })
+  check({ ...board, thumb: { ...thumb, source: 'r2-v1' } })
+  check({ ...board, thumb: { ...thumb, sha256: large.sha256 } })
+  check({ ...board, thumb: { ...thumb, w: 361 } })
+  check({ ...board, alt: '' })
+  check({ ...board, caption: {} })
+  const local = JSON.parse(buildData(slug, true))
+  local.boards[0].media.board.large.sha256 = '0'.repeat(64)
+  assert.throws(() => valid(local, slug, true), /图片/)
+  for (const media of [null, [], {}, { badRole: board }, { board: { ...board, large: null } }]) {
+    const broken = { ...remote, boards: [{ ...first, media }] }
+    assert.throws(() => valid(broken, slug, true), /图片/)
+    assert.equal(engine(valid(broken, slug)).hasMedia, false)
+  }
 })

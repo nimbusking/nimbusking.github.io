@@ -70,7 +70,9 @@ export function normalize(r, aliases) {
 export function requireOriginal(edit, original) {
   assert.equal(original, edit.before, '校订的原值已变化 ' + edit.cell)
 }
-export function buildData(slug, media = false, imageHashes = new Map()) {
+export function buildData(slug, media = false, imageHashes = new Map(), delivery = media ? 'local' : 'none') {
+  assert(media ? ['local', 'dual', 'remote'].includes(delivery) : delivery === 'none', '图集与交付模式不匹配')
+  const external = ['dual', 'remote'].includes(delivery)
   assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
   const get = (name) => read('platforms/' + slug + '/' + name)
   const base = get('baseline'),
@@ -178,11 +180,17 @@ export function buildData(slug, media = false, imageHashes = new Map()) {
       b.media ??= {}
       assert(!b.media[p.role])
       const alt = (b.edits?.model?.value || b.raw.model) + (p.role === 'board' ? ' 主板外观' : ' 后置接口')
-      b.media[p.role] = { alt, thumb: publicImage(p.thumb), large: publicImage(p.large), caption: p.caption }
+      const thumb = publicImage(p.thumb)
+      const large = publicImage(p.large)
+      b.media[p.role] = {
+        alt, thumb,
+        large: external ? { source: 'r2-v1', sha256: p.large.sha256, w: large.w, h: large.h } : large,
+        caption: p.caption,
+      }
     }
   }
   const payload = {
-    schemaVersion: 1,
+    schemaVersion: external ? 2 : 1,
     platform: slug,
     name: platforms[slug].name,
     source: { ...metadata, sha256: base.sha256 },

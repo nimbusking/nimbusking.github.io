@@ -1,14 +1,34 @@
 import { test, expect, type Page } from '@playwright/test'
-import type { Data } from '../src/catalog.ts'
+import type { Data, Picture, RemoteImage } from '../src/catalog.ts'
+import { buildData } from '../tools/data.mjs'
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 const home = '/motherboard/lga1700/'
 const live = JSON.parse(fs.readFileSync('release.json', 'utf8'))
 const media = live.modes.lga1700 === 'approved'
+const remoteBase = 'https://img.nimbusk.cc/mb/full/'
+const localBase = '/motherboard/static/images/'
+const expectedLarge = (image: Picture['large']) =>
+  'file' in image ? localBase + image.file : remoteBase + image.sha256 + '.webp'
+const isPhoto = (url: string) => url.includes(localBase) || url.startsWith('https://img.nimbusk.cc/')
+const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).digest('hex')
+const approved: Set<string> = new Set(media
+  ? JSON.parse(fs.readFileSync('platforms/lga1700/media.json', 'utf8')).items
+      .map((item: { large: { sha256: string } }) => item.large.sha256)
+  : [])
+
 async function isolate(page: Page) {
   await page.route('**/*', async (route) => {
     const u = new URL(route.request().url())
     if (u.hostname === '127.0.0.1') return route.continue()
+    // Serve only the exact approved R2 request, never a live bucket or a path from the page.
+    const digest = /^https:\/\/img\.nimbusk\.cc\/mb\/full\/([0-9a-f]{64})\.webp$/.exec(u.href)?.[1]
+    if (digest && approved.has(digest) && route.request().method() === 'GET') {
+      const body = fs.readFileSync('platforms/lga1700/images/' + digest.slice(0, 24) + '.webp')
+      expect(hash(body)).toBe(digest)
+      return route.fulfill({ body, contentType: 'image/webp' })
+    }
     const file = '.work/cdn/' + path.basename(u.pathname)
     if (u.host === 'cdnjs.cloudflare.com' && u.pathname.endsWith('.js')) {
       if (fs.existsSync(file))
@@ -95,7 +115,7 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
   await page.getByText('完成', { exact: true }).click()
   await expect(page.getByRole('button', { name: 'PCB', exact: true })).toBeVisible()
   expect(requests.filter((x) => x.includes('/static/data/'))).toHaveLength(1)
-  expect(requests.filter((x) => x.includes('/static/images/'))).toHaveLength(0)
+  expect(requests.filter(isPhoto)).toHaveLength(0)
 })
 for (const width of [360, 768, 1440]) {
   test('主题与布局 ' + width, async ({ page }) => {
@@ -214,7 +234,7 @@ test('数据失败、重试、脚本禁用', async ({ page, browser }) => {
 test('普通页面、文章及目录不请求主板资源', async ({ page }) => {
   const requests: string[] = []
   page.on('request', (r) => {
-    if (r.url().includes('/motherboard/static/')) requests.push(r.url())
+    if (r.url().includes('/motherboard/static/') || isPhoto(r.url())) requests.push(r.url())
   })
   for (const p of [
     '/',
@@ -260,7 +280,7 @@ test('首页后的主板菜单直达原目录，关于正文不再放入口', as
 test('图片模式分享、浏览历史和仅请求缩略图，无图版保持列表', async ({ page }) => {
   const files: string[] = []
   page.on('request', (r) => {
-    if (r.url().includes('/motherboard/static/images/')) files.push(path.basename(r.url()))
+    if (isPhoto(r.url())) files.push(path.basename(r.url()))
   })
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: null }))
   const dataRequest = page.waitForResponse('**/static/data/*.json')
@@ -300,8 +320,9 @@ test('图片模式分享、浏览历史和仅请求缩略图，无图版保持�
   await expect(page.getByLabel('页码')).toHaveValue('2')
   await ports.click()
   const dialog = page.locator('#mb-catalog dialog')
-  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', '/motherboard/static/images/' + photos.rear_io.large.file)
-  await expect.poll(() => files).toContain(photos.rear_io.large.file)
+  const full = expectedLarge(photos.rear_io.large)
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', full)
+  await expect.poll(() => files).toContain(path.basename(full))
   await page.keyboard.press('Escape')
   await expect(page.locator('.mb-photo.mb-ports')).toBeFocused()
   await page.getByText('← 返回').click()
@@ -317,7 +338,7 @@ test('100 款图片页只取视口附近的缩略图，跳到末尾不下载中�
   await page.setViewportSize({ width: 360, height: 790 })
   const files: string[] = []
   page.on('request', (r) => {
-    if (r.url().includes('/motherboard/static/images/')) files.push(path.basename(r.url()))
+    if (isPhoto(r.url())) files.push(path.basename(r.url()))
   })
   const request = page.waitForResponse('**/static/data/*.json')
   await page.goto(home + '?v=1&gallery=1&size=100')
@@ -330,6 +351,13 @@ test('100 款图片页只取视口附近的缩略图，跳到末尾不下载中�
   expect(files.length).toBeLessThanOrEqual(6)
   const last = cards.last().locator('img').first()
   await expect(last).not.toHaveAttribute('src', /.+/)
+  // NexT restores the saved scroll position on load, even when it is zero.
+  // Wait for that animation before jumping directly to the last row.
+  await page.waitForFunction(() => {
+    type Motion = { animatables: { target: Element }[] }
+    const anime = (window as Window & { anime?: { running: Motion[] } }).anime
+    return !anime?.running.some(m => m.animatables.some(a => a.target === document.scrollingElement))
+  })
   await last.scrollIntoViewIfNeeded()
   await expect.poll(() => loaded(99)).toBe(true)
   await expect(cards.nth(50).locator('img[src]')).toHaveCount(0)
@@ -351,7 +379,7 @@ test('弱网挂起大图时复用缩略图，解码后再换成无损大图', as
   await expect.poll(() => first.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(thumb.w)
   let resume!: () => void
   const gate = new Promise<void>((resolve) => { resume = resolve })
-  await page.route('**/' + large.file, async (route) => {
+  await page.route(expectedLarge(large), async (route) => {
     await gate
     await route.fallback()
   })
@@ -413,7 +441,7 @@ test('只有一张参考图时不借用其他版本，保留替代说明', async
 test('主板图与接口图按需加载', async ({ page }) => {
   const urls: string[] = []
   page.on('request', (r) => {
-    if (r.url().includes('/motherboard/static/images/')) urls.push(r.url())
+    if (isPhoto(r.url())) urls.push(r.url())
   })
   await page.goto(home + '?v=1&view=detail&id=lga1700-000032')
   await expect(page.locator('[data-field]')).toHaveCount(64)
@@ -452,11 +480,14 @@ test('窄屏对比中查看与拖动大图，读取失败可重试', async ({ pa
   test.skip(!media, '无图版本')
   await page.setViewportSize({ width: 360, height: 790 })
   await page.emulateMedia({ colorScheme: 'dark' })
+  const request = page.waitForResponse('**/static/data/*.json')
   await page.goto(home + '?v=1&view=compare&ids=lga1700-000032&ids=lga1700-000028')
+  const data: Data = await (await request).json()
+  const photo = data.boards.find((b) => b.id === 'lga1700-000032')!.media!.board
   const photos = page.locator('.mb-photo')
   await expect(photos.first()).toBeVisible()
   await expect.poll(() => photos.first().locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
-  await page.route('**/static/images/*.webp', route => route.abort(), { times: 1 })
+  await page.route(expectedLarge(photo.large), route => route.abort(), { times: 1 })
   await photos.first().click()
   const dialog = page.locator('#mb-catalog dialog')
   await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
@@ -478,4 +509,134 @@ test('窄屏对比中查看与拖动大图，读取失败可重试', async ({ pa
   await dialog.getByLabel('关闭图片').click()
   await expect(photos.first()).toBeFocused()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})
+
+// Exercise the real application against an in-memory v2 fixture even while the
+// committed release still uses local images. Keep the JSON digest check active.
+async function remoteFixture(page: Page, invalid = false) {
+  const data: Data = JSON.parse(buildData('lga1700', true, new Map(), 'dual'))
+  expect(data.schemaVersion).toBe(2)
+  const { board, rear_io } = data.boards[0].media!
+  if (invalid) (board.large as RemoteImage).sha256 += '?x'
+  const body = JSON.stringify(data)
+  const src = '/motherboard/static/data/lga1700.' + hash(body).slice(0, 16) + '.json'
+  const html = fs.readFileSync('.work/site' + home + 'index.html', 'utf8')
+    .replace(/data-src="\/motherboard\/static\/data\/lga1700\.[a-f0-9]{16}\.json"/, 'data-src="' + src + '"')
+  expect(html).toContain(src)
+  await page.route((u) => u.pathname === home, route => route.fulfill({ contentType: 'text/html;charset=utf-8', body: html }))
+  await page.route(src, route => route.fulfill({ contentType: 'application/json', body }))
+  const requests: string[] = []
+  page.on('request', r => { if (isPhoto(r.url())) requests.push(r.url()) })
+  return { board, rear_io, requests }
+}
+
+const detail = home + '?v=1&view=detail&id=lga1700-000001'
+test('外置大图仅主动读取，403、404、错误内容与尺寸不符后可重试', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  const { board, rear_io, requests } = await remoteFixture(page)
+  await go(page)
+  expect(requests).toEqual([])
+  await page.goto(detail)
+  const trigger = page.locator('.mb-photo').first()
+  await expect.poll(() => trigger.locator('img').evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(board.thumb.w)
+  await expect.poll(() => requests.length).toBe(2)
+  expect(requests.map(u => new URL(u).pathname).sort()).toEqual([board, rear_io].map(p => localBase + p.thumb.file).sort())
+  const full = expectedLarge(board.large)
+  const dialog = page.locator('dialog.mb-viewer')
+  let attempts = 0
+  await page.route(full, async route => {
+    expect(route.request().headers().referer).toBeUndefined()
+    switch (++attempts) {
+      case 1: return route.fulfill({ status: 403 })
+      case 2: return route.fulfill({ status: 404 })
+      case 3: return route.fulfill({ contentType: 'text/html', body: '<p>error</p>' })
+      default: return route.fallback()
+    }
+  })
+  await trigger.click()
+  for (let i = 1; i <= 3; i++) {
+    await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
+    await expect(dialog.locator('.mb-fallback img')).toHaveAttribute('src', localBase + board.thumb.file)
+    expect(attempts).toBe(i)
+    await dialog.getByText('重试大图').click()
+  }
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', full)
+  await expect(dialog.locator('.mb-stage canvas')).toHaveCount(0)
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('referrerpolicy', 'no-referrer')
+  expect(attempts).toBe(4)
+  expect(requests.filter(u => u.startsWith(remoteBase))).toEqual(Array(4).fill(full))
+  // A decodable but wrong-size response can remain in the browser image cache.
+  // Reject it on every attempt, without appending a cache-busting query or changing origins.
+  const ports = expectedLarge(rear_io.large)
+  await page.route(ports, route => route.fulfill({
+    contentType: 'image/webp', path: 'platforms/lga1700/images/' + rear_io.thumb.file,
+  }))
+  await dialog.getByText('后置接口').click()
+  await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
+  await dialog.getByText('重试大图').click()
+  await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
+  await expect(dialog.locator('.mb-fallback img')).toHaveAttribute('src', localBase + rear_io.thumb.file)
+  expect(requests.filter(u => u.startsWith(remoteBase)).slice(4).every(url => url === ports)).toBe(true)
+  await dialog.getByText('主板外观').click()
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', full)
+  await page.keyboard.press('Escape')
+  await expect(trigger).toBeFocused()
+  await expect(page.locator('[data-field]')).toHaveCount(64)
+})
+
+test('外置大图超时或迟到解码不会覆盖切图、重试和关闭', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.setViewportSize({ width: 360, height: 790 })
+  const { board, rear_io } = await remoteFixture(page)
+  await page.clock.install()
+  await page.addInitScript((url) => {
+    const decode = HTMLImageElement.prototype.decode
+    let attempts = 0
+    HTMLImageElement.prototype.decode = function () {
+      if (this.src !== url || ++attempts > 2) return decode.call(this)
+      return new Promise<void>((_, reject) => {
+        window.addEventListener('late-decode', () => reject(new DOMException('decode')), { once: true })
+      })
+    }
+  }, expectedLarge(board.large))
+  await page.goto(detail)
+  const trigger = page.locator('.mb-photo').first()
+  await trigger.click()
+  const dialog = page.locator('dialog.mb-viewer')
+  await expect(dialog.locator('.mb-stage canvas')).toHaveCount(1)
+  await dialog.getByText('后置接口').click()
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', expectedLarge(rear_io.large))
+  await expect(dialog.locator('.mb-stage canvas')).toHaveCount(0)
+  await page.evaluate(() => window.dispatchEvent(new Event('late-decode')))
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('alt', rear_io.alt)
+  await dialog.getByText('主板外观').click()
+  await expect(dialog.locator('.mb-stage canvas')).toHaveCount(1)
+  await page.clock.fastForward(15001)
+  await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
+  await dialog.getByText('重试大图').click()
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', expectedLarge(board.large))
+  await expect(dialog.locator('.mb-stage canvas')).toHaveCount(0)
+  await page.evaluate(() => window.dispatchEvent(new Event('late-decode')))
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('alt', board.alt)
+  await page.keyboard.press('Escape')
+  await page.clock.fastForward(15001)
+  await expect(dialog).toBeHidden()
+  await expect(trigger).toBeFocused()
+})
+
+test('外置大图地址异常只隔离对应图种，另一图的缩略图失效仍可放大', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  const { rear_io, requests } = await remoteFixture(page, true)
+  await page.route(localBase + rear_io.thumb.file, route => route.abort())
+  await page.goto(detail)
+  await expect(page.getByText(/部分图片信息异常/)).toBeVisible()
+  await expect(page.locator('.mb-photo')).toHaveCount(1)
+  await expect(page.getByText('图片暂时无法显示')).toBeVisible()
+  expect(requests.map(u => new URL(u).pathname)).toEqual([localBase + rear_io.thumb.file])
+  await page.locator('.mb-photo').click()
+  await expect(page.locator('.mb-stage img')).toHaveAttribute('src', expectedLarge(rear_io.large))
+  await expect(page.locator('.mb-stage canvas')).toHaveCount(0)
+  expect(requests.filter(u => u.startsWith(remoteBase))).toEqual([expectedLarge(rear_io.large)])
+  await page.keyboard.press('Escape')
+  await expect(page.locator('[data-field]')).toHaveCount(64)
 })

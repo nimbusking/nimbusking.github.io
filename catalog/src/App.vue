@@ -19,7 +19,7 @@ import {
 import Specifications from './Specifications.vue'
 import { vThumbnail } from './thumbnail.ts'
 
-const { data, rev } = defineProps<{ data: Data; rev: string }>()
+const { data, rev, mediaIssue } = defineProps<{ data: Data; rev: string; mediaIssue: boolean }>()
 const { fields, byId, options, label, query, decode, hasMedia } = engine(data)
 const prefix = 'nimbusk:mb:v1:' + data.platform + ':'
 const message = ref(''),
@@ -290,6 +290,9 @@ function download() {
       >分享
     </button>
   </header>
+  <div v-if="mediaIssue" role="status" class="mb-alert">
+    部分图片信息异常，已隐藏相关图片。主板参数仍可使用。
+  </div>
   <div v-if="storageIssue" class="mb-alert">
     本机存储不可用或记录损坏。可以继续使用，部分设置可能无法保存。
   </div>

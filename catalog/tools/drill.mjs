@@ -9,7 +9,7 @@ const temp = fs.mkdtempSync(root + '.work/drill-') + '/'
 const local = temp + 'catalog/',
   live = temp + 'source/motherboard/'
 fs.mkdirSync(local)
-for (const k of ['tools', 'src', 'templates', 'platforms', 'package.json', 'release.json', 'tsconfig.json'])
+for (const k of ['tools', 'src', 'templates', 'platforms', 'media', 'package.json', 'package-lock.json', 'release.json', 'tsconfig.json'])
   fs.cpSync(root + k, local + k, { recursive: true })
 fs.symlinkSync(root + 'node_modules', local + 'node_modules', 'dir')
 fs.cpSync(root + '../source/motherboard', live, { recursive: true })
@@ -31,10 +31,64 @@ try {
     fs.renameSync(temp + 'missing', name)
   }
   check()
+  // Simulate interruption after the old snapshot was moved, before the new one is installed.
+  const abandoned = fs.mkdtempSync(local + '.work/snapshot-')
+  fs.writeFileSync(local + '.work/release.pending', JSON.stringify({tmp:abandoned, previousHash:backup}))
+  fs.renameSync(live,abandoned + '/backup')
+  assert.throws(check,/未完成切换/)
+  run('--recover')
+  check()
   rel('off')
   const text = find('.json')
   rel('approved')
   assert(find('.webp'))
+  const policyPath = local + 'media/policy.json'
+  const originalPolicy = JSON.parse(fs.readFileSync(policyPath))
+  const {registry, makePlan, digest, canonical, receiptHeader, cacheControl} = await import(local+'tools/media-plan.mjs')
+  // The records below exist only in this disposable copy. They are never valid
+  // for activation: there is no corresponding trusted GitHub run.
+  function simulate(delivery) {
+    const reg = registry(['lga1700'])
+    const plan = makePlan(reg, { toolCommit:'1'.repeat(40), inputCommit:'2'.repeat(40),
+      parentReleaseSha256:sha(fs.readFileSync(local+'release.json')),delivery })
+    const receipt = { ...receiptHeader(plan), run:1, attempt:1, verifiedAtUtc:new Date().toISOString(),
+      objects:reg.objects.map(o => ({ ...o, alpha:!!(reg.readSource(o)[24]&16), https:true,
+        status:200,redirects:0,cacheControl,storeVerified:true,publicVerified:true })) }
+    for (const [dir,object] of [['plans',plan],['receipts',receipt]]) {
+      const folder = local+'media/'+dir+'/'
+      fs.mkdirSync(folder,{recursive:true})
+      fs.writeFileSync(folder+digest(object)+'.json',canonical(object))
+    }
+    return digest(receipt)
+  }
+  function activate(mode, key) {
+    run('--platform','lga1700','--media','approved','--delivery',mode,'--receipt',key)
+  }
+  assert.throws(() => activate('dual','0'.repeat(64)))
+  if (originalPolicy.legacy === 'retain') {
+    const dual = simulate('dual')
+    activate('dual',dual)
+    check()
+    const full = read('platforms/lga1700/media').items[0].large.file
+    assert(fs.existsSync(live+'static/images/'+full))
+    assert.throws(() => activate('remote',dual))
+    const record = local+'media/receipts/'+dual+'.json'
+    fs.renameSync(record,record+'.hold')
+    assert.throws(check)
+    fs.renameSync(record+'.hold',record)
+    fs.writeFileSync(policyPath, JSON.stringify({...originalPolicy, legacy:'retire',
+      retirementApproval:'https://github.com/nimbusking/nimbusking.github.io/issues/1'}))
+    activate('remote',simulate('remote'))
+    check()
+    assert(!fs.existsSync(live+'static/images/'+full))
+    assert.equal(Object.keys(manifest().current).filter(f => f.endsWith('.webp')).length,857)
+    // Restore the original frozen app dependencies from the independent source copy.
+    fs.renameSync(live,temp+'remote-site')
+    fs.cpSync(root+'../source/motherboard',live,{recursive:true})
+    fs.writeFileSync(local+'release.json',fs.readFileSync(root+'release.json'))
+    fs.writeFileSync(policyPath,fs.readFileSync(root+'media/policy.json'))
+    rel('approved')
+  }
   const path = local + 'platforms/lga1700/media.json'
   const m = JSON.parse(fs.readFileSync(path))
   // Remove one shared and one unique reference. Preserve any files still in use.
@@ -49,6 +103,10 @@ try {
   }
   const removed = withdraw(false)
   const shared = withdraw(true)
+  fs.writeFileSync(policyPath,JSON.stringify({...originalPolicy,
+    revokedHashes:[...originalPolicy.revokedHashes, removed.large.sha256, removed.thumb.sha256],
+    revokedRelations:[...originalPolicy.revokedRelations, shared.target+':'+shared.role]}))
+  assert.throws(check,/已撤/)
   fs.writeFileSync(path, JSON.stringify(m))
   rel('approved')
   for (const p of [removed.thumb, removed.large]) {
@@ -64,10 +122,10 @@ try {
   fs.writeFileSync(tool, program)
   rel('off')
   assert.equal(find('.json'), text)
-  assert(!JSON.stringify(manifest()).includes('.webp'))
+  assert(!JSON.stringify([manifest().current,manifest().previous]).includes('.webp'))
   check()
   assert.equal(sha(fs.readFileSync(root + 'release.json')), backup)
-  console.log('缺模块、缺数据、单图撤回、图集超限及无图回退均通过', read('release').modes)
+  console.log('中断恢复、双份、远程、撤回、预算与无图回退演练通过', read('release').modes)
 } finally {
   fs.rmSync(temp, { recursive: true, force: true })
 }

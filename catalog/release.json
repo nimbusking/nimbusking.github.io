@@ -5,6 +5,11 @@
   "inputs": {
     "lga1700": "863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df"
   },
+  "delivery": {
+    "lga1700": "local"
+  },
+  "legacyPolicy": "retain",
+  "withdrawalsSha256": "27976db08c2b7455ea4bb1f4c5f35982c93d2e0f95dc1cb9582ac632f5579524",
   "current": {
     "index.md": {
       "bytes": 535,
@@ -12,15 +17,15 @@
     },
     "lga1700/index.md": {
       "bytes": 738,
-      "sha256": "da61a7922fd582a15f424a0939e7688f3c69c3a0213a770189bf2dfdfb71fe23"
+      "sha256": "ea4ad255c39310b6daf2aee6dd35e57e3fa319ea22783894b8550d77d33e7b8b"
     },
     "static/assets/main-BOE7sKET.css": {
       "bytes": 10985,
       "sha256": "804b6d03bdf84c7f4c29dac43b9ef9141158e35777d77d63bea2ece93f852921"
     },
-    "static/assets/main-CFFxu_6S.js": {
-      "bytes": 104678,
-      "sha256": "af30ac978a5db082dc583d588642321742edf82ba49de83f1191d5a758e3f65b"
+    "static/assets/main-ClevXBla.js": {
+      "bytes": 106397,
+      "sha256": "89e262f6eaea68df56e5e0a0f7a9e1d5828b35eefb89227c465e7c9fb9dff1a3"
     },
     "static/assets/vue-license.txt": {
       "bytes": 1091,
@@ -6887,7 +6892,14 @@
       "sha256": "ffd48b7054155f0612f6dd92f00bb5f3069ea4dace7c306406f13e7029b94ef6"
     }
   },
+  "parentReleaseSha256": "7913fccfd2b40a524784b7d31b29b87e511ec3a064ce0b7e198c3e3fe58fe56d",
   "previous": {
+    "static/assets/main-CFFxu_6S.js": {
+      "bytes": 104678,
+      "sha256": "af30ac978a5db082dc583d588642321742edf82ba49de83f1191d5a758e3f65b"
+    }
+  },
+  "legacy": {
     "static/assets/main-8wuh2Zbh.js": {
       "bytes": 103240,
       "sha256": "82f4316f45a4ee04946b93a855e8c4cb3b556b837827d9b3e44fc2a144eaac79"
@@ -6900,5 +6912,15 @@
       "bytes": 1731463,
       "sha256": "f5bc8e2f753b733bdba935bafae40e54591c0d564a6f55d4b7db7a71dc6564c5"
     }
-  }
+  },
+  "previousDependencies": {
+    "files": [
+      "static/assets/main-BOE7sKET.css",
+      "static/assets/main-CFFxu_6S.js",
+      "static/assets/vue-license.txt",
+      "static/data/lga1700.3a70fd23575cbaeb.json"
+    ],
+    "receiptSha256": null
+  },
+  "retiredLegacy": []
 }
