@@ -2,7 +2,7 @@
 
 [评审入口](proposal.md) · [验收矩阵](verification.md) · [实施任务](tasks.md)
 
-2026-12-13 批准按阶段实施。同源兼容、手动上传工作流、部署顺序保护分别检查和合并。保留站内旧链，不迁文章或 AM5。维护者在全量验真后批准启用 LGA1700 外部大图。回收旧链、代理主域名和删除对象均需另行决定。
+2026-12-13 批准按阶段实施。同源兼容、手动上传工作流、部署顺序保护分别检查和合并。双份阶段保留站内旧链，不迁文章或 AM5。维护者在全量验真后批准启用 LGA1700 外部大图。回收旧链、代理主域名和删除对象均需另行决定。
 
 ## 2026-12-13 旧图清理决定
 
@@ -12,11 +12,13 @@
 - 同时退役 `static/data/lga1700.{3a70fd23575cbaeb,f5bc8e2f753b733b}.json` 和 `static/assets/{main-CFFxu_6S.js,main-8wuh2Zbh.js,main-CwCTTT2C.css}`。旧入口依赖本地全图，现行 v2 入口与双份版本相同。
 - 核准源、缩略图、R2 对象及历史记录继续保留。不得按扩展名批删，不改主站 DNS，不做伪转发。紧急时从双份清单和当前输入重建，保留后续文章。维护者的工作会话授权由本次清理 PR 登记。
 
+[G8 全量只读复验](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49168585554)覆盖 857 个对象、954 条关联，未写入 R2。按双份清单逐项核对，清理候选仅移出 862 份过期文件，合计 535,307,582 B。863 个现行文件的路径、长度和 SHA-256 不变。
+
 ## 双份切换依据
 
 - G1 [兼容版回归](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49157118424)和[同源部署](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49157760163)通过，后续 [Pages #374](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49163353113) 发布本次前驱。核对了部署提交、文章、搜索、旧图和两代应用资源。
 - G3 [四图复验](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49162294272)通过后按本次授权立即扩批。G4 累计 [100](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49163409384)、[400](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49163814442/attempts/2)、[857](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49164644962/attempts/3) 张。软件包索引和运行元数据曾返回 403。失败后原计划重试，第二批复用 300 个已验证源对象。合计 857 次成功写入，无覆盖。
-- [完整验真](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49165679420)只读核验源端和公开端各 857 份、531,771,098 B、954 处关联。按[发布清单](../../../catalog/release.json)中的计划和收据重建，与候选逐字节一致。切换仅改变放大图请求，保留本地文件和旧数据。需要恢复时按[维护手册](../../../catalog/README.md)在最新文章基线上切回同源。实际切换部署与观察另行登记。
+- [完整验真](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49165679420)只读核验源端和公开端各 857 份、531,771,098 B、954 处关联。按[双份发布清单](https://github.com/nimbusking/nimbusking.github.io/blob/4a5553b25d7b6750c1ba0b14f2351d567480caa7/catalog/release.json)中的计划和收据重建，与候选逐字节一致。切换仅改变放大图请求，保留本地文件和旧数据。需要恢复时按[维护手册](../../../catalog/README.md)在最新文章基线上切回同源。[双份上线](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49167443786)后，857 份公开回读、旧客户端、桌面和手机视口复验通过。
 
 ## Implementation
 

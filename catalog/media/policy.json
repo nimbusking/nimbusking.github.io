@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "legacy": "retain",
-  "retirementApproval": null,
+  "legacy": "retire",
+  "retirementApproval": "https://github.com/nimbusking/nimbusking.github.io/issues/9",
   "revokedRelations": [],
   "revokedHashes": []
 }
