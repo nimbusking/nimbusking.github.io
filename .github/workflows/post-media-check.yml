@@ -7,6 +7,7 @@ on:
       - '.github/workflows/autodeploy.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   images:
     runs-on: ubuntu-24.04
@@ -14,10 +15,31 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
           package-manager-cache: false
-      - run: node tools/post-media/publish.mjs plan
-      - run: node --test tools/post-media/transfer.test.mjs
+      - name: 绑定首次启用的全量收据
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet "$BASE" HEAD -- tools/post-media/{approved,release,receipt}.json; then exit 0; fi
+          node tools/post-media/publish.mjs plan
+          node tools/post-media/check-run.mjs
+          echo "FIRST_RELEASE=true" >> "$GITHUB_ENV"
+      - name: 根项目依赖及离线回归
+        run: |
+          npm install --replace-registry-host=always --no-audit --no-fund
+          node --test --test-isolation=none tools/post-media/*.test.mjs
+      - name: 验证独立构建及发布副本
+        run: |
+          npm run build
+          if [ "${FIRST_RELEASE:-}" = true ]; then
+            node tools/post-media/deploy.mjs public "$RUNNER_TEMP/post-preview" --strict
+          else
+            node tools/post-media/deploy.mjs public "$RUNNER_TEMP/post-preview"
+          fi

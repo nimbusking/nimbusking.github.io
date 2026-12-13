@@ -44,10 +44,25 @@ jobs:
           rm -rf ./temp
       - name: Build
         run: npm run build
+      - name: 生成文章图片发布副本，失败时保留同次构建的站内原图
+        id: posts
+        env:
+          LOCAL_ONLY: ${{ vars.POST_IMAGES_LOCAL }}
+        run: |
+          set -euo pipefail
+          dir=./public
+          if [[ "$LOCAL_ONLY" != "true" ]]; then
+            if node tools/post-media/deploy.mjs public "$RUNNER_TEMP/post-site"; then
+              dir="$RUNNER_TEMP/post-site"
+            else
+              echo "::warning::文章图片转换失败，本次全部沿用站内图片。"
+            fi
+          fi
+          echo "directory=$dir" >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ${{ steps.posts.outputs.directory }}
   deploy:
     needs: build
     concurrency:
