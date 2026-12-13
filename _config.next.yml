@@ -102,6 +102,7 @@ open_graph:
 # External url should start with http:// or https://
 menu:
   home: / || fa fa-home
+  主板参数查询: /motherboard/ || fa fa-microchip
   about: /about/ || fa fa-user
   tags: /tags/ || fa fa-tags
   categories: /categories/ || fa fa-th

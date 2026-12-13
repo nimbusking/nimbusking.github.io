@@ -10,40 +10,40 @@ const head = git('rev-parse', 'HEAD').trim(),
 const template = git('show', templateRef + ':post-meta.njk')
 const sourceRef = process.env.CATALOG_BASE || 'HEAD'
 const changed = git('diff', '--name-only', '-z', sourceRef, '--').split('\0').filter(Boolean)
+const config = '_config.yml', about = 'source/about/index.md', theme = '_config.next.yml'
 const catalogPath = (k) =>
   /^(?:catalog\/|source\/motherboard\/|\.github\/workflows\/catalog-check\.yml$|openspec\/changes\/add-motherboard-catalog\/)/.test(k)
 // The initial local dry run may only have untracked catalog files. After integration,
-// ordinary edits to the two shared files should still run the paired builds.
+// ordinary edits to shared files should still run the paired builds.
 const initial = !git('ls-tree', '--name-only', sourceRef, '--', 'source/motherboard').trim()
 const catalogChange = initial || changed.some(catalogPath)
 if (catalogChange)
   assert.deepEqual(
     changed.filter(
-      (k) => !catalogPath(k) && !k.startsWith('openspec/') && !['_config.yml', 'source/about/index.md'].includes(k),
+      (k) => !catalogPath(k) && !k.startsWith('openspec/') && ![config, about, theme].includes(k),
     ),
     [],
     '请单独提交主板变更',
   )
 const txt = (p) => fs.readFileSync(p, 'utf8')
-const config = '_config.yml',
-  about = 'source/about/index.md'
 const replacements = {
   [config]: /  - 'motherboard\/static\/\*\*\/\*'\r?\n/g,
-  [about]: /\r?\n\r?\n\[主板参数查询\]\(\/motherboard\/\)\r?\n/g,
+  [theme]: /^  主板参数查询: \/motherboard\/ \|\| fa fa-microchip\r?\n/gm,
 }
 const stripped = {}
 for (const [p, re] of Object.entries(replacements)) {
   const full = txt(repo + p)
   assert.equal(full.match(re)?.length, 1, p)
-  // If the introduction has grown past the link, retain the paragraph break
-  // so the following Markdown does not get folded into the preceding list.
-  stripped[p] = full.replace(re, (line, offset) =>
-    p === about && offset + line.length < full.length ? line.slice(0, line.indexOf('[')) : '',
-  )
+  stripped[p] = full.replace(re, '')
   if (catalogChange) {
     const before = git('show', sourceRef + ':' + p)
     assert(before === full || before === stripped[p], '存在额外修改 ' + p)
   }
+}
+// During the move, the only allowed About edit is deleting the old trailing link.
+if (catalogChange && changed.includes(about)) {
+  const before = git('show', sourceRef + ':' + about)
+  assert.equal(sha(before.replace(/\r?\n\r?\n\[主板参数查询\]\(\/motherboard\/\)\r?\n$/, '')), sha(txt(repo + about)), about)
 }
 const work = root + '.work/'
 fs.mkdirSync(work, { recursive: true })
@@ -72,7 +72,7 @@ function generate(withCatalog) {
     'package.json',
     'package-lock.json',
     config,
-    '_config.next.yml',
+    theme,
     '_config.landscape.yml',
     'themes',
     'scaffolds',
@@ -126,7 +126,7 @@ const expected = Object.fromEntries(
   ]),
 )
 function compare(a, b) {
-  const diff = Object.keys(a).filter((k) => k !== 'about/index.html' && a[k].sha !== b[k]?.sha)
+  const diff = Object.keys(a).filter((k) => a[k].sha !== b[k]?.sha)
   if (diff.length) throw Error('旧站文件变化 ' + diff.slice(0, 10).join(', '))
   assert.deepEqual(
     Object.keys(b)
@@ -164,21 +164,29 @@ const tags=html=>html
   .replace(/(?:^<meta property="article:tag" content="[^"]+">\n)+/gm,sortLines)
   .replace(/(<div class="post-tags">\n)((?: +<a href="\/tags\/[^"]+" rel="tag"># [^<]+<\/a>\n)+)( +<\/div>)/g,
     (_,start,links,end)=>start+sortLines(links)+end)
-const reordered=[]
-for(const path of Object.keys(a)){
-  if(!/^post\/[^/]+\.html$/.test(path)||a[path].sha===b[path]?.sha)continue
-  assert.equal(sha(tags(txt(temp+'baseline/'+path))),sha(tags(txt(output+path))),path+' 文章内容变化')
-  reordered.push(path)
-  normalized[path]=b[path]
+// Permit exactly one new NexT menu item. Compare the rest of each page, including About.
+const menuItem = '<li class="menu-item menu-item-主板参数查询"><a href="/motherboard/" rel="section"><i class="fa fa-microchip fa-fw"></i>主板参数查询</a></li>'
+const reordered = []
+let menus = 0
+for (const path of Object.keys(a)) {
+  if (!path.endsWith('.html')) continue
+  const before = txt(temp + 'baseline/' + path)
+  if (!before.includes('<ul class="main-menu menu">')) continue
+  const html = txt(output + path)
+  assert.equal(html.split(menuItem).length, 2, path + ' 主板菜单缺失或重复')
+  const after = html.replace(menuItem, '')
+  if (before !== after && /^post\/[^/]+\.html$/.test(path)) {
+    assert.equal(sha(tags(before)), sha(tags(after)), path + ' 文章内容变化')
+    reordered.push(path)
+  } else {
+    assert.equal(sha(before), sha(after), path + ' 出现菜单以外的变化')
+  }
+  menus++
+  normalized[path] = b[path]
 }
-console.log('仅标签次序变化',reordered)
+console.log('仅标签次序变化', reordered)
 compare(normalized, b)
-const page = txt(output + 'about/index.html')
-assert.equal(page.match(/href="\/motherboard\/"/g)?.length, 1)
-const before = txt(temp + 'baseline/about/index.html')
-const clean = (s) =>
-  s.replace(/<p><a href="\/motherboard\/">主板参数查询<\/a><\/p>\s*/, '').replace(/>\s+</g, '><')
-assert(clean(page) === clean(before), '简介页出现预期之外的差异')
+assert.equal(txt(output + 'about/index.html').match(/href="\/motherboard\/"/g)?.length, 1, '简介正文入口重复')
 assert.equal(txt(output + 'CNAME').trim(), 'nimbusk.cc')
 const search = JSON.parse(txt(output + 'search.json'))
   .map((x) => x.url)
@@ -225,6 +233,7 @@ const report = {
   ),
   release: sha(txt(root + 'release.json')),
   posts: posts.length,
+  menus,
   search: search.length,
   baseline: Object.keys(a).length,
   total: Object.keys(b).length,
