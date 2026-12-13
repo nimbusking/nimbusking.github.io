@@ -20,3 +20,7 @@
 ## Migration Plan
 
 先 PR 上线工具及无凭据测试，再手动存储与全量验真，最后以独立 PR 切换并回收。核对实际成品路径、文章和搜索、两域真实响应、缺图回退、原图放大与动图。
+
+## 本批启用
+
+[工具变更 #10](https://github.com/nimbusking/nimbusking.github.io/pull/10) 合并后，[首次存储及公开验真](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49171868148) 已核对全部 642 个对象。以[原始收据](../../../tools/post-media/receipt.json)及[发布开关](../../../tools/post-media/release.json)绑定本批核准表。站点所有者已同意回收其中 625 条明确引用的旧路径，旧直链将失效。保留另 17 张未匹配图片、18 份其他附件与全部 Git 原件。检查 61 页的 1,325 个属性，其中 11 个历史路径问题只修正生成结果。出现图床异常可将仓库变量 `POST_IMAGES_LOCAL` 设为 `true` 后重建最新主线。具体步骤见[运维说明](../../../tools/post-media/README.md)。
