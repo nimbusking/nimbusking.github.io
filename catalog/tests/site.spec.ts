@@ -233,6 +233,30 @@ test('普通页面、文章及目录不请求主板资源', async ({ page }) => 
   }
   expect(requests).toEqual([])
 })
+test('首页后的主板菜单直达原目录，关于正文不再放入口', async ({ page }) => {
+  const menu = page.locator('.main-menu > li > a')
+  const link = page.locator('.main-menu a[href="/motherboard/"]')
+  await page.goto('/')
+  await expect(menu.first()).toHaveAttribute('href', '/')
+  await expect(menu.nth(1)).toHaveText('主板参数查询')
+  await expect(menu.nth(1)).toHaveAttribute('href', '/motherboard/')
+  await link.click()
+  await expect(page).toHaveURL('/motherboard/')
+  await expect(link).toHaveClass(/menu-item-active/)
+  await page.locator('.post-body a[href="' + home + '"]').click()
+  await count(page, 479)
+  await expect(link).toHaveClass(/menu-item-active/)
+
+  await page.goto('/about/')
+  await expect(page.locator('.post-body a[href^="/motherboard/"]')).toHaveCount(0)
+  await page.setViewportSize({ width: 360, height: 790 })
+  await page.goto('/post/a4b1030a.html')
+  await expect(link).toBeHidden()
+  await page.locator('.site-nav-toggle .toggle').click()
+  await expect(link).toBeVisible()
+  await link.click()
+  await expect(page).toHaveURL('/motherboard/')
+})
 test('图片模式分享、浏览历史和仅请求缩略图，无图版保持列表', async ({ page }) => {
   const files: string[] = []
   page.on('request', (r) => {
