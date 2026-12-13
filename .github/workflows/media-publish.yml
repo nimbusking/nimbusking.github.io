@@ -1,0 +1,251 @@
+name: R2 主板原图计划与验真
+
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: 阶段（plan 只生成计划，complete 和 recheck 才能生成候选）
+        required: true
+        type: choice
+        default: plan
+        options:
+          - plan
+          - sample
+          - batch-100
+          - batch-400
+          - batch-857
+          - complete
+          - recheck
+      delivery:
+        description: 交付方式（remote 需要单独批准旧链回收）
+        required: true
+        type: choice
+        default: dual
+        options: [dual, remote]
+      input_commit:
+        description: 已审核的输入提交 C（40 位小写 SHA，留空使用本次 main）
+        type: string
+        required: false
+      previous_run:
+        description: 上一阶段的成功运行 ID（分批、首次 complete 和 recheck 按要求填写）
+        type: string
+        required: false
+      expected_release:
+        description: 可选核对前驱清单 L（64 位小写 SHA-256，计划 H 已绑定 L）
+        type: string
+        required: false
+      confirm:
+        description: 非 plan 必填。先审查公开范围、批次和费用，再填写计划 H（64 位小写 SHA-256）
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nimbusk-media-production
+  cancel-in-progress: false
+
+env:
+  MEDIA_PHASE: ${{ inputs.phase }}
+  MEDIA_DELIVERY: ${{ inputs.delivery }}
+  MEDIA_INPUT_COMMIT: ${{ inputs.input_commit || github.sha }}
+
+jobs:
+  review:
+    name: 无凭据核准计划
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      plan: ${{ steps.review.outputs.plan }}
+    steps:
+      - name: 限定可信主分支及输入
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+          EXPECTED_RELEASE: ${{ inputs.expected_release }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$GITHUB_REPOSITORY" == nimbusking/nimbusking.github.io ]]
+          [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_WORKFLOW_REF" == "$GITHUB_REPOSITORY/.github/workflows/media-publish.yml@refs/heads/main" ]]
+          [[ "$MEDIA_PHASE" =~ ^(plan|sample|batch-100|batch-400|batch-857|complete|recheck)$ ]]
+          [[ "$MEDIA_DELIVERY" =~ ^(dual|remote)$ && "$MEDIA_INPUT_COMMIT" =~ ^[a-f0-9]{40}$ ]]
+          [[ -z "$EXPECTED_RELEASE" || "$EXPECTED_RELEASE" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$MEDIA_PHASE" == plan || "$CONFIRM" =~ ^[a-f0-9]{64}$ ]]
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 核对前驱并准备 WebP 解码器
+        env:
+          EXPECTED_RELEASE: ${{ inputs.expected_release }}
+        run: |
+          set -euo pipefail
+          [[ -z "$EXPECTED_RELEASE" || "$(sha256sum catalog/release.json | cut -d' ' -f1)" == "$EXPECTED_RELEASE" ]]
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends imagemagick
+          fi
+      - name: 从受信提交计算并核对 H
+        id: review
+        env:
+          MEDIA_PREVIOUS_RUN: ${{ inputs.previous_run }}
+          MEDIA_CONFIRM: ${{ inputs.confirm }}
+        run: node catalog/tools/media-publish.mjs review
+      - name: 保存本次审核清单
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: media-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run/review.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  store:
+    name: 按计划核对 R2 源对象并按需新增
+    needs: review
+    if: >-
+      github.repository == 'nimbusking/nimbusking.github.io' &&
+      github.ref == 'refs/heads/main' && inputs.phase != 'plan' &&
+      inputs.confirm != '' && inputs.confirm == needs.review.outputs.plan
+    environment: r2-media-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 准备 WebP 解码器
+        run: |
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends imagemagick
+          fi
+      - name: 重新核对 H、条件新增并从 S3 逐项回读
+        env:
+          MEDIA_EXPECTED: ${{ needs.review.outputs.plan }}
+          MEDIA_PUBLIC_BASE: https://img.nimbusk.cc/mb/full/
+          MEDIA_PREFIX: mb/full/
+          MEDIA_CONCURRENCY: '4'
+          R2_BUCKET: nimbusk-media
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: node catalog/tools/media-publish.mjs store
+      - name: 仅交接本次成功的源端证据
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: media-stored-${{ github.run_id }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run/stored.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
+      - name: 留存脱敏源端检查点
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: media-store-progress-${{ github.run_id }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run/progress.ndjson
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7
+
+  verify:
+    name: 匿名验真并生成待审核候选
+    needs: [review, store]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 准备解码器及候选构建依赖
+        run: |
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends imagemagick
+          fi
+          if [[ "$MEDIA_PHASE" == complete || "$MEDIA_PHASE" == recheck ]]; then
+            npm --prefix catalog ci --ignore-scripts --no-audit --no-fund
+          fi
+      - name: 仅下载本次运行同一尝试的交接记录
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: media-stored-${{ github.run_id }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run
+      - name: 复算 H、比对源端集合并逐项验证公开响应
+        id: verify
+        env:
+          MEDIA_EXPECTED: ${{ needs.review.outputs.plan }}
+        run: node catalog/tools/media-publish.mjs verify
+      - name: 保存分批结果（不含可发布收据）
+        if: inputs.phase != 'complete' && inputs.phase != 'recheck'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: verified-${{ inputs.phase }}-${{ needs.review.outputs.plan }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run/batch.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+      - name: 校验清单摘要并登记快照差异
+        if: inputs.phase == 'complete' || inputs.phase == 'recheck'
+        env:
+          H: ${{ steps.verify.outputs.plan }}
+          EXPECTED: ${{ needs.review.outputs.plan }}
+          K: ${{ steps.verify.outputs.receipt }}
+        run: |
+          set -euo pipefail
+          [[ "$H" == "$EXPECTED" && "$H" =~ ^[a-f0-9]{64}$ && "$K" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$(git ls-remote https://github.com/nimbusking/nimbusking.github.io.git refs/heads/main | cut -f1)" == "$GITHUB_SHA" ]]
+          mkdir -p media-candidate/catalog/media/{plans,receipts}
+          cp catalog/.work/media-run/candidate.json media-candidate/
+          cp catalog/release.json media-candidate/catalog/
+          for file in "catalog/media/plans/$H.json" "catalog/media/receipts/$K.json"; do
+            [[ "$(sha256sum "$file" | cut -d' ' -f1)" == "$(basename "$file" .json)" ]]
+            cp "$file" "media-candidate/$file"
+          done
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import { execFileSync } from 'node:child_process'
+          const all = r => ({ ...r.legacy, ...r.previous, ...r.current })
+          const before = all(JSON.parse(execFileSync('git', ['show', 'HEAD:catalog/release.json'], { maxBuffer: 16e6 })))
+          const after = all(JSON.parse(fs.readFileSync('catalog/release.json')))
+          const paths = [...new Set([...Object.keys(before), ...Object.keys(after)])].sort()
+          const changes = paths.filter(path => before[path]?.sha256 !== after[path]?.sha256)
+            .map(path => ({ path, before: before[path] ?? null, after: after[path] ?? null }))
+          fs.writeFileSync('media-candidate/changes.json', JSON.stringify(changes, null, 2))
+          NODE
+          printf '计划 H %s\n\n收据 K %s\n\n仅供重建和人工审核，未提交或部署。\n' "$H" "$K" >> "$GITHUB_STEP_SUMMARY"
+      - name: 交付可重建候选、逐路径差异及完整验真收据
+        if: inputs.phase == 'complete' || inputs.phase == 'recheck'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: verified-receipt-${{ steps.verify.outputs.receipt }}-${{ github.run_attempt }}
+          path: media-candidate/
+          if-no-files-found: error
+          retention-days: 7
+      - name: 留存脱敏公开回读检查点
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: media-verify-progress-${{ github.run_id }}-${{ github.run_attempt }}
+          path: catalog/.work/media-run/progress.ndjson
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7
