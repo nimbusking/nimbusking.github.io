@@ -6,7 +6,7 @@
 
 继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel 或转码图片。**
 
-[博客简介](../source/about/index.md) 末尾有唯一新增入口。`/motherboard/` 是静态目录，`/motherboard/lga1700/` 才会加载 Vue、局部样式和一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
+从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录，`/motherboard/lga1700/` 才会加载 Vue、局部样式和一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
 
 输入型号、品牌或规格，空格分词并取交集。可以试试“微星 DDR5 AX211”或“迫击炮”。同一条件的多个选项取并集，切换条件会回第一页。手机点“筛选条件”展开。选 2 至 4 款进入对比，勾选仅显示差异时会保留不同的限制与批注。点击型号查看 13 组原文、修订说明与资料来源。
 
@@ -86,4 +86,4 @@ npm --prefix catalog run test:e2e
 
 `check:site` 从当前内容派生两份临时博客，仅移除对照组的主板页面、入口和直拷规则。两边用同一份博客依赖、占位配置和 `origin/customer_config` 模板。若缺少该远程引用，先获取 customer_config 分支或用 `CATALOG_TEMPLATE` 指定本地已核实的提交。`--with-post` 额外模拟同期新增文章。常规检查的候选站保存在 `catalog/.work/site/`，可用 `python3 -m http.server 4187 --bind 127.0.0.1 --directory catalog/.work/site` 查看。
 
-将 `catalog/`、`source/motherboard/`、简介入口、直拷项和 [只读检查工作流](../.github/workflows/catalog-check.yml) 配套评审。首次发布可先生成 off 版再单独切换 approved 版。PR 检查不读取生产密钥，不上传 Pages。直接推送 main 仍会触发原部署且不会被该检查拦截。上线后应在同一提交对应的 GitHub Actions 记录核对 build、deploy 和模板版本，访问两个新路径、原文章及分享链接，复核搜索和筛选。详见[验收手册](../openspec/changes/add-motherboard-catalog/verification.md)。
+将 `catalog/`、`source/motherboard/`、主菜单入口、直拷项和 [只读检查工作流](../.github/workflows/catalog-check.yml) 配套评审。首次发布可先生成 off 版再单独切换 approved 版。PR 检查不读取生产密钥，不上传 Pages。直接推送 main 仍会触发原部署且不会被该检查拦截。上线后应在同一提交对应的 GitHub Actions 记录核对 build、deploy 和模板版本，访问两个新路径、原文章及分享链接，复核搜索和筛选。详见[验收手册](../openspec/changes/add-motherboard-catalog/verification.md)。
