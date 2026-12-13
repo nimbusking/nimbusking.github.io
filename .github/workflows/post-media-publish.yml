@@ -1,0 +1,98 @@
+name: R2 文章原图迁移与只读复验
+on:
+  workflow_dispatch:
+    inputs:
+      expected_commit:
+        description: 已审查的 main 完整提交 SHA
+        required: true
+        type: string
+      confirm:
+        description: 核准文章图片清单 SHA-256
+        required: true
+        type: string
+      mode:
+        description: 只读复验或条件新增
+        type: choice
+        required: true
+        default: recheck
+        options: [recheck, publish]
+
+permissions:
+  contents: read
+concurrency:
+  group: nimbusk-media-production
+  cancel-in-progress: false
+
+env:
+  EXPECTED_COMMIT: ${{ inputs.expected_commit }}
+  CONFIRM: ${{ inputs.confirm }}
+  MODE: ${{ inputs.mode }}
+
+jobs:
+  storage:
+    if: >-
+      github.repository == 'nimbusking/nimbusking.github.io' &&
+      github.ref == 'refs/heads/main' && github.sha == inputs.expected_commit
+    environment: r2-media-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 校验输入及传输负例
+        run: |
+          node tools/post-media/publish.mjs plan
+          node --test tools/post-media/transfer.test.mjs
+      - name: 先核对每种格式的最大文件
+        run: node tools/post-media/publish.mjs store-pilot
+        env:
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - name: 匿名回读样本
+        run: node tools/post-media/publish.mjs check-pilot
+      - name: 核对其余原件并按需新增
+        run: node tools/post-media/publish.mjs store-rest
+        env:
+          R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: post-storage-${{ github.run_id }}-${{ github.run_attempt }}
+          path: post-report/*.ndjson
+          if-no-files-found: warn
+          retention-days: 14
+  verify:
+    needs: storage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 按同一提交和清单核对全部公开对象
+        run: node tools/post-media/publish.mjs verify
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: post-public-${{ github.run_id }}-${{ github.run_attempt }}
+          path: post-report/verify.ndjson
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: post-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: post-report/receipt.json
+          if-no-files-found: error
+          retention-days: 14
