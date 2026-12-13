@@ -29,9 +29,21 @@ export async function requireRun({ id, head, label, attempt, wait = 0 }, get = m
     '前序验真工件已过期、缺失或不匹配')
   assert(Date.now()-Date.parse(run.updated_at) >= wait,'四图验真成功后须观察至少 24 小时')
 }
-export async function checkStage({phase, initial, id, head, plan}, get) {
+// The owner approved immediate expansion for this rechecked pilot only.
+// The first-parent constraint expires on the next main commit. The previous
+// plan digest binds every input, object, relation, destination and release.
+const pilot = {
+  id:'49162294272', head:'ddd7a52a1c1184d9d0d9a71d00dc99ccf6d7156b',
+  plan:'fb3408fbbbbf20f561302cc97f1752ea058228de2c679ac70f365630ef7e20bf',
+}
+export async function checkStage({phase, initial, id, head, plan, parent, parentPlan}, get) {
   if (phase === 'plan' || phase === 'sample') return
   if (!initial && ['complete','recheck'].includes(phase)) return
   assert(Object.hasOwn(previous,phase))
+  if (initial && phase === 'batch-100' && id === pilot.id &&
+      parent === pilot.head && parentPlan === pilot.plan) {
+    await requireRun({id,head:pilot.head,label:'sample-'+pilot.plan,attempt:1},get)
+    return
+  }
   await requireRun({id, head, label:previous[phase]+'-'+plan, wait:phase === 'batch-100' ? day : 0},get)
 }
