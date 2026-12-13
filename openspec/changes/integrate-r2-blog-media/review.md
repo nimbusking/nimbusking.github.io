@@ -4,6 +4,14 @@
 
 2026-12-13 批准按阶段实施。同源兼容、手动上传工作流、部署顺序保护分别检查和合并。保留站内旧链，不迁文章或 AM5。维护者在全量验真后批准启用 LGA1700 外部大图。回收旧链、代理主域名和删除对象均需另行决定。
 
+## 2026-12-13 旧图清理决定
+
+[双份部署 #375](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49167443786) 验收后，维护者批准直接清理。选择 G7 方案 B，本次不等待建议的 30 天。以[双份版本清单](https://github.com/nimbusking/nimbusking.github.io/blob/4a5553b25d7b6750c1ba0b14f2351d567480caa7/catalog/release.json)的 `previous` 和 `legacy` 物理文件为清理边界。保留 863 个现行文件及其完整摘要。旧版大图直链将失效，外部嵌图应更新到新地址，仍在使用旧页面的读者请刷新查询页。
+
+- [旧图全集](../../../catalog/media/legacy.json)的 `large` 列出 857 个完整摘要。旧地址为 `https://nimbusk.cc/motherboard/static/images/<前24位>.webp`，对应 `https://img.nimbusk.cc/mb/full/<64位>.webp`。只退役旧版站内副本。
+- 同时退役 `static/data/lga1700.{3a70fd23575cbaeb,f5bc8e2f753b733b}.json` 和 `static/assets/{main-CFFxu_6S.js,main-8wuh2Zbh.js,main-CwCTTT2C.css}`。旧入口依赖本地全图，现行 v2 入口与双份版本相同。
+- 核准源、缩略图、R2 对象及历史记录继续保留。不得按扩展名批删，不改主站 DNS，不做伪转发。紧急时从双份清单和当前输入重建，保留后续文章。维护者的工作会话授权由本次清理 PR 登记。
+
 ## 双份切换依据
 
 - G1 [兼容版回归](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49157118424)和[同源部署](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49157760163)通过，后续 [Pages #374](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49163353113) 发布本次前驱。核对了部署提交、文章、搜索、旧图和两代应用资源。
