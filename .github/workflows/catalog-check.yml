@@ -1,0 +1,53 @@
+name: 主板数据库回归检查
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'catalog/**'
+      - 'source/motherboard/**'
+      - 'source/about/index.md'
+      - '_config.yml'
+      - '_config.next.yml'
+      - 'package*.json'
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: 固定公开主题模板
+        run: |
+          git fetch --no-tags --depth=1 https://github.com/nimbusking/nimbusking.github.io.git refs/heads/customer_config
+          echo "CATALOG_TEMPLATE=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+      - name: 重建主板数据与前端
+        run: |
+          npm --prefix catalog ci
+          npm --prefix catalog test
+          npm --prefix catalog run check:release
+          npm --prefix catalog run test:release
+      - name: 安装隔离的博客依赖
+        run: |
+          mkdir -p catalog/.work/root
+          cp package.json package-lock.json catalog/.work/root/
+          npm --prefix catalog/.work/root install --replace-registry-host=always --no-fund --no-audit
+      - name: 对照两次博客构建
+        env:
+          CATALOG_BASE: ${{ github.event.pull_request.base.sha || github.sha }}
+        run: npm --prefix catalog run check:site
+      - name: 浏览器回归
+        working-directory: catalog
+        run: |
+          ./node_modules/.bin/playwright install --with-deps chromium
+          npm run test:e2e

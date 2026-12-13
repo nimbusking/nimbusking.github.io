@@ -1,0 +1,6 @@
+{
+  "sha256": "863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df",
+  "encoder": "ImageMagick 7.1.2-36",
+  "roles": { "D": "board", "E": "board", "F": "board", "P": "board", "BD": "rear_io" },
+  "rule": "只按原始坐标、媒体文件、人工核对的目标 ID 与角色组合采纳。共图及版本限制写入图注。大图保持原尺寸，RGBA 逐像素无损，预览图最长宽高 360×320。"
+}
