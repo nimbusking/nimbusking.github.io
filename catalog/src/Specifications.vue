@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
-import { equal, val, imageUrl, pictureRoles as roles, type Board, type Field } from './catalog.ts'
+import { equal, val, imageUrl, largeImageUrl, pictureRoles as roles, type Board, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean }>()
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
 const groups = computed(() => {
@@ -28,7 +28,8 @@ const selectedBoard = ref<Board>()
 const role = ref('')
 const selected = computed(() => selectedBoard.value?.media?.[role.value])
 const available = computed(() => roles.filter(r => selectedBoard.value?.media?.[r.key]))
-const unavailable = computed(() => !!selected.value && failed.value.has(selected.value.large.file))
+const attempt = ref(0)
+const unavailable = ref(false)
 const loaded = ref(false)
 const largeImage = ref<HTMLImageElement>()
 const preview = ref<HTMLCanvasElement>()
@@ -79,19 +80,47 @@ watch(preview, (canvas, _, cleanup) => {
   }
 })
 
-async function ready(event: Event) {
-  const image = event.currentTarget as HTMLImageElement
-  await image.decode().catch(() => {})
-  if (image === largeImage.value) loaded.value = true
+// Each open, switch or retry owns a new image element. A late decode cannot
+// replace a newer selection, even when both refer to the same shared image.
+watch(largeImage, (image, _, cleanup) => {
+  const expected = selected.value?.large
+  if (!image || !expected) return
+  const sequence = attempt.value
+  const { w, h } = expected
+  let active = true
+  const timer = window.setTimeout(() => finish(false), 15000)
+  function stop() {
+    active = false
+    window.clearTimeout(timer)
+  }
+  function finish(decoded: boolean) {
+    if (!active || sequence !== attempt.value || !image || image !== largeImage.value) return
+    stop()
+    loaded.value = decoded && image.naturalWidth === w && image.naturalHeight === h
+    unavailable.value = !loaded.value
+  }
+  cleanup(stop)
+  image.decode().then(() => finish(true), () => finish(false))
+}, { flush: 'post' })
+
+function resetImage() {
+  attempt.value++
+  pointers.clear()
+  loaded.value = false
+  unavailable.value = false
+  customZoom.value = undefined
+}
+function closeImage() {
+  resetImage()
+  selectedBoard.value = undefined
+  thumbnail = undefined
 }
 
 async function view(board: Board, key: string, thumb?: HTMLImageElement) {
   if (!board.media?.[key] || (selectedBoard.value?.id === board.id && role.value === key)) return
   const trigger = document.getElementById('mb-photo-' + board.id + '-' + key)
   thumbnail = thumb?.complete && thumb.naturalWidth ? thumb : trigger?.querySelector('img') ?? undefined
-  pointers.clear()
-  loaded.value = false
-  customZoom.value = undefined
+  resetImage()
   selectedBoard.value = board
   role.value = key
   await nextTick()
@@ -241,7 +270,7 @@ function shortcuts(e: KeyboardEvent) {
     class="mb-viewer"
     aria-labelledby="mb-photo-title"
     @keydown="shortcuts"
-    @close="selectedBoard = undefined; thumbnail = undefined"
+    @close="closeImage"
   >
     <template v-if="selected && selectedBoard">
       <div class="mb-row mb-viewer-head">
@@ -266,12 +295,12 @@ function shortcuts(e: KeyboardEvent) {
           @error="failed.add(selected.thumb.file)"
         />
         <span role="status">大图暂时无法显示</span>
-        <button @click="failed.delete(selected.large.file)">重试大图</button>
+        <button @click="resetImage">重试大图</button>
       </div>
       <template v-else>
         <div
           ref="stage"
-          :key="role"
+          :key="attempt"
           class="mb-stage"
           :class="{ 'mb-zoomed': customZoom }"
           role="region"
@@ -287,12 +316,11 @@ function shortcuts(e: KeyboardEvent) {
               ref="largeImage"
               fetchpriority="high"
               decoding="async"
-              :src="imageUrl(selected.large.file)"
+              referrerpolicy="no-referrer"
+              :src="largeImageUrl(selected.large)"
               :alt="selected.alt"
               draggable="false"
               :style="{ width: Math.round(selected.large.w * scale) + 'px', height: Math.round(selected.large.h * scale) + 'px' }"
-              @load="ready"
-              @error="$event.target === largeImage && failed.add(selected.large.file)"
             />
             <canvas v-if="!loaded" ref="preview" aria-hidden="true"></canvas>
           </div>

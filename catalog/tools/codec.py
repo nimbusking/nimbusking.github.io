@@ -2,6 +2,7 @@
 import hashlib
 import os
 import subprocess
+import tempfile
 from pathlib import Path
 
 
@@ -24,10 +25,16 @@ def pixels(raw):
 def variant(images, raw):
     checksum = sha(raw)
     name = checksum[:24] + ".webp"
-    tmp = images / (name + ".tmp")
-    tmp.write_bytes(raw)
-    os.replace(tmp, images / name)
+    target = images / name
     w, h = dimensions(raw)
+    with tempfile.NamedTemporaryFile(dir=images) as tmp:
+        tmp.write(raw)
+        tmp.flush()
+        try:
+            os.link(tmp.name, target)
+        except FileExistsError:
+            if target.is_symlink() or not target.is_file() or sha(target.read_bytes()) != checksum:
+                raise ValueError("图片短名冲突 " + name)
     return {"file": name, "w": w, "h": h, "sha256": checksum}
 
 

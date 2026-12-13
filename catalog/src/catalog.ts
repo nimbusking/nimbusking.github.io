@@ -7,13 +7,46 @@ export type Field = {
   col: string
   sortable?: boolean
 }
-export type ImageFile = { file: string; w: number; h: number }
-export type Picture = { alt: string; caption?: string; thumb: ImageFile; large: ImageFile }
+export type ImageFile = { file: string; w: number; h: number; sha256?: string }
+export type RemoteImage = { source: 'r2-v1'; sha256: string; w: number; h: number }
+export type Picture = { alt: string; caption?: string; thumb: ImageFile; large: ImageFile | RemoteImage }
 export const pictureRoles = [
   { key: 'board', label: '主板外观', note: 'board_image' },
   { key: 'rear_io', label: '后置接口', note: 'rear_io_image' },
 ]
-export const imageUrl = (file: string) => '/motherboard/static/images/' + file
+const localName = (name: string) => typeof name === 'string' && /^[0-9a-f]{24}\.webp$/.test(name)
+const digest = (hash: string) => typeof hash === 'string' && /^[0-9a-f]{64}$/.test(hash)
+const onlyKeys = (value: object, keys: string[]) => Object.keys(value).every((key) => keys.includes(key))
+const dimension = (size: number) => Number.isSafeInteger(size) && size > 0 && size <= 16384
+
+function localImage(img: ImageFile, legacy: boolean) {
+  return img && dimension(img.w) && dimension(img.h) && localName(img.file) &&
+    onlyKeys(img, ['w', 'h', 'file', 'sha256']) &&
+    (!Object.hasOwn(img, 'sha256') ||
+      (legacy && !!img.sha256 && digest(img.sha256) && img.file === img.sha256.slice(0, 24) + '.webp'))
+}
+function remoteImage(img: RemoteImage) {
+  return img && dimension(img.w) && dimension(img.h) && img.source === 'r2-v1' &&
+    digest(img.sha256) && onlyKeys(img, ['w', 'h', 'source', 'sha256'])
+}
+function validPicture(picture: Picture, schema: number) {
+  if (!picture || typeof picture.alt !== 'string' || !picture.alt.trim() ||
+      (picture.caption !== undefined && typeof picture.caption !== 'string') ||
+      !onlyKeys(picture, ['alt', 'caption', 'thumb', 'large'])) return false
+  const { thumb, large } = picture
+  return localImage(thumb, schema === 1) && large && typeof large === 'object' &&
+    (schema === 1 ? 'file' in large && localImage(large, true) : 'source' in large && remoteImage(large)) &&
+    thumb.w <= Math.min(large.w, 360) && thumb.h <= Math.min(large.h, 320)
+}
+export function imageUrl(file: string) {
+  if (!localName(file)) throw Error('图片路径异常')
+  return '/motherboard/static/images/' + file
+}
+export function largeImageUrl(image: Picture['large']) {
+  if ('source' in image && remoteImage(image)) return 'https://img.nimbusk.cc/mb/full/' + image.sha256 + '.webp'
+  if ('file' in image && localImage(image, true)) return imageUrl(image.file)
+  throw Error('图片来源异常')
+}
 export type Board = {
   id: string
   row: number
@@ -136,9 +169,9 @@ export function equal(boards: Board[], k: string) {
     ).size === 1
   )
 }
-export function valid(data: Data, platform: string) {
+export function valid(data: Data, platform: string, strictMedia = false, onInvalidMedia?: () => void) {
   if (
-    data?.schemaVersion !== 1 ||
+    (data?.schemaVersion !== 1 && data?.schemaVersion !== 2) ||
     data.platform !== platform ||
     !data.boards.length ||
     data.fields.length !== 64 ||
@@ -158,7 +191,8 @@ export function valid(data: Data, platform: string) {
     )
       throw Error('链接异常')
   }
-  for (const b of data.boards) {
+  let sanitized: Board[] | undefined
+  for (const [index, b] of data.boards.entries()) {
     if (
       !new RegExp('^' + platform + '-\\d{6}$').test(b.id) ||
       !b.normalized ||
@@ -169,11 +203,20 @@ export function valid(data: Data, platform: string) {
       throw Error('记录不完整')
     Object.values(b.links).forEach((l) => url(l.url))
     Object.values(b.edits || {}).forEach((e) => url(e.evidence))
-    for (const m of Object.values(b.media || {}))
-      for (const img of [m.thumb, m.large])
-        if (!/^[0-9a-f]{24}\.webp$/.test(img.file)) throw Error('图片路径异常')
+    if (b.media === undefined) continue
+    const entries = b.media && typeof b.media === 'object' && !Array.isArray(b.media)
+      ? Object.entries(b.media) : []
+    const pictures = entries.filter(([role, picture]) =>
+      pictureRoles.some(({ key }) => role === key) && validPicture(picture, data.schemaVersion))
+    if (entries.length && pictures.length === entries.length) continue
+    if (strictMedia) throw Error('图片来源或格式异常 ' + b.id)
+    // Only the browser drops invalid roles. Never mutate a payload that might be rechecked for release.
+    sanitized ??= data.boards.slice()
+    sanitized[index] = { ...b, media: pictures.length ? Object.fromEntries(pictures) : undefined }
   }
-  return data
+  if (!sanitized) return data
+  onInvalidMedia?.()
+  return { ...data, boards: sanitized }
 }
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')

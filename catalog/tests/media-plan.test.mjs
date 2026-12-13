@@ -1,0 +1,71 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { read, sha } from '../tools/data.mjs'
+import { digest, registry, register, makePlan, checkReceipt, receiptHeader, cacheControl,
+  regular, legacyIndex, sourceFile } from '../tools/media-plan.mjs'
+
+const images = registry(['lga1700'])
+const plan = makePlan(images, {toolCommit:'c'.repeat(40), inputCommit:'b'.repeat(40),
+  parentReleaseSha256:sha(regular('release.json')), delivery:read('media/policy').legacy === 'retain' ? 'dual' : 'remote'})
+test('O1/O3 归属以核准目标为准，跨库同一对象只存一次，短名冲突停止', () => {
+  const pins = legacyIndex()
+  assert.equal(pins.large.length,857)
+  assert.equal(pins.thumb.length,857)
+  assert.equal(images.refs.length,read('platforms/lga1700/media').items.length)
+  const byRole = new Set(images.refs.map(i => i.target + ':' + i.role))
+  assert.equal(byRole.size,images.refs.length)
+  assert.equal(new Set(images.refs.map(i => i.large)).size,images.objects.length)
+  const seen = new Map()
+  const hash = images.objects[0].sha256
+  register(seen,hash)
+  register(seen,hash)
+  assert.equal(seen.size,1)
+  assert.throws(()=>register(seen,hash.slice(0,24)+'0'.repeat(40)), /短名冲突/)
+  assert.throws(()=>sourceFile('lga1700','../hidden.webp'))
+  assert.throws(()=>sourceFile('not-approved',images.objects[0].file))
+})
+
+test('P3 全量清单一一绑定，拒绝错域、过期、缺失、伪成功及旧输入', () => {
+  const record = {...receiptHeader(plan),run:123,attempt:1,verifiedAtUtc:new Date().toISOString(),
+    objects:images.objects.map(o=>({...o,https:true,status:200,redirects:0,
+      publicVerified:true,storeVerified:true,cacheControl}))}
+  checkReceipt(record,plan,images.objects,true)
+  const bad = [
+    o => o.objects[0].alpha=!o.objects[0].alpha, o => o.objects.pop(), o => o.objects[0]=o.objects[1], o => o.objects[0].status=404,
+    o => o.objects[0].mime='text/html', o => o.objects[0].storeVerified=false,
+    o => o.objects[0].redirects=1, o => o.objects[0].bytes--, o => o.objects[0].w++,
+    o => o.base='https://invalid.example/', o => o.planSha256=digest({}),
+    o => o.status='incomplete', o => o.run=null, o => o.parentReleaseSha256='f'.repeat(64),
+  ]
+  for (const patch of bad) {
+    const attempt = structuredClone(record)
+    patch(attempt)
+    assert.throws(()=>checkReceipt(attempt,plan,images.objects,true))
+  }
+  record.verifiedAtUtc = '2020-01-01T00:00:00.000Z'
+  assert.throws(()=>checkReceipt(record,plan,images.objects,true),/过期/)
+  checkReceipt(record,plan,images.objects,false)
+  assert.equal(digest({a:1,b:[1]}),digest({b:[1],a:1}))
+})
+
+import { checkStage, requireRun, repo } from '../tools/media-gates.mjs'
+test('P1/P3 前序工件、主线、尝试次数和四图观察期都必须符合', async () => {
+  const head = 'c'.repeat(40), H = digest(plan)
+  const stage = { initial:true, phase:'batch-100', id:'123', head, plan:H }
+  const run = {id:123,head_sha:head,head_branch:'main',repository:{full_name:repo},head_repository:{full_name:repo},
+    path:'.github/workflows/media-publish.yml',event:'workflow_dispatch',status:'completed',conclusion:'success',
+    run_attempt:2,updated_at:'2020-01-01T00:00:00Z'}
+  const artifact = {name:'verified-sample-'+H+'-2',workflow_run:{id:123},expired:false}
+  const get = async path => path === '123' ? run : {artifacts:[artifact]}
+  await checkStage(stage,get)
+  await assert.rejects(checkStage({...stage,id:undefined},get))
+  for (const phase of ['batch-400','batch-857','complete','recheck'])
+    await assert.rejects(checkStage({...stage,phase},get))
+  await assert.rejects(requireRun({id:123,head,attempt:1,label:'sample-'+H},get))
+  for (const patch of [{head_branch:'feature'},{conclusion:'failure'},{event:'pull_request'},
+      {head_sha:'d'.repeat(40)},{updated_at:new Date().toISOString()}]) {
+    await assert.rejects(checkStage(stage,async path => path==='123' ? {...run,...patch} : get(path)))
+  }
+  artifact.expired = true
+  await assert.rejects(checkStage(stage,get))
+})

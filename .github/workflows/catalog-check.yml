@@ -1,6 +1,11 @@
 name: 主板数据库回归检查
 on:
   workflow_dispatch:
+    inputs:
+      base:
+        description: 对照提交（可选，完整 SHA）
+        required: false
+        type: string
   pull_request:
     paths:
       - 'catalog/**'
@@ -33,8 +38,12 @@ jobs:
           echo "CATALOG_TEMPLATE=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
       - name: 重建主板数据与前端
         run: |
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update && sudo apt-get install -y imagemagick
+          fi
           npm --prefix catalog ci
           npm --prefix catalog test
+          npm --prefix catalog run check:media
           npm --prefix catalog run check:release
           npm --prefix catalog run test:release
       - name: 安装隔离的博客依赖
@@ -42,10 +51,14 @@ jobs:
           mkdir -p catalog/.work/root
           cp package.json package-lock.json catalog/.work/root/
           npm --prefix catalog/.work/root install --replace-registry-host=always --no-fund --no-audit
-      - name: 对照两次博客构建
+      - name: 对照原站、媒体迁移前后及独立发文
         env:
-          CATALOG_BASE: ${{ github.event.pull_request.base.sha || github.sha }}
-        run: npm --prefix catalog run check:site
+          CATALOG_BASE: ${{ github.event.pull_request.base.sha || inputs.base || github.sha }}
+        run: |
+          [[ "$CATALOG_BASE" =~ ^[0-9a-f]{40}$ ]]
+          npm --prefix catalog run check:site
+          npm --prefix catalog run check:site -- --with-post
+          npm --prefix catalog run check:site:media
       - name: 浏览器回归
         working-directory: catalog
         run: |

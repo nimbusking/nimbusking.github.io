@@ -1,0 +1,172 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import { root, sha, read, buildData, platforms } from './data.mjs'
+
+export const base = 'https://img.nimbusk.cc/mb/full/'
+export const cacheControl = 'public, max-age=14400, s-maxage=86400, no-transform'
+const hex = /^[a-f0-9]{64}$/
+const commit = /^[a-f0-9]{40}$/
+const short = (hash) => hash.slice(0, 24) + '.webp'
+const byHash = (a, b) => a.sha256 < b.sha256 ? -1 : a.sha256 === b.sha256 ? 0 : 1
+export function canonical(v) {
+  return JSON.stringify(v, (_, x) => x && typeof x === 'object' && !Array.isArray(x)
+    ? Object.fromEntries(Object.keys(x).sort().map(k => [k, x[k]])) : x)
+}
+export const digest = obj => sha(canonical(obj))
+
+export function regular(name) {
+  const f = root + name
+  const stat = fs.lstatSync(f)
+  assert(stat.isFile() && stat.nlink === 1 && fs.realpathSync(f) === f, '不是独立普通文件 ' + name)
+  return fs.readFileSync(f)
+}
+
+export function policy() {
+  const p = read('media/policy')
+  assert(p.version === 1 && ['retain','retire'].includes(p.legacy))
+  assert(p.revokedRelations.every(x => /^[a-z0-9-]+-\d{6}:(board|rear_io)$/.test(x)))
+  assert(p.revokedHashes.every(x => hex.test(x)))
+  if (p.legacy === 'retire') assert(/^https:\/\/github\.com\/nimbusking\/nimbusking\.github\.io\/issues\/\d+$/.test(p.retirementApproval),
+    '回收前须登记旧链处置审批')
+  return p
+}
+
+export function register(map, hash) {
+  assert(hex.test(hash))
+  const name = short(hash)
+  assert(!map.has(name) || map.get(name) === hash, '短名冲突 ' + name)
+  map.set(name, hash)
+}
+
+export function legacyIndex(hashes = new Map()) {
+  const bytes = regular('media/legacy.json')
+  assert.equal(sha(bytes), '6e2092c5badf3f149702c1f92aa3cfbe6add7dae67a56bd89af788dafa1af5f3', '旧链基准被改写')
+  const legacy = JSON.parse(bytes)
+  for (const hash of [...legacy.thumb, ...legacy.large]) register(hashes, hash)
+  return legacy
+}
+
+export function sourceFile(slug, file) {
+  assert(Object.hasOwn(platforms, slug) && /^[0-9a-f]{24}\.webp$/.test(file))
+  const pool = platforms[slug].adapter
+  assert(/^[a-z0-9-]+$/.test(pool) && Object.hasOwn(platforms, pool))
+  return 'platforms/' + pool + '/images/' + file
+}
+
+export function inspectVariant(bytes, pic, large) {
+  assert.equal(sha(bytes), pic.sha256, '审核图字节不符 ' + pic.file)
+  assert(bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.readUInt32LE(4) === bytes.length - 8 &&
+    bytes.toString('ascii', 8, 12) === 'WEBP', 'WebP 格式错误')
+  const codec = bytes.toString('ascii', 12, 16)
+  let w, h
+  if (large) assert.equal(codec, 'VP8L', '详情图必须无损')
+  if (codec === 'VP8L') {
+    assert.equal(bytes[20], 47)
+    const bits = bytes.readUInt32LE(21)
+    w = (bits & 16383) + 1
+    h = ((bits >>> 14) & 16383) + 1
+  } else if (codec === 'VP8X') {
+    w = bytes.readUIntLE(24, 3) + 1
+    h = bytes.readUIntLE(27, 3) + 1
+  } else {
+    assert.equal(codec, 'VP8 ')
+    w = bytes.readUInt16LE(26) & 16383
+    h = bytes.readUInt16LE(28) & 16383
+  }
+  assert(w === pic.w && h === pic.h, '图片宽高不符 ' + pic.file)
+}
+
+// Build from reviewed target IDs, never from loose files or workbook anchor order.
+export function registry(slugs) {
+  const rules = policy(), hashes = new Map(), pictures = new Map(), refs = [], routes = new Map()
+  const files = new Set(['platforms/index.json','media/policy.json','media/legacy.json','package.json','package-lock.json'])
+  legacyIndex(hashes)
+  for (const slug of [...slugs].sort()) {
+    buildData(slug, true, hashes)
+    const folder = 'platforms/' + slug + '/'
+    for (const name of fs.readdirSync(root + folder).filter(n => n.endsWith('.json'))) files.add(folder + name)
+    for (const item of read(folder + 'media').items) {
+      const id = item.target + ':' + item.role
+      assert(!rules.revokedRelations.includes(id), '已撤关系 ' + id)
+      for (const [variant, pic] of [['thumb',item.thumb],['large',item.large]]) {
+        register(hashes, pic.sha256)
+        assert(!rules.revokedHashes.includes(pic.sha256), '已撤内容 ' + pic.file)
+        const name = sourceFile(slug, pic.file)
+        const bytes = regular(name)
+        inspectVariant(bytes, pic, variant === 'large')
+        if (variant === 'thumb') continue
+        const obj = { ...pic, bytes: bytes.length, format:'webp', mime:'image/webp',
+          key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:true, alpha:Boolean(bytes[24] & 16) }
+        if (pictures.has(pic.sha256)) assert.deepEqual(pictures.get(pic.sha256), obj, '共图元数据不一致')
+        pictures.set(pic.sha256, obj)
+        routes.set(pic.sha256, name)
+      }
+      refs.push({ slug, target:item.target, role:item.role, ref:item.ref, original:item.original,
+        thumb:item.thumb.sha256, large:item.large.sha256 })
+    }
+  }
+  refs.sort((a,b) => (a.target + a.role) < (b.target + b.role) ? -1 : 1)
+  const objects = [...pictures.values()].sort(byHash)
+  const inputs = [...files].sort().map(path => {
+    const b = regular(path)
+    return { path, bytes:b.length, sha256:sha(b) }
+  })
+  const initial = inputs.find(i => i.path === 'platforms/lga1700/media.json')
+  if (slugs.length === 1 && initial?.sha256 === '9ba4cc044efcde0786d0f5481fff8b3f7c987019d7c1d4a4180bfe00b9ff4b5d') {
+    assert.equal(objects.length,857)
+    assert.equal(refs.length,954)
+    assert.equal(objects.reduce((n,v) => n+v.bytes,0),531771098)
+  }
+  assert(objects.length > 0)
+  return { inputs, refs, objects, readSource: obj => regular(routes.get(obj.sha256)) }
+}
+
+export function makePlan(reg, { toolCommit, inputCommit, parentReleaseSha256, delivery }) {
+  assert(commit.test(toolCommit) && commit.test(inputCommit) && hex.test(parentReleaseSha256))
+  assert(['dual','remote'].includes(delivery))
+  if (delivery === 'remote') assert.equal(policy().legacy,'retire','未批准移出旧大图')
+  if (delivery === 'dual') assert.equal(policy().legacy,'retain','双份必须保留旧链')
+  return { schema:1, policyVersion:1, destination:'public-mb-v1', base, delivery, toolCommit, inputCommit,
+    parentReleaseSha256, inputs:reg.inputs, relationsSha256:digest(reg.refs), objectsSha256:digest(reg.objects),
+    expectedReferences: reg.refs.length, expectedObjects: reg.objects.length }
+}
+
+export function receiptHeader(plan) {
+  const { inputs, objectsSha256, delivery, ...fields } = plan
+  return { ...fields, planSha256:digest(plan), status:'verified', verifiedObjects:plan.expectedObjects }
+}
+
+export function checkReceipt(e, plan, objects, fresh = false) {
+  const { run, attempt, verifiedAtUtc, objects:results, ...header } = e
+  assert.deepEqual(header, receiptHeader(plan), '验真记录或发布基线不符')
+  assert(Number.isSafeInteger(run) && run > 0 && Number.isSafeInteger(attempt) && attempt > 0)
+  const time = Date.parse(verifiedAtUtc)
+  assert(Number.isFinite(time) && new Date(time).toISOString() === verifiedAtUtc)
+  if (fresh) assert(time <= Date.now() && Date.now()-time <= 86400000, '验真记录过期')
+  assert(results.length === plan.expectedObjects && objects.length === results.length, '对象数不符')
+  for (let i=0; i<objects.length; i++) {
+    const result = results[i]
+    assert.equal(result.alpha,objects[i].alpha,'透明度与核准对象不符')
+    assert.deepEqual(result, { ...objects[i], https:true, redirects:0, status:200,
+      cacheControl, publicVerified:true, storeVerified:true }, '未验真或对象不符 ' + objects[i].file)
+  }
+}
+
+export function evidence(kind, hash) {
+  assert(['plans','receipts'].includes(kind) && hex.test(hash))
+  const bytes = regular('media/' + kind + '/' + hash + '.json')
+  assert.equal(sha(bytes), hash, '清单文件摘要不符')
+  const value = JSON.parse(bytes)
+  assert(bytes.equals(Buffer.from(canonical(value))))
+  return value
+}
+
+export function verifyBinding(reg, binding, delivery, fresh) {
+  const plan = evidence('plans', binding.planSha256)
+  const receipt = evidence('receipts', binding.receiptSha256)
+  assert.equal(plan.delivery, delivery)
+  assert.equal(plan.parentReleaseSha256, binding.parentReleaseSha256)
+  assert.deepEqual(plan, makePlan(reg, plan), '计划与当前输入不一致')
+  checkReceipt(receipt, plan, reg.objects, fresh)
+  return receipt
+}
