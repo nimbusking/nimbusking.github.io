@@ -1,6 +1,6 @@
 # Design
 
-**实施范围**　方案 B 已通过评审并在本地实现。见[验收结果](../../../catalog/VERIFICATION.md)和[校订记录](../../../catalog/CORRECTIONS.md)。尚未发布到生产站点。
+**实施范围**　方案 B 已通过评审并在本地实现。见[验收结果](../../../catalog/VERIFICATION.md)和[校订记录](../../../catalog/CORRECTIONS.md)。[首次发布](https://github.com/nimbusking/nimbusking.github.io/pull/1)后，按反馈将入口从“关于”正文移到主菜单。
 
 [提案](proposal.md) · [字段与数据契约](data-contract.md) · [发布与验收](verification.md) · [实施清单](tasks.md)
 
@@ -41,12 +41,12 @@
 
 ### D1　两个站内页面，共用现有外框
 
-在 `source/about/index.md` 追加一条“主板参数查询”链接，指向 `/motherboard/`。目录页只包含简介、数据来源、更新范围和已上线平台。`/motherboard/lga1700/` 是交互页。二者有真实的 `index.html`，保留 NexT 导航和侧栏。在没有脚本时仍能看到数据说明、返回入口和交互提示。
+在 `_config.next.yml` 的 `menu.home` 后放置“主板参数查询”，沿用原地址 `/motherboard/`。目录页只包含简介、数据来源、更新范围和已上线平台。`/motherboard/lga1700/` 是交互页。二者有真实的 `index.html`，保留 NexT 导航和侧栏。在没有脚本时仍能看到数据说明、返回入口和交互提示。
 
 - 两个 Markdown 使用 `layout: page`、`comments: false`、`toc: false`，显式标题和固定日期。沿用 [NexT 8.27 页面模板](https://github.com/next-theme/hexo-theme-next/blob/v8.27.0/layout/page.njk) 的普通内容分支，避免特殊 `type`。
 - 仅交互页模板使用 [Hexo raw 标签](https://hexo.io/docs/tag-plugins.html#Raw) 包裹独立容器、样式引用和模块脚本。使用空行分隔 Markdown 和 raw 块。禁止将 Excel 文本拼进 HTML 模板。HTML 里保留静态失败提示，成功挂载后才替换容器内容。
 - `_config.yml` 只给 `skip_render` 增加一个 [局部直拷规则](https://hexo.io/docs/configuration#Directory) `motherboard/static/**/*`。两个 Markdown 均在该目录外。CSS、JS、JSON 和图片的最终副本按散列核验。
-- 不动 `_config.next.yml`、菜单、`post-meta.njk`、站点 `head` 或 `bodyEnd`。全站菜单会改变每个文章页，故入口选在简介。全独立 HTML 会失去主题导航，iframe 会增加滚动、焦点及历史同步成本。
+- 沿用 NexT 桌面侧栏和移动折叠菜单，不定制导航样式或脚本。对照构建逐页核对新菜单项，移除此项后再比对原有页面。保持 `post-meta.njk`、站点 `head` 和 `bodyEnd` 不变。
 
 交互页主体示意。“摘要”代表各自的内容散列，实际路径由发布脚本根据清单填写。
 
@@ -74,7 +74,6 @@ catalog/                                  独立子项目，不加入根 workspa
   tests/                                   单元样本、浏览器回归、构建差异检查
   .work/                                   本地中间文件、报告和未审核候选，不提交
 source/
-  about/index.md                           仅追加入口
   motherboard/                             经核验后整体发布的目录
     index.md
     lga1700/index.md
@@ -177,4 +176,4 @@ source/
 1. 先准备基线与文本导入报告。冻结版本、身份映射和校订结果。通过契约检查后再开发视图。
 2. 在独立工程完成功能和测试，在临时副本构建 Hexo 候选站，执行全量回归。主板数据生成不依赖后端。
 3. 查询、详情、对比和分享一起组成首个无图版本，通过 [发布手册](verification.md) 后由既有流程发布。第五阶段只添加复核过的图片。
-4. 发生问题先恢复最近一次通过检查的主板快照，必要时撤销简介入口和局部直拷规则。不得回退整个博客或覆盖期间新增的文章。具体操作和恢复判定见 [回退流程](verification.md#回退流程)。
+4. 发生问题先恢复最近一次通过检查的主板快照，必要时撤销主菜单入口和局部直拷规则。不得回退整个博客或覆盖期间新增的文章。具体操作和恢复判定见 [回退流程](verification.md#回退流程)。
