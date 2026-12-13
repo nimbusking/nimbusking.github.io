@@ -1,0 +1,396 @@
+{
+  "sha256": "863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df",
+  "reviewed": "2026-12-13",
+  "edits": [
+    {
+      "id": "lga1700-000003",
+      "cell": "BE14",
+      "key": "rear_usb_total",
+      "before": "7A2C",
+      "after": "6A3C",
+      "reason": "BD37 与官方后置明细一致，两个雷电 4 和一个 20G 为 C 口，另外六个为 A 口。",
+      "evidence": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z790-i-gaming-wifi-model/spec/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000021",
+      "cell": "AU32",
+      "key": "ethernet",
+      "before": null,
+      "after": "Intel 2.5GbE\nMarvell AQtion 10GbE",
+      "reason": "据官方网络规格补录双有线接口，未推测芯片编号。",
+      "evidence": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z790-extreme-model/spec/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000028",
+      "cell": "BU39",
+      "key": "product_page",
+      "before": "https://rog.asus.com.cn/motherboards/rog-maximus/rog-maximus-z690-apex-model/",
+      "after": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-apex-encore/spec/",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-apex-encore/spec/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000031",
+      "cell": "BE42",
+      "key": "rear_usb_total",
+      "before": "8A3C",
+      "after": "9A3C",
+      "reason": "BD15 及厂商明细均为五个 10G A 口、四个 5G A 口、两个雷电 4 和一个 10G C 口。",
+      "evidence": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-hero-model/spec/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000040",
+      "cell": "A51",
+      "key": "chipset",
+      "before": "Z690",
+      "after": "Z790",
+      "reason": "型号、两份手册和官方规格均为 Z790。",
+      "evidence": "https://www.gigabyte.com/us/Motherboard/Z790-AORUS-TACHYON-rev-10/sp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000040",
+      "cell": "BU51",
+      "key": "product_page",
+      "before": "https://www.gigabyte.cn/Motherboard/Z790-AORUS-TACHYON-rev-10",
+      "after": "https://www.gigabyte.cn/Motherboard/Z790-AORUS-TACHYON-rev-10",
+      "reason": "芯片组校订后与型号一致，保留原链接。",
+      "evidence": "https://www.gigabyte.com/us/Motherboard/Z790-AORUS-TACHYON-rev-10/sp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000040",
+      "cell": "BV51",
+      "key": "manual_en",
+      "before": "https://download.gigabyte.cn/FileList/Manual/mb_manual_z790-aorus-tachyon_1002_e.pdf?v=6a1d7a7cb9c11d979c4ee32b54e10f71",
+      "after": "https://download.gigabyte.cn/FileList/Manual/mb_manual_z790-aorus-tachyon_1002_e.pdf?v=6a1d7a7cb9c11d979c4ee32b54e10f71",
+      "reason": "芯片组校订后与型号一致，保留原链接。",
+      "evidence": "https://www.gigabyte.com/us/Motherboard/Z790-AORUS-TACHYON-rev-10/sp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000040",
+      "cell": "BW51",
+      "key": "manual_zh_cn",
+      "before": "https://download.gigabyte.cn/FileList/Manual/mb_manual_z790-aorus-tachyon_1002_sc.pdf?v=4cd593e9bb24f84c1b1aed413efe2715",
+      "after": "https://download.gigabyte.cn/FileList/Manual/mb_manual_z790-aorus-tachyon_1002_sc.pdf?v=4cd593e9bb24f84c1b1aed413efe2715",
+      "reason": "芯片组校订后与型号一致，保留原链接。",
+      "evidence": "https://www.gigabyte.com/us/Motherboard/Z790-AORUS-TACHYON-rev-10/sp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000040",
+      "cell": "D51",
+      "key": "model",
+      "before": "Gigabyte Z790 Aorus Tachyon",
+      "after": "Gigabyte Z790 Aorus Tachyon",
+      "reason": "确认型号正确，修正芯片组。",
+      "evidence": "https://www.gigabyte.com/us/Motherboard/Z790-AORUS-TACHYON-rev-10/sp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000064",
+      "cell": "D75",
+      "key": "model",
+      "before": "Asus Rog Strix Z790-E Gaming WiFi II+D75:L75",
+      "after": "Asus Rog Strix Z790-E Gaming WiFi II",
+      "reason": "删除误粘贴的单元格范围，保留 WiFi II 后缀。",
+      "evidence": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-z790-e-gaming-wifi-ii/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000064",
+      "cell": "BU75",
+      "key": "product_page",
+      "before": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-z790-e-gaming-wifi-ii/",
+      "after": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-z790-e-gaming-wifi-ii/",
+      "reason": "原地址后缀已含 wifi-ii，核实后保留。",
+      "evidence": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-z790-e-gaming-wifi-ii/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000093",
+      "cell": "BU104",
+      "key": "product_page",
+      "before": "https://www.gigabyte.cn/Motherboard/X670E-AORUS-XTREME-rev-10#kf",
+      "after": "https://www.gigabyte.com/Motherboard/Z690-AORUS-XTREME-rev-10/support",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://www.gigabyte.com/Motherboard/Z690-AORUS-XTREME-rev-10/support",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000104",
+      "cell": "BV115",
+      "key": "manual_en",
+      "before": "https://download.asrock.com/Manual/B660M-HDVPD5.pdf",
+      "after": "https://download.asrock.com/Manual/B660M-HDVPD5.pdf",
+      "reason": "手册正文同时列出 B660 和 H610，保留相应版本的共用手册。",
+      "evidence": "https://download.asrock.com/Manual/B660M-HDVPD5.pdf#page=8",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000105",
+      "cell": "BV116",
+      "key": "manual_en",
+      "before": "https://download.asrock.com/Manual/B660M-HDVPD5%20R2.0.pdf",
+      "after": "https://download.asrock.com/Manual/B660M-HDVPD5%20R2.0.pdf",
+      "reason": "手册正文同时列出 B660 和 H610，保留相应版本的共用手册。",
+      "evidence": "https://download.asrock.com/Manual/B660M-HDVPD5%20R2.0.pdf#page=8",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000105",
+      "cell": "BE116",
+      "key": "rear_usb_total",
+      "before": "6A",
+      "after": "4A",
+      "reason": "BD475 与华擎后面板清单均为两个 5G A 口、两个 USB 2.0 A 口。另两个 5G 接口为前置。",
+      "evidence": "https://www.asrock.com/mb/intel/H610M-HDVPD5%20R2.0/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000105",
+      "cell": "BH116",
+      "key": "rear_usb_a_5g",
+      "before": 4,
+      "after": 2,
+      "reason": "BD475 与华擎后面板清单均为两个 5G A 口、两个 USB 2.0 A 口。另两个 5G 接口为前置。",
+      "evidence": "https://www.asrock.com/mb/intel/H610M-HDVPD5%20R2.0/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000108",
+      "cell": "BF119",
+      "key": "rear_usb_c",
+      "before": "1x  5G",
+      "after": "X",
+      "reason": "BD234 与厂商后面板清单相符，四个 5G A 口和两个 USB 2.0 A 口。",
+      "evidence": "https://www.asrock.com/MB/Intel/B760M-H2M.2/index.asp#Specification",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000112",
+      "cell": "BC123",
+      "key": "vga",
+      "before": 1,
+      "after": "X",
+      "reason": "BD445 图和华硕官网均列 HDMI、DP 两个视频接口，没有 VGA。",
+      "evidence": "https://www.asus.com/motherboards-components/motherboards/others/h610m-ayw-d4/techspec/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000116",
+      "cell": "BU127",
+      "key": "product_page",
+      "before": "https://www.asrock.com/MB/Intel/B660M-ITXac/index.cn.asp",
+      "after": "https://asrock.com/mb/intel/B760M-ITXD4%20WiFi/",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://asrock.com/mb/intel/B760M-ITXD4%20WiFi/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000149",
+      "cell": "BU160",
+      "key": "product_page",
+      "before": "https://www.gigabyte.cn/Motherboard/B660M-D2H-DDR4-rev-10",
+      "after": "https://www.gigabyte.com/eu/Motherboard/B760M-D2H-rev-10",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://www.gigabyte.com/eu/Motherboard/B760M-D2H-rev-10",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000206",
+      "cell": "BU217",
+      "key": "product_page",
+      "before": "https://www.asrock.com/MB/Intel/H610M-HDVM.2%20R2.0/index.cn.asp#Overview",
+      "after": "https://www.asrock.com/mb/Intel/H610M-HDVM.2%2B%20D5/",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://www.asrock.com/mb/Intel/H610M-HDVM.2%2B%20D5/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000248",
+      "cell": "D259",
+      "key": "model",
+      "before": "Asus Tuf Gaming B760M Wi-Fi D4\n(Tuf 换皮)",
+      "after": "Asus TX Gaming B760M WiFi D4",
+      "reason": "E143、BD143 的 TX GAMING 标志及原表所链产品页均指向 TX 型号。",
+      "evidence": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b760m-wifi-d4/",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000261",
+      "cell": "AT272",
+      "key": "wifi",
+      "before": "Intel\nWi-Fi 6E AX211\n(2.4Gbps)\nCNVI",
+      "after": "OPT\n预留插槽\n自行添加\nCNVI/PCIe",
+      "reason": "原表批注存疑。E228 空槽、BD228 未装天线座。华擎说明预留 M.2 Key E，不随板附送无线模块。",
+      "evidence": "https://www.asrock.com/mb/Intel/B760M%20Pro%20RS/index.asp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000265",
+      "cell": "BF276",
+      "key": "rear_usb_c",
+      "before": "1x10G",
+      "after": "X",
+      "reason": "BD250 实物图只有五个 A 口。厂商列出的 10G Type-C 属于内部接针。",
+      "evidence": "https://www.biostar.com.tw/app/en/mb/export/spec_export.php?S_ID=1103#page=2",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000269",
+      "cell": "BE280",
+      "key": "rear_usb_total",
+      "before": "v",
+      "after": "5A1C",
+      "reason": "后置 USB 为 3 个 5G A、2 个 USB 2.0 A 和 1 个 C，与 BF 至 BI 一致。",
+      "evidence": "https://pg.asrock.com/mb/Intel/B760M%20PG%20LightningD4/index.asp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000293",
+      "cell": "D304",
+      "key": "model",
+      "before": "Colorful CVN Z690 Gaming Pro V20",
+      "after": "Colorful CVN Z690M Gaming Pro V20",
+      "reason": "采用 BU 型号，板型、内存和同一行的手册标识相符。",
+      "evidence": "https://www.colorful.cn/home/Product?id=889&mid=84",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000293",
+      "cell": "AT304",
+      "key": "wifi",
+      "before": "Intel\nWi-Fi 6 AX201\n(2.4Gbps)\nCNVI",
+      "after": "-",
+      "reason": "E344 及 BD344 无无线模块和天线，官网 PRO 规格只列有线网络，未确认随板配备 AX201。按未确认处理。",
+      "evidence": "https://www.colorful.cn/home/Product?id=889&mid=84",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000298",
+      "cell": "D309",
+      "key": "model",
+      "before": "Colorful CVN Z690 Gaming Frozen V20",
+      "after": "Colorful CVN Z690M Gaming Frozen V20",
+      "reason": "采用 BU 型号，板型、内存和同一行的手册标识相符。",
+      "evidence": "https://www.colorful.cn/home/Product?id=887&mid=84",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000326",
+      "cell": "D337",
+      "key": "model",
+      "before": "Gigabyte UD B660 DS3H DDR4",
+      "after": "Gigabyte B760 DS3H DDR4",
+      "reason": "采用 BU 型号，板型、内存和同一行的手册标识相符。",
+      "evidence": "https://www.gigabyte.cn/Motherboard/B760-DS3H-DDR4-rev-10",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000326",
+      "cell": "BU337",
+      "key": "product_page",
+      "before": "https://www.gigabyte.cn/Motherboard/B760-DS3H-DDR4-rev-10",
+      "after": "https://www.gigabyte.cn/Motherboard/B760-DS3H-DDR4-rev-10",
+      "reason": "型号校订后保留 B760 产品页。",
+      "evidence": "https://www.gigabyte.cn/Motherboard/B760-DS3H-DDR4-rev-10",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000359",
+      "cell": "AZ370",
+      "key": "displayport",
+      "before": null,
+      "after": 1,
+      "reason": "手册列出的显示输出只有 DP 和 HDMI 各一个。",
+      "evidence": "https://download.asrock.com/Manual/H670%20Steel%20Legend.pdf#page=17",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000359",
+      "cell": "BA370",
+      "key": "hdmi",
+      "before": null,
+      "after": 1,
+      "reason": "手册列出的显示输出只有 DP 和 HDMI 各一个。",
+      "evidence": "https://download.asrock.com/Manual/H670%20Steel%20Legend.pdf#page=17",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000359",
+      "cell": "BB370",
+      "key": "usb_c_video",
+      "before": null,
+      "after": "X",
+      "reason": "手册列出的显示输出只有 DP 和 HDMI 各一个。",
+      "evidence": "https://download.asrock.com/Manual/H670%20Steel%20Legend.pdf#page=17",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000359",
+      "cell": "BC370",
+      "key": "vga",
+      "before": null,
+      "after": "X",
+      "reason": "手册列出的显示输出只有 DP 和 HDMI 各一个。",
+      "evidence": "https://download.asrock.com/Manual/H670%20Steel%20Legend.pdf#page=17",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000373",
+      "cell": "BU384",
+      "key": "product_page",
+      "before": "https://pg.asrock.com/mb/Intel/Z790%20Nova%20WiFi/index.cn.asp",
+      "after": "https://www.asrock.com/MB/Intel/Z790%20Steel%20Legend%20WiFi/index.asp",
+      "reason": "原链接指向其他型号，按实际型号替换厂商页面。",
+      "evidence": "https://www.asrock.com/MB/Intel/Z790%20Steel%20Legend%20WiFi/index.asp",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000426",
+      "cell": "D437",
+      "key": "model",
+      "before": "Gigabyte H610M S2",
+      "after": "Gigabyte H610M S2 V2 DDR4",
+      "reason": "采用 BU 型号，板型、内存和同一行的手册标识相符。",
+      "evidence": "https://www.gigabyte.cn/Motherboard/H610M-S2-V2-DDR4-rev-10",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000445",
+      "cell": "BG456",
+      "key": "rear_usb_a_10g",
+      "before": "X",
+      "after": 2,
+      "reason": "两版共用 BD378、BD379 后置图。补回两个 10G Type-A，与 6A1C 总数相符。",
+      "evidence": "https://www.msi.com/Motherboard/PRO-B660-A-DDR4/Specification",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000450",
+      "cell": "BG461",
+      "key": "rear_usb_a_10g",
+      "before": "X",
+      "after": 2,
+      "reason": "两版共用 BD378、BD379 后置图。补回两个 10G Type-A，与 6A1C 总数相符。",
+      "evidence": "https://www.msi.com/Motherboard/PRO-B660-A/Specification",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000479",
+      "cell": "O490",
+      "key": "vcore_phases",
+      "before": "r",
+      "after": "[8x2]",
+      "reason": "按 L 的 8+1 模式、Q 的 [1] 和 R 的 x2 推定。厂商只确认 16+1 功率级，拓扑仍待核实。",
+      "evidence": "https://www.asus.com/ca-en/motherboards-components/motherboards/proart/proart-z790-creator-wifi/",
+      "confidence": "inferred"
+    }
+  ]
+}
