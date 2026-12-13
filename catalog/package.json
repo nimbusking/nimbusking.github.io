@@ -1,0 +1,26 @@
+{
+  "name": "nimbusk-motherboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "approve-data": "python3 tools/import_xlsx.py --approve",
+    "media": "python3 tools/media.py",
+    "dev": "vite",
+    "test": "python3 -m unittest discover -s tests && vue-tsc --noEmit && node --test --test-isolation=none tests/*.test.mjs",
+    "release": "node tools/release.mjs",
+    "check:release": "node tools/release.mjs --check",
+    "check:site": "node tools/site.mjs",
+    "test:release": "node tools/drill.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": { "vue": "3.5.45" },
+  "overrides": { "@babel/parser": "7.29.14", "@babel/types": "7.29.14" },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@vitejs/plugin-vue": "6.0.11",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vue-tsc": "3.3.14"
+  }
+}
