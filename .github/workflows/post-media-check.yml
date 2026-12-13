@@ -1,0 +1,23 @@
+name: 文章图片回归
+on:
+  pull_request:
+    paths:
+      - 'tools/post-media/**'
+      - '.github/workflows/post-media-*.yml'
+      - '.github/workflows/autodeploy.yml'
+permissions:
+  contents: read
+jobs:
+  images:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node tools/post-media/publish.mjs plan
+      - run: node --test tools/post-media/transfer.test.mjs
