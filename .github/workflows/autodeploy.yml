@@ -50,6 +50,10 @@ jobs:
           path: ./public
   deploy:
     needs: build
+    concurrency:
+      group: pages-production
+      queue: max
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write
@@ -58,6 +62,21 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      - name: 核对当前 main 版本
+        id: current
+        shell: bash
+        run: |
+          set -euo pipefail
+          latest=$(git ls-remote --exit-code https://github.com/nimbusking/nimbusking.github.io.git refs/heads/main | cut -f1)
+          [[ "$latest" =~ ^[0-9a-f]{40}$ ]]
+          if [[ "$GITHUB_SHA" == "$latest" ]]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::main 已更新，本次跳过 Pages 部署。请核对最新版本的运行结果。"
+            echo "main 已更新，本次未部署。" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Deploy to GitHub Pages
+        if: steps.current.outputs.deploy == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
