@@ -1,0 +1,457 @@
+import { test, expect, type Page } from '@playwright/test'
+import type { Data } from '../src/catalog.ts'
+import fs from 'node:fs'
+import path from 'node:path'
+const home = '/motherboard/lga1700/'
+const live = JSON.parse(fs.readFileSync('release.json', 'utf8'))
+const media = live.modes.lga1700 === 'approved'
+async function isolate(page: Page) {
+  await page.route('**/*', async (route) => {
+    const u = new URL(route.request().url())
+    if (u.hostname === '127.0.0.1') return route.continue()
+    const file = '.work/cdn/' + path.basename(u.pathname)
+    if (u.host === 'cdnjs.cloudflare.com' && u.pathname.endsWith('.js')) {
+      if (fs.existsSync(file))
+        return route.fulfill({
+          path: file,
+          headers: { 'access-control-allow-origin': '*' },
+          contentType: 'application/javascript',
+        })
+      return route.continue()
+    }
+    return route.abort()
+  })
+}
+test.beforeEach(async ({ page }) => {
+  await isolate(page)
+})
+const count = (page: Page, n: number) => expect(page.locator('[data-count]')).toHaveText('共 ' + n + ' 款')
+const go = async (page: Page) => {
+  await page.goto(home)
+  await count(page, 479)
+}
+const click = (page: Page, key: string) => page.locator('[data-filter="' + key + '"]').click()
+test('组合筛选、中文输入、导出、分页、显示列与性能', async ({ page, browser }) => {
+  const requests: string[] = []
+  page.on('request', (r) => requests.push(r.url()))
+  await go(page)
+  expect(await page.locator('#mb-catalog .table-container').count()).toBe(0)
+  await page.waitForTimeout(1200)
+  await page.screenshot({ path: '.work/wide.png' })
+  const times = await page.evaluate(async () => {
+    const out: number[] = []
+    const btn = document.querySelector<HTMLButtonElement>('[data-filter=chipset-B760]')!
+    for (let i = 0; i < 36; i++) {
+      const start = performance.now()
+      btn.click()
+      await new Promise(requestAnimationFrame)
+      if (i >= 6) out.push(performance.now() - start)
+    }
+    return out.sort((a, b) => a - b)
+  })
+  console.log('Chromium', browser.version(), 'P95 ms', times[28])
+  expect(times[28]).toBeLessThanOrEqual(150)
+  const input = page.getByLabel('搜索主板')
+  await input.dispatchEvent('compositionstart')
+  await input.evaluate((el: HTMLInputElement) => {
+    el.value = '微'
+    el.dispatchEvent(new InputEvent('input', { isComposing: true }))
+  })
+  await page.waitForTimeout(220)
+  await count(page, 479)
+  await input.dispatchEvent('compositionend')
+  await input.fill('AX211')
+  await expect(page.locator('[data-row="12"]')).toBeVisible()
+  await input.fill('无此产品0000000000100000')
+  await count(page, 0)
+  await expect(page.getByText('导出 CSV')).toBeDisabled()
+  await input.fill('')
+  await count(page, 479)
+  await page.getByLabel('页码').selectOption('24')
+  await expect(page.locator('[data-row]')).toHaveCount(19)
+  await click(page, 'chipset-B760')
+  await count(page, 125)
+  const downloaded = page.waitForEvent('download')
+  await page.getByText('导出 CSV').click()
+  const content = fs.readFileSync(await (await downloaded).path(), 'utf8')
+  expect(content.charCodeAt(0)).toBe(65279)
+  expect(content.split('\r\n').length).toBe(127)
+  for (const [key, n] of [
+    ['memory-DDR5', 73],
+    ['form-matx', 58],
+    ['slots-4', 33],
+    ['brand-asus', 8],
+  ] as const) {
+    await click(page, key)
+    await count(page, n)
+  }
+  expect(
+    await page
+      .locator('[data-row]')
+      .evaluateAll((rows) => rows.map((r) => Number(r.getAttribute('data-row')))),
+  ).toEqual([118, 145, 226, 227, 228, 229, 230, 324])
+  await page.getByText('显示列').click()
+  await page.getByLabel('PCB 层数', { exact: true }).check()
+  await page.getByText('完成', { exact: true }).click()
+  await expect(page.getByRole('button', { name: 'PCB', exact: true })).toBeVisible()
+  expect(requests.filter((x) => x.includes('/static/data/'))).toHaveLength(1)
+  expect(requests.filter((x) => x.includes('/static/images/'))).toHaveLength(0)
+})
+for (const width of [360, 768, 1440]) {
+  test('主题与布局 ' + width, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await go(page)
+    for (const colorScheme of ['dark', 'light'] as const) {
+      await page.emulateMedia({ colorScheme })
+      await page.waitForTimeout(800)
+      await page.screenshot({ path: '.work/' + colorScheme + width + '.png' })
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+      expect(await page.locator('.post-block').evaluate((el) => getComputedStyle(el).opacity)).toBe('1')
+    }
+    await page.locator('[data-row="12"] .mb-model').click()
+    await expect(page.locator('[data-field]')).toHaveCount(64)
+    await page.getByText('← 返回').click()
+    await expect(page.locator('#lga1700-000001')).toBeFocused()
+  })
+}
+test('对比、后退、批注、分享与失效地址', async ({ page, browser }) => {
+  await go(page)
+  for (const n of [12, 13])
+    await page
+      .locator('[data-row="' + n + '"]')
+      .getByText('对比', { exact: true })
+      .click()
+  await page.locator('#mb-compare').click()
+  await page.getByLabel('仅显示差异').check()
+  for (const key of ['sata_count', 'm2_count', 'ethernet'])
+    await expect(page.locator('[data-field=' + key + ']')).toHaveCount(1)
+  await expect(page.locator('[data-field=memory_type]')).toHaveCount(0)
+  const other = await browser.newPage()
+  await isolate(other)
+  await other.goto(page.url())
+  await expect(other.getByLabel('仅显示差异')).toBeChecked()
+  await expect(other.locator('.mb-specs thead strong,.mb-specs thead .mb-model')).toHaveText([
+    /Z790I Edge/i,
+    /Z790I/i,
+  ])
+  expect(await other.evaluate(() => localStorage.getItem('nimbusk:mb:v1:lga1700:selection'))).toBeNull()
+  await other.close()
+  await page.goBack()
+  await expect(page.locator('#mb-compare')).toBeFocused()
+  await page.goForward()
+  await expect(page.getByLabel('仅显示差异')).toBeChecked()
+  await page.getByText('移除', { exact: true }).first().click()
+  await expect(page.getByText('已选 1 / 4')).toBeVisible()
+  for (const [row, note] of [
+    [19, 'AM19'],
+    [26, 'BC26'],
+  ] as const) {
+    await page.locator('[data-row="' + row + '"] .mb-model').click()
+    const summary = page.locator('summary').filter({ hasText: note })
+    await summary.focus()
+    await page.keyboard.press('Enter')
+    await expect(summary.locator('..')).toHaveAttribute('open', '')
+    await page.goBack()
+  }
+  await page.goto(home + '?v=1&rev=old&view=compare&ids=gone&ids=lga1700-000001')
+  await expect(page.getByText(/已忽略失效/)).toBeVisible()
+  await page.goto(home + '?v=1&rev=old&view=detail&id=lga1700-000040')
+  await expect(page.getByText(/数据已更新/)).toBeVisible()
+  await page.getByText('A51 校订').click()
+  await expect(page.getByText('原值 · Z690')).toBeVisible()
+})
+test('存储损坏、禁用、超额与分享降级', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('other', 'keep')
+    localStorage.setItem('nimbusk:mb:v1:lga1700:favorites', '{')
+    Object.defineProperty(navigator, 'clipboard', { value: null })
+  })
+  await go(page)
+  await expect(page.getByText(/本机存储不可用/)).toBeVisible()
+  await page.locator('[data-row="12"] [aria-label^="收藏"]').click()
+  await page.getByText('★ 收藏 1').click()
+  await count(page, 1)
+  await page.getByText('分享', { exact: true }).click()
+  await expect(page.getByLabel('分享链接')).toHaveValue(/v=1&rev=/)
+  await page.getByText('数据与本机设置').click()
+  await page.getByText('清除本平台收藏、选择与偏好').click()
+  expect(await page.evaluate(() => [localStorage.getItem('other'), localStorage.length])).toEqual(['keep', 1])
+  await page.addInitScript(() => {
+    Storage.prototype.setItem = () => {
+      throw new DOMException('quota')
+    }
+  })
+  await go(page)
+  await click(page, 'chipset-B760')
+  await count(page, 125)
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', {
+      get() {
+        throw Error()
+      },
+    })
+  })
+  await go(page)
+})
+test('数据失败、重试、脚本禁用', async ({ page, browser }) => {
+  let n = 0
+  await page.route('**/static/data/*.json', (route) =>
+    ++n < 3 ? route.fulfill({ status: n === 1 ? 404 : 200, json: {} }) : route.fallback(),
+  )
+  await page.goto(home)
+  for (let i = 0; i < 2; i++) {
+    await expect(page.locator('[data-count]')).toHaveCount(0)
+    await page.getByText('重试', { exact: true }).click()
+  }
+  await count(page, 479)
+  const other = await browser.newPage({ javaScriptEnabled: false })
+  await isolate(other)
+  await other.goto(page.url())
+  await expect(other.locator('#mb-catalog p')).toBeVisible()
+  await expect(other.locator('#mb-catalog p')).toContainText('需要启用 JavaScript')
+  await other.close()
+})
+test('普通页面、文章及目录不请求主板资源', async ({ page }) => {
+  const requests: string[] = []
+  page.on('request', (r) => {
+    if (r.url().includes('/motherboard/static/')) requests.push(r.url())
+  })
+  for (const p of [
+    '/',
+    '/about/',
+    '/categories/',
+    '/archives/',
+    '/tags/',
+    '/motherboard/',
+    ...['a4b1030a', '4a0d265b', '128e050c', '9bb5c5d6'].map((x) => '/post/' + x + '.html'),
+  ]) {
+    expect((await page.goto(p))?.status(), p).toBe(200)
+    await expect(page.locator('#mb-catalog')).toHaveCount(0)
+    expect(
+      await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('nimbusk:mb:'))),
+    ).toEqual([])
+  }
+  expect(requests).toEqual([])
+})
+test('图片模式分享、浏览历史和仅请求缩略图，无图版保持列表', async ({ page }) => {
+  const files: string[] = []
+  page.on('request', (r) => {
+    if (r.url().includes('/motherboard/static/images/')) files.push(path.basename(r.url()))
+  })
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: null }))
+  const dataRequest = page.waitForResponse('**/static/data/*.json')
+  await go(page)
+  const data: Data = await (await dataRequest).json()
+  const mode = page.locator('#mb-gallery-mode')
+  const list = page.locator('.mb-list')
+  await expect(list).toBeVisible()
+  expect(files).toHaveLength(0)
+  if (!media) {
+    await expect(mode).toHaveCount(0)
+    await page.goto(home + '?v=1&gallery=1')
+    await expect(list).toBeVisible()
+    await expect(mode).toHaveCount(0)
+    expect(files).toHaveLength(0)
+    return
+  }
+  await page.getByLabel('页码').selectOption('2')
+  await mode.click()
+  await expect(mode).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.locator('.mb-card')).toHaveCount(20)
+  const ports = page.locator('.mb-card[data-row="43"] .mb-ports')
+  await ports.scrollIntoViewIfNeeded()
+  const photos = data.boards.find((b) => b.row === 43)!.media!
+  await expect.poll(() => files).toContain(photos.rear_io.thumb.file)
+  const thumbnails = new Set(data.boards.flatMap((b) => Object.values(b.media || {}).map((m) => m.thumb.file)))
+  expect(files.every((file) => thumbnails.has(file))).toBe(true)
+  await expect(page.locator('.mb-card-images img:not([loading="lazy"])')).toHaveCount(0)
+  await page.getByText('分享', { exact: true }).click()
+  const shareLink = await page.getByLabel('分享链接').inputValue()
+  expect(new URL(shareLink).searchParams.get('gallery')).toBe('1')
+  await page.goBack()
+  await expect(list).toBeVisible()
+  await page.goForward()
+  await expect(ports).toBeVisible()
+  await page.goto(shareLink)
+  await expect(page.getByLabel('页码')).toHaveValue('2')
+  await ports.click()
+  const dialog = page.locator('#mb-catalog dialog')
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('src', '/motherboard/static/images/' + photos.rear_io.large.file)
+  await expect.poll(() => files).toContain(photos.rear_io.large.file)
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.mb-photo.mb-ports')).toBeFocused()
+  await page.getByText('← 返回').click()
+  await expect(ports).toBeFocused()
+  await page.getByLabel('每页').selectOption('50')
+  await expect(page.locator('.mb-card')).toHaveCount(50)
+  await go(page)
+  await expect(list).toBeVisible()
+  await expect(page.locator('.mb-gallery')).toHaveCount(0)
+})
+test('100 款图片页只取视口附近的缩略图，跳到末尾不下载中间行', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.setViewportSize({ width: 360, height: 790 })
+  const files: string[] = []
+  page.on('request', (r) => {
+    if (r.url().includes('/motherboard/static/images/')) files.push(path.basename(r.url()))
+  })
+  const request = page.waitForResponse('**/static/data/*.json')
+  await page.goto(home + '?v=1&gallery=1&size=100')
+  const data: Data = await (await request).json()
+  const cards = page.locator('.mb-card')
+  await expect(cards).toHaveCount(100)
+  const loaded = (index: number) =>
+    cards.nth(index).locator('img').first().evaluate((img: HTMLImageElement) => img.naturalWidth > 0)
+  await expect.poll(() => loaded(0)).toBe(true)
+  expect(files.length).toBeLessThanOrEqual(6)
+  const last = cards.last().locator('img').first()
+  await expect(last).not.toHaveAttribute('src', /.+/)
+  await last.scrollIntoViewIfNeeded()
+  await expect.poll(() => loaded(99)).toBe(true)
+  await expect(cards.nth(50).locator('img[src]')).toHaveCount(0)
+  const thumbs = new Set(data.boards.flatMap((b) => Object.values(b.media || {}).map((m) => m.thumb.file)))
+  expect(files.every((file) => thumbs.has(file))).toBe(true)
+  expect(files.length).toBeLessThanOrEqual(14)
+  await page.getByLabel('搜索主板').fill('Z790-I Gaming')
+  await expect(cards).toHaveCount(1)
+  await expect.poll(() => loaded(0)).toBe(true)
+  await expect(cards.locator('img').first()).toHaveAttribute('src', '/motherboard/static/images/' + data.boards[2].media!.board.thumb.file)
+})
+test('弱网挂起大图时复用缩略图，解码后再换成无损大图', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  const request = page.waitForResponse('**/static/data/*.json')
+  await page.goto(home + '?v=1&gallery=1')
+  const data: Data = await (await request).json()
+  const { thumb, large } = data.boards[0].media!.board
+  const first = page.locator('.mb-card-images button').first()
+  await expect.poll(() => first.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(thumb.w)
+  let resume!: () => void
+  const gate = new Promise<void>((resolve) => { resume = resolve })
+  await page.route('**/' + large.file, async (route) => {
+    await gate
+    await route.fallback()
+  })
+  const stage = page.locator('.mb-stage')
+  try {
+    await first.click()
+    await expect(stage.locator('.mb-has-preview')).toBeVisible()
+    await expect(stage.locator('canvas')).toHaveAttribute('width', String(thumb.w))
+    await expect(stage.locator('canvas')).toHaveAttribute('height', String(thumb.h))
+    await expect(stage.locator('img')).toHaveAttribute('fetchpriority', 'high')
+    await expect(stage.locator('img')).toHaveAttribute('decoding', 'async')
+  } finally {
+    resume()
+  }
+  await expect(stage.locator('canvas')).toHaveCount(0)
+  await expect.poll(() => stage.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(large.w)
+})
+test('不支持视口观察时退回原生图片懒加载', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.addInitScript(() => { Reflect.deleteProperty(window, 'IntersectionObserver') })
+  await page.goto(home + '?v=1&gallery=1')
+  const first = page.locator('.mb-card-images img').first()
+  await expect(first).toHaveAttribute('loading', 'lazy')
+  await expect.poll(() => first.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+})
+test('窄屏图片浏览可收藏、对比并恢复列表', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.setViewportSize({ width: 360, height: 790 })
+  await page.goto(home + '?v=1&gallery=1&page=2')
+  const card = page.locator('.mb-card[data-row="43"]')
+  await expect(card.locator('img')).toHaveCount(2)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await card.locator('[aria-label^="收藏"]').click()
+  await expect(card.locator('[aria-label^="收藏"]')).toHaveAttribute('aria-pressed', 'true')
+  await card.getByText('对比', { exact: true }).click()
+  await page.locator('.mb-card[data-row="39"]').getByText('对比', { exact: true }).click()
+  await page.locator('#mb-compare').click()
+  await expect(page.locator('.mb-specs thead .mb-model')).toHaveCount(2)
+  await page.getByText('← 返回').click()
+  await expect(card.getByText('已选')).toBeVisible()
+  await page.locator('#mb-list-mode').click()
+  await expect(page.locator('.mb-list [data-row="43"]')).toBeVisible()
+  expect(new URL(page.url()).searchParams.has('gallery')).toBe(false)
+})
+test('只有一张参考图时不借用其他版本，保留替代说明', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.goto(home + '?v=1&view=compare&ids=lga1700-000054&ids=lga1700-000075')
+  await expect(page.locator('.mb-photo')).toHaveCount(2)
+  await expect(page.locator('.mb-photo.mb-ports img')).toHaveAttribute('alt', /Z690 Edge Ti WiFi 后置接口/)
+  await expect(page.locator('.mb-photo:not(.mb-ports) img')).toHaveAttribute('alt', /Z790 Carbon Max WiFi II 主板外观/)
+  await expect(page.getByText('暂无核准图片', { exact: true })).toHaveCount(2)
+  await expect(page.getByText(/E65 原表批注/)).toBeVisible()
+  await page.locator('.mb-photo.mb-ports').click()
+  const dialog = page.locator('#mb-catalog dialog')
+  await expect(dialog.getByText(/DDR4 代用图/)).toBeVisible()
+  await page.keyboard.press('ArrowLeft')
+  await expect(dialog.locator('img')).toHaveAttribute('alt', /后置接口/)
+})
+test('主板图与接口图按需加载', async ({ page }) => {
+  const urls: string[] = []
+  page.on('request', (r) => {
+    if (r.url().includes('/motherboard/static/images/')) urls.push(r.url())
+  })
+  await page.goto(home + '?v=1&view=detail&id=lga1700-000032')
+  await expect(page.locator('[data-field]')).toHaveCount(64)
+  if (!media) {
+    expect(urls).toHaveLength(0)
+    return
+  }
+  const photos = page.locator('.mb-photo')
+  await expect(photos).toHaveCount(2)
+  await expect.poll(() => urls.length).toBe(2)
+  await photos.first().click()
+  const dialog = page.locator('#mb-catalog dialog')
+  const image = dialog.locator('.mb-stage img')
+  await expect(image).toBeVisible()
+  await expect.poll(() => image.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+  await expect.poll(() => urls.length).toBe(3)
+  await dialog.getByText('原始像素').click()
+  expect(await image.evaluate((img: HTMLImageElement) => img.clientWidth === img.naturalWidth)).toBe(true)
+  await dialog.getByRole('button', { name: '放大', exact: true }).click()
+  await expect(dialog.getByText('150%')).toBeVisible()
+  await dialog.getByText('适合窗口').click()
+  await expect(dialog.getByLabel('缩小')).toBeDisabled()
+  await dialog.getByText('后置接口').click()
+  await expect.poll(() => urls.length).toBe(4)
+  await expect(image).toHaveAttribute('alt', /后置接口/)
+  await page.keyboard.press('ArrowLeft')
+  await expect(image).toHaveAttribute('alt', /主板外观/)
+  await page.keyboard.press('Escape')
+  await expect(photos.first()).toBeFocused()
+  await page.route('**/static/images/*.webp', (route) => route.abort())
+  await page.reload()
+  await expect(page.getByText('图片暂时无法显示').first()).toBeVisible()
+  await expect(page.locator('[data-field]')).toHaveCount(64)
+})
+test('窄屏对比中查看与拖动大图，读取失败可重试', async ({ page }) => {
+  test.skip(!media, '无图版本')
+  await page.setViewportSize({ width: 360, height: 790 })
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto(home + '?v=1&view=compare&ids=lga1700-000032&ids=lga1700-000028')
+  const photos = page.locator('.mb-photo')
+  await expect(photos.first()).toBeVisible()
+  await expect.poll(() => photos.first().locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+  await page.route('**/static/images/*.webp', route => route.abort(), { times: 1 })
+  await photos.first().click()
+  const dialog = page.locator('#mb-catalog dialog')
+  await expect(dialog.getByText('大图暂时无法显示')).toBeVisible()
+  await expect(dialog.locator('.mb-fallback img')).toBeVisible()
+  await dialog.getByText('重试大图').click()
+  const stage = dialog.locator('.mb-stage')
+  await expect.poll(() => stage.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(360)
+  await expect.poll(() => stage.evaluate(el => el.scrollWidth === el.clientWidth)).toBe(true)
+  await dialog.getByText('原始像素').click()
+  await expect.poll(() => stage.evaluate(el => el.scrollLeft)).toBeGreaterThan(0)
+  const before = await stage.evaluate(el => el.scrollLeft)
+  const { x, y, width, height } = (await stage.boundingBox())!
+  await page.mouse.move(x + width / 2, y + height / 2)
+  await page.mouse.down()
+  await page.mouse.move(x + width / 2 - 60, y + height / 2)
+  await page.mouse.up()
+  expect(await stage.evaluate(el => el.scrollLeft)).toBeGreaterThan(before)
+  expect(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
+  await dialog.getByLabel('关闭图片').click()
+  await expect(photos.first()).toBeFocused()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})

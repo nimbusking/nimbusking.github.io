@@ -1,0 +1,314 @@
+<script setup lang="ts">
+import { computed, nextTick, ref, watch } from 'vue'
+import { vThumbnail } from './thumbnail.ts'
+import { equal, val, imageUrl, pictureRoles as roles, type Board, type Field } from './catalog.ts'
+const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean }>()
+defineEmits<{ remove: [id: string]; detail: [id: string] }>()
+const groups = computed(() => {
+  const groups = new Map<string, Field[]>()
+  for (const f of props.fields) {
+    if (props.diff && equal(props.boards, f.key)) continue
+    if (!groups.has(f.group)) groups.set(f.group, [])
+    groups.get(f.group)!.push(f)
+  }
+  return groups
+})
+const gallery = computed(() => roles.map(({ key, label, note }) => ({
+  key, label,
+  entries: props.boards.map(board => ({
+    board,
+    image: board.media?.[key],
+    notes: board.notes[note] || [],
+  })),
+})).filter(group => group.entries.some(entry => entry.image || entry.notes.length)))
+const failed = ref(new Set<string>())
+const dialog = ref<HTMLDialogElement>()
+const stage = ref<HTMLDivElement>()
+const selectedBoard = ref<Board>()
+const role = ref('')
+const selected = computed(() => selectedBoard.value?.media?.[role.value])
+const available = computed(() => roles.filter(r => selectedBoard.value?.media?.[r.key]))
+const unavailable = computed(() => !!selected.value && failed.value.has(selected.value.large.file))
+const loaded = ref(false)
+const largeImage = ref<HTMLImageElement>()
+const preview = ref<HTMLCanvasElement>()
+const hasPreview = ref(false)
+let thumbnail: HTMLImageElement | undefined
+const fit = ref(1)
+const customZoom = ref<number>()
+const scale = computed(() => customZoom.value ?? fit.value)
+const pointers = new Map<number, { x: number; y: number }>()
+
+// Measure only the viewport, never the zoomed image or scrollbar width.
+watch(stage, (el, _, cleanup) => {
+  if (!el) return
+  const size = () => {
+    if (!selected.value) return
+    const { w, h } = selected.value.large
+    fit.value = Math.min(1, el.offsetWidth / w, el.offsetHeight / h)
+    if (customZoom.value && customZoom.value <= fit.value) customZoom.value = undefined
+  }
+  const observer = new ResizeObserver(size)
+  observer.observe(el, { box: 'border-box' })
+  cleanup(() => observer.disconnect())
+})
+
+// Copy the existing thumbnail pixels, including when the gallery card has just been removed.
+// No second image URL or speculative large-image request is needed.
+watch(preview, (canvas, _, cleanup) => {
+  hasPreview.value = false
+  const source = thumbnail
+  if (!canvas || !source) return
+  const paint = () => {
+    if (loaded.value || canvas !== preview.value || !source.naturalWidth) return
+    try {
+      const ctx = canvas.getContext('2d')
+      if (!ctx) return
+      canvas.width = source.naturalWidth
+      canvas.height = source.naturalHeight
+      ctx.drawImage(source, 0, 0)
+      hasPreview.value = true
+    } catch {
+      // The original can still load if the thumbnail was discarded or could not be decoded.
+    }
+  }
+  if (source.complete && source.naturalWidth) paint()
+  else {
+    source.addEventListener('load', paint, { once: true })
+    cleanup(() => source.removeEventListener('load', paint))
+  }
+})
+
+async function ready(event: Event) {
+  const image = event.currentTarget as HTMLImageElement
+  await image.decode().catch(() => {})
+  if (image === largeImage.value) loaded.value = true
+}
+
+async function view(board: Board, key: string, thumb?: HTMLImageElement) {
+  if (!board.media?.[key] || (selectedBoard.value?.id === board.id && role.value === key)) return
+  const trigger = document.getElementById('mb-photo-' + board.id + '-' + key)
+  thumbnail = thumb?.complete && thumb.naturalWidth ? thumb : trigger?.querySelector('img') ?? undefined
+  pointers.clear()
+  loaded.value = false
+  customZoom.value = undefined
+  selectedBoard.value = board
+  role.value = key
+  await nextTick()
+  if (!dialog.value?.open) {
+    // Opening from the gallery replaces the card. Give the dialog a live focus target on close.
+    trigger?.focus({ preventScroll: true })
+    dialog.value?.showModal()
+  }
+}
+defineExpose({ view })
+
+// Keep the pixel under the gesture centre in place as the image changes size.
+async function zoom(target?: number, from?: { x: number; y: number }, to = from) {
+  const el = stage.value
+  const img = el?.querySelector('img')
+  if (!el || !img || unavailable.value) return
+  const before = img.getBoundingClientRect()
+  const box = el.getBoundingClientRect()
+  const origin = from ?? { x: box.left + el.clientWidth / 2, y: box.top + el.clientHeight / 2 }
+  const dest = to ?? origin
+  const x = (origin.x - before.left) / before.width
+  const y = (origin.y - before.top) / before.height
+  customZoom.value = target && target > fit.value ? Math.min(target, 4) : undefined
+  await nextTick()
+  const after = img.getBoundingClientRect()
+  el.scrollBy(after.left + after.width * x - dest.x, after.top + after.height * y - dest.y)
+}
+
+function startDrag(e: PointerEvent) {
+  if (e.button !== 0 || unavailable.value || pointers.size >= 2) return
+  stage.value?.setPointerCapture(e.pointerId)
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+}
+function gesture() {
+  const [a, b = a] = pointers.values()
+  return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, distance: Math.hypot(a.x - b.x, a.y - b.y) }
+}
+function drag(e: PointerEvent) {
+  if (!pointers.has(e.pointerId)) return
+  const from = gesture()
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+  const to = gesture()
+  if (from.distance) zoom(scale.value * to.distance / from.distance, from, to)
+  else stage.value?.scrollBy(from.x - to.x, from.y - to.y)
+}
+function shortcuts(e: KeyboardEvent) {
+  if (e.ctrlKey || e.metaKey || e.altKey) return
+  if (e.key === '+' || e.key === '=') zoom(scale.value * 1.5)
+  else if (e.key === '-') zoom(scale.value / 1.5)
+  else if (e.key === '1') zoom(1)
+  else if (e.key === '0') zoom()
+  else if (['ArrowLeft', 'ArrowRight'].includes(e.key) && selectedBoard.value && available.value.length > 1) {
+    if (e.target === stage.value && customZoom.value) return
+    view(selectedBoard.value, available.value.find(r => r.key !== role.value)!.key)
+  } else return
+  e.preventDefault()
+}
+</script>
+<template>
+  <div class="mb-scroll mb-specs" tabindex="0" aria-label="主板参数表">
+    <table :style="{ minWidth: boards.length === 1 ? '100%' : 120 + boards.length * 230 + 'px' }">
+      <thead>
+        <tr>
+          <th scope="col">主板型号</th>
+          <th v-for="b in boards" :key="b.id" scope="col">
+            <button v-if="boards.length > 1" class="mb-model" @click="$emit('detail', b.id)">
+              {{ val(b, 'model') }}
+            </button>
+            <strong v-else>{{ val(b, 'model') }}</strong>
+            <div class="mb-muted">{{ b.raw.brand }} · 原表第 {{ b.row }} 行 · {{ b.id }}</div>
+            <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
+          </th>
+        </tr>
+      </thead>
+      <tbody v-if="gallery.length">
+        <tr v-for="group in gallery" :key="group.key">
+          <th scope="row">{{ group.label }}</th>
+          <td v-for="{ board, image, notes } in group.entries" :key="board.id" class="mb-picture-cell">
+            <template v-if="image">
+              <button
+                :id="'mb-photo-' + board.id + '-' + group.key"
+                class="mb-photo"
+                :class="{ 'mb-ports': group.key === 'rear_io' }"
+                :aria-label="'放大 ' + image.alt"
+                aria-haspopup="dialog"
+                @click="view(board, group.key)"
+              >
+                <span v-if="failed.has(image.thumb.file)" class="mb-alert">图片暂时无法显示</span>
+                <span v-else class="mb-preview">
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    v-thumbnail="imageUrl(image.thumb.file)"
+                    :alt="image.alt"
+                    :width="image.thumb.w"
+                    :height="image.thumb.h"
+                    @error="failed.add(image.thumb.file)"
+                  />
+                </span>
+                <span class="mb-enlarge">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" />
+                  </svg>
+                  查看大图 <small>{{ image.large.w }} × {{ image.large.h }}</small>
+                </span>
+              </button>
+              <div v-if="image.caption" class="mb-muted">{{ image.caption }}</div>
+            </template>
+            <span v-else class="mb-muted">暂无核准图片</span>
+            <div v-for="n in notes" :key="n.cell">{{ n.cell }} 原表批注 · {{ n.text }}</div>
+          </td>
+        </tr>
+      </tbody>
+      <tbody v-for="[name, group] in groups" :key="name">
+        <tr>
+          <th class="mb-group" :colspan="boards.length + 1" scope="rowgroup">{{ name }}</th>
+        </tr>
+        <tr v-for="f in group" :key="f.key" :data-field="f.key">
+          <th scope="row">{{ f.label }}</th>
+          <td v-for="b in boards" :key="b.id">
+            <template v-if="f.role === 'reference'">
+              <a v-if="b.links[f.key]" :href="b.links[f.key].url" target="_blank" rel="noopener noreferrer"
+                >{{ val(b, f.key) || '查看资料' }} ↗</a
+              >
+              <span v-else>{{ val(b, f.key) }} · 未提供可用链接</span>
+            </template>
+            <span v-else class="mb-value">{{ val(b, f.key) ?? '未提供' }}</span>
+            <div v-if="b.issues[f.key]" class="mb-alert">{{ f.col }}{{ b.row }} · {{ b.issues[f.key] }}</div>
+            <details v-for="n in b.notes[f.key]" :key="n.cell">
+              <summary>{{ n.cell }} 批注</summary>
+              <span class="mb-value">{{ n.text || '原批注为空' }}</span>
+            </details>
+            <details v-if="b.edits?.[f.key]">
+              <summary>{{ f.col }}{{ b.row }} {{ b.edits[f.key].changed ? '校订' : '已核对' }}</summary>
+              <div v-if="f.role !== 'reference'">原值 · {{ b.raw[f.key] ?? '空白' }}</div>
+              {{ b.edits[f.key].reason }}
+              <a :href="b.edits[f.key].evidence" target="_blank" rel="noopener noreferrer">核对依据 ↗</a>
+            </details>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p v-if="!groups.size">当前规格与批注完全相同。</p>
+  </div>
+  <dialog
+    ref="dialog"
+    class="mb-viewer"
+    aria-labelledby="mb-photo-title"
+    @keydown="shortcuts"
+    @close="selectedBoard = undefined; thumbnail = undefined"
+  >
+    <template v-if="selected && selectedBoard">
+      <div class="mb-row mb-viewer-head">
+        <strong id="mb-photo-title">{{ val(selectedBoard, 'model') }}</strong>
+        <button aria-label="关闭图片" autofocus @click="dialog?.close()">关闭 ✕</button>
+      </div>
+      <div class="mb-row mb-image-switch">
+        <button
+          v-for="item in available"
+          :key="item.key"
+          :aria-pressed="item.key === role"
+          @click="view(selectedBoard, item.key)"
+        >{{ item.label }}</button>
+        <small class="mb-end">{{ selected.large.w }} × {{ selected.large.h }}</small>
+      </div>
+      <div v-if="selected.caption" class="mb-muted">{{ selected.caption }}</div>
+      <div v-if="unavailable" class="mb-fallback">
+        <img
+          v-if="!failed.has(selected.thumb.file)"
+          :src="imageUrl(selected.thumb.file)"
+          :alt="selected.alt + '缩略图'"
+          @error="failed.add(selected.thumb.file)"
+        />
+        <span role="status">大图暂时无法显示</span>
+        <button @click="failed.delete(selected.large.file)">重试大图</button>
+      </div>
+      <template v-else>
+        <div
+          ref="stage"
+          :key="role"
+          class="mb-stage"
+          :class="{ 'mb-zoomed': customZoom }"
+          role="region"
+          aria-label="图片，可放大后拖动或滚动查看"
+          tabindex="0"
+          @pointerdown="startDrag"
+          @pointermove="drag"
+          @lostpointercapture="pointers.delete($event.pointerId)"
+          @dblclick="zoom(customZoom ? undefined : 2, { x: $event.clientX, y: $event.clientY })"
+        >
+          <div class="mb-image-frame">
+            <img
+              ref="largeImage"
+              fetchpriority="high"
+              decoding="async"
+              :src="imageUrl(selected.large.file)"
+              :alt="selected.alt"
+              draggable="false"
+              :style="{ width: Math.round(selected.large.w * scale) + 'px', height: Math.round(selected.large.h * scale) + 'px' }"
+              @load="ready"
+              @error="$event.target === largeImage && failed.add(selected.large.file)"
+            />
+            <canvas v-if="!loaded" ref="preview" aria-hidden="true"></canvas>
+          </div>
+          <span v-if="!loaded" role="status" :class="{ 'mb-has-preview': hasPreview }">
+            {{ hasPreview ? '缩略图预览 · 正在读取大图…' : '正在读取大图…' }}
+          </span>
+        </div>
+        <div class="mb-row mb-tools">
+          <button aria-label="缩小" :disabled="!customZoom" @click="zoom(scale / 1.5)">−</button>
+          <span aria-live="polite">{{ Math.round(scale * 100) }}%</span>
+          <button aria-label="放大" :disabled="scale >= 4" @click="zoom(scale * 1.5)">＋</button>
+          <button :aria-pressed="scale === 1" @click="zoom(1)">原始像素</button>
+          <button :aria-pressed="!customZoom" @click="zoom()">适合窗口</button>
+          <small>双击或双指缩放，拖动查看细节</small>
+        </div>
+      </template>
+    </template>
+  </dialog>
+</template>

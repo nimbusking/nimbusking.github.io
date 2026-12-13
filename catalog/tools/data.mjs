@@ -1,0 +1,197 @@
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import assert from 'node:assert/strict'
+import { fileURLToPath } from 'node:url'
+export const root = fileURLToPath(new URL('../', import.meta.url))
+export const read = (file) => JSON.parse(readFileSync(root + file + '.json', 'utf8'))
+export const sha = (data) => createHash('sha256').update(data).digest('hex')
+export const platforms = read('platforms/index')
+export function safe(url, hosts) {
+  const u = new URL(url)
+  assert(
+    ['https:', 'http:'].includes(u.protocol) &&
+      hosts.includes(u.hostname) &&
+      !u.username &&
+      !u.password &&
+      (!u.port || u.host === 'download.maxsun.com.cn:8443') &&
+      !/[\s\\<>"\x00-\x1f]/.test(url),
+    '未核准地址',
+  )
+}
+const quantity = (value, status = 'known', extra = {}) => ({ value, status, ...extra })
+function count(raw, storage = false) {
+  if (storage && raw === 'X') return quantity(0, 'none')
+  const src = String(raw).replace(/\s+/g, ' ').trim()
+  const m = (storage ? /^(\d+)x(?: or (\d+)x by card| (1) U\.2)?(\*)?$/ : /^(\d+)x\*?$/).exec(src)
+  assert(m, '未知数量表达式 ' + src)
+  return quantity(
+    +m[1],
+    src.includes('*') || m[2] ? 'conditional' : 'known',
+    m[2] ? { withCard: +m[2] } : m[3] ? { u2: +m[3] } : {},
+  )
+}
+export function normalize(r, aliases) {
+  const brand = r.brand.toLowerCase(),
+    form = aliases.forms[r.form_factor]
+  assert(
+    form &&
+      aliases.brands[brand] &&
+      [2, 4].includes(r.dimm_slots) &&
+      ['DDR4', 'DDR5'].includes(r.memory_type),
+  )
+  const wifi = r.wifi.startsWith('OPT')
+    ? 'optional'
+    : r.wifi === 'NONE'
+      ? 'none'
+      : r.wifi === '-'
+        ? 'unknown'
+        : /^\d+ versions/.test(r.wifi)
+          ? 'versions'
+          : r.wifi.includes('Wi-Fi')
+            ? 'onboard'
+            : null
+  const usb = /^(\d+)A(?:(\d+)C)?$/.exec(r.rear_usb_total.replace(/\s/g, ''))
+  assert(wifi && usb, '无线或 USB 规格待复核')
+  return {
+    brand,
+    form,
+    chipset: r.chipset,
+    memory: r.memory_type,
+    slots: String(r.dimm_slots),
+    wifi,
+    pcb_layers: Number.isInteger(r.pcb_layers) ? quantity(r.pcb_layers) : quantity(null, 'unknown'),
+    m2_count: count(r.m2_count, true),
+    sata_count: count(r.sata_count),
+    pcie_x16_count: count(r.pcie_x16_count),
+    rear_usb_total: { a: +usb[1], c: +(usb[2] || 0) },
+  }
+}
+
+export function requireOriginal(edit, original) {
+  assert.equal(original, edit.before, '校订的原值已变化 ' + edit.cell)
+}
+export function buildData(slug, media = false, imageHashes = new Map()) {
+  assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
+  const get = (name) => read('platforms/' + slug + '/' + name)
+  const base = get('baseline'),
+    source = get('source'),
+    over = get('overrides'),
+    aliases = get('aliases')
+  const all = get('fields'),
+    fields = all.filter((f) => ['reference', 'value'].includes(f.role))
+  const keys = new Map(fields.map((f) => [f.key, f]))
+  const reg = get('identities').items
+  const ids = new Map(reg.filter((b) => b.active).map((b) => [b.id, b.keys]))
+  const { metadata } = source
+  assert.equal(sha(JSON.stringify(source) + '\n'), get('review').source, '审核后输入发生变化')
+  for (const k of ['sheet', 'range', 'attribution', 'asOf']) assert.equal(metadata[k], base[k])
+  assert.equal(platforms[slug].adapter, 'lga1700')
+  assert.equal(source.sha256, base.sha256)
+  assert.equal(over.sha256, source.sha256)
+  assert.equal(metadata.platform, slug)
+  assert.equal(source.rows.length, base.counts.rows)
+  assert.equal(ids.size, source.rows.length)
+  assert.equal(keys.size, 64)
+  assert.equal(new Set(fields.map((f) => f.group)).size, 13)
+  const held = get('held-links'),
+    boards = new Map(),
+    rows = new Set()
+  for (const b of source.rows) {
+    assert(!boards.has(b.id) && !rows.has(b.row) && new RegExp('^' + slug + '-\\d{6}$').test(b.id))
+    const tuple = ['chipset', 'form_factor', 'brand', 'model', 'memory_type'].map((k) =>
+      b.raw[k].normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' '),
+    )
+    assert(
+      ids.get(b.id)?.some((t) => JSON.stringify(t) === JSON.stringify(tuple)),
+      '身份不符 ' + b.id,
+    )
+    assert.deepEqual(Object.keys(b.raw), [...keys.keys()])
+    assert(Object.values(b.raw).every((x) => x === null || typeof x === 'string' || Number.isFinite(x)))
+    for (const [k, ns] of Object.entries(b.notes)) {
+      const f = all.find((f) => f.key === k)
+      assert(f && ns.every((n) => n.cell === f.col + b.row && typeof n.text === 'string'))
+    }
+    boards.set(b.id, b)
+    rows.add(b.row)
+  }
+  for (const e of over.edits) {
+    const b = boards.get(e.id),
+      f = keys.get(e.key)
+    assert(b && f && f.col + b.row === e.cell && e.reason && ['confirmed', 'inferred'].includes(e.confidence))
+    safe(e.evidence, base.hosts)
+    const ref = f.role === 'reference'
+    requireOriginal(e, ref ? held[e.cell] : b.raw[e.key])
+    b.edits ??= {}
+    assert(!Object.hasOwn(b.edits, e.key))
+    b.edits[e.key] = { value: e.after, reason: e.reason, evidence: e.evidence, changed: e.before !== e.after }
+    if (ref) b.links[e.key] = { url: e.after, source: 'review' }
+    if (e.confidence === 'confirmed') delete b.issues[e.key]
+    else b.issues[e.key] = '推定值，待确认'
+  }
+  for (const b of boards.values()) {
+    for (const [k, l] of Object.entries(b.links)) {
+      assert(keys.get(k)?.role === 'reference' && !b.issues[k])
+      safe(l.url, base.hosts)
+    }
+    const r = { ...b.raw }
+    for (const [k, e] of Object.entries(b.edits || {})) if (!b.links[k]) r[k] = e.value
+    b.normalized = normalize(r, aliases)
+  }
+  if (media) {
+    const m = get('media')
+    assert.equal(m.sha256, source.sha256)
+    const policy = get('media-policy'),
+      seen = new Set()
+    assert.equal(policy.sha256, m.sha256)
+    const digest = /^[a-f0-9]{64}$/
+    // Keep full checksums for release validation, outside the browser payload.
+    function publicImage({ file, w, h, sha256 }) {
+      if (imageHashes.has(file)) assert.equal(imageHashes.get(file), sha256)
+      imageHashes.set(file, sha256)
+      return { file, w, h }
+    }
+    for (const p of [...m.omitted, ...m.items]) {
+      const key = p.ref + '/' + p.file
+      assert(!seen.has(key) && /^xl\/media\/image\d+\.(?:png|jpeg)$/.test(p.file) && digest.test(p.original) && p.reason, key)
+      if (p.evidence) safe(p.evidence, base.hosts)
+      seen.add(key)
+    }
+    assert.equal(seen.size, 991, '图片放置审核不完整')
+    for (const p of m.items) {
+      const b = boards.get(p.target)
+      const row = p.start[2] + 1
+      assert(
+        [p.start, p.end].every((a) => a.length === 4 && a.every(Number.isInteger)) &&
+          all[p.start[0]].col + row === p.ref &&
+          (row < 12 ? p.id === null : boards.get(p.id)?.row === row) &&
+          policy.roles[all[p.start[0]].col] === p.role &&
+          digest.test(p.rgba) &&
+          (!p.caption || typeof p.caption === 'string'),
+        p.ref,
+      )
+      for (const v of [p.thumb, p.large]) {
+        assert(digest.test(v.sha256) && v.file === v.sha256.slice(0, 24) + '.webp')
+        assert([v.w, v.h].every((x) => Number.isInteger(x) && x > 0))
+      }
+      assert(p.thumb.w <= Math.min(360, p.large.w) && p.thumb.h <= Math.min(320, p.large.h))
+      assert(b && ['board', 'rear_io'].includes(p.role) && p.reason && p.original)
+      b.media ??= {}
+      assert(!b.media[p.role])
+      const alt = (b.edits?.model?.value || b.raw.model) + (p.role === 'board' ? ' 主板外观' : ' 后置接口')
+      b.media[p.role] = { alt, thumb: publicImage(p.thumb), large: publicImage(p.large), caption: p.caption }
+    }
+  }
+  const payload = {
+    schemaVersion: 1,
+    platform: slug,
+    name: platforms[slug].name,
+    source: { ...metadata, sha256: base.sha256 },
+    aliases,
+    fields,
+    hosts: base.hosts,
+    boards: [...boards.values()],
+  }
+  const content = JSON.stringify(payload)
+  assert(!/file:\/\/|["\s]\/(?:mnt|home)\/|[A-Z]:\\\\/.test(content), '含本机路径')
+  return content
+}

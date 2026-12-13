@@ -1,0 +1,628 @@
+<script setup lang="ts">
+import { ref, computed, nextTick, onMounted, onBeforeUnmount } from 'vue'
+import {
+  engine,
+  initial,
+  encode,
+  csv,
+  labels,
+  mins,
+  short,
+  show,
+  imageUrl,
+  pictureRoles,
+  defaultCols,
+  type Board,
+  type Data,
+  type State,
+} from './catalog.ts'
+import Specifications from './Specifications.vue'
+import { vThumbnail } from './thumbnail.ts'
+
+const { data, rev } = defineProps<{ data: Data; rev: string }>()
+const { fields, byId, options, label, query, decode, hasMedia } = engine(data)
+const prefix = 'nimbusk:mb:v1:' + data.platform + ':'
+const message = ref(''),
+  fallback = ref(''),
+  storageIssue = ref(false)
+const warn = (s: string) => {
+  message.value = s
+}
+function read(key: string) {
+  try {
+    return JSON.parse(localStorage.getItem(prefix + key) ?? 'null')
+  } catch {
+    storageIssue.value = true
+    return null
+  }
+}
+function write(key: string, value: unknown) {
+  try {
+    localStorage.setItem(prefix + key, JSON.stringify(value))
+  } catch {
+    storageIssue.value = true
+  }
+}
+function readIds(key: string) {
+  const a = read(key)
+  if (a === null) return []
+  if (!Array.isArray(a)) {
+    storageIssue.value = true
+    return []
+  }
+  const safe = [...new Set<string>(a.filter((id) => byId.has(id)))]
+  if (safe.length !== a.length) warn('已跳过失效或重复的本机记录')
+  return safe
+}
+const favorites = ref(new Set(readIds('favorites')))
+const only = ref(false)
+function restore() {
+  const p = new URLSearchParams(location.search)
+  const shared = [
+    'v',
+    'rev',
+    'id',
+    'view',
+    'gallery',
+    'q',
+    'sort',
+    'dir',
+    'size',
+    'page',
+    'cols',
+    'ids',
+    'diff',
+    ...Object.keys(options),
+  ].some((k) => p.has(k))
+  const prefs = shared ? null : read('preferences')
+  const s = decode(shared ? p : new URLSearchParams(typeof prefs === 'string' ? prefs : ''), rev, warn)
+  if (s.view === 'list' && !s.ids.length) s.ids = readIds('selection').slice(0, 4)
+  return s
+}
+const state = ref<State>(restore())
+const advanced = ref(false),
+  columns = ref(false),
+  draft = ref(state.value.q)
+const expanded = ref(false)
+const filtered = computed(() => query(state.value, only.value ? favorites.value : undefined))
+const pages = computed(() => Math.max(1, Math.ceil(filtered.value.result.length / state.value.size)))
+const visible = computed(() => state.value.cols.map((k) => fields.get(k)!))
+const pageRows = computed(() =>
+  filtered.value.result.slice((state.value.page - 1) * state.value.size, state.value.page * state.value.size),
+)
+const cards = computed(() => pageRows.value.map((board) => ({
+  board,
+  images: pictureRoles.flatMap(({ key, label }) => {
+    const image = board.media?.[key]
+    return image ? [{ key, label, image }] : []
+  }),
+})))
+const failedThumbs = ref(new Set<string>())
+const specs = ref<InstanceType<typeof Specifications>>()
+function singleImage(b: Board) {
+  if (b.media?.board) return b.media.rear_io ? '' : '仅主板图'
+  return b.media?.rear_io ? '仅后置接口图' : ''
+}
+const chosen = computed(() => state.value.ids.map((id) => byId.get(id)!))
+const detail = computed(() => byId.get(state.value.id)!)
+const active = computed(() =>
+  Object.entries(state.value.filters).flatMap(([k, list]) => list.map((x) => ({ k, x }))),
+)
+const heading = ref<HTMLElement>(),
+  results = ref<HTMLElement>()
+let timer: number | undefined
+function url() {
+  return location.origin + location.pathname + '?' + encode(state.value, rev)
+}
+function replace(persist = true) {
+  state.value.page = Math.min(pages.value, state.value.page)
+  fallback.value = ''
+  history.replaceState({ ...history.state, only: only.value }, '', url())
+  // A visit without a shared URL always starts with the image-free list.
+  if (persist) write('preferences', encode({ ...state.value, view: 'list', page: 1, gallery: false }, rev))
+}
+function update() {
+  state.value.page = 1
+  replace()
+}
+function stopSearch() {
+  clearTimeout(timer)
+}
+function search() {
+  clearTimeout(timer)
+  timer = window.setTimeout(() => {
+    state.value.q = [...draft.value].slice(0, 100).join('')
+    update()
+  }, 160)
+}
+function clearSearch() {
+  clearTimeout(timer)
+  draft.value = state.value.q = ''
+  update()
+}
+function filter(k: string, x: string) {
+  const a = state.value.filters[k] || []
+  state.value.filters[k] = Object.hasOwn(mins, k)
+    ? x && !a.includes(x)
+      ? [x]
+      : []
+    : a.includes(x)
+      ? a.filter((v) => v !== x)
+      : [...a, x]
+  update()
+}
+function reset() {
+  only.value = false
+  Object.assign(state.value, { filters: {}, sort: '', desc: false })
+  clearSearch()
+}
+function order(key: string) {
+  state.value.desc = key === state.value.sort && !state.value.desc
+  state.value.sort = key
+  update()
+}
+function push(patch: Partial<State>) {
+  const focus = (document.activeElement as HTMLElement)?.id
+  history.replaceState({ ...history.state, focus, y: scrollY, only: only.value }, '')
+  Object.assign(state.value, patch)
+  history.pushState({ parent: true, only: only.value }, '', url())
+  fallback.value = ''
+  message.value = ''
+}
+function navigate(view: string, id = '', page = state.value.page) {
+  clearTimeout(timer)
+  draft.value = state.value.q
+  push({ view, id, page, diff: false })
+  nextTick(() => {
+    const target = view === 'list' ? results.value : heading.value
+    target?.focus({ preventScroll: true })
+    target?.scrollIntoView({ block: 'start' })
+  })
+}
+async function preview(board: Board, key: string, event: MouseEvent) {
+  const thumb = (event.currentTarget as HTMLButtonElement).querySelector('img') ?? undefined
+  navigate('detail', board.id)
+  await nextTick()
+  specs.value?.view(board, key, thumb)
+}
+function back() {
+  if (history.state?.parent) history.back()
+  else {
+    state.value.view = 'list'
+    state.value.id = ''
+    replace(false)
+    nextTick(() => heading.value?.focus())
+  }
+}
+function pop() {
+  clearTimeout(timer)
+  const s = restore()
+  only.value = !!history.state?.only
+  if (s.view !== 'compare') s.ids = [...state.value.ids]
+  state.value = s
+  state.value.page = Math.min(pages.value, state.value.page)
+  draft.value = s.q
+  fallback.value = ''
+  nextTick(() => {
+    const { focus, y } = history.state || {}
+    const target = (focus && document.getElementById(focus)) || heading.value
+    target?.focus({ preventScroll: true })
+    if (Number.isFinite(y)) window.scrollTo(0, y)
+  })
+}
+onMounted(() => {
+  state.value.page = Math.min(pages.value, state.value.page)
+  window.addEventListener('popstate', pop)
+})
+onBeforeUnmount(() => {
+  clearTimeout(timer)
+  window.removeEventListener('popstate', pop)
+})
+function favorite(id: string) {
+  if (favorites.value.has(id)) favorites.value.delete(id)
+  else favorites.value.add(id)
+  write('favorites', [...favorites.value])
+  if (only.value) replace(false)
+}
+function select(id?: string) {
+  const s = state.value
+  if (!id) s.ids = []
+  else if (s.ids.includes(id)) s.ids = s.ids.filter((i) => i !== id)
+  else if (s.ids.length < 4) s.ids.push(id)
+  else {
+    warn('最多比较 4 款，请先移除一款')
+    return
+  }
+  write('selection', s.ids)
+  if (s.view === 'compare' && s.ids.length < 2) s.view = 'list'
+  replace(false)
+}
+function forget() {
+  try {
+    for (const k of ['favorites', 'preferences', 'selection']) localStorage.removeItem(prefix + k)
+  } catch {
+    storageIssue.value = true
+  }
+  favorites.value.clear()
+  clearTimeout(timer)
+  draft.value = ''
+  only.value = false
+  state.value = initial()
+  replace(false)
+  warn('本次视图已重置')
+}
+async function share() {
+  const address = url()
+  const hint = only.value ? '分享时已去掉私人收藏条件。' : ''
+  try {
+    await navigator.clipboard.writeText(address)
+    warn(hint + '已复制分享链接')
+  } catch {
+    fallback.value = address
+    warn(hint + '请手动复制下方链接')
+  }
+}
+function download() {
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(
+    new Blob([csv(filtered.value.result, visible.value)], { type: 'text/csv;charset=utf-8' }),
+  )
+  a.download = data.platform + '-' + filtered.value.result.length + '.csv'
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+}
+</script>
+<template>
+  <header class="mb-head" ref="heading" tabindex="-1">
+    <div>
+      <div class="mb-kicker"><a href="/motherboard/">主板数据库</a> / {{ data.name }}</div>
+      <h2>
+        {{ state.view === 'list' ? '主板参数查询' : state.view === 'compare' ? '规格对比' : '主板详情' }}
+      </h2>
+      <div class="mb-muted">
+        收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}
+        <span style="white-space: nowrap">{{ data.source.asOf }} 停更</span>
+      </div>
+    </div>
+    <button @click="share">
+      <svg viewBox="0 0 24 24">
+        <path d="M9 15l6-6M10 6l2-2a6 6 0 018 8l-2 2M14 18l-2 2a6 6 0 01-8-8l2-2" /></svg
+      >分享
+    </button>
+  </header>
+  <div v-if="storageIssue" class="mb-alert">
+    本机存储不可用或记录损坏。可以继续使用，部分设置可能无法保存。
+  </div>
+  <div v-if="message" role="status" class="mb-hint">
+    {{ message }}
+    <button
+      @click="message = ''; fallback = ''"
+    >
+      关闭
+    </button>
+  </div>
+  <input
+    v-if="fallback"
+    aria-label="分享链接"
+    readonly
+    :value="fallback"
+    @focus="($event.target as HTMLInputElement).select()"
+  />
+  <template v-if="state.view === 'list'">
+    <div class="mb-box">
+      <div class="mb-search">
+        <svg viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="7" />
+          <path d="M15 15L21 21" />
+        </svg>
+        <input
+          type="search"
+          aria-label="搜索主板"
+          :value="draft"
+          placeholder="搜索型号、品牌或参数，如 AX211"
+          @compositionstart="stopSearch()"
+          @compositionend="draft = ($event.target as HTMLInputElement).value; search()"
+          @input="draft = ($event.target as HTMLInputElement).value; if (!($event as InputEvent).isComposing) search()"
+        />
+        <button v-if="draft" @click="clearSearch" aria-label="清空搜索">✕</button>
+      </div>
+      <button class="mb-collapse" :aria-expanded="expanded" @click="expanded = !expanded">
+        {{ expanded ? '收起条件 −' : '筛选条件 ＋' }}
+      </button>
+      <div
+        class="mb-panel"
+        :class="{ 'mb-expanded': expanded }"
+        @keydown.esc="advanced = false; expanded = false"
+      >
+        <div
+          v-for="k in ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'review']"
+          :key="k"
+          v-show="advanced || k !== 'review'"
+          class="mb-filter"
+        >
+          <div>{{ labels[k] }}</div>
+          <div class="mb-row">
+            <button
+              v-for="x in options[k]"
+              :key="x"
+              :data-filter="k + '-' + x"
+              :aria-pressed="!!state.filters[k]?.includes(x)"
+              @click="filter(k, x)"
+            >
+              {{ label(k, x) }} <small>{{ filtered.counts[k][x] || 0 }}</small>
+            </button>
+          </div>
+        </div>
+        <div class="mb-row mb-min">
+          <template v-for="(_, k) in mins" :key="k">
+            <label v-if="advanced || k === 'm2Min'"
+              >{{ labels[k] }}
+              <select
+                :aria-label="labels[k]"
+                :value="state.filters[k]?.[0] ?? ''"
+                @change="filter(k, ($event.target as HTMLSelectElement).value)"
+              >
+                <option value="">不限</option>
+                <option v-for="x in options[k]" :key="x" :value="x">
+                  ≥ {{ x }} ({{ filtered.counts[k][x] || 0 }})
+                </option>
+              </select>
+            </label>
+          </template>
+          <button :aria-expanded="advanced" @click="advanced = !advanced">
+            {{ advanced ? '收起' : '更多条件' }} {{ advanced ? '−' : '＋' }}
+          </button>
+          <button class="mb-end" @click="reset">重置筛选</button>
+        </div>
+      </div>
+    </div>
+    <div v-if="active.length" class="mb-row mb-active">
+      <button v-for="{ k, x } in active" :key="k + x" @click="filter(k, x)">{{ label(k, x) }} ×</button>
+    </div>
+    <div class="mb-row mb-bar" ref="results" tabindex="-1">
+      <strong role="status" data-count>共 {{ filtered.result.length }} 款</strong>
+      <button
+        :aria-pressed="only"
+        @click="only = !only; update()"
+      >
+        ★ 收藏 {{ favorites.size }}
+      </button>
+      <button class="mb-end" :aria-expanded="columns" @click="columns = !columns">
+        {{ state.gallery ? '导出列' : '显示列' }}
+      </button>
+      <button :disabled="!filtered.result.length" @click="download">导出 CSV</button>
+    </div>
+    <div v-if="columns" class="mb-box" @keydown.esc="columns = false">
+      <div class="mb-row">
+        <button
+          @click="state.cols = [...defaultCols]; replace()"
+        >
+          恢复默认列
+        </button>
+        <button @click="columns = false">完成</button>
+      </div>
+      <div class="mb-select">
+        <label v-for="f in data.fields" :key="f.key"
+          ><input
+            type="checkbox"
+            :value="f.key"
+            v-model="state.cols"
+            :disabled="['model', 'brand'].includes(f.key)"
+            @change="replace()"
+          />
+          {{ f.label }}</label
+        >
+      </div>
+    </div>
+    <div class="mb-row mb-sort">
+      <div v-if="hasMedia" class="mb-layout" role="group" aria-label="浏览方式">
+        <button id="mb-list-mode" :aria-pressed="!state.gallery" @click="state.gallery && push({ gallery: false })">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 5h2m5 0h11M3 12h2m5 0h11M3 19h2m5 0h11" />
+          </svg>
+          列表
+        </button>
+        <button id="mb-gallery-mode" :aria-pressed="state.gallery" @click="!state.gallery && push({ gallery: true })">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 17l5-5 4 4 4-5 5 6" />
+            <circle cx="9" cy="8" r="1" />
+          </svg>
+          图片浏览
+        </button>
+      </div>
+      <select
+        aria-label="排序"
+        v-model="state.sort"
+        @change="state.desc = false; update()"
+      >
+        <option value="">原表顺序</option>
+        <option v-for="f in data.fields.filter((f) => f.sortable)" :key="f.key" :value="f.key">
+          {{ f.label }}
+        </option>
+      </select>
+      <button v-if="state.sort" @click="order(state.sort)">{{ state.desc ? '降序 ↓' : '升序 ↑' }}</button>
+      <label class="mb-end"
+        >每页
+        <select aria-label="每页" v-model.number="state.size" @change="update()">
+          <option v-for="x in [20, 50, 100]" :key="x">{{ x }}</option>
+        </select>
+        款</label
+      >
+    </div>
+    <div v-if="pageRows.length && state.gallery" class="mb-gallery" role="list" aria-label="查询结果">
+      <div v-for="{ board: b, images } in cards" :key="b.id" :data-row="b.row" class="mb-card" role="listitem">
+        <div class="mb-muted">
+          {{ label('brand', String(b.normalized.brand)) }} · {{ show(b, 'form_factor') }} · {{ show(b, 'memory_type') }}
+        </div>
+        <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">{{ show(b, 'model') }}</button>
+        <div v-if="images.length" class="mb-card-images">
+          <button
+            v-for="{ key, label, image } in images"
+            :id="'mb-card-' + b.id + '-' + key"
+            :key="key"
+            :class="{ 'mb-ports': key === 'rear_io' }"
+            :aria-label="'放大 ' + image.alt"
+            aria-haspopup="dialog"
+            @click="preview(b, key, $event)"
+          >
+            <span v-if="failedThumbs.has(image.thumb.file)" class="mb-alert">{{ label }}缩略图暂不可用，查看大图</span>
+            <img
+              v-else
+              loading="lazy"
+              decoding="async"
+              v-thumbnail="imageUrl(image.thumb.file)"
+              :alt="image.alt"
+              :width="image.thumb.w"
+              :height="image.thumb.h"
+              @error="failedThumbs.add(image.thumb.file)"
+            />
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" />
+            </svg>
+          </button>
+        </div>
+        <small v-else>暂无核准图片，可点击型号查看参数</small>
+        <template v-for="{ key, label, image } in images" :key="key">
+          <small v-if="image.caption">{{ label }} · {{ image.caption }}</small>
+        </template>
+        <div class="mb-row">
+          <small v-if="Object.keys(b.issues).length" class="mb-alert">待确认</small>
+          <small v-if="images.length === 1">{{ singleImage(b) }}</small>
+          <button
+            class="mb-end"
+            :aria-label="'收藏 ' + show(b, 'model')"
+            :aria-pressed="favorites.has(b.id)"
+            @click="favorite(b.id)"
+          >
+            {{ favorites.has(b.id) ? '★' : '☆' }} 收藏
+          </button>
+          <button :aria-pressed="state.ids.includes(b.id)" @click="select(b.id)">
+            {{ state.ids.includes(b.id) ? '已选' : '对比' }}
+          </button>
+        </div>
+      </div>
+    </div>
+    <div v-else-if="pageRows.length" class="mb-scroll mb-list" tabindex="0" aria-label="查询结果">
+      <table>
+        <thead>
+          <tr>
+            <th
+              v-for="f in visible"
+              :key="f.key"
+              scope="col"
+              :aria-sort="state.sort === f.key ? (state.desc ? 'descending' : 'ascending') : undefined"
+            >
+              <button v-if="f.sortable" @click="order(f.key)">
+                {{ short[f.key] || f.label }}{{ state.sort === f.key ? (state.desc ? ' ↓' : ' ↑') : '' }}
+              </button>
+              <span v-else>{{ short[f.key] || f.label }}</span>
+            </th>
+            <th scope="col">操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="b in pageRows" :key="b.id" :data-row="b.row">
+            <td v-for="f in visible" :key="f.key" :data-title="short[f.key] || f.label">
+              <template v-if="f.key === 'model'">
+                <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">
+                  {{ show(b, f.key) }}
+                </button>
+                <small v-if="Object.keys(b.issues).length" class="mb-alert"> 待确认</small>
+                <small v-if="singleImage(b)" class="mb-muted"> {{ singleImage(b) }}</small>
+              </template>
+              <template v-else-if="f.key === 'brand'">{{
+                label('brand', String(b.normalized.brand))
+              }}</template>
+              <template v-else>{{ show(b, f.key) }}</template>
+            </td>
+            <td>
+              <div class="mb-row">
+                <button
+                  :aria-label="'收藏 ' + show(b, 'model')"
+                  :aria-pressed="favorites.has(b.id)"
+                  @click="favorite(b.id)"
+                >
+                  {{ favorites.has(b.id) ? '★' : '☆' }}
+                </button>
+                <button :aria-pressed="state.ids.includes(b.id)" @click="select(b.id)">
+                  {{ state.ids.includes(b.id) ? '已选' : '对比' }}
+                </button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div v-else class="mb-box mb-empty">没有匹配的主板。 <button @click="reset">重置筛选</button></div>
+    <div class="mb-row mb-pages">
+      <button :disabled="state.page === 1" id="mb-prev" @click="navigate('list', '', state.page - 1)">
+        上一页
+      </button>
+      <select
+        aria-label="页码"
+        :value="state.page"
+        @change="navigate('list', '', Number(($event.target as HTMLSelectElement).value))"
+      >
+        <option v-for="n in pages" :key="n" :value="n">{{ n }} / {{ pages }}</option>
+      </select>
+      <button :disabled="state.page === pages" id="mb-next" @click="navigate('list', '', state.page + 1)">
+        下一页
+      </button>
+    </div>
+  </template>
+  <template v-else>
+    <div class="mb-row mb-bar">
+      <button @click="back">← 返回</button>
+      <template v-if="state.view === 'detail'">
+        <button @click="favorite(detail.id)">{{ favorites.has(detail.id) ? '取消收藏' : '收藏' }}</button>
+        <button @click="select(detail.id)">
+          {{ state.ids.includes(detail.id) ? '移出对比' : '加入对比' }}
+        </button>
+      </template>
+      <template v-else>
+        <label><input type="checkbox" v-model="state.diff" @change="replace(false)" /> 仅显示差异</label>
+        <button @click="select()">清空对比</button>
+      </template>
+    </div>
+    <Specifications
+      ref="specs"
+      :boards="state.view === 'detail' ? [detail] : chosen"
+      :fields="data.fields"
+      :diff="state.view === 'compare' && state.diff"
+      @remove="select"
+      @detail="navigate('detail', $event)"
+    />
+  </template>
+  <div class="mb-tray" v-if="chosen.length && state.view !== 'compare'">
+    <div class="mb-row">
+      <strong>已选 {{ chosen.length }} / 4</strong>
+      <button @click="select()">清空</button>
+      <button
+        id="mb-compare"
+        class="mb-primary mb-end"
+        :disabled="chosen.length < 2"
+        @click="navigate('compare')"
+      >
+        {{ chosen.length < 2 ? '再选 1 款' : '开始对比' }}
+      </button>
+    </div>
+    <div class="mb-picks">
+      <button v-for="b in chosen" :key="b.id" :title="String(show(b, 'model'))" @click="select(b.id)">
+        × {{ show(b, 'model') }}
+      </button>
+    </div>
+    <small v-if="chosen.length === 4">最多比较 4 款，请先移除再添加。</small>
+  </div>
+  <footer class="mb-muted">
+    星号表示附带条件或批注，点击型号查看原文。M.2 按板载插槽统计。选购前请核对厂商规格与修订版。
+    <details>
+      <summary>数据与本机设置</summary>
+      <p>
+        原表的产品定位为作者个人意见。仅显示已核对的图片。分享链接不含收藏，CSV
+        包含所有匹配行和已选列。数据版本 {{ rev }}。
+      </p>
+      <button @click="forget">清除本平台收藏、选择与偏好</button>
+    </details>
+  </footer>
+</template>
