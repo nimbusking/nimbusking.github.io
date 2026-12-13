@@ -134,7 +134,10 @@ async function run() {
   if (command === 'plan') return
   if (command === 'review') {
     if (phase !== 'plan' || env.MEDIA_CONFIRM) assert.equal(env.MEDIA_CONFIRM,H,'指定的计划摘要不符')
-    await checkStage({phase, initial, id:env.MEDIA_PREVIOUS_RUN, head:T, plan:H})
+    // Only the two commit identifiers can differ from the reviewed pilot.
+    const parent = initial && phase === 'batch-100' ? git('rev-parse',T+'^1') : null
+    const parentPlan = parent && digest({...plan, toolCommit:parent, inputCommit:parent})
+    await checkStage({phase, initial, id:env.MEDIA_PREVIOUS_RUN, head:T, plan:H, parent, parentPlan})
     const reviewed = await inspect(reg,objects)
     output('plan',H)
     const summary = ['## 图片任务计划', '', '提交 '+T, '输入 '+C, '前驱 '+L, '计划 '+H,

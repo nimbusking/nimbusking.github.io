@@ -69,3 +69,25 @@ test('P1/P3 前序工件、主线、尝试次数和四图观察期都必须符�
   artifact.expired = true
   await assert.rejects(checkStage(stage,get))
 })
+
+test('G3 仅限本次四图复验的直接后继和相同冻结清单立即扩批', async () => {
+  const parent = 'ddd7a52a1c1184d9d0d9a71d00dc99ccf6d7156b'
+  const parentPlan = 'fb3408fbbbbf20f561302cc97f1752ea058228de2c679ac70f365630ef7e20bf'
+  const stage = {initial:true, phase:'batch-100', id:'49162294272', head:'d'.repeat(40),
+    plan:'e'.repeat(64), parent, parentPlan}
+  const run = {id:Number(stage.id), head_sha:parent, head_branch:'main', repository:{full_name:repo},
+    head_repository:{full_name:repo}, path:'.github/workflows/media-publish.yml', event:'workflow_dispatch',
+    status:'completed', conclusion:'success', run_attempt:1, updated_at:new Date().toISOString()}
+  const artifact = {name:'verified-sample-'+parentPlan+'-1', workflow_run:{id:run.id}, expired:false}
+  const get = async path => path === stage.id ? run : {artifacts:[artifact]}
+  await checkStage(stage,get)
+  for (const patch of [{initial:false},{phase:'batch-400'},{id:'123'},{parent:stage.head},{parentPlan:stage.plan}])
+    await assert.rejects(checkStage({...stage,...patch},get))
+  run.run_attempt = 2
+  artifact.name = 'verified-sample-'+parentPlan+'-2'
+  await assert.rejects(checkStage(stage,get))
+  run.run_attempt = 1
+  artifact.name = 'verified-sample-'+parentPlan+'-1'
+  artifact.expired = true
+  await assert.rejects(checkStage(stage,get))
+})
