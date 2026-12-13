@@ -9,7 +9,7 @@ description: 筛选主板型号，查看接口、供电、扩展槽和原表批�
 
 {% raw %}
 <link rel="stylesheet" href="/motherboard/static/assets/main-BOE7sKET.css">
-<div id="mb-catalog" data-platform="lga1700" data-src="/motherboard/static/data/lga1700.3a70fd23575cbaeb.json">
+<div id="mb-catalog" data-platform="lga1700" data-src="/motherboard/static/data/lga1700.03a1af6c83afb312.json">
   Intel LGA1700 主板参数查询 · Andyskiwis 原表于 2024-10-09 停更。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
