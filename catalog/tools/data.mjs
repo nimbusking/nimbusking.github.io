@@ -1,3 +1,4 @@
+import { buildAM5, checkAM5Images } from './am5-data.mjs'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -75,6 +76,13 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
   const external = ['dual', 'remote'].includes(delivery)
   assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
   const get = (name) => read('platforms/' + slug + '/' + name)
+  if (slug === 'am5') {
+    assert.equal(platforms[slug].adapter, slug)
+    const fileHash = key => sha(readFileSync(root + 'platforms/am5/' + key + '.json'))
+    const { payload, boards, definitions, base } = buildAM5(get, platforms[slug].name, sha, external, fileHash)
+    if (media) attachMedia(get, boards, definitions, base, imageHashes, external)
+    return serialize(payload)
+  }
   const base = get('baseline'),
     source = get('source'),
     over = get('overrides'),
@@ -139,56 +147,7 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
     for (const [k, e] of Object.entries(b.edits || {})) if (!b.links[k]) r[k] = e.value
     b.normalized = normalize(r, aliases)
   }
-  if (media) {
-    const m = get('media')
-    assert.equal(m.sha256, source.sha256)
-    const policy = get('media-policy'),
-      seen = new Set()
-    assert.equal(policy.sha256, m.sha256)
-    const digest = /^[a-f0-9]{64}$/
-    // Keep full checksums for release validation, outside the browser payload.
-    function publicImage({ file, w, h, sha256 }) {
-      if (imageHashes.has(file)) assert.equal(imageHashes.get(file), sha256)
-      imageHashes.set(file, sha256)
-      return { file, w, h }
-    }
-    for (const p of [...m.omitted, ...m.items]) {
-      const key = p.ref + '/' + p.file
-      assert(!seen.has(key) && /^xl\/media\/image\d+\.(?:png|jpeg)$/.test(p.file) && digest.test(p.original) && p.reason, key)
-      if (p.evidence) safe(p.evidence, base.hosts)
-      seen.add(key)
-    }
-    assert.equal(seen.size, 991, '图片放置审核不完整')
-    for (const p of m.items) {
-      const b = boards.get(p.target)
-      const row = p.start[2] + 1
-      assert(
-        [p.start, p.end].every((a) => a.length === 4 && a.every(Number.isInteger)) &&
-          all[p.start[0]].col + row === p.ref &&
-          (row < 12 ? p.id === null : boards.get(p.id)?.row === row) &&
-          policy.roles[all[p.start[0]].col] === p.role &&
-          digest.test(p.rgba) &&
-          (!p.caption || typeof p.caption === 'string'),
-        p.ref,
-      )
-      for (const v of [p.thumb, p.large]) {
-        assert(digest.test(v.sha256) && v.file === v.sha256.slice(0, 24) + '.webp')
-        assert([v.w, v.h].every((x) => Number.isInteger(x) && x > 0))
-      }
-      assert(p.thumb.w <= Math.min(360, p.large.w) && p.thumb.h <= Math.min(320, p.large.h))
-      assert(b && ['board', 'rear_io'].includes(p.role) && p.reason && p.original)
-      b.media ??= {}
-      assert(!b.media[p.role])
-      const alt = (b.edits?.model?.value || b.raw.model) + (p.role === 'board' ? ' 主板外观' : ' 后置接口')
-      const thumb = publicImage(p.thumb)
-      const large = publicImage(p.large)
-      b.media[p.role] = {
-        alt, thumb,
-        large: external ? { source: 'r2-v1', sha256: p.large.sha256, w: large.w, h: large.h } : large,
-        caption: p.caption,
-      }
-    }
-  }
+  if (media) attachMedia(get, boards, all, base, imageHashes, external)
   const payload = {
     schemaVersion: external ? 2 : 1,
     platform: slug,
@@ -199,7 +158,72 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
     hosts: base.hosts,
     boards: [...boards.values()],
   }
+  return serialize(payload)
+}
+
+function serialize(payload) {
   const content = JSON.stringify(payload)
   assert(!/file:\/\/|["\s]\/(?:mnt|home)\/|[A-Z]:\\\\/.test(content), '含本机路径')
   return content
+}
+
+function attachMedia(get, boards, all, base, imageHashes, external) {
+  const m = get('media')
+  assert.equal(m.sha256, base.sha256)
+  const policy = get('media-policy'),
+    seen = new Set()
+  assert.equal(policy.sha256, m.sha256)
+  const digest = /^[a-f0-9]{64}$/
+  // Keep full checksums for release validation, outside the browser payload.
+  function publicImage({ file, w, h, sha256 }) {
+    if (imageHashes.has(file)) assert.equal(imageHashes.get(file), sha256)
+    imageHashes.set(file, sha256)
+    return { file, w, h }
+  }
+  const am5 = Boolean(base.profiles)
+  const placements = [...m.omitted, ...m.items]
+  if (am5) checkAM5Images(placements, policy, boards, all, base.profiles)
+  for (const p of placements) {
+    const key = am5 ? p.profile + ':' + p.ordinal : p.ref + '/' + p.file
+    assert(!seen.has(key) && /^xl\/media\/image\d+\.(?:png|jpeg)$/.test(p.file) && digest.test(p.original) && p.reason, key)
+    if (p.evidence) {
+      if (am5) assert(new URL(p.evidence).protocol === 'https:')
+      safe(p.evidence, am5 ? base.hosts.evidence : base.hosts)
+    }
+    seen.add(key)
+  }
+  if (!am5) assert.equal(seen.size, 991, '图片放置审核不完整')
+  for (const p of m.items) {
+    const b = boards.get(p.target)
+    const row = p.start[2] + 1
+    const columns = am5 ? all[base.profiles[p.profile].layout] : all
+    const roles = am5 ? policy.profiles[p.profile].roles : policy.roles
+    if (am5) assert(row >= 12 && b?.profile === p.profile, 'AM5 跨表或表头图片 ' + p.ref)
+    assert(
+      [p.start, p.end].every((a) => a.length === 4 && a.every(Number.isInteger)) &&
+        columns[p.start[0]].col + row === p.ref &&
+        (row < 12 ? p.id === null : boards.get(p.id)?.row === row) &&
+        roles[columns[p.start[0]].col] === p.role &&
+        digest.test(p.rgba) &&
+        (!p.caption || typeof p.caption === 'string'),
+      p.ref,
+    )
+    for (const v of [p.thumb, p.large]) {
+      assert(digest.test(v.sha256) && v.file === v.sha256.slice(0, 24) + '.webp')
+      assert([v.w, v.h].every((x) => Number.isInteger(x) && x > 0))
+    }
+    if (am5) assert(p.large.w * p.large.h <= 16_777_216, '大图像素超限')
+    assert(p.thumb.w <= Math.min(360, p.large.w) && p.thumb.h <= Math.min(320, p.large.h))
+    assert(b && ['board', 'rear_io'].includes(p.role) && p.reason && p.original)
+    b.media ??= {}
+    assert(!b.media[p.role])
+    const alt = (b.edits?.model?.value || b.raw.model) + (p.role === 'board' ? ' 主板外观' : ' 后置接口')
+    const thumb = publicImage(p.thumb)
+    const large = publicImage(p.large)
+    b.media[p.role] = {
+      alt, thumb,
+      large: external ? { source: 'r2-v1', sha256: p.large.sha256, w: large.w, h: large.h } : large,
+      caption: p.caption,
+    }
+  }
 }

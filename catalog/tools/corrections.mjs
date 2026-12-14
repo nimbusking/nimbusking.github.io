@@ -2,6 +2,17 @@ import {read,buildData,root} from './data.mjs'
 import {writeFileSync} from 'node:fs'
 import {val} from '../src/catalog.ts'
 
+if (process.argv.length > 2) {
+  const [, , option, platform] = process.argv
+  if (process.argv.length !== 4 || option !== '--platform' || !['lga1700', 'am5'].includes(platform))
+    throw Error('用法：node tools/corrections.mjs [--platform lga1700|am5]')
+  if (platform === 'am5') {
+    const { report } = await import('./am5-report.mjs')
+    writeFileSync(root + 'AM5_CORRECTIONS.md', report())
+    process.exit(0)
+  }
+}
+
 const slug='lga1700'
 const {edits,reviewed,sha256}=read('platforms/'+slug+'/overrides')
 const data=JSON.parse(buildData(slug,true))

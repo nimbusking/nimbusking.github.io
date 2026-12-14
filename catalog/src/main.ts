@@ -1,5 +1,5 @@
 import { createApp } from 'vue'
-import App from './App.vue'
+import Catalog from './Catalog.vue'
 import { valid } from './catalog.ts'
 import './style.css'
 
@@ -17,7 +17,7 @@ if (mounts.length === 1) {
     try {
       if (!match || platform !== match[1]) throw Error()
       const response = await fetch(src, { signal: ctrl.signal, mode: 'same-origin', redirect: 'error' })
-      if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) throw Error()
+      if (!response.ok || response.headers.get('content-type')?.split(';')[0].trim().toLowerCase() !== 'application/json') throw Error()
       const bytes = await response.arrayBuffer()
       if (crypto.subtle) {
         const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
@@ -31,7 +31,7 @@ if (mounts.length === 1) {
       }
       let mediaIssue = false
       const data = valid(JSON.parse(new TextDecoder().decode(bytes)), platform, false, () => { mediaIssue = true })
-      if (controller === ctrl) createApp(App, { data, rev: match[2], mediaIssue }).mount(node)
+      if (controller === ctrl) createApp(Catalog, { data, rev: match[2], mediaIssue }).mount(node)
     } catch {
       if (controller !== ctrl) return
       node.textContent = '主板数据加载失败，请检查网络或刷新以获取最新版本。 '

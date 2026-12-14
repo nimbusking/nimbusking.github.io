@@ -1,0 +1,25 @@
+{
+  "brands": {
+    "asus": "华硕",
+    "msi": "微星",
+    "gigabyte": "技嘉",
+    "asrock": "华擎",
+    "biostar": "映泰",
+    "colorful": "七彩虹",
+    "maxsun": "铭瑄",
+    "onda": "昂达",
+    "nzxt": "恩杰",
+    "sapphire": "蓝宝石",
+    "erying": "尔英"
+  },
+  "forms": {
+    "ATX": "atx",
+    "M-ATX": "matx",
+    "Mini-ITX": "itx",
+    "Extended-ATX": "eatx"
+  },
+  "series": {
+    "mortar": "迫击炮",
+    "tomahawk": "战斧"
+  }
+}

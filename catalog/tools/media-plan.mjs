@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
+import path from 'node:path'
 import { root, sha, read, buildData, platforms } from './data.mjs'
 
 export const base = 'https://img.nimbusk.cc/mb/full/'
@@ -15,7 +16,7 @@ export function canonical(v) {
 export const digest = obj => sha(canonical(obj))
 
 export function regular(name) {
-  const f = root + name
+  const f = path.resolve(root,name)
   const stat = fs.lstatSync(f)
   assert(stat.isFile() && stat.nlink === 1 && fs.realpathSync(f) === f, '不是独立普通文件 ' + name)
   return fs.readFileSync(f)
@@ -77,7 +78,7 @@ export function inspectVariant(bytes, pic, large) {
 }
 
 // Build from reviewed target IDs, never from loose files or workbook anchor order.
-export function registry(slugs, remoteReceiptSha256) {
+export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
   const rules = policy(), hashes = new Map(), pictures = new Map(), refs = [], routes = new Map()
   const files = new Set(['platforms/index.json','media/policy.json','media/legacy.json','package.json','package-lock.json'])
   legacyIndex(hashes)
@@ -100,7 +101,8 @@ export function registry(slugs, remoteReceiptSha256) {
       for (const [variant, pic] of [['thumb',item.thumb],['large',item.large]]) {
         register(hashes, pic.sha256)
         assert(!rules.revokedHashes.includes(pic.sha256), '已撤内容 ' + pic.file)
-        const name = sourceFile(slug, pic.file)
+        const name = staged && variant === 'large'
+          ? '.work/' + slug + '/images/' + pic.file : sourceFile(slug, pic.file)
         if (variant === 'thumb') {
           inspectVariant(regular(name), pic, false)
           continue
@@ -124,7 +126,7 @@ export function registry(slugs, remoteReceiptSha256) {
         if (pictures.has(pic.sha256)) assert.deepEqual(pictures.get(pic.sha256), obj, '共图元数据不一致')
         pictures.set(pic.sha256, obj)
       }
-      refs.push({ slug, target:item.target, role:item.role, ref:item.ref, original:item.original,
+      refs.push({ slug, ...(item.profile && {profile:item.profile}), target:item.target, role:item.role, ref:item.ref, original:item.original,
         thumb:item.thumb.sha256, large:item.large.sha256 })
     }
   }
@@ -148,11 +150,10 @@ export function registry(slugs, remoteReceiptSha256) {
   } }
 }
 
-export function makePlan(reg, { toolCommit, inputCommit, parentReleaseSha256, delivery }) {
+export function makePlan(reg, { toolCommit, inputCommit, parentReleaseSha256, delivery }, historical = false) {
   assert(commit.test(toolCommit) && commit.test(inputCommit) && hex.test(parentReleaseSha256))
   assert(['dual','remote'].includes(delivery))
-  if (delivery === 'remote') assert.equal(policy().legacy,'retire','未批准移出旧大图')
-  if (delivery === 'dual') assert.equal(policy().legacy,'retain','双份必须保留旧链')
+  if (!historical) assert.equal(policy().legacy, delivery === 'remote' ? 'retire' : 'retain', '交付模式与旧链策略不符')
   return { schema:1, policyVersion:1, destination:'public-mb-v1', base, delivery, toolCommit, inputCommit,
     parentReleaseSha256, inputs:reg.inputs, relationsSha256:digest(reg.refs), objectsSha256:digest(reg.objects),
     expectedReferences: reg.refs.length, expectedObjects: reg.objects.length }
@@ -194,7 +195,27 @@ export function verifyBinding(reg, binding, delivery, fresh) {
   const receipt = evidence('receipts', binding.receiptSha256)
   assert.equal(plan.delivery, delivery)
   assert.equal(plan.parentReleaseSha256, binding.parentReleaseSha256)
-  assert.deepEqual(plan, makePlan(reg, plan), '计划与当前输入不一致')
+  assert(!fresh && frozen[delivery] === binding.receiptSha256, '归档收据不可用于新激活')
+  const inputs = reg.inputs.map(item => {
+    // Only project the two historical files. Each result must still match
+    // the original SHA-256 inside the immutable plan bound by the receipt.
+    let text
+    if (item.path === 'platforms/index.json') text = JSON.stringify({ lga1700: platforms.lga1700 })
+    else if (item.path === 'media/policy.json') text = JSON.stringify({
+      version:1, legacy:delivery === 'dual' ? 'retain' : 'retire',
+      retirementApproval:delivery === 'dual' ? null : 'https://github.com/nimbusking/nimbusking.github.io/issues/9',
+      revokedRelations:[], revokedHashes:[]
+    }, null, 2)
+    else return item
+    const bytes = Buffer.from(text + '\n')
+    return {path:item.path, bytes:bytes.length, sha256:sha(bytes)}
+  })
+  assert.deepEqual(plan, makePlan({...reg, inputs}, plan, true), '历史计划与当前 Intel 输入不一致')
   checkReceipt(receipt, plan, reg.objects, fresh)
   return receipt
+}
+
+const frozen = {
+  remote: 'a918ebc2ea4d5ccb301b37a1371b85975fed6d98f62f7472477c0617197cc18b',
+  dual: 'db09e97b502177d607bf113288abb3fe588e79aa4f3505ec4c59dfe560295c43'
 }

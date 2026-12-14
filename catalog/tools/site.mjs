@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { root, sha } from './data.mjs'
 import { addPost, articleSource, checkArticles } from './site-posts.mjs'
-import { inventory, checkSnapshot, compareBlog, postRoute, sizes } from './site-snapshot.mjs'
+import { isMediaAdapter, inventory, checkSnapshot, compareBlog, postRoute, sizes } from './site-snapshot.mjs'
 
 const repo = root + '../'
 const git = (...args) => execFileSync('git', args, { cwd: repo, encoding: 'utf8', maxBuffer: 8e6 })
@@ -33,7 +33,7 @@ const catalogChange = initial || changed.some(k => catalogPath(k) && !sharedFile
 if (catalogChange)
   assert.deepEqual(
     changed.filter(
-      (k) => !catalogPath(k) && !k.startsWith('openspec/') && ![config, about, theme].includes(k),
+      (k) => !catalogPath(k) && !isMediaAdapter(k) && !k.startsWith('openspec/') && ![config, about, theme].includes(k),
     ),
     [],
     '请单独提交主板变更',

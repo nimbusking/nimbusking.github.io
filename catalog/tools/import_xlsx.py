@@ -265,8 +265,16 @@ if __name__ == "__main__":
     args = parser.parse_args()
     require(re.fullmatch("[a-z0-9-]+", args.platform), "平台名不合法")
     folder = ROOT / "platforms" / args.platform
-    if args.approve:
+    adapter = load(ROOT/"platforms/index.json").get(args.platform, {}).get("adapter")
+    require(adapter in ("am5", "lga1700") and adapter == args.platform, "未注册平台")
+    require(args.approve or args.xlsx, "缺少 --xlsx")
+    if adapter == "am5":
+        import am5_import
+        if args.approve:
+            am5_import.approve(folder)
+        else:
+            am5_import.extract(args.xlsx, folder)
+    elif args.approve:
         approve(folder, args.platform)
     else:
-        require(args.xlsx, "缺少 --xlsx")
         extract(args.xlsx, args.platform, folder)

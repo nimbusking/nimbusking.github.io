@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { Data, Picture, RemoteImage } from '../src/catalog.ts'
 import { buildData } from '../tools/data.mjs'
-import { registry, verifyBinding } from '../tools/media-plan.mjs'
+import { bindings, checkPlatform } from '../tools/media-bindings.mjs'
 import { isPostAssetURL } from '../tools/site-posts.mjs'
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
@@ -18,8 +18,7 @@ const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).dige
 const approved = new Map<string, { w: number; h: number }>()
 if (media) {
   const delivery = live.delivery.lga1700
-  const reg = registry(['lga1700'], delivery === 'remote' ? live.receiptSha256 : undefined)
-  if (delivery === 'remote' || delivery === 'dual') verifyBinding(reg, live, delivery, false)
+  const reg = checkPlatform('lga1700',delivery,bindings(live).lga1700)
   for (const image of reg.objects) approved.set(image.sha256, image)
 }
 

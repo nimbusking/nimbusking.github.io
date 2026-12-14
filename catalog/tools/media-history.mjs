@@ -3,6 +3,8 @@ import fs from 'node:fs'
 import { sha } from './data.mjs'
 import { evidence, legacyIndex, register } from './media-plan.mjs'
 
+import { bindings } from './media-bindings.mjs'
+
 export const physical = r => ({ ...r.legacy, ...r.previous, ...r.current })
 const img = name => 'static/images/' + name
 const filename = hash => hash.slice(0,24) + '.webp'
@@ -15,14 +17,20 @@ export function preserve({ old, live, dir, current, same, delivery, rules, save 
   const blocked = new Set(rules.revokedHashes)
   const dependencies = same ? old.previousDependencies : {
     files: Object.keys(old.current).filter(k => /^static\/(assets|data)\//.test(k)),
-    receiptSha256: old.receiptSha256 ?? null,
+    bindings: bindings(old),
   }
-  const previousDependencies = { files:[], receiptSha256:null }
+  const previousDependencies = { files:[], bindings:{} }
   const priorObjects = new Map()
-  if (dependencies.receiptSha256) {
-    const e = evidence('receipts',dependencies.receiptSha256)
+  const priorBindings = bindings(dependencies)
+  for (const [slug,binding] of Object.entries(priorBindings)) {
+    const e = evidence('receipts',binding.receiptSha256)
+    assert.equal(binding.issuer,e.schema === 1 ? 'actions-v1' : 'local-r2','前版凭证类型不符')
     assert.equal(e.status,'verified')
-    for (const obj of e.objects) priorObjects.set(obj.sha256,obj)
+    assert.equal(e.planSha256,binding.planSha256)
+    assert.equal(e.parentReleaseSha256,binding.parentReleaseSha256)
+    assert.equal(e.slug ?? 'lga1700',slug)
+    assert.equal(evidence('plans',e.planSha256).delivery,binding.delivery)
+    priorObjects.set(slug,new Map(e.objects.map(obj => [obj.sha256,obj])))
   }
   for (const [k,d] of Object.entries(current)) {
     if (k.endsWith('.webp')) register(hashes,d.sha256)
@@ -48,7 +56,7 @@ export function preserve({ old, live, dir, current, same, delivery, rules, save 
         for (const v of [p.thumb,p.large]) {
           if (v.source === 'r2-v1') {
             if (blocked.has(v.sha256) || delivery[data.platform] === 'local') return false
-            const obj = priorObjects.get(v.sha256)
+            const obj = priorObjects.get(data.platform)?.get(v.sha256)
             assert(obj?.publicVerified && obj.storeVerified && obj.w === v.w && obj.h === v.h, '前版外图未验真')
             remote = true
           } else {
@@ -61,7 +69,7 @@ export function preserve({ old, live, dir, current, same, delivery, rules, save 
           }
         }
       }
-      if (remote) previousDependencies.receiptSha256 = dependencies.receiptSha256
+      if (remote) previousDependencies.bindings[data.platform] = priorBindings[data.platform]
       for (const key of local) restore(key,historical[key].sha256,owner)
     }
     restore(k,hash,owner)

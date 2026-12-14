@@ -5,8 +5,14 @@ import { root, read, sha } from '../tools/data.mjs'
 import { digest, registry, register, makePlan, checkReceipt, receiptHeader, cacheControl,
   regular, legacyIndex, sourceFile, verifyBinding } from '../tools/media-plan.mjs'
 
+import { bindings } from '../tools/media-bindings.mjs'
 const release = read('release')
-const images = registry(['lga1700'], release.delivery.lga1700 === 'remote' ? release.receiptSha256 : undefined)
+const active = bindings(release).lga1700
+// With images switched off, exercise the frozen registry without accessing
+// the retired full-size files. This never activates the archived receipt.
+const historical = 'a918ebc2ea4d5ccb301b37a1371b85975fed6d98f62f7472477c0617197cc18b'
+const images = registry(['lga1700'], release.modes.lga1700 === 'off' ? historical :
+  release.delivery.lga1700 === 'remote' ? active.receiptSha256 : undefined)
 const plan = makePlan(images, {toolCommit:'c'.repeat(40), inputCommit:'b'.repeat(40),
   parentReleaseSha256:sha(regular('release.json')), delivery:read('media/policy').legacy === 'retain' ? 'dual' : 'remote'})
 test('O1/O3 归属以核准目标为准，跨库同一对象只存一次，短名冲突停止', () => {
@@ -30,7 +36,7 @@ test('O1/O3 归属以核准目标为准，跨库同一对象只存一次，短�
 test('远程大图绑定核准计划与收据，缺失原件不能用于本地发布或上传', () => {
   const mode = release.delivery.lga1700
   if (mode === 'remote') {
-    const record = verifyBinding(images, release, mode, false)
+    const record = verifyBinding(images, active, mode, false)
     assert.equal(record.verifiedObjects, images.objects.length)
     const items = read('platforms/lga1700/media').items
     for (const ref of ['D60', 'BD60', 'BD345', 'E233', 'BD117']) {
@@ -39,7 +45,7 @@ test('远程大图绑定核准计划与收据，缺失原件不能用于本地�
       assert.equal(obj.rgbaSha256, rgba)
       assert.equal(obj.alpha, ref !== 'BD117')
     }
-    assert.throws(() => verifyBinding(images, {...release, parentReleaseSha256:'0'.repeat(64)}, mode, false))
+    assert.throws(() => verifyBinding(images, {...active, parentReleaseSha256:'0'.repeat(64)}, mode, false))
     const absent = images.objects.find(o => !images.localObjects.includes(o))
     if (absent) {
       assert.throws(() => registry(['lga1700']), /ENOENT/)

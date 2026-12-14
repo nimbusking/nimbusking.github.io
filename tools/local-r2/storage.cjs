@@ -104,28 +104,33 @@ async function discover(send) {
   return { present: false }
 }
 
+async function ensureStored(o,config,send,pause) {
+  let created = false, writes = 0
+  let state = await discover(send)
+  while (!state.present) {
+    check(!o.readOnly, '只读历史对象缺失，请核查历史清单与备份')
+    check(writes < config.max_attempts, '条件新建次数已达上限')
+    const response = await send('PUT', [200, 409, 412])
+    writes++
+    if (response.status === 200) {
+      created = true
+      break
+    }
+    if (response.status !== 409 && response.status !== 412 && writes < config.max_attempts)
+      await pause(response, writes)
+    // Race, timeout or dropped reply. Always rediscover before another PUT.
+    state = await discover(send)
+  }
+  return { created, writes, state }
+}
+
 async function transfer(root, config, objects, record, options = {}) {
   const plans = prepare(objects, config)
   check(!plans.length || typeof record === 'function', '缺少事务记录回调')
   await pool(config, plans, options, async (o, call, pause, sign) => {
     const send = (method, allowed) => call(method, () => sign(o, method), allowed)
     const evidence = (phase, details = {}) => record(o, phase, { time: new Date().toISOString(), ...details })
-    let created = false, writes = 0
-    let state = await discover(send)
-    while (!state.present) {
-      check(!o.readOnly, '只读历史对象缺失，请核查历史清单与备份')
-      check(writes < config.max_attempts, '条件新建次数已达上限')
-      const response = await send('PUT', [200, 409, 412])
-      writes++
-      if (response.status === 200) {
-        created = true
-        break
-      }
-      if (response.status !== 409 && response.status !== 412 && writes < config.max_attempts)
-        await pause(response, writes)
-      // Race, timeout or dropped reply. Always rediscover before another PUT.
-      state = await discover(send)
-    }
+    const { created, writes, state } = await ensureStored(o,config,send,pause)
     evidence(created ? 'created' : 'reused', { writes })
     evidence('origin', verify(state.response ?? await send('GET'), o))
     let verified
@@ -162,4 +167,4 @@ async function audit(urls, config, options = {}) {
   return unique.size
 }
 
-module.exports = { describe, transfer, audit }
+module.exports = { describe, transfer, audit, ensureStored, verify }

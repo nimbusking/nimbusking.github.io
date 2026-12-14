@@ -68,19 +68,24 @@ def main(platform, path, fresh=False):
         return source, result
 
     with ZipFile(path) as z:
-        items = list(anchors(z, folder, policy))
-        names = {p["file"] for p in items}
-        non_pictures = sum(pic.find(".//{*}blip") is None for pic in ET.fromstring(z.read("xl/drawings/drawing1.xml")))
-        require(names == {f for f in z.namelist() if f.startswith("xl/media/") and not f.endswith("/")}, "媒体引用变化")
-        require((len(items),len(names),non_pictures) == (991,890,1), "绘图层变化")
-        totals = Counter(p["ref"] for p in items)
-        for p in items:
-            if totals[p["ref"]] > 1:
-                p["reason"] = "多图重叠"
+        if platform == 'am5':
+            from am5_media import inspect_drawings, verify_review
+            items, names = inspect_drawings(z, folder, policy)
+        else:
+            items = list(anchors(z, folder, policy))
+            names = {p["file"] for p in items}
+            non_pictures = sum(pic.find(".//{*}blip") is None for pic in ET.fromstring(z.read("xl/drawings/drawing1.xml")))
+            require(names == {f for f in z.namelist() if f.startswith("xl/media/") and not f.endswith("/")}, "媒体引用变化")
+            require((len(items),len(names),non_pictures) == (991,890,1), "绘图层变化")
+            totals = Counter(p["ref"] for p in items)
+            for p in items:
+                if totals[p["ref"]] > 1:
+                    p["reason"] = "多图重叠"
         save(out/"media-audit.json",items)
         with ThreadPoolExecutor(6) as pool:
             results = dict(pool.map(convert, sorted(names, key=lambda n:-z.getinfo(n).file_size)))
-    candidates = [{**p, **results[p["file"]]} for p in items]
+    # Only AM5 header decorations bypass the encoder. They still need an omission record.
+    candidates = [{**p, **results.get(p["file"], {})} for p in items]
     save(out/"media-candidate.json", {"sha256":policy["sha256"], "items":candidates})
     print(len(results), "份媒体已核对尺寸及像素。候选仅供复核，禁止按行自动发布。")
     current = folder/"media.json"
@@ -88,6 +93,10 @@ def main(platform, path, fresh=False):
         manifest = load(current)
         remote = load(ROOT/"release.json").get("delivery", {}).get(platform) == "remote"
         require(manifest["sha256"] == policy["sha256"], "复核表已过期")
+        if platform == 'am5':
+            verify_review(candidates, manifest, load(folder/'source.json')['rows'], folder/'images', images)
+            print("逐项核对通过",len(manifest["items"]),"次采用，",len(manifest["omitted"]),"次排除")
+            return
         by_key = {(a["ref"],a["file"]):a for a in candidates}
         require(len(by_key) == len(items), "锚点和文件不能唯一定位")
         for p in manifest["items"]:

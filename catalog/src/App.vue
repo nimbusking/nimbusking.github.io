@@ -5,43 +5,35 @@ import {
   initial,
   encode,
   csv,
-  labels,
   mins,
   short,
   show,
   imageUrl,
   pictureRoles,
-  defaultCols,
+  publicQuery,
   type Board,
   type Data,
   type State,
 } from './catalog.ts'
 import Specifications from './Specifications.vue'
 import { vThumbnail } from './thumbnail.ts'
+import type { Preferences } from './preferences.ts'
 
-const { data, rev, mediaIssue } = defineProps<{ data: Data; rev: string; mediaIssue: boolean }>()
-const { fields, byId, options, label, query, decode, hasMedia } = engine(data)
-const prefix = 'nimbusk:mb:v1:' + data.platform + ':'
-const message = ref(''),
+const { data, rev, mediaIssue, store, notice } = defineProps<{
+  data: Data; rev: string; mediaIssue: boolean; store: Preferences; notice: string
+}>()
+const { fields, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
+const prefix = data.profile ? data.profile + ':' : ''
+const message = ref(notice),
   fallback = ref(''),
-  storageIssue = ref(false)
+  storageIssue = store.issue
 const warn = (s: string) => {
   message.value = s
 }
-function read(key: string) {
-  try {
-    return JSON.parse(localStorage.getItem(prefix + key) ?? 'null')
-  } catch {
-    storageIssue.value = true
-    return null
-  }
-}
+const read = (key: string) => store.read(prefix + key)
 function write(key: string, value: unknown) {
-  try {
-    localStorage.setItem(prefix + key, JSON.stringify(value))
-  } catch {
-    storageIssue.value = true
-  }
+  store.write(prefix + key, value)
+  if (data.profile && value !== null) store.write('lastProfile', data.profile)
 }
 function readIds(key: string) {
   const a = read(key)
@@ -55,28 +47,18 @@ function readIds(key: string) {
   return safe
 }
 const favorites = ref(new Set(readIds('favorites')))
-const only = ref(false)
+const only = ref(!!history.state?.only)
 function restore() {
   const p = new URLSearchParams(location.search)
-  const shared = [
-    'v',
-    'rev',
-    'id',
-    'view',
-    'gallery',
-    'q',
-    'sort',
-    'dir',
-    'size',
-    'page',
-    'cols',
-    'ids',
-    'diff',
-    ...Object.keys(options),
-  ].some((k) => p.has(k))
+  const shared = publicQuery(p)
   const prefs = shared ? null : read('preferences')
-  const s = decode(shared ? p : new URLSearchParams(typeof prefs === 'string' ? prefs : ''), rev, warn)
-  if (s.view === 'list' && !s.ids.length) s.ids = readIds('selection').slice(0, 4)
+  let params = shared ? p : new URLSearchParams(typeof prefs === 'string' ? prefs : '')
+  if (!shared && data.profile && params.get('cpu') !== data.profile) params = new URLSearchParams()
+  const warnings: string[] = []
+  const s = decode(params, rev, text => warnings.push(text))
+  if (!shared) Object.assign(s, { gallery: false, view: 'list', id: '', ids: [], page: 1 })
+  if (s.view !== 'compare' && !s.ids.length) s.ids = readIds('selection').slice(0, 4)
+  if (warnings.length) warn(warnings.join('。'))
   return s
 }
 const state = ref<State>(restore())
@@ -196,27 +178,35 @@ function back() {
 }
 function pop() {
   clearTimeout(timer)
+  specs.value?.dismiss()
+  message.value = ''
   const s = restore()
   only.value = !!history.state?.only
-  if (s.view !== 'compare') s.ids = [...state.value.ids]
+  if (!data.profile && s.view !== 'compare') s.ids = [...state.value.ids]
   state.value = s
   state.value.page = Math.min(pages.value, state.value.page)
   draft.value = s.q
   fallback.value = ''
-  nextTick(() => {
-    const { focus, y } = history.state || {}
-    const target = (focus && document.getElementById(focus)) || heading.value
-    target?.focus({ preventScroll: true })
-    if (Number.isFinite(y)) window.scrollTo(0, y)
-  })
+  nextTick(restoreFocus)
 }
+function restoreFocus() {
+  const { focus, y } = history.state || {}
+  const target = (focus && document.getElementById(focus)) || heading.value
+  target?.focus({ preventScroll: true })
+  if (Number.isFinite(y)) window.scrollTo(0, y)
+}
+function focusHeading() {
+  heading.value?.focus({ preventScroll: true })
+  heading.value?.scrollIntoView({ block: 'start' })
+}
+defineExpose({ pop, focusHeading, restoreFocus })
 onMounted(() => {
   state.value.page = Math.min(pages.value, state.value.page)
-  window.addEventListener('popstate', pop)
+  if (data.profile && !publicQuery(new URLSearchParams(location.search))) replace(false)
 })
 onBeforeUnmount(() => {
   clearTimeout(timer)
-  window.removeEventListener('popstate', pop)
+  specs.value?.dismiss()
 })
 function favorite(id: string) {
   if (favorites.value.has(id)) favorites.value.delete(id)
@@ -234,20 +224,20 @@ function select(id?: string) {
     return
   }
   write('selection', s.ids)
-  if (s.view === 'compare' && s.ids.length < 2) s.view = 'list'
+  if (s.view === 'compare' && s.ids.length < 2) {
+    s.view = 'list'
+    if (data.profile) warn('已返回列表，比较需要 2 至 4 条记录。')
+  }
   replace(false)
 }
 function forget() {
-  try {
-    for (const k of ['favorites', 'preferences', 'selection']) localStorage.removeItem(prefix + k)
-  } catch {
-    storageIssue.value = true
-  }
+  for (const k of ['favorites', 'preferences', 'selection']) write(k, null)
+  if (data.profile && store.read('lastProfile') === data.profile) store.write('lastProfile', null)
   favorites.value.clear()
   clearTimeout(timer)
   draft.value = ''
   only.value = false
-  state.value = initial()
+  state.value = initial(data.profile)
   replace(false)
   warn('本次视图已重置')
 }
@@ -265,9 +255,9 @@ async function share() {
 function download() {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(
-    new Blob([csv(filtered.value.result, visible.value)], { type: 'text/csv;charset=utf-8' }),
+    new Blob([csv(filtered.value.result, visible.value, data.profile ? data.source : undefined)], { type: 'text/csv;charset=utf-8' }),
   )
-  a.download = data.platform + '-' + filtered.value.result.length + '.csv'
+  a.download = [data.platform, data.profile, filtered.value.result.length].filter(Boolean).join('-') + '.csv'
   a.click()
   setTimeout(() => URL.revokeObjectURL(a.href), 1000)
 }
@@ -279,7 +269,10 @@ function download() {
       <h2>
         {{ state.view === 'list' ? '主板参数查询' : state.view === 'compare' ? '规格对比' : '主板详情' }}
       </h2>
-      <div class="mb-muted">
+      <div v-if="data.profile" class="mb-muted">
+        {{ data.source.sheet }} · 收录 {{ data.boards.length }} 条 · {{ data.source.attribution }} 整理 · 原表版本 {{ data.source.asOf }}
+      </div>
+      <div v-else class="mb-muted">
         收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}
         <span style="white-space: nowrap">{{ data.source.asOf }} 停更</span>
       </div>
@@ -290,6 +283,7 @@ function download() {
       >分享
     </button>
   </header>
+  <slot name="profiles" :state="state" />
   <div v-if="mediaIssue" role="status" class="mb-alert">
     部分图片信息异常，已隐藏相关图片。主板参数仍可使用。
   </div>
@@ -322,7 +316,7 @@ function download() {
           type="search"
           aria-label="搜索主板"
           :value="draft"
-          placeholder="搜索型号、品牌或参数，如 AX211"
+          :placeholder="data.profile ? '搜索型号、品牌或参数，如 华硕 B650' : '搜索型号、品牌或参数，如 AX211'"
           @compositionstart="stopSearch()"
           @compositionend="draft = ($event.target as HTMLInputElement).value; search()"
           @input="draft = ($event.target as HTMLInputElement).value; if (!($event as InputEvent).isComposing) search()"
@@ -338,9 +332,9 @@ function download() {
         @keydown.esc="advanced = false; expanded = false"
       >
         <div
-          v-for="k in ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'review']"
+          v-for="k in dimensions"
           :key="k"
-          v-show="advanced || k !== 'review'"
+          v-show="options[k].length && (advanced || k !== 'review')"
           class="mb-filter"
         >
           <div>{{ labels[k] }}</div>
@@ -352,7 +346,7 @@ function download() {
               :aria-pressed="!!state.filters[k]?.includes(x)"
               @click="filter(k, x)"
             >
-              {{ label(k, x) }} <small>{{ filtered.counts[k][x] || 0 }}</small>
+              {{ label(k, x, true) }} <small>{{ filtered.counts[k][x] || 0 }}</small>
             </button>
           </div>
         </div>
@@ -383,7 +377,7 @@ function download() {
       <button v-for="{ k, x } in active" :key="k + x" @click="filter(k, x)">{{ label(k, x) }} ×</button>
     </div>
     <div class="mb-row mb-bar" ref="results" tabindex="-1">
-      <strong role="status" data-count>共 {{ filtered.result.length }} 款</strong>
+      <strong role="status" data-count>共 {{ filtered.result.length }} {{ data.profile ? '条' : '款' }}</strong>
       <button
         :aria-pressed="only"
         @click="only = !only; update()"
@@ -398,7 +392,7 @@ function download() {
     <div v-if="columns" class="mb-box" @keydown.esc="columns = false">
       <div class="mb-row">
         <button
-          @click="state.cols = [...defaultCols]; replace()"
+          @click="state.cols = initial(data.profile).cols; replace()"
         >
           恢复默认列
         </button>
@@ -450,13 +444,15 @@ function download() {
         <select aria-label="每页" v-model.number="state.size" @change="update()">
           <option v-for="x in [20, 50, 100]" :key="x">{{ x }}</option>
         </select>
-        款</label
+        {{ data.profile ? '条' : '款' }}</label
       >
     </div>
     <div v-if="pageRows.length && state.gallery" class="mb-gallery" role="list" aria-label="查询结果">
       <div v-for="{ board: b, images } in cards" :key="b.id" :data-row="b.row" class="mb-card" role="listitem">
         <div class="mb-muted">
-          {{ label('brand', String(b.normalized.brand)) }} · {{ show(b, 'form_factor') }} · {{ show(b, 'memory_type') }}
+          {{ label('brand', String(b.normalized.brand)) }} · {{ show(b, 'form_factor') }} ·
+          <template v-if="data.profile">{{ data.source.sheet }} · {{ show(b, 'dimm_slots') }} 槽</template>
+          <template v-else>{{ show(b, 'memory_type') }}</template>
         </div>
         <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">{{ show(b, 'model') }}</button>
         <div v-if="images.length" class="mb-card-images">
@@ -557,7 +553,7 @@ function download() {
         </tbody>
       </table>
     </div>
-    <div v-else class="mb-box mb-empty">没有匹配的主板。 <button @click="reset">重置筛选</button></div>
+    <div v-else class="mb-box mb-empty">{{ data.profile ? '当前 CPU 视图没有匹配的主板。' : '没有匹配的主板。' }} <button @click="reset">重置筛选</button></div>
     <div class="mb-row mb-pages">
       <button :disabled="state.page === 1" id="mb-prev" @click="navigate('list', '', state.page - 1)">
         上一页
@@ -592,6 +588,7 @@ function download() {
       ref="specs"
       :boards="state.view === 'detail' ? [detail] : chosen"
       :fields="data.fields"
+      :source="data.source"
       :diff="state.view === 'compare' && state.diff"
       @remove="select"
       @detail="navigate('detail', $event)"
@@ -600,6 +597,7 @@ function download() {
   <div class="mb-tray" v-if="chosen.length && state.view !== 'compare'">
     <div class="mb-row">
       <strong>已选 {{ chosen.length }} / 4</strong>
+      <small v-if="data.profile">{{ data.source.sheet }}</small>
       <button @click="select()">清空</button>
       <button
         id="mb-compare"
@@ -618,14 +616,17 @@ function download() {
     <small v-if="chosen.length === 4">最多比较 4 款，请先移除再添加。</small>
   </div>
   <footer class="mb-muted">
-    星号表示附带条件或批注，点击型号查看原文。M.2 按板载插槽统计。选购前请核对厂商规格与修订版。
+    星号表示附带条件或批注，点击型号查看原文。
+    <template v-if="data.profile">M.2 按原表基础数筛选，部分含配套 Gen-Z.2 卡，另列的 by card 扩展上限不计。</template>
+    <template v-else>M.2 按板载插槽统计。</template>
+    选购前请核对厂商规格与修订版。
     <details>
       <summary>数据与本机设置</summary>
       <p>
         原表的产品定位为作者个人意见。仅显示已核对的图片。分享链接不含收藏，CSV
         包含所有匹配行和已选列。数据版本 {{ rev }}。
       </p>
-      <button @click="forget">清除本平台收藏、选择与偏好</button>
+      <button @click="forget">{{ data.profile ? '清除当前视图的收藏、选择与偏好' : '清除本平台收藏、选择与偏好' }}</button>
     </details>
   </footer>
 </template>

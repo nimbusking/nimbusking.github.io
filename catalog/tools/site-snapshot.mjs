@@ -3,6 +3,12 @@ import assert from 'node:assert/strict'
 import { sha } from './data.mjs'
 import { candidates, isPostAssetURL } from './site-posts.mjs'
 
+// Only these files share a review range with the catalog. The article
+// scanner, Hexo hook, credentials configuration and deployment stay outside.
+const adapterFiles = new Set(['transfer.cjs','storage.cjs','motherboard.cjs','motherboard.test.cjs','README.md']
+  .map(file => 'tools/local-r2/' + file))
+export const isMediaAdapter = file => adapterFiles.has(file)
+
 const prefix = 'motherboard/'
 const txt = file => fs.readFileSync(file, 'utf8')
 export const postRoute = /^post\/[^/]+\.html$/

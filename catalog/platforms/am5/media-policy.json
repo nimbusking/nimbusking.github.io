@@ -1,0 +1,19 @@
+{
+  "sha256": "d3172dce14b9e5fae525243b5b918fae90aef7b6c2da0bc558a95007b73527a5",
+  "encoder": "ImageMagick 7.1.2-36",
+  "profiles": {
+    "raphael": {
+      "roles": { "D": "board", "E": "board", "BE": "rear_io" },
+      "count": 330, "positions": { "D": 8, "E": 141, "BE": 149 }, "files": 288
+    },
+    "phoenix1": {
+      "roles": { "D": "board", "E": "board", "BD": "rear_io" },
+      "count": 222, "positions": { "D": 6, "E": 89, "BD": 95 }, "files": 188
+    },
+    "phoenix2": {
+      "roles": { "D": "board", "E": "board", "BD": "rear_io" },
+      "count": 222, "positions": { "D": 6, "E": 89, "BD": 95 }, "files": 188
+    }
+  },
+  "rule": "锚点只标识原位置。逐表逐图确认实物、目标记录和图种，保留错位依据、共用与版本限制。表头及归属不明的图不发布。大图原尺寸且完整 RGBA8 无损，站内缩略图最大 360×320。"
+}

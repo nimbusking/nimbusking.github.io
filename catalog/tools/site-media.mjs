@@ -1,9 +1,9 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { buildData, sha } from './data.mjs'
-import { requireRun } from './media-gates.mjs'
-import { evidence, legacyIndex, policy, registry, verifyBinding } from './media-plan.mjs'
+import { buildData, sha, platforms } from './data.mjs'
+import { bindings, checkTransition } from './media-bindings.mjs'
+import { evidence, legacyIndex, policy } from './media-plan.mjs'
 import { valid } from '../src/catalog.ts'
 import { sizes, routes } from './site-snapshot.mjs'
 import { checkSite } from './site.mjs'
@@ -26,7 +26,7 @@ function baseline({ git, sourceRef, temp }) {
   return { release, hash: sha(content), snapshot: temp + 'source/motherboard' }
 }
 
-const delivery = (release, slug) => release.delivery?.[slug] ?? (release.modes[slug] === 'off' ? 'none' : 'local')
+const delivery = (release, slug) => !Object.hasOwn(release.modes,slug) ? null : release.delivery?.[slug] ?? (release.modes[slug] === 'off' ? 'none' : 'local')
 const imageKey = hash => 'motherboard/static/images/' + hash.slice(0, 24) + '.webp'
 
 function compareData(before, after, changed) {
@@ -53,7 +53,7 @@ function compareData(before, after, changed) {
         }
         assert.deepEqual(project(previous.data), project(current.data), '交付切换改变了主板内容 ' + slug)
       }
-    } else assert(changed.includes('catalog/platforms/index.json'), '未登记新增平台 ' + slug)
+    } else assert(Object.hasOwn(platforms,slug) && platforms[slug].adapter === slug, '未登记新增平台 ' + slug)
     audit[slug] = result
   }
   return audit
@@ -62,6 +62,10 @@ function compareData(before, after, changed) {
 function inspect(run, release, candidate) {
   const current = new Map(), objects = new Map()
   const receipts = new Map()
+  const live = bindings(release), prior = bindings(release.previousDependencies || {})
+  const expected = new Set()
+  for (const b of Object.values(live))
+    for (const obj of evidence('receipts', b.receiptSha256).objects) expected.add(obj.sha256)
   function lookup(key, hash) {
     if (!receipts.has(key)) {
       const record = evidence('receipts', key)
@@ -87,7 +91,7 @@ function inspect(run, release, candidate) {
           let hash
           if (variant.source === 'r2-v1') {
             hash = variant.sha256
-            const obj = lookup(primary ? release.receiptSha256 : release.previousDependencies?.receiptSha256, hash)
+            const obj = lookup((primary ? live : prior)[slug].receiptSha256, hash)
             assert(obj?.publicVerified && obj.storeVerified && obj.w === w && obj.h === h, '外图缺少有效回读记录 ' + key)
             if (primary) objects.set(hash, obj.bytes)
           } else {
@@ -108,7 +112,7 @@ function inspect(run, release, candidate) {
     }
   }
   assert.deepEqual([...current.keys()].sort(), Object.keys(release.modes).sort(), '当前平台清单错误')
-  if (candidate && objects.size) assert.equal(objects.size, evidence('receipts', release.receiptSha256).objects.length)
+  if (candidate) assert.deepEqual(new Set(objects.keys()),expected)
   return { release, current, objects }
 }
 
@@ -167,22 +171,25 @@ function compare({ before, a, b, release, changed }) {
   }
 }
 
-// Archived receipts remain reproducible offline. Fresh activation is also
-// checked against the public workflow metadata on pull requests.
+// Content-addressed historical evidence and local receipts are verified offline.
 const release = JSON.parse(fs.readFileSync(new URL('../release.json',import.meta.url)))
-if (release.receiptSha256) {
-  const ref = process.env.CATALOG_BASE || 'HEAD'
-  assert(/^(?:HEAD|[a-f0-9]{40})$/.test(ref))
-  const before = execFileSync('git',['show',ref+':catalog/release.json'],{maxBuffer:8e6})
-  if (release.receiptSha256 !== JSON.parse(before).receiptSha256) {
-    assert.equal(release.parentReleaseSha256,sha(before),'验真后发布基线已更新')
-    const slugs = Object.keys(release.delivery).filter(k => ['dual','remote'].includes(release.delivery[k]))
-    const mode = release.delivery[slugs[0]]
-    const receipt = verifyBinding(registry(slugs, mode === 'remote' ? release.receiptSha256 : undefined),release,mode,true)
-    if (process.env.GITHUB_ACTIONS === 'true') {
-      await requireRun({id:receipt.run,head:receipt.toolCommit,attempt:receipt.attempt,
-        label:'receipt-'+release.receiptSha256})
-    }
-  }
-}
+const ref = process.env.CATALOG_BASE || 'HEAD'
+assert(/^(?:HEAD|[a-f0-9]{40})$/.test(ref))
+const atBase = name => execFileSync('git',['show',ref+':catalog/'+name+'.json'],{maxBuffer:8e6})
+const before = atBase('release')
+const baselineRelease = JSON.parse(before)
+checkTransition(release,baselineRelease,sha(before))
+// A rotation may drop unsafe dependencies, but cannot substitute evidence
+// for a retained platform or introduce an unrelated previous payload.
+const unchanged = sha(before) === sha(fs.readFileSync(new URL('../release.json',import.meta.url)))
+const previous = unchanged ? baselineRelease.previousDependencies : baselineRelease
+const pins = bindings(previous)
+for (const [slug,binding] of Object.entries(bindings(release.previousDependencies || {})))
+  assert.deepEqual(binding,pins[slug],'前版图集凭证与基线不符 ' + slug)
+const allowed = new Set(unchanged ? previous.files : Object.keys(previous.current))
+for (const key of release.previousDependencies?.files || [])
+  assert(allowed.has(key),'前版文件并非来自对应基线 ' + key)
+const oldPolicy = JSON.parse(atBase('media/policy')), rules = policy()
+for (const k of ['revokedHashes','revokedRelations'])
+  assert(oldPolicy[k].every(v => rules[k].includes(v)), '撤权清单不可缩减')
 checkSite({ baseline, compare })

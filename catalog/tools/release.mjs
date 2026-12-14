@@ -5,9 +5,11 @@ import path from 'node:path'
 import { parseArgs } from 'node:util'
 import assert from 'node:assert/strict'
 import { root, read, platforms, buildData, sha } from './data.mjs'
-import { policy, digest, registry, verifyBinding, evidence, sourceFile, regular, inspectVariant } from './media-plan.mjs'
+import { policy, digest, sourceFile, regular, inspectVariant } from './media-plan.mjs'
 import { preserve, physical, installSnapshot, recover } from './media-history.mjs'
-import { engine, valid } from '../src/catalog.ts'
+import { valid } from '../src/catalog.ts'
+import { bindings, candidateBinding, checkPlatform } from './media-bindings.mjs'
+import { directoryEntry, sourceNote, escapeHTML } from './directory.mjs'
 
 const {
   values: { platform, media, check, delivery: target, receipt, recover: restore },
@@ -44,21 +46,30 @@ if (!check) {
   modes[platform] = media
   delivery[platform] = target || (media === 'approved' ? 'local' : 'none')
 } else assert(!media && !platform && !target && !receipt, '检查模式禁止更改交付选项')
-const enabled = Object.keys(modes).filter(s => modes[s] === 'approved')
-const remote = enabled.filter(s => ['dual','remote'].includes(delivery[s]))
-const key = receipt ?? old.receiptSha256
-const reg = enabled.length ? registry(enabled, enabled.every(s => delivery[s] === 'remote') ? key : undefined) : null
-const external = {}
-if (remote.length) {
-  assert(remote.length === enabled.length && new Set(remote.map(s => delivery[s])).size === 1, '外部对象须联合验收')
-  assert(key, '缺少成功清单')
-  const e = evidence('receipts', key)
-  Object.assign(external, { receiptSha256:key, planSha256:e.planSha256 })
-  const fresh = key !== old.receiptSha256
-  if (check) assert.deepEqual(external,{receiptSha256:old.receiptSha256,planSha256:old.planSha256})
-  verifyBinding(reg, {...external, parentReleaseSha256:fresh ? previousHash : old.parentReleaseSha256},
-    delivery[remote[0]],fresh)
-} else assert(!receipt, '本地模式不接收外部记录')
+const previousBindings = bindings(old)
+const verified = {}
+assert(!receipt || (media === 'approved' && target === 'remote'), '只有外图模式接收新收据')
+for (const slug of Object.keys(modes).sort()) {
+  const mode = delivery[slug]
+  if (modes[slug] === 'off') {
+    assert.equal(mode,'none')
+    continue
+  }
+  assert.equal(modes[slug],'approved')
+  if (slug === 'am5') assert.equal(mode,'remote','AM5 仅交付已验真的远程大图')
+  const fresh = slug === platform && Boolean(receipt)
+  const binding = ['remote','dual'].includes(mode)
+    ? fresh ? candidateBinding(receipt,previousHash) : previousBindings[slug]
+    : undefined
+  checkPlatform(slug,mode,binding,fresh)
+  if (fresh) {
+    const proof = JSON.parse(regular('.work/public-' + receipt + '.json'))
+    const time = Date.parse(proof.checked)
+    assert(proof.receipt === receipt && proof.parent === previousHash && proof.slug === slug &&
+      time <= Date.now() && time >= Date.now() - 86400000, '请对当前候选执行公开复验')
+  }
+  if (binding) verified[slug] = binding
+}
 if (rules.legacy === 'retire' && old.legacyPolicy !== 'retire')
   assert(target === 'remote' && old.delivery?.[platform] === 'dual' && receipt, '必须先经过双份观察和单独审批')
 const save = (p, s) => {
@@ -133,11 +144,11 @@ save(output + '/assets/vue-license.txt', fs.readFileSync(root + 'node_modules/vu
 const entries = [],
   inputs = {}
 const imageHashes = new Map()
-for (const slug of Object.keys(modes).sort()) {
+for (const slug of Object.keys(modes).sort((a,b) => Number(b === 'lga1700') - Number(a === 'lga1700') || a.localeCompare(b))) {
   assert(['off', 'approved'].includes(modes[slug]))
   const content = buildData(slug, modes[slug] === 'approved', imageHashes, delivery[slug])
   const data = valid(JSON.parse(content), slug, true)
-  engine(data)
+  entries.push(directoryEntry(data))
   const json = 'data/' + slug + '.' + sha(content).slice(0, 16) + '.json'
   inputs[slug] = data.source.sha256
   save(output + '/' + json, content)
@@ -150,41 +161,24 @@ for (const slug of Object.keys(modes).sort()) {
         const destination = output + '/images/' + pic.file
         if (!exists(destination)) save(destination, bytes)
       }
-  const { name, description } = platforms[slug]
+  const { name } = platforms[slug]
   save(
     dir + '/' + slug + '/index.md',
     template('page', {
       slug,
-      name,
+      name: escapeHTML(name),
       json,
       entry: entry.file,
       style: entry.css[0],
-      author: data.source.attribution,
-      date: data.source.asOf,
+      source: sourceNote(data),
     }),
-  )
-  entries.push(
-    '**[' +
-      name +
-      ' 主板参数查询](/motherboard/' +
-      slug +
-      '/)**  \n' +
-      description +
-      ' · ' +
-      data.boards.length +
-      ' 款  \n来源为 ' +
-      data.source.attribution +
-      '，原表于 ' +
-      data.source.asOf +
-      ' 停更。',
   )
 }
 save(dir + '/index.md', template('index', { entries: entries.join('\n\n') }))
 const current = scan(dir)
 
-const core = {modes, inputs, delivery, ...external, legacyPolicy:rules.legacy, withdrawalsSha256:digest(rules), current}
+const core = {modes, inputs, delivery, bindings:verified, legacyPolicy:rules.legacy, withdrawalsSha256:digest(rules), current}
 const same = Object.keys(core).every(k => digest(core[k]) === digest(old[k] ?? null))
-if (remote.length && !same) assert(receipt && receipt !== old.receiptSha256,'引用变更须重新验真')
 const history = preserve({old, live, dir, current, same, delivery, rules, save})
 const release = { ...core, parentReleaseSha256:same ? old.parentReleaseSha256 : previousHash, ...history }
 validate(dir,release)

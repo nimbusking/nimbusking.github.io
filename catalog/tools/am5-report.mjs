@@ -1,0 +1,60 @@
+import assert from 'node:assert/strict'
+import { buildData, read } from './data.mjs'
+
+const get = name => read('platforms/am5/' + name)
+const tableRow = values => '| ' + values.map(v => String(v).replaceAll('|', '\\|')
+  .replace(/[\r\n]+/g, ' / ').replaceAll('<','&lt;')).join(' | ') + ' |'
+const match = (b, key, n) => b.normalized[key] === n
+
+export function report() {
+  const data = JSON.parse(buildData('am5'))
+  const fields = get('fields'), decisions = get('review').profiles
+  const edits = get('overrides').edits, held = get('held-links')
+  const lines = [
+    '# AM5 参数审核记录', '',
+    '[维护步骤](AM5_DATA.md) · [审核决定](platforms/am5/review.json) · [隔离索引](platforms/am5/held-links.json) · [校订](platforms/am5/overrides.json)', '',
+    '由 `node catalog/tools/corrections.mjs --platform am5` 生成。来源为 ' + data.source.attribution +
+      ' 的三张工作表。工作簿 SHA-256 为 `' + data.source.sha256 + '`。', '',
+    '每条记录属于一个 CPU 视图。“待确认”按行去重，包含地址、辅助列和不同表之间的疑点。资料列按引用次数计数，未进行联网可达性检查。', '',
+    '| 工作表 | 原表版本 | 记录 | 待确认 | 公开资料 | 隔离地址 | 校订 |',
+    '| --- | --- | ---: | ---: | ---: | ---: | ---: |',
+  ]
+  const filters = []
+  for (const [key, p] of Object.entries(data.profiles)) {
+    const rows = data.boards.filter(b => b.profile === key)
+    const approved = rows.reduce((n,b) => n + Object.keys(b.links).length, 0)
+    const omitted = Object.keys(held).filter(id => id.startsWith(key+'!')).length
+    lines.push(tableRow([p.sheet, p.asOf, rows.length, rows.filter(b => Object.keys(b.issues).length).length,
+      approved, omitted, edits.filter(e => e.profile === key).length]))
+    const count = (k,...values) => values.map(x => rows.filter(b => match(b,k,x)).length).join(' / ')
+    filters.push(tableRow([p.sheet, count('wifi','onboard','optional','none','versions','unknown'),
+      count('usb4','listed','unlisted','unknown'), count('bclk','yes','no','unknown'),
+      rows.filter(b => b.normalized.m2_count.value >= 3).length,
+      rows.filter(b => b.normalized.pcb_layers.value === null).length]))
+  }
+  lines.push('', '## 按当前查询规则统计', '',
+    '| 工作表 | 无线自带 / 预留 / 无 / 多版本 / 未确认 | 后置 USB4 列有 / 未列 / 未确认 | 外置时钟有 / 无 / 未确认 | 原表 M.2 基础数 ≥ 3 | PCB 层数未知 |',
+    '| --- | --- | --- | --- | ---: | ---: |', ...filters, '',
+    '## 有证校订', '')
+  if (!edits.length) lines.push('本版未覆盖原表参数。以下审核决定保留原文、说明疑点或隔离不适用的跳转。')
+  for (const e of edits) {
+    lines.push('- ' + data.profiles[e.profile].sheet + '!' + e.cell + ' ' + e.id + '，' + e.reason +
+      '。核对状态 ' + e.confidence + '。[依据](' + e.evidence + ')')
+  }
+  for (const [cpu, p] of Object.entries(data.profiles)) {
+    lines.push('', '## ' + p.sheet + ' 逐项核对', '',
+      '| 原位置 | 稳定编号 | 型号 | 处理 | 说明 |', '| --- | --- | --- | --- | --- |')
+    const rows = new Map(data.boards.filter(b => b.profile === cpu).map(b => [b.row, b]))
+    const events = Object.entries(decisions[cpu].decisions).map(([name, detail]) => {
+      const [, cell, index, kind] = name.match(/^([A-Z]+(\d+))\+(.+)$/)
+      const b = rows.get(Number(index))
+      const f = fields[p.layout].find(f => f.col + b.row === cell)
+      assert(f && detail, name)
+      const result = kind === '附注' ? (detail.status === 'duplicate' ? '重复值' : '原表附注')
+        : kind === '地址' ? '隔离跳转' : '保留原值'
+      return { row:b.row, col:f.i, line:tableRow([cell, b.id, b.raw.model, result, detail.reason ?? detail]) }
+    })
+    lines.push(...events.sort((a,b) => a.row - b.row || a.col - b.col).map(e => e.line))
+  }
+  return [...lines, ''].join('\n')
+}

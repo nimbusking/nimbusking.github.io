@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
-import { equal, val, imageUrl, largeImageUrl, pictureRoles as roles, type Board, type Field } from './catalog.ts'
-const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean }>()
+import { equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
@@ -13,6 +13,9 @@ const groups = computed(() => {
   }
   return groups
 })
+const extra = computed(() => props.boards.map(b => supplements(b, null)))
+const hasExtra = computed(() => extra.value.some(group => group.length) && (!props.diff ||
+  new Set(extra.value.map(group => JSON.stringify(group.map(s => [s.text.trim(), s.status])))).size > 1))
 const gallery = computed(() => roles.map(({ key, label, note }) => ({
   key, label,
   entries: props.boards.map(board => ({
@@ -104,6 +107,11 @@ watch(largeImage, (image, _, cleanup) => {
 }, { flush: 'post' })
 
 function resetImage() {
+  // The retry control and zoom stage disappear on a switch. Move focus to
+  // a persistent control so keyboard navigation stays inside the dialog.
+  if (dialog.value?.open && (document.activeElement === stage.value ||
+      document.activeElement === dialog.value.querySelector('.mb-fallback button')))
+    dialog.value.querySelector<HTMLButtonElement>('.mb-viewer-head button')?.focus({ preventScroll: true })
   attempt.value++
   pointers.clear()
   loaded.value = false
@@ -130,7 +138,11 @@ async function view(board: Board, key: string, thumb?: HTMLImageElement) {
     dialog.value?.showModal()
   }
 }
-defineExpose({ view })
+function dismiss() {
+  if (dialog.value?.open) dialog.value.close()
+  closeImage()
+}
+defineExpose({ view, dismiss })
 
 // Keep the pixel under the gesture centre in place as the image changes size.
 async function zoom(target?: number, from?: { x: number; y: number }, to = from) {
@@ -190,7 +202,9 @@ function shortcuts(e: KeyboardEvent) {
               {{ val(b, 'model') }}
             </button>
             <strong v-else>{{ val(b, 'model') }}</strong>
-            <div class="mb-muted">{{ b.raw.brand }} · 原表第 {{ b.row }} 行 · {{ b.id }}</div>
+            <div class="mb-muted">
+              {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template>原表第 {{ b.row }} 行 · {{ b.id }}
+            </div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
         </tr>
@@ -236,10 +250,21 @@ function shortcuts(e: KeyboardEvent) {
       </tbody>
       <tbody v-for="[name, group] in groups" :key="name">
         <tr>
-          <th class="mb-group" :colspan="boards.length + 1" scope="rowgroup">{{ name }}</th>
+          <th class="mb-group" :colspan="boards.length + 1" scope="rowgroup">
+            {{ name }}
+            <div v-for="note in groupNotes(source, name)" :key="note.cell" class="mb-value mb-alert">
+              {{ note.cell }} 原表说明 · {{ note.text }}
+            </div>
+          </th>
         </tr>
         <tr v-for="f in group" :key="f.key" :data-field="f.key">
-          <th scope="row">{{ f.label }}</th>
+          <th scope="row">
+            {{ f.label }}
+            <details v-for="n in fieldNotes(source, f.key)" :key="n.cell">
+              <summary>原表说明</summary>
+              <span class="mb-value">{{ n.cell }} · {{ n.text }}</span>
+            </details>
+          </th>
           <td v-for="b in boards" :key="b.id">
             <template v-if="f.role === 'reference'">
               <a v-if="b.links[f.key]" :href="b.links[f.key].url" target="_blank" rel="noopener noreferrer"
@@ -248,6 +273,19 @@ function shortcuts(e: KeyboardEvent) {
               <span v-else>{{ val(b, f.key) }} · 未提供可用链接</span>
             </template>
             <span v-else class="mb-value">{{ val(b, f.key) ?? '未提供' }}</span>
+            <div v-if="quantityNote(b, f.key)" class="mb-alert">{{ quantityNote(b, f.key) }}</div>
+            <details v-if="b.runs?.[f.key]">
+              <summary>{{ f.col }}{{ b.row }} 原表已划除</summary>
+              <div class="mb-value">
+                <template v-for="(run, i) in b.runs[f.key]" :key="i">
+                  <del v-if="run.strike"><span class="mb-sr">划除开始</span>{{ run.text }}<span class="mb-sr">划除结束</span></del>
+                  <template v-else>{{ run.text }}</template>
+                </template>
+              </div>
+            </details>
+            <div v-for="s in supplements(b, f.key)" :key="s.cell" class="mb-alert mb-value">
+              {{ s.cell }} 原表附注，待核对 · {{ s.text }}
+            </div>
             <div v-if="b.issues[f.key]" class="mb-alert">{{ f.col }}{{ b.row }} · {{ b.issues[f.key] }}</div>
             <details v-for="n in b.notes[f.key]" :key="n.cell">
               <summary>{{ n.cell }} 批注</summary>
@@ -262,8 +300,19 @@ function shortcuts(e: KeyboardEvent) {
           </td>
         </tr>
       </tbody>
+      <tbody v-if="hasExtra">
+        <tr>
+          <th scope="row">原表附注</th>
+          <td v-for="(group, i) in extra" :key="boards[i].id">
+            <span v-if="!group.length">无附注</span>
+            <div v-for="s in group" :key="s.cell" class="mb-alert mb-value">
+              {{ s.cell }} 未标列名，待核对 · {{ s.text }}
+            </div>
+          </td>
+        </tr>
+      </tbody>
     </table>
-    <p v-if="!groups.size">当前规格与批注完全相同。</p>
+    <p v-if="!groups.size && !hasExtra">当前规格与批注完全相同。</p>
   </div>
   <dialog
     ref="dialog"

@@ -2,17 +2,21 @@
 
 [校订与图片纠偏记录](CORRECTIONS.md) · [逐图核对](IMAGE_REVIEW.md) · [本地验收结果](VERIFICATION.md) · [OpenSpec](../openspec/changes/add-motherboard-catalog/proposal.md)
 
+[AM5 数据维护](AM5_DATA.md) · [AM5 校订与隔离](AM5_CORRECTIONS.md) · [AM5 逐图核对](AM5_IMAGE_REVIEW.md) · [AM5 验收](AM5_VERIFICATION.md) · [AM5 OpenSpec](../openspec/changes/add-am5-motherboard-catalog/proposal.md)
+
 ## 平常写文章
 
 继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel、转码图片或配置 R2 凭据。** 附件继续放在同名目录，重命名时同步正文引用并保留需要兼容的旧文件。主板媒体任务失败不影响文章使用已提交快照发布。
 
-从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录，`/motherboard/lga1700/` 才会加载 Vue、局部样式和一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
+从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录。平台标题指向原始路径，B760、Z790 与三组 CPU 直接打开相应结果。只有进入 `/motherboard/lga1700/` 或 `/motherboard/am5/` 后才会加载 Vue、局部样式和本平台的一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
+
+AM5 首次访问按处理器选表。7000 / 9000 系列查看 Raphael，8700G、8600G、8700F、8400F 查看 Phoenix 1，8500G、8300G 查看 Phoenix 2。同一型号在不同表中的接线或带宽可能不同，不能把三表条数相加当成独立型号数。切表只携带仍适用的条件。收藏、候选与偏好按视图保存，分享链接指定的视图优先，浏览器后退能返回原视图及详情。资料取自各表标明的日期，选购时还需核对修订号、厂商手册和处理器支持列表。
 
 输入型号、品牌或规格，空格分词并取交集。可以试试“微星 DDR5 AX211”或“迫击炮”。同一条件的多个选项取并集，切换条件会回第一页。手机点“筛选条件”展开。选 2 至 4 款进入对比，勾选仅显示差异时会保留不同的限制与批注。点击型号查看 13 组原文、修订说明与资料来源。
 
 切换“图片浏览”可在同一筛选结果下并排看主板和后置接口。可直接分享 `/motherboard/lga1700/?v=1&gallery=1`。点击图片放大，点击型号查看参数。查看器支持原始像素、适合窗口、双击、拖动和双指缩放。键盘可用 `+`、`-`、`1`、`0`，方向键切图，Esc 关闭。部分版本共图，请留意图注。普通列表和技术文章不下载主板图片。图片浏览、详情和对比的缩略图在靠近可视范围时才加载，点击放大后会尽量沿用缩略图预览，直到无损大图解码完成。[各页缩略图大小与首屏实测](VERIFICATION.md)可供排查流量。
 
-分享地址可以还原公开条件。个人收藏、显示偏好和对比候选保存在当前浏览器。仅收藏状态的分享地址排除私人条件。可在页尾“数据与本机设置”中清除本平台记录。导出按当前可见列、排序及全部匹配行生成 UTF-8 BOM CSV。可能触发表格公式的文本会加单引号，前导控制字符会转义。外部软件重存 CSV 后可能丢失保护。
+分享地址可以还原公开条件。个人收藏、显示偏好和对比候选保存在当前浏览器。仅收藏状态的分享地址排除私人条件。可在页尾“数据与本机设置”中清除本平台记录，AM5 也可只清当前视图。导出按当前可见列、排序及全部匹配行生成 UTF-8 BOM CSV。AM5 另带视图、版本、原表行和所选参数的限制。可能触发表格公式的文本会加单引号，前导控制字符会转义。外部软件重存 CSV 后可能丢失保护。
 
 ## 修改主板页面或数据
 
@@ -21,7 +25,8 @@
 ```bash
 npm --prefix catalog ci
 npm --prefix catalog run dev
-# 需要看图时可改用 MEDIA=approved npm --prefix catalog run dev
+PLATFORM=am5 npm --prefix catalog run dev
+PLATFORM=am5 MEDIA=approved npm --prefix catalog run dev
 ```
 
 开发入口在 Vite 输出的本机地址，默认展示 lga1700。正式主题效果以完整 Hexo 构建为准。根目录没有注册 Vue 插件。**下列命令仅用于回退。** 第一条关闭图片，第二条切回同源。继续使用 R2 时请使用下方的收据发布流程。
@@ -33,7 +38,7 @@ npm --prefix catalog run release -- --platform lga1700 --media approved --delive
 
 `release` 先检查工作区的现有清单，在 `catalog/.work/` 生成干净候选，检查后切换 `source/motherboard/` 和 [release.json](release.json)。清单区分当前文件、上版依赖和[冻结的历史资源](media/legacy.json)，同路径只保存一份。未登记文件、手改快照或损坏文件会阻止替换。先从同一已知版本找回对应文件和清单，再重建。不要直接编辑静态包。若切换中断并留下 `catalog/.work/release.pending`，先确认没有任务仍在运行，保留临时目录，执行 `npm --prefix catalog run release -- --recover` 后用 `check:release` 复核。
 
-## 修改校订与更新原表
+## Intel 校订与更新原表
 
 1. 数据源为 Andyskiwis 整理的 Sheet1，原表于 2024-10-09 停更。`platforms/lga1700/fields.json` 按 A 至 BW 定义 75 列。原始 479 行包含被隐藏的 369 行。对同版数据做更正，在 [overrides.json](platforms/lga1700/overrides.json) 中逐条记录原值、目标、单元格、ID、依据和确认程度。不得直接覆盖 `source.json` 中的原值。变更后执行 `node catalog/tools/corrections.mjs` 更新留痕，校对报告中的统计与文字说明。
 2. 只有更新来源才需工作簿。把 `XLSX` 设为仓库外的工作簿路径。运行下列只读抽取命令。输出在 `catalog/.work/lga1700/`，原图不进入文字导入流程。
@@ -51,7 +56,7 @@ sha256sum catalog/platforms/lga1700/source.json
 ```
 
 5. 复查结果后更新 `review.json` 中的 source 摘要，核对归属、原值与版本后再迁移校订。若原图仍在审核，使用无图模式。新输入要同步更新对应的黄金测试与校订记录。
-6. 添加平台时在 `platforms/index.json` 注册唯一 slug、名称和适配器。按现有目录准备字段、别名、稳定身份和版本基准。当前实现只启用 LGA1700 适配器。不同的表格结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本，不能只改平台名套用旧列。按新 slug 运行 release，检查旧平台路由和数据不变。
+6. 添加平台时在 `platforms/index.json` 注册唯一 slug、名称和适配器。按现有目录准备字段、别名、稳定身份和版本基准。当前有 LGA1700 与 AM5 两种适配器。不同的表格结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本，不能只改平台名套用旧列。按新 slug 运行 release，检查旧平台路由和数据不变。
 
 ## 图片独立处理与撤销
 
@@ -65,19 +70,49 @@ npm --prefix catalog run media -- --platform lga1700 --xlsx "$XLSX"
 
 ## 主板图片发布和恢复
 
-**LGA1700 放大图使用 R2（`remote`）。** Git 在 `catalog/platforms/lga1700/images/` 保留缩略图，大图原件单独备份在仓库外。Hexo 只发布 `source/motherboard/` 快照。v2 数据中的 954 处引用对应 857 张 R2 大图。站内保留 857 张缩略图。旧站内大图直链已退役。遇到旧页面无法打开图片时请刷新查询页。站内主板 WebP 上限 600,000,000 B，整站上限 900,000,000 B，均计入兼容文件。R2 另计。普通列表不请求图片。缩略图从站内读取，主动放大才读 `https://img.nimbusk.cc/mb/full/<完整 SHA-256>.webp`。超时 15 秒、解码失败或尺寸不符时可保留预览、重试或关闭，参数不受影响。
+站内只交付核准缩略图。放大图取自 `https://img.nimbusk.cc/mb/full/<完整摘要>.webp`。浏览器只在主动放大时请求大图。每个平台的图片证据由 [release.json](release.json) 的 `bindings[slug]` 记录。页面父清单与图集首次激活的父清单分开保存。单改页面或另一个平台时，校验未变的已有绑定即可。
 
-1. **准备。** 在干净副本执行 `npm --prefix catalog run check:media` 核验缩略图、大图清单及回读收据。存在本地大图时同时复核字节和 RGBA，再用 `MEDIA_DELIVERY=remote npm --prefix catalog run media:plan` 查看本地计划。两者均不上传。新增或替换按新内容摘要生成新键，禁止覆盖旧键。
-2. **本地上传与验真。** [原手动发布工作流](../.github/archived-workflows/media-publish.yml)已归档。GitHub Actions 不再提供 R2 上传入口。新增对象在本地处理，逐一核对存储端和公开域的内容与摘要，再更新快照。旧脚本中的 Actions 写入和签收流程仅用于追溯首批迁移。下文的收据及回退记录对应此前已发布的主板图集。
-3. **放行。** 首批 `complete` 逐一核验存储端和公开 HTTPS 的 857 个对象、954 条关联。样本及分批报告不能发布。用可信运行的计划、收据及核准输入复建候选，核对运行与摘要。首次激活须使用 24 小时内的有效收据，合并前在候选副本执行 `npm --prefix catalog run verify:public` 全量联网复验。通过回归并获准切换后，单独合并媒体 PR，由原 main 部署发布。媒体任务本身不部署。首次双份切换依据[首批全量记录](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49165679420)。本次清理通过[全量只读复验](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49168585554)。后续变更须基于当前主线重新规划。用 `complete` 核对并按需新增对象，只读复验用 `recheck`。将匹配的计划和收据置于 `catalog/media/plans/` 和 `catalog/media/receipts/` 后，使用 `npm --prefix catalog run release -- --platform lga1700 --media approved --delivery remote --receipt "$K"` 重建，`K` 为该次收据文件的完整 SHA-256。按候选清单核对快照后再提 PR。
-4. **兼容和回收。** [本次决定](https://github.com/nimbusking/nimbusking.github.io/pull/9)批准跳过建议的 30 天观察，按 [retire](media/policy.json) 从 Pages 移出 857 张站内大图及 5 份旧依赖，共 535,307,582 B。只清理前一份清单中的过期文件。新图集仍需单独决定兼容期与退役范围。仅新域名无法转发旧主站路径。不得直接清空 WebP、删除核准输入或自动清桶。
-5. **回退与撤图。** 将备份中的大图放回 `catalog/platforms/lga1700/images/`，核对摘要后在最新文章基线上用上方 `local` 命令重建获准同源图集。上传、双份发布和同源恢复都需要实际原件。同源恢复后若需再次启用外图，先确认全部应保留的本地图已恢复，再在保留撤权列表的前提下将策略切回 `retain`，清空 retirementApproval 并再次生成 `local` 快照。检查通过后以该基线重新走首期双份验真流程。容量不足改用 `off`，已承诺的旧链仍计入预算。仍超限则停止发布，保留上一有效站点。单条撤图将记录从 `items` 移至 `omitted`，保留定位和原因，并在策略 `revokedRelations` 登记 `目标ID:图种`，共图的有效引用保留。全局禁止还须核查所有关联、缩略图和大图，登记 `revokedHashes`。同步校订记录和测试，复核被退役的旧 JSON。任何恢复都不得绕过撤权或覆盖新文章。外部对象清理、缓存处置另行审批。
+### 复现 AM5 图集
 
-详见[发布与回退手册](../openspec/changes/integrate-r2-blog-media/runbook.md)和[数据契约](../openspec/changes/integrate-r2-blog-media/data-contract.md)。
+1. 先完成[三表核准](AM5_DATA.md)。执行下列第一条命令，按[逐图报告](AM5_IMAGE_REVIEW.md)核对 `media-candidate.json`、原图、位置、型号、图种和版本。AM5 的原始位置以视图和绘图序号区分。原表同格多图或跨行锚点不能代替实物审核。采用项写入 `media.json` 的 items，其余写入 omitted。Git 图池只保存 items 对应的缩略图。工作簿、原图和大图不入库。
+2. 在仓库外的独占目录保存原件及成品。目录权限 0700，文件权限 0600。原图用 `xl/media/` 下的文件名平放，成品位于 `images/<摘要前24位>.webp`。每项都是独立普通文件。工具默认查找 `/mnt/soft/doc/am5-media-<工作簿 SHA-256 前16位>`，可为三个本机命令传同一 `--backup "$DIR"`。缺少工作区成品时用原表重新生成，或按已核准的完整摘要从备份复原到 `catalog/.work/am5/images/`。
+3. 第二条命令核对整份清单与备份，输出计划摘要 H。计划涵盖 AM5 目录的所有 JSON、注册项、工具、对象和关系，以及父清单。此步不读密钥。平台输入变化后要重新规划。
+
+```bash
+npm --prefix catalog run media -- --platform am5 --xlsx "$XLSX"
+node catalog/tools/local-media.mjs plan --platform am5
+```
+
+### 本机传输与公开复验
+
+确认公开范围和计划后，根据[本地插件配置](../tools/local-r2/README.md)明确启用。仅在可信本机执行。文章扫描器始终排除主板，已归档的 Actions 上传工作流不参与。下列两条命令按用途选一条。第一条只条件新建确认不存在的对象。第二条禁止写入，适用于已有完整图集。失败保留旧站点，重跑会重新探测并全量复验。
+
+```bash
+node catalog/tools/local-media.mjs complete --platform am5 --plan "$H"
+node catalog/tools/local-media.mjs recheck --platform am5 --plan "$H"
+```
+
+用双端全量成功后得到的收据摘要 K 执行下列步骤。第一条只读候选的公开大图。成功标记保存在被忽略的 `catalog/.work/`，用于本机首次启用。无参数的 `verify:public` 只复验已激活平台。首次、更换和关闭后重新启用都要求 24 小时以内的逐对象证据，且父清单未变。公开复验不签发双端收据。须单独复核可信本机报告、计划和审核决定，摘要只能核对内容一致性。
+
+```bash
+npm --prefix catalog run verify:public -- --platform am5 --receipt "$K"
+npm --prefix catalog run release -- --platform am5 --media approved --delivery remote --receipt "$K"
+npm --prefix catalog run check:release
+```
+
+若首次交付前核验时窗已过，保留正在审核的数据、图片清单、工具与撤权。先在独立副本从当前对照提交恢复成套的 `catalog/release.json` 与 `source/motherboard/`，再运行 plan、只读 recheck、候选公开复验和首次 release。每次首次激活只从相应基线生成一次正式快照。不要用尚未合入的临时快照充当父清单。已在基线生效且输入不变的图集可继续离线重建。
+
+### 日常重建与回退
+
+- 确认图片绑定未变后，重建页面用 `npm --prefix catalog run release -- --platform am5 --media approved --delivery remote`，无需重传。入口按清单的 modes 渲染。要关闭 AM5 图片并保留三表，使用 `npm --prefix catalog run release -- --platform am5 --media off`。Intel 同理。未交付的注册平台不进目录。
+- 前版依赖由 `previousDependencies.files` 与 `previousDependencies.bindings` 一起保护。缺文件或收据时从同一版本恢复完整的一组，先核对摘要。旧 Intel 单值收据只读保留，现行 remote 对应 `a918ebc2…`，历史 dual 对应 `db09e97b…`。逐项重建原注册表及原策略，继续检查当前撤权。不得用于新激活。原 857 件大图的[退役决定](https://github.com/nimbusking/nimbusking.github.io/pull/9)只适用于原有范围。
+- 单条撤图将该项移入 omitted，保留原始位置与原因，移除目标和变体，在[策略](media/policy.json)的 revokedRelations 登记 `目标ID:图种`。禁用字节时把完整摘要写入 revokedHashes，核对所有共图、缩略图及兼容版本。重新审核、验真受影响的平台，或先切换无图。禁止用旧 JSON 恢复被撤引用。远端清理与缓存处理另行决定。
+- 若需完整撤销首次引入，恢复前一份一致的工程、数据、注册表、清单和主板快照，保留后续其他平台修正及撤权。不要回退文章树。中断恢复用上文的 `--recover`。本地演练只在一次性副本构造测试证据。
 
 ## 验证和发布
 
 ```bash
+npm run test:r2
 npm --prefix catalog test
 npm --prefix catalog run check:media
 npm --prefix catalog run check:release

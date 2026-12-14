@@ -1,0 +1,1719 @@
+{
+  "raphael": [
+    {
+      "col": "A",
+      "i": 1,
+      "key": "chipset",
+      "label": "芯片组",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "A9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "B",
+      "i": 2,
+      "key": "form_factor",
+      "label": "板型",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "B10"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "C",
+      "i": 3,
+      "key": "brand",
+      "label": "品牌",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "D9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "D",
+      "i": 4,
+      "key": "model",
+      "label": "主板型号",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "D9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "E",
+      "i": 5,
+      "key": "board_image",
+      "label": "主板图片区域",
+      "group": "基本信息",
+      "role": "image",
+      "headers": [
+        "D9"
+      ]
+    },
+    {
+      "col": "F",
+      "i": 6,
+      "key": "pair_7950x",
+      "label": "搭配 7950X（作者推断）",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "F9"
+      ]
+    },
+    {
+      "col": "G",
+      "i": 7,
+      "key": "tier",
+      "label": "Tier（作者定位）",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "G9"
+      ]
+    },
+    {
+      "col": "H",
+      "i": 8,
+      "key": "board_size",
+      "label": "规格与尺寸",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "H6"
+      ]
+    },
+    {
+      "col": "I",
+      "i": 9,
+      "key": "pcb_layers",
+      "label": "PCB 层数",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "I6"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "J",
+      "i": 10,
+      "key": "io_audio_armor",
+      "label": "I/O 与音频区装甲",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "J6"
+      ]
+    },
+    {
+      "col": "K",
+      "i": 11,
+      "key": "gap_k",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "L",
+      "i": 12,
+      "key": "cpu_power_connectors",
+      "label": "CPU 供电接口",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "L6"
+      ]
+    },
+    {
+      "col": "M",
+      "i": 13,
+      "key": "pwm_controller",
+      "label": "PWM 控制器",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "M6"
+      ]
+    },
+    {
+      "col": "N",
+      "i": 14,
+      "key": "actual_phases",
+      "label": "实际总相数",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "N8"
+      ]
+    },
+    {
+      "col": "O",
+      "i": 15,
+      "key": "virtual_phases",
+      "label": "虚拟总相数",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "O8"
+      ]
+    },
+    {
+      "col": "P",
+      "i": 16,
+      "key": "vcore_phases",
+      "label": "Vcore 核心供电相",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "P9"
+      ]
+    },
+    {
+      "col": "Q",
+      "i": 17,
+      "key": "phase_separator",
+      "label": "供电加号",
+      "group": "供电",
+      "role": "separator",
+      "headers": [
+        "Q9"
+      ]
+    },
+    {
+      "col": "R",
+      "i": 18,
+      "key": "soc_phases",
+      "label": "SoC 供电相",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "R9"
+      ]
+    },
+    {
+      "col": "S",
+      "i": 19,
+      "key": "vcore_mosfet",
+      "label": "Vcore 每相 MOSFET",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "S7"
+      ]
+    },
+    {
+      "col": "T",
+      "i": 20,
+      "key": "soc_mosfet",
+      "label": "SoC 每相 MOSFET",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "T7"
+      ]
+    },
+    {
+      "col": "U",
+      "i": 21,
+      "key": "vrm_cooling",
+      "label": "供电散热",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "U7"
+      ]
+    },
+    {
+      "col": "V",
+      "i": 22,
+      "key": "gap_v",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "W",
+      "i": 23,
+      "key": "debug_indicators",
+      "label": "诊断灯与数码显示",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "W7"
+      ]
+    },
+    {
+      "col": "X",
+      "i": 24,
+      "key": "bios_count",
+      "label": "BIOS 数量",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "X7"
+      ]
+    },
+    {
+      "col": "Y",
+      "i": 25,
+      "key": "flash_bios",
+      "label": "Flash BIOS",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "Y7"
+      ]
+    },
+    {
+      "col": "Z",
+      "i": 26,
+      "key": "clear_cmos",
+      "label": "清除 CMOS",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "Z7"
+      ]
+    },
+    {
+      "col": "AA",
+      "i": 27,
+      "key": "dimm_slots",
+      "label": "内存插槽数量",
+      "group": "内存",
+      "role": "value",
+      "headers": [
+        "AA6"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AB",
+      "i": 28,
+      "key": "memory_frequency",
+      "label": "最大标称频率（Granite / Raphael）",
+      "group": "内存",
+      "role": "value",
+      "headers": [
+        "AB6"
+      ]
+    },
+    {
+      "col": "AC",
+      "i": 29,
+      "key": "gap_ac",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AD",
+      "i": 30,
+      "key": "pcie_x16_count",
+      "label": "PCIe x16 长槽数量",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AD8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AE",
+      "i": 31,
+      "key": "pcie_x16_reinforced",
+      "label": "长槽加固情况",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AE8"
+      ]
+    },
+    {
+      "col": "AF",
+      "i": 32,
+      "key": "pcie_x16_generations",
+      "label": "长槽各代数量",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AF8"
+      ]
+    },
+    {
+      "col": "AG",
+      "i": 33,
+      "key": "pcie_x16_bandwidth",
+      "label": "长槽带宽与共享条件",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AF8"
+      ]
+    },
+    {
+      "col": "AH",
+      "i": 34,
+      "key": "pcie4_x4",
+      "label": "PCIe 4.0 x4 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AH7"
+      ]
+    },
+    {
+      "col": "AI",
+      "i": 35,
+      "key": "pcie3_x4",
+      "label": "PCIe 3.0 x4 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AI7"
+      ]
+    },
+    {
+      "col": "AJ",
+      "i": 36,
+      "key": "pcie4_x1",
+      "label": "PCIe 4.0 x1 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AJ7"
+      ]
+    },
+    {
+      "col": "AK",
+      "i": 37,
+      "key": "pcie3_x1",
+      "label": "PCIe 3.0 x1 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AK7"
+      ]
+    },
+    {
+      "col": "AL",
+      "i": 38,
+      "key": "pcie_layout",
+      "label": "PCIe 槽位明细",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AL6"
+      ]
+    },
+    {
+      "col": "AM",
+      "i": 39,
+      "key": "gap_am",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AN",
+      "i": 40,
+      "key": "sata_count",
+      "label": "SATA III 接口数量",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AN8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AO",
+      "i": 41,
+      "key": "sata_right_angle",
+      "label": "90° SATA 接口",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AO8"
+      ]
+    },
+    {
+      "col": "AP",
+      "i": 42,
+      "key": "sata_non_native",
+      "label": "非原生 SATA 接口",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AP8"
+      ]
+    },
+    {
+      "col": "AQ",
+      "i": 43,
+      "key": "m2_count",
+      "label": "M.2 Key-M 插槽数量",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AQ8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AR",
+      "i": 44,
+      "key": "m2_heatsinks",
+      "label": "M.2 散热片覆盖",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AR8"
+      ]
+    },
+    {
+      "col": "AS",
+      "i": 45,
+      "key": "m2_layout",
+      "label": "M.2 槽位明细",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AS8"
+      ]
+    },
+    {
+      "col": "AT",
+      "i": 46,
+      "key": "gap_at",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AU",
+      "i": 47,
+      "key": "wifi",
+      "label": "无线网络",
+      "group": "网络",
+      "role": "value",
+      "headers": [
+        "AU6"
+      ]
+    },
+    {
+      "col": "AV",
+      "i": 48,
+      "key": "ethernet",
+      "label": "有线网络",
+      "group": "网络",
+      "role": "value",
+      "headers": [
+        "AV6"
+      ]
+    },
+    {
+      "col": "AW",
+      "i": 49,
+      "key": "audio_jacks",
+      "label": "3.5 mm 音频接口数",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AW7"
+      ]
+    },
+    {
+      "col": "AX",
+      "i": 50,
+      "key": "spdif",
+      "label": "S/PDIF",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AX7"
+      ]
+    },
+    {
+      "col": "AY",
+      "i": 51,
+      "key": "audio_codec_dac",
+      "label": "音频编解码器及 DAC",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AY6"
+      ]
+    },
+    {
+      "col": "AZ",
+      "i": 52,
+      "key": "gap_az",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "BA",
+      "i": 53,
+      "key": "displayport",
+      "label": "DP 输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BA6"
+      ]
+    },
+    {
+      "col": "BB",
+      "i": 54,
+      "key": "hdmi",
+      "label": "HDMI 输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BB6"
+      ]
+    },
+    {
+      "col": "BC",
+      "i": 55,
+      "key": "usb_c_video",
+      "label": "Type-C 视频输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BC6"
+      ]
+    },
+    {
+      "col": "BD",
+      "i": 56,
+      "key": "vga",
+      "label": "VGA 等显示输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BD6"
+      ]
+    },
+    {
+      "col": "BE",
+      "i": 57,
+      "key": "rear_io_image",
+      "label": "后置 I/O 挡板图",
+      "group": "后置 I/O",
+      "role": "image",
+      "headers": [
+        "BE6"
+      ]
+    },
+    {
+      "col": "BF",
+      "i": 58,
+      "key": "rear_usb_total",
+      "label": "后置 USB 汇总",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BF7"
+      ]
+    },
+    {
+      "col": "BG",
+      "i": 59,
+      "key": "rear_usb_c",
+      "label": "后置 Type-C",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BG7"
+      ]
+    },
+    {
+      "col": "BH",
+      "i": 60,
+      "key": "rear_usb_a_10g",
+      "label": "后置 Type-A 10G",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BH8"
+      ]
+    },
+    {
+      "col": "BI",
+      "i": 61,
+      "key": "rear_usb_a_5g",
+      "label": "后置 Type-A 5G",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BI8"
+      ]
+    },
+    {
+      "col": "BJ",
+      "i": 62,
+      "key": "rear_usb_a_480m",
+      "label": "后置 Type-A 480M",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BJ8"
+      ]
+    },
+    {
+      "col": "BK",
+      "i": 63,
+      "key": "gap_bk",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "BL",
+      "i": 64,
+      "key": "front_usb_c",
+      "label": "前置 Type-C 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BL7"
+      ]
+    },
+    {
+      "col": "BM",
+      "i": 65,
+      "key": "usb_19pin",
+      "label": "USB 19-pin 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BM7"
+      ]
+    },
+    {
+      "col": "BN",
+      "i": 66,
+      "key": "usb_19pin_right_angle",
+      "label": "19-pin 接针是否转向 90°",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BN7"
+      ]
+    },
+    {
+      "col": "BO",
+      "i": 67,
+      "key": "usb2_9pin",
+      "label": "USB 2.0 9-pin 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BO7"
+      ]
+    },
+    {
+      "col": "BP",
+      "i": 68,
+      "key": "fan_headers",
+      "label": "风扇接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BP6"
+      ]
+    },
+    {
+      "col": "BQ",
+      "i": 69,
+      "key": "rgb_5v",
+      "label": "5V 灯效接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BQ8"
+      ]
+    },
+    {
+      "col": "BR",
+      "i": 70,
+      "key": "rgb_12v",
+      "label": "12V 灯效接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BR8"
+      ]
+    },
+    {
+      "col": "BS",
+      "i": 71,
+      "key": "bclk_generator",
+      "label": "外置 BCLK 时钟发生器",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BS6"
+      ]
+    },
+    {
+      "col": "BT",
+      "i": 72,
+      "key": "dynamic_oc_switcher",
+      "label": "Dynamic OC Switcher 双模超频",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BT6"
+      ]
+    },
+    {
+      "col": "BU",
+      "i": 73,
+      "key": "thunderbolt_header",
+      "label": "雷电扩展卡接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BU6"
+      ]
+    },
+    {
+      "col": "BV",
+      "i": 74,
+      "key": "gap_bv",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "BW",
+      "i": 75,
+      "key": "product_page",
+      "label": "产品主页",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BW6"
+      ]
+    },
+    {
+      "col": "BX",
+      "i": 76,
+      "key": "manual_en",
+      "label": "英文手册",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BX9"
+      ]
+    },
+    {
+      "col": "BY",
+      "i": 77,
+      "key": "manual_zh_cn",
+      "label": "简体中文手册",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BY9"
+      ]
+    },
+    {
+      "col": "BZ",
+      "i": 78,
+      "key": "review_listed",
+      "label": "原表是否列有评测",
+      "group": "参考资料",
+      "role": "value",
+      "headers": [
+        "BZ7"
+      ]
+    },
+    {
+      "col": "CA",
+      "i": 79,
+      "key": "review_1",
+      "label": "评测链接 1",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "CA7"
+      ]
+    },
+    {
+      "col": "CB",
+      "i": 80,
+      "key": "review_2",
+      "label": "评测链接 2",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "CB7"
+      ]
+    },
+    {
+      "col": "CC",
+      "i": 81,
+      "key": "review_3",
+      "label": "评测链接 3",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "CC7"
+      ]
+    }
+  ],
+  "phoenix": [
+    {
+      "col": "A",
+      "i": 1,
+      "key": "chipset",
+      "label": "芯片组",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "A9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "B",
+      "i": 2,
+      "key": "form_factor",
+      "label": "板型",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "B10"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "C",
+      "i": 3,
+      "key": "brand",
+      "label": "品牌",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "D9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "D",
+      "i": 4,
+      "key": "model",
+      "label": "主板型号",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "D9"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "E",
+      "i": 5,
+      "key": "board_image",
+      "label": "主板图片区域",
+      "group": "基本信息",
+      "role": "image",
+      "headers": [
+        "D9"
+      ]
+    },
+    {
+      "col": "F",
+      "i": 6,
+      "key": "pair_7950x",
+      "label": "搭配 7950X（作者推断）",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "F9"
+      ]
+    },
+    {
+      "col": "G",
+      "i": 7,
+      "key": "tier",
+      "label": "Tier（作者定位）",
+      "group": "基本信息",
+      "role": "value",
+      "headers": [
+        "G9"
+      ]
+    },
+    {
+      "col": "H",
+      "i": 8,
+      "key": "board_size",
+      "label": "规格与尺寸",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "H6"
+      ]
+    },
+    {
+      "col": "I",
+      "i": 9,
+      "key": "pcb_layers",
+      "label": "PCB 层数",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "I6"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "J",
+      "i": 10,
+      "key": "io_audio_armor",
+      "label": "I/O 与音频区装甲",
+      "group": "物理特征",
+      "role": "value",
+      "headers": [
+        "J6"
+      ]
+    },
+    {
+      "col": "K",
+      "i": 11,
+      "key": "gap_k",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "L",
+      "i": 12,
+      "key": "cpu_power_connectors",
+      "label": "CPU 供电接口",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "L6"
+      ]
+    },
+    {
+      "col": "M",
+      "i": 13,
+      "key": "pwm_controller",
+      "label": "PWM 控制器",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "M6"
+      ]
+    },
+    {
+      "col": "N",
+      "i": 14,
+      "key": "actual_phases",
+      "label": "实际总相数",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "N8"
+      ]
+    },
+    {
+      "col": "O",
+      "i": 15,
+      "key": "virtual_phases",
+      "label": "虚拟总相数",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "O8"
+      ]
+    },
+    {
+      "col": "P",
+      "i": 16,
+      "key": "vcore_phases",
+      "label": "Vcore 核心供电相",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "P9"
+      ]
+    },
+    {
+      "col": "Q",
+      "i": 17,
+      "key": "phase_separator",
+      "label": "供电加号",
+      "group": "供电",
+      "role": "separator",
+      "headers": [
+        "Q9"
+      ]
+    },
+    {
+      "col": "R",
+      "i": 18,
+      "key": "soc_phases",
+      "label": "SoC 供电相",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "R9"
+      ]
+    },
+    {
+      "col": "S",
+      "i": 19,
+      "key": "vcore_mosfet",
+      "label": "Vcore 每相 MOSFET",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "S7"
+      ]
+    },
+    {
+      "col": "T",
+      "i": 20,
+      "key": "soc_mosfet",
+      "label": "SoC 每相 MOSFET",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "T7"
+      ]
+    },
+    {
+      "col": "U",
+      "i": 21,
+      "key": "vrm_cooling",
+      "label": "供电散热",
+      "group": "供电",
+      "role": "value",
+      "headers": [
+        "U7"
+      ]
+    },
+    {
+      "col": "V",
+      "i": 22,
+      "key": "gap_v",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "W",
+      "i": 23,
+      "key": "debug_indicators",
+      "label": "诊断灯与数码显示",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "W7"
+      ]
+    },
+    {
+      "col": "X",
+      "i": 24,
+      "key": "bios_count",
+      "label": "BIOS 数量",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "X7"
+      ]
+    },
+    {
+      "col": "Y",
+      "i": 25,
+      "key": "flash_bios",
+      "label": "Flash BIOS",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "Y7"
+      ]
+    },
+    {
+      "col": "Z",
+      "i": 26,
+      "key": "clear_cmos",
+      "label": "清除 CMOS",
+      "group": "诊断与恢复",
+      "role": "value",
+      "headers": [
+        "Z7"
+      ]
+    },
+    {
+      "col": "AA",
+      "i": 27,
+      "key": "dimm_slots",
+      "label": "内存插槽数量",
+      "group": "内存",
+      "role": "value",
+      "headers": [
+        "AA6"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AB",
+      "i": 28,
+      "key": "gap_ab",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AC",
+      "i": 29,
+      "key": "pcie_x16_count",
+      "label": "PCIe x16 长槽数量",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AC8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AD",
+      "i": 30,
+      "key": "pcie_x16_reinforced",
+      "label": "长槽加固情况",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AD8"
+      ]
+    },
+    {
+      "col": "AE",
+      "i": 31,
+      "key": "pcie_x16_generations",
+      "label": "长槽各代数量",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AE8"
+      ]
+    },
+    {
+      "col": "AF",
+      "i": 32,
+      "key": "pcie_x16_bandwidth",
+      "label": "长槽带宽与共享条件",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AE8"
+      ]
+    },
+    {
+      "col": "AG",
+      "i": 33,
+      "key": "pcie4_x4",
+      "label": "PCIe 4.0 x4 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AG7"
+      ]
+    },
+    {
+      "col": "AH",
+      "i": 34,
+      "key": "pcie3_x4",
+      "label": "PCIe 3.0 x4 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AH7"
+      ]
+    },
+    {
+      "col": "AI",
+      "i": 35,
+      "key": "pcie4_x1",
+      "label": "PCIe 4.0 x1 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AI7"
+      ]
+    },
+    {
+      "col": "AJ",
+      "i": 36,
+      "key": "pcie3_x1",
+      "label": "PCIe 3.0 x1 插槽",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AJ7"
+      ]
+    },
+    {
+      "col": "AK",
+      "i": 37,
+      "key": "pcie_layout",
+      "label": "PCIe 槽位明细",
+      "group": "PCIe",
+      "role": "value",
+      "headers": [
+        "AK6"
+      ]
+    },
+    {
+      "col": "AL",
+      "i": 38,
+      "key": "gap_al",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AM",
+      "i": 39,
+      "key": "sata_count",
+      "label": "SATA III 接口数量",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AM8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AN",
+      "i": 40,
+      "key": "sata_right_angle",
+      "label": "90° SATA 接口",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AN8"
+      ]
+    },
+    {
+      "col": "AO",
+      "i": 41,
+      "key": "sata_non_native",
+      "label": "非原生 SATA 接口",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AO8"
+      ]
+    },
+    {
+      "col": "AP",
+      "i": 42,
+      "key": "m2_count",
+      "label": "M.2 Key-M 插槽数量",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AP8"
+      ],
+      "sortable": true
+    },
+    {
+      "col": "AQ",
+      "i": 43,
+      "key": "m2_heatsinks",
+      "label": "M.2 散热片覆盖",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AQ8"
+      ]
+    },
+    {
+      "col": "AR",
+      "i": 44,
+      "key": "m2_layout",
+      "label": "M.2 槽位明细",
+      "group": "存储",
+      "role": "value",
+      "headers": [
+        "AR8"
+      ]
+    },
+    {
+      "col": "AS",
+      "i": 45,
+      "key": "gap_as",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AT",
+      "i": 46,
+      "key": "wifi",
+      "label": "无线网络",
+      "group": "网络",
+      "role": "value",
+      "headers": [
+        "AT6"
+      ]
+    },
+    {
+      "col": "AU",
+      "i": 47,
+      "key": "ethernet",
+      "label": "有线网络",
+      "group": "网络",
+      "role": "value",
+      "headers": [
+        "AU6"
+      ]
+    },
+    {
+      "col": "AV",
+      "i": 48,
+      "key": "audio_jacks",
+      "label": "3.5 mm 音频接口数",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AV7"
+      ]
+    },
+    {
+      "col": "AW",
+      "i": 49,
+      "key": "spdif",
+      "label": "S/PDIF",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AW7"
+      ]
+    },
+    {
+      "col": "AX",
+      "i": 50,
+      "key": "audio_codec_dac",
+      "label": "音频编解码器及 DAC",
+      "group": "音频",
+      "role": "value",
+      "headers": [
+        "AX6"
+      ]
+    },
+    {
+      "col": "AY",
+      "i": 51,
+      "key": "gap_ay",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "AZ",
+      "i": 52,
+      "key": "displayport",
+      "label": "DP 输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "AZ6"
+      ]
+    },
+    {
+      "col": "BA",
+      "i": 53,
+      "key": "hdmi",
+      "label": "HDMI 输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BA6"
+      ]
+    },
+    {
+      "col": "BB",
+      "i": 54,
+      "key": "usb_c_video",
+      "label": "Type-C 视频输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BB6"
+      ]
+    },
+    {
+      "col": "BC",
+      "i": 55,
+      "key": "vga",
+      "label": "VGA 等显示输出",
+      "group": "显示输出",
+      "role": "value",
+      "headers": [
+        "BC6"
+      ]
+    },
+    {
+      "col": "BD",
+      "i": 56,
+      "key": "rear_io_image",
+      "label": "后置 I/O 挡板图",
+      "group": "后置 I/O",
+      "role": "image",
+      "headers": [
+        "BD6"
+      ]
+    },
+    {
+      "col": "BE",
+      "i": 57,
+      "key": "rear_usb_total",
+      "label": "后置 USB 汇总",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BE7"
+      ]
+    },
+    {
+      "col": "BF",
+      "i": 58,
+      "key": "rear_usb_c",
+      "label": "后置 Type-C",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BF7"
+      ]
+    },
+    {
+      "col": "BG",
+      "i": 59,
+      "key": "rear_usb_a_10g",
+      "label": "后置 Type-A 10G",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BG8"
+      ]
+    },
+    {
+      "col": "BH",
+      "i": 60,
+      "key": "rear_usb_a_5g",
+      "label": "后置 Type-A 5G",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BH8"
+      ]
+    },
+    {
+      "col": "BI",
+      "i": 61,
+      "key": "rear_usb_a_480m",
+      "label": "后置 Type-A 480M",
+      "group": "后置 I/O",
+      "role": "value",
+      "headers": [
+        "BI8"
+      ]
+    },
+    {
+      "col": "BJ",
+      "i": 62,
+      "key": "gap_bj",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "BK",
+      "i": 63,
+      "key": "front_usb_c",
+      "label": "前置 Type-C 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BK7"
+      ]
+    },
+    {
+      "col": "BL",
+      "i": 64,
+      "key": "usb_19pin",
+      "label": "USB 19-pin 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BL7"
+      ]
+    },
+    {
+      "col": "BM",
+      "i": 65,
+      "key": "usb_19pin_right_angle",
+      "label": "19-pin 接针是否转向 90°",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BM7"
+      ]
+    },
+    {
+      "col": "BN",
+      "i": 66,
+      "key": "usb2_9pin",
+      "label": "USB 2.0 9-pin 接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BN7"
+      ]
+    },
+    {
+      "col": "BO",
+      "i": 67,
+      "key": "fan_headers",
+      "label": "风扇接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BO6"
+      ]
+    },
+    {
+      "col": "BP",
+      "i": 68,
+      "key": "rgb_5v",
+      "label": "5V 灯效接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BP8"
+      ]
+    },
+    {
+      "col": "BQ",
+      "i": 69,
+      "key": "rgb_12v",
+      "label": "12V 灯效接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BQ8"
+      ]
+    },
+    {
+      "col": "BR",
+      "i": 70,
+      "key": "bclk_generator",
+      "label": "外置 BCLK 时钟发生器",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BR6"
+      ]
+    },
+    {
+      "col": "BS",
+      "i": 71,
+      "key": "dynamic_oc_switcher",
+      "label": "Dynamic OC Switcher 双模超频",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BS6"
+      ]
+    },
+    {
+      "col": "BT",
+      "i": 72,
+      "key": "thunderbolt_header",
+      "label": "雷电扩展卡接针",
+      "group": "内部接针与功能",
+      "role": "value",
+      "headers": [
+        "BT6"
+      ]
+    },
+    {
+      "col": "BU",
+      "i": 73,
+      "key": "gap_bu",
+      "label": "辅助列",
+      "group": "分隔",
+      "role": "spacer",
+      "headers": []
+    },
+    {
+      "col": "BV",
+      "i": 74,
+      "key": "product_page",
+      "label": "产品主页",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BV6"
+      ]
+    },
+    {
+      "col": "BW",
+      "i": 75,
+      "key": "manual_en",
+      "label": "英文手册",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BW9"
+      ]
+    },
+    {
+      "col": "BX",
+      "i": 76,
+      "key": "manual_zh_cn",
+      "label": "简体中文手册",
+      "group": "参考资料",
+      "role": "reference",
+      "headers": [
+        "BX9"
+      ]
+    }
+  ]
+}

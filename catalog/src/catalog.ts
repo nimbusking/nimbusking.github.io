@@ -1,3 +1,5 @@
+import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
+
 export type Value = number | string | null
 export type Field = {
   key: string
@@ -47,26 +49,54 @@ export function largeImageUrl(image: Picture['large']) {
   if ('file' in image && localImage(image, true)) return imageUrl(image.file)
   throw Error('图片来源异常')
 }
+export type Notes = Record<string, { text: string; cell: string }[]>
 export type Board = {
   id: string
   row: number
   raw: Record<string, Value>
-  notes: Record<string, { text: string; cell: string }[]>
+  notes: Notes
+  profile?: CpuProfile
+  runs?: Record<string, { text: string; strike: boolean }[]>
+  supplements?: { sheet: string; cell: string; text: string; key: string | null; status: string }[]
   links: Record<string, { url: string; source: string }>
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean }>
   media?: Record<string, Picture>
-  normalized: Record<string, string | { value: number | null; status: string }>
+  normalized: Record<string, string | { value: number | null; status: string; onCard?: number }>
 }
 export type Data = {
   schemaVersion: number
   platform: string
   name: string
-  source: { attribution: string; asOf: string }
-  hosts: string[]
+  profile?: CpuProfile
+  source: { attribution: string; asOf: string } & Partial<ProfileInfo>
+  hosts: string[] | Am5Catalog['hosts']
   aliases: { brands: Record<string, string>; forms: Record<string, string>; series: Record<string, string> }
   fields: Field[]
   boards: Board[]
+}
+export type Payload = Data | Am5Catalog
+
+// Keep full platform data available to release checks. Only the projected view
+// enters the search index, comparison and URL decoder.
+export function project(data: Payload, profile?: CpuProfile): Data {
+  if (!('contract' in data)) {
+    if (profile) throw Error('该平台没有 CPU 视图')
+    return data
+  }
+  if (!profile || !Object.hasOwn(data.profiles, profile)) throw Error('请选择 CPU 视图')
+  const info = data.profiles[profile]
+  return {
+    platform: data.platform,
+    schemaVersion: data.schemaVersion,
+    name: data.name,
+    source: { ...data.source, ...info },
+    profile,
+    hosts: data.hosts,
+    aliases: data.aliases,
+    fields: data.layouts[info.layout],
+    boards: data.boards.filter(b => b.profile === profile),
+  }
 }
 export const labels: Record<string, string> = {
   chipset: '芯片组',
@@ -75,6 +105,8 @@ export const labels: Record<string, string> = {
   slots: '内存槽',
   brand: '品牌',
   wifi: '无线',
+  usb4: '后置 USB4',
+  bclk: '外置时钟',
   m2Min: '板载 M.2',
   sataMin: 'SATA',
   pcbMin: 'PCB 层数',
@@ -105,6 +137,19 @@ export const mins: Record<string, string> = {
   x16Min: 'pcie_x16_count',
 }
 export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'review']
+export function publicQuery(params: URLSearchParams) {
+  return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
+    'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
+}
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'usb4', 'bclk', 'review']
+const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
+const states: Record<string, string> = {
+  listed: '列有',
+  unlisted: '未列',
+  unknown: '未确认',
+  yes: '有',
+  no: '无',
+}
 export const short: Record<string, string> = {
   dimm_slots: '插槽',
   m2_count: 'M.2',
@@ -113,9 +158,11 @@ export const short: Record<string, string> = {
   model: '型号',
   pcb_layers: 'PCB',
   pcie_x16_count: '长槽',
+  pcie_x16_bandwidth: '长槽带宽',
   sata_count: 'SATA',
 }
 export type State = {
+  cpu?: CpuProfile
   q: string
   filters: Record<string, string[]>
   sort: string
@@ -129,13 +176,14 @@ export type State = {
   ids: string[]
   diff: boolean
 }
-export function initial(): State {
+export function initial(cpu?: CpuProfile): State {
   return {
+    ...(cpu && { cpu }),
     q: '',
     filters: {},
     sort: '',
     desc: false,
-    cols: [...defaultCols],
+    cols: cpu ? [...am5Cols] : [...defaultCols],
     page: 1,
     size: 20,
     gallery: false,
@@ -145,13 +193,47 @@ export function initial(): State {
     diff: false,
   }
 }
-export const val = (b: Board, k: string) => (b.links[k] ? b.raw[k] : (b.edits?.[k]?.value ?? b.raw[k]))
+export function val(b: Board, k: string) {
+  if (b.links[k]) return b.raw[k]
+  const edit = b.edits?.[k]
+  if (edit) return edit.value
+  const parts = b.runs?.[k]
+  return parts ? effectiveText(parts) : b.raw[k]
+}
+export const supplements = (b: Board, key: string | null) =>
+  b.supplements?.filter(s => s.key === key && s.status !== 'duplicate') ?? []
+
+// The note on AZ5 / AY5 covers the merged display-output heading. Its
+// storage key is the first column, even when that column is hidden.
+export const groupNotes = (source: Data['source'], group: string) =>
+  group === '显示输出' ? source.headers?.displayport ?? [] : []
+export const fieldNotes = (source: Data['source'], key: string) =>
+  key === 'displayport' ? [] : source.headers?.[key] ?? []
+
+// The AM5 sheet counts some bundled DIMM modules in the base M.2 total.
+// Its separately listed "by card" maximum never enters numeric filtering.
+export function quantityNote(b: Board, k: string) {
+  if (!b.profile) return ''
+  if (k === 'm2_count' && String(val(b, 'm2_layout')).includes('DIMM_1&2位于附赠Gen-Z.2 Card上'))
+    return '基础数含配套 Gen-Z.2 卡'
+  const n = b.normalized[k]
+  if (k === 'sata_count' && typeof n === 'object' && n.value === null && n.onCard !== undefined)
+    return '扩展卡 ' + n.onCard + '，板载未确认'
+  return ''
+}
 export function show(b: Board, k: string) {
   if (k === 'wifi') return wireless[String(b.normalized.wifi)]
   const n = b.normalized[k]
+  const note = quantityNote(b, k)
+  if (note && k === 'sata_count') return note
   if (typeof n === 'object' && n && 'value' in n && n.value !== null)
-    return String(n.value) + (n.status === 'conditional' || b.notes[k] ? '*' : '')
-  return val(b, k) ?? '未提供'
+    return String(n.value) + (n.status === 'conditional' || b.notes[k] ? '*' : '') + (note ? '（' + note + '）' : '')
+  const text = val(b, k) ?? '未提供'
+  if (b.profile && typeof text === 'string' && !['model', 'brand'].includes(k)) {
+    const [line, ...more] = text.trim().split(/\r?\n/)
+    return line + (more.length ? ' …' : '') + ((b.notes[k] || b.issues[k]) && !line.includes('*') ? '*' : '')
+  }
+  return text
 }
 export function equal(boards: Board[], k: string) {
   const tidy = (x: Value) => (typeof x === 'string' ? x.replace(/\s+/g, ' ').trim() : x)
@@ -159,50 +241,38 @@ export function equal(boards: Board[], k: string) {
     new Set(
       boards.map((b) =>
         JSON.stringify([
+          tidy(b.raw[k]),
           tidy(val(b, k)),
           b.normalized[k],
+          quantityNote(b, k),
           b.notes[k]?.map((n) => tidy(n.text)),
+          b.runs?.[k]?.map(r => [tidy(r.text), r.strike]),
+          supplements(b, k).map(s => [s.status, tidy(s.text)]),
           b.links[k]?.url,
-          b.issues[k],
+          tidy(b.issues[k]),
+          b.edits?.[k] && [tidy(b.edits[k].reason), b.edits[k].evidence],
         ]),
       ),
     ).size === 1
   )
 }
-export function valid(data: Data, platform: string, strictMedia = false, onInvalidMedia?: () => void) {
+export function valid(data: Payload, platform: string, strictMedia = false, onInvalidMedia?: () => void) {
   if (
     (data?.schemaVersion !== 1 && data?.schemaVersion !== 2) ||
     data.platform !== platform ||
-    !data.boards.length ||
-    data.fields.length !== 64 ||
-    new Set(data.fields.map((f) => f.key)).size !== 64 ||
+    !Array.isArray(data.boards) || !data.boards.length ||
     new Set(data.boards.map((b) => b.id)).size !== data.boards.length
   )
     throw Error('数据版本不兼容')
-  const url = (s: string) => {
-    const u = new URL(s)
-    if (
-      !['https:', 'http:'].includes(u.protocol) ||
-      !data.hosts.includes(u.hostname) ||
-      u.username ||
-      u.password ||
-      (u.port && u.host !== 'download.maxsun.com.cn:8443') ||
-      /[\s\\<>"\x00-\x1f]/.test(s)
-    )
-      throw Error('链接异常')
+  if ('contract' in data) validateAM5(data)
+  else {
+    if (platform !== 'lga1700' || data.fields.length !== 64 ||
+        new Set(data.fields.map(f => f.key)).size !== 64 || !Array.isArray(data.hosts))
+      throw Error('数据版本不兼容')
+    validateIntel(data, data.hosts)
   }
   let sanitized: Board[] | undefined
   for (const [index, b] of data.boards.entries()) {
-    if (
-      !new RegExp('^' + platform + '-\\d{6}$').test(b.id) ||
-      !b.normalized ||
-      !b.raw.model ||
-      data.fields.some((f) => !Object.hasOwn(b.raw, f.key)) ||
-      !data.aliases.brands[String(b.normalized.brand)]
-    )
-      throw Error('记录不完整')
-    Object.values(b.links).forEach((l) => url(l.url))
-    Object.values(b.edits || {}).forEach((e) => url(e.evidence))
     if (b.media === undefined) continue
     const entries = b.media && typeof b.media === 'object' && !Array.isArray(b.media)
       ? Object.entries(b.media) : []
@@ -218,9 +288,37 @@ export function valid(data: Data, platform: string, strictMedia = false, onInval
   onInvalidMedia?.()
   return { ...data, boards: sanitized }
 }
+function validateIntel(data: Data, hosts: string[]) {
+  const url = (s: string) => {
+    const u = new URL(s)
+    if (
+      !['https:', 'http:'].includes(u.protocol) ||
+      !hosts.includes(u.hostname) ||
+      u.username ||
+      u.password ||
+      (u.port && u.host !== 'download.maxsun.com.cn:8443') ||
+      /[\s\\<>"\x00-\x1f]/.test(s)
+    )
+      throw Error('链接异常')
+  }
+  for (const b of data.boards) {
+    if (
+      !/^lga1700-\d{6}$/.test(b.id) ||
+      !b.normalized ||
+      !b.raw.model ||
+      data.fields.some((f) => !Object.hasOwn(b.raw, f.key)) ||
+      !data.aliases.brands[String(b.normalized.brand)]
+    )
+      throw Error('记录不完整')
+    Object.values(b.links).forEach((l) => url(l.url))
+    Object.values(b.edits || {}).forEach((e) => url(e.evidence))
+  }
+}
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')
 export function engine(data: Data) {
+  const dimensions = data.profile ? am5Facets : facets
+  const filterLabels: Record<string, string> = data.profile ? { ...labels, m2Min: '原表 M.2 基础数' } : labels
   const byId = new Map(data.boards.map((b) => [b.id, b]))
   const hasMedia = data.boards.some((b) => pictureRoles.some(({ key }) => b.media?.[key]))
   const fields = new Map(data.fields.map((f) => [f.key, f]))
@@ -236,8 +334,9 @@ export function engine(data: Data) {
   const index = new Map(
     data.boards.map((b) => {
       const terms = data.fields
-        .filter((f) => f.role !== 'reference')
+        .filter((f) => f.role !== 'reference' && !(data.profile && ['pair_7950x', 'tier', 'review_listed'].includes(f.key)))
         .map((f) => compact(String(val(b, f.key) ?? '')))
+      if (data.profile) terms.push(String(b.normalized.form))
       const model = compact(String(val(b, 'model')))
       for (const [key, name] of Object.entries(data.aliases.series))
         if (model.includes(compact(key))) terms.push(compact(name))
@@ -247,18 +346,21 @@ export function engine(data: Data) {
   const choice = (b: Board, k: string) =>
     k === 'review' ? (Object.keys(b.issues).length ? 'pending' : 'clear') : String(b.normalized[k])
   const options: Record<string, string[]> = {}
-  for (const k of facets) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
-  options.review = ['pending']
+  for (const k of dimensions) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
+  options.review = options.review.includes('pending') ? ['pending'] : []
   for (const [k, key] of Object.entries(mins)) {
     const max = Math.max(...data.boards.map((b) => numeric(b, key) ?? 0))
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
   }
-  function label(k: string, x: string) {
+  function label(k: string, x: string, compact = false) {
     switch (k) {
       case 'brand':
         return data.aliases.brands[x]
       case 'wifi':
         return wireless[x]
+      case 'usb4':
+      case 'bclk':
+        return compact ? states[x] : labels[k] + ' ' + states[x]
       case 'review':
         return '待确认'
       case 'form':
@@ -266,7 +368,7 @@ export function engine(data: Data) {
       case 'slots':
         return x + ' 槽'
       default:
-        return Object.hasOwn(mins, k) ? labels[k] + ' ≥ ' + x : x
+        return Object.hasOwn(mins, k) ? filterLabels[k] + ' ≥ ' + x : x
     }
   }
   function numeric(b: Board, k: string) {
@@ -295,7 +397,7 @@ export function engine(data: Data) {
       )
       if (failed.length > 1) continue
       if (!failed.length) result.push(b)
-      for (const k of facets)
+      for (const k of dimensions)
         if (!failed.length || failed[0][0] === k) {
           const key = choice(b, k)
           counts[k][key] = (counts[k][key] || 0) + 1
@@ -322,7 +424,7 @@ export function engine(data: Data) {
     return { result, counts }
   }
   function decode(params: URLSearchParams, rev: string, warn: (msg: string) => void) {
-    const s = initial(),
+    const s = initial(data.profile),
       get = (key: string) => params.get(key) || ''
     if (get('v') && get('v') !== '1') {
       warn('分享链接版本不支持，已恢复默认视图')
@@ -365,14 +467,15 @@ export function engine(data: Data) {
       if (s.ids.length >= 2) {
         s.view = 'compare'
         s.diff = get('diff') === '1'
-      }
+      } else if (data.profile) s.ids = [] // Restore this CPU's local selection on fallback.
     }
     return s
   }
-  return { byId, fields, options, label, query, decode, hasMedia }
+  return { byId, fields, options, label, filterLabels, query, decode, hasMedia, dimensions }
 }
 export function encode(s: State, rev: string) {
   const p = new URLSearchParams({ v: '1', rev })
+  if (s.cpu) p.set('cpu', s.cpu)
   if (s.gallery) p.set('gallery', '1')
   if (s.q) p.set('q', s.q)
   for (const k of Object.keys(labels)) for (const v of [...(s.filters[k] || [])].sort()) p.append(k, v)
@@ -391,7 +494,7 @@ export function encode(s: State, rev: string) {
   }
   return p.toString()
 }
-export function csv(boards: Board[], columns: Field[]) {
+export function csv(boards: Board[], columns: Field[], source?: Data['source']) {
   const cell = (v: Value) => {
     let t = String(v ?? '')
     if (/^[\s\u200b-\u200f]*[=+\-@]/.test(t.normalize('NFKC'))) t = "'" + t
@@ -400,19 +503,30 @@ export function csv(boards: Board[], columns: Field[]) {
     )
     return '"' + t.replaceAll('"', '""') + '"'
   }
+  const field = (b: Board, f: Field) => {
+    const k = f.key
+    if (f.role === 'reference') return b.links[k]?.url || b.issues[k] || '未提供'
+    const details = [b.issues[k], quantityNote(b, k)]
+    if (source?.sheet) {
+      details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
+      if (b.edits?.[k]) details.push(b.edits[k].reason)
+    }
+    const note = details.filter(Boolean).join('。')
+    return note ? (val(b, k) ?? '未提供') + '（' + note + '）' : val(b, k)
+  }
+  const header = (f: Field) => {
+    if (!source?.headers) return f.label
+    const notes = [...groupNotes(source, f.group), ...fieldNotes(source, f.key)]
+    return f.label + notes.map(n => '（表头 ' + n.cell + ' · ' + n.text + '）').join('')
+  }
   return (
     '\uFEFF' +
     [
-      columns.map((f) => f.label),
-      ...boards.map((b) =>
-        columns.map((f) =>
-          f.role === 'reference'
-            ? b.links[f.key]?.url || b.issues[f.key] || '未提供'
-            : b.issues[f.key]
-              ? (val(b, f.key) ?? '未提供') + '（' + b.issues[f.key] + '）'
-              : val(b, f.key),
-        ),
-      ),
+      [...(source?.sheet ? ['CPU 视图', '原表版本', '原行号'] : []), ...columns.map(header)],
+      ...boards.map(b => [
+        ...(source?.sheet ? [source.sheet, source.asOf, b.row] : []),
+        ...columns.map(f => field(b, f)),
+      ]),
     ]
       .map((r) => r.map(cell).join(','))
       .join('\r\n') +

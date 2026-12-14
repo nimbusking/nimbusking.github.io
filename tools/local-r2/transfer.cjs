@@ -46,7 +46,7 @@ function privateFile(root, file) {
   }
 }
 
-function signer(root, config, env) {
+function credentials(root, config, env) {
   const names = [config.account_id_env, config.access_key_id_env, config.secret_access_key_env]
   const fileKey = config.credentials_file_env
   check(new Set([...names, fileKey]).size === 4 &&
@@ -67,18 +67,38 @@ function signer(root, config, env) {
   }
   check(values.every((v, i) => typeof v === 'string' && v.length === (i === 2 ? 64 : 32) && /^[a-f0-9]+$/.test(v)),
     'R2 凭据缺失或格式无效')
-  const identity = { account: values[0], id: values[1], parent: values[2] }
-  return (object, method) => signed(identity, object, method)
+  return { account: values[0], id: values[1], parent: values[2] }
+}
+
+function signer(root, config, env) {
+  const identity = credentials(root,config,env)
+  return (object,method) => signed(identity,object,method,false)
+}
+
+// No profile or prefix switch on the article signer. The motherboard
+// client can only access exact keys from its already validated batch.
+function motherboardSigner(root, config, env, objects, readOnly) {
+  check(config.enable === true, '本机上传未开启')
+  const allowed = new Set(objects)
+  const identity = credentials(root,config,env)
+  return (object,method) => {
+    check(allowed.has(object) && (!readOnly || method !== 'PUT'), '图集对象或操作未获准')
+    return signed(identity,object,method,true)
+  }
 }
 
 // Follow tools/post-media/transfer.mjs, but scope each temporary JWT to
 // one validated object. A read cannot use the token issued for a PUT.
-function signed({ account, id, parent }, o, method) {
+function signed({ account, id, parent }, o, method, motherboard) {
   const put = method === 'PUT'
   const writable = /^posts\/v1\/[a-f0-9]{64}\.(?:jpg|png|webp|gif)$/.test(o.key) ||
     /^files\/v2\/[a-f0-9]{64}\/[a-f0-9]{64}\.(?:pdf|zip|7z|xmind|mmap|csv)$/.test(o.key)
   const legacy = !put && o.readOnly && require('../post-media/downloads.json').files.some(row => row.key === o.key)
-  check(['HEAD', 'GET', 'PUT'].includes(method) && ((writable && !o.readOnly) || legacy), '拒绝未授权的存储操作')
+  const allowed = motherboard
+    ? /^[a-f0-9]{64}$/.test(o.hash) && o.key === 'mb/full/' + o.hash + '.webp' &&
+      o.mime === 'image/webp' && !o.disposition && !(o.readOnly && put)
+    : (writable && !o.readOnly) || legacy
+  check(['HEAD', 'GET', 'PUT'].includes(method) && allowed, '拒绝未授权的存储操作')
   const host = account + '.r2.cloudflarestorage.com'
   const now = new Date()
   const iat = Math.floor(now.getTime() / 1000)
@@ -115,7 +135,7 @@ function signed({ account, id, parent }, o, method) {
 
 // Native HTTPS leaves redirects and encoded responses untouched. Bound error
 // XML separately. Never retain an error body or request headers as evidence.
-function request({ method, url, headers, body, bytes, timeout }) {
+function request({ method, url, headers, body, bytes, timeout, captureWebp }) {
   return new Promise((resolve, reject) => {
     const req = https.request(url, {
       method, headers, agent: false, signal: AbortSignal.timeout(timeout),
@@ -144,10 +164,10 @@ function request({ method, url, headers, body, bytes, timeout }) {
             resolve(result) // No digest or error code. Validation fails closed.
             return
           }
-          if (errorXML) chunks.push(chunk)
+          if (errorXML || captureWebp) chunks.push(chunk)
           else hash.update(chunk)
         }
-        if (errorXML) result.body = Buffer.concat(chunks)
+        if (errorXML || captureWebp) result.body = Buffer.concat(chunks)
         else Object.assign(result, { size, hash: hash.digest('hex') })
         resolve(result)
       } catch (error) {
@@ -231,4 +251,4 @@ async function pool(config, objects, options, task, setup) {
   if (failure) throw failure
 }
 
-module.exports = { base, cache, check, sha, signer, pool }
+module.exports = { base, cache, check, sha, signer, motherboardSigner, pool }

@@ -25,14 +25,15 @@ export default defineConfig({
             res.end(fs.readFileSync(root + 'platforms/' + slug + '/images/' + file))
             return
           }
-          if (req.url?.split('?')[0] === '/') {
+          const route = req.url?.split('?')[0]
+          if (route === '/' || route === '/motherboard/' + slug + '/') {
             res.setHeader('Content-Type', 'text/html;charset=utf-8')
             res.end(
-              '<!doctype html><meta name="viewport" content="width=device-width"><main style="max-width:960px;margin:32px auto" id="mb-catalog" data-platform="' +
+              '<!doctype html><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width"><main style="max-width:960px;margin:32px auto" id="mb-catalog" data-platform="' +
                 slug +
                 '" data-src="' +
                 src +
-                '"></main><script type="module" src="/src/main.ts"></script>',
+                '"><p>搜索、筛选与对比需要启用 JavaScript。<a href="/motherboard/">返回平台目录</a></p></main><script type="module" src="/src/main.ts"></script>',
             )
             return
           }
