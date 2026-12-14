@@ -22,7 +22,14 @@ const catalogPath = (k) =>
 // The initial local dry run may only have untracked catalog files. After integration,
 // ordinary edits to shared files should still run the paired builds.
 const initial = !git('ls-tree', '--name-only', sourceRef, '--', 'source/motherboard').trim()
-const catalogChange = initial || changed.some(catalogPath)
+// These checks validate the blog as well. Updating shared checks and docs
+// alongside the blog doesn't change the catalog, its inputs or its workflow.
+const sharedFiles = new Set([
+  'catalog/README.md',
+  'catalog/tools/site.mjs', 'catalog/tools/site-posts.mjs', 'catalog/tools/site-snapshot.mjs',
+  'catalog/tests/site.test.mjs', 'catalog/tests/site.spec.ts',
+])
+const catalogChange = initial || changed.some(k => catalogPath(k) && !sharedFiles.has(k))
 if (catalogChange)
   assert.deepEqual(
     changed.filter(
@@ -63,7 +70,13 @@ const release = JSON.parse(releaseBytes)
 function generate(dir, snapshot, stage) {
   const started = Date.now()
   fs.mkdirSync(dir)
-  cp(deps, dir + 'node_modules')
+  // The four site icons shadow NexT defaults. With fewer post assets, the two
+  // builds can register these routes in opposite orders. Use the site's files
+  // in both fixtures and still compare every output byte.
+  const icons = ['apple-touch-icon-next.png', 'avatar.gif', 'favicon-16x16-next.png', 'favicon-32x32-next.png']
+  const defaults = new Set(icons.filter(name => fs.existsSync(repo + 'source/images/' + name))
+    .map(name => path.resolve(deps, 'hexo-theme-next/source/images', name)))
+  cp(deps, dir + 'node_modules', src => !defaults.has(path.resolve(src)))
   assert(fs.realpathSync(dir + 'node_modules/.bin/hexo').startsWith(dir + 'node_modules/'), 'Hexo 必须来自博客副本')
   fs.writeFileSync(dir + 'node_modules/hexo-theme-next/layout/_partials/post/post-meta.njk', template)
   for (const name of ['package.json', 'package-lock.json', config, theme, '_config.landscape.yml', 'themes', 'scaffolds', 'source']) {
@@ -121,8 +134,10 @@ function negatives(a, b) {
   const missing = { ...b.files }
   delete missing[Object.keys(missing).find(k => k.startsWith('motherboard/static/data/'))]
   assert.throws(() => checkSnapshot(b.output, missing, release), /新增路由不匹配/)
-  const attachment = Object.keys(b.files).find(k => /^post\/[^/]+\//.test(k))
-  assert.throws(() => compareBlog(a, { ...b, files: { ...b.files, [attachment]: { sha: 'invalid' } } }, false), /旧站文件变化/)
+  // A clean checkout can have no local article attachments after the R2 migration.
+  const asset = Object.keys(b.files).find(k => /^post\/[^/]+\//.test(k)) ?? 'images/favicon-16x16-next.png'
+  assert(b.files[asset] && a.files[asset], '缺少静态文件对照样本')
+  assert.throws(() => compareBlog(a, { ...b, files: { ...b.files, [asset]: { sha: 'invalid' } } }, false), /旧站文件变化/)
   assert.throws(() => sizes({ test: { bytes: 900000001 } }, release), /站点超限/)
 }
 

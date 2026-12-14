@@ -38,8 +38,8 @@ categories: 影视后期
 当照片中阴影面积较多，可以适当通过分离色调中，对阴影部分加一点绿色，来提升照片的亲和度。
 电影感的色调中，比如原片中包含充足的光线时：可以在高光部分添加一点绿色，让原本的日光的冷色弱化一些。阴影中可以添加暖色调，让画面柔和一点。
 来自B站：摄影师EDI（ https://www.bilibili.com/video/BV1Yv411i721 ）的调色分享：
-![调色前](bbf06dfa/AutoCapture_2020-11-08_193408.jpg)
-![调色后](bbf06dfa/AutoCapture_2020-11-08_193451.jpg)
+![调色前](https://img.nimbusk.cc/posts/v1/cab79ca8f21b29f5ae9abd39ac9c1e3b55d3d396a8abed170bb7674e72db6409.jpg)
+![调色后](https://img.nimbusk.cc/posts/v1/4cf4d21d8c58a251b38e6dbc1118b77dd4b866e4568e34e7af043d27c286beed.jpg)
 
 ## 构图相关
 ### Part1
@@ -50,12 +50,12 @@ categories: 影视后期
 横竖共四根分割线将图像分为9块。相交的4个点称之为视觉重点。将图片中呈现的重点元素分布在这4个点周围
 #### “画面做减法”
 概括为“少即是多”，有突出主体的情况下，尽可能精简
-![示例1](bbf06dfa/AutoCapture_2020-11-07_205058.jpg)
+![示例1](https://img.nimbusk.cc/posts/v1/1c0ba7df8913121dd381306a7876c59996a7c5fc17ed2aa33a307b009f3d6e01.jpg)
 
 #### 主体优先
 关键在于是否将主体的展示元素放在视觉的关键点上。
-![示例2](bbf06dfa/AutoCapture_2020-11-07_205412.jpg)
-![示例3](bbf06dfa/AutoCapture_2020-11-07_205450.jpg)
+![示例2](https://img.nimbusk.cc/posts/v1/d5c8417d31b5137429b3444ffbb5f2b36bc5578c2bf041419033996fb47dd5e5.jpg)
+![示例3](https://img.nimbusk.cc/posts/v1/2449c91d7d20347e19da0a683de8cb08be672397ab08ad970b4f0d72b1346639.jpg)
 
 #### 留白
 #### 中心构图

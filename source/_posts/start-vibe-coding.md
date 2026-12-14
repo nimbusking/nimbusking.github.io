@@ -97,7 +97,7 @@ progress.md中用checklist表示模块是否已经完成
 ### 实现
 同样，如果只用一个agent实现所有字模块的内容，就会变得上下文非常繁琐、非常长。
 可以采用多agent配合模式
-![多agent协同](14f9916b/MyCapture_2026-05-28_13-10-13.jpg)
+![多agent协同](https://img.nimbusk.cc/posts/v1/105ad90c76ba2058848fb428f5c109cdbde01f5789d1c0e6509417957a95c6d1.jpg)
 
 这样就形成了，**一个监工agent配合n个编程agent**协同模式进行开发
 这个过程中，我们就可以通过下面的提示词来生成具体的监工与编程agent的提示词：

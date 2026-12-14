@@ -565,7 +565,7 @@ public TransactionAttribute getTransactionAttribute(Method method, @Nullable Cla
 ### TransactionInterceptor 事务拦截处理
 通过 Pointcut 事务切点筛选出来的 Bean，会创建一个代理对象，Bean 内部肯定定义了 @Transactional 注解，如果是**类上定义的 @Transactional 注解，每个方法都需要进行事务处理**。
 **代理对象的事务拦截处理在 TransactionInterceptor 拦截器中**，实现了 MethodInterceptor 方法拦截器，也就是实现了 Object invoke(MethodInvocation invocation) 这个方法
-![TransactionInterceptor集成图](18702fe9/TransactionInterceptor.jpg)
+![TransactionInterceptor集成图](https://img.nimbusk.cc/posts/v1/cdd83d2cb2157892b3852ffb1797777cd6c20bae03858aac5d02540e74c424ad.jpg)
 
 关键代码：
 ```java

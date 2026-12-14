@@ -86,11 +86,11 @@ ALTER TABLE album ADD INDEX m2(album_type_id,country_id);
 ```
 争对一个查询SQL EXPLAIN后的结果如下：
 建立索引m1之后的：
-![EXPLAIN_SQL1](35e48191/EXPLAIN_SQL1.jpg)
+![EXPLAIN_SQL1](https://img.nimbusk.cc/posts/v1/e56d3c73accc7a6fbff402e8b5b77d1c0072341cf9e3b58d348a6f314c5636a7.png)
 建立索引m2之后的：
-![EXPLAIN_SQL2](35e48191/EXPLAIN_SQL2.jpg)
+![EXPLAIN_SQL2](https://img.nimbusk.cc/posts/v1/868790c4591b7c8373b4f135d53d5864531c8090c0cca7f6663f2aab0c633890.png)
 查看所有状态：
-![SHOW_INDEX_STATUS](35e48191/SHOW_INDEX_STATUS.jpg)
+![SHOW_INDEX_STATUS](https://img.nimbusk.cc/posts/v1/92658d2a830f36a5f640cdeab4fbd3c4fc1afc5db78edbcc7faa757ddf5c0559.png)
 
 【技巧】 当在对一个交集表使用多列索引时，尤其是在每一列都有指定值时，交换列的顺序可能会创建出更好的索引。
 多列索引除了优化限制返回的行之外还有更重要的用途。多列索引中最左边的列也可以被当作单一列索引来高效的使用。当这些列被频繁用于聚合操作（即GROUP BY）和排序操作（即ORDER BY操作）时，最左边的列可能也同样可以显著提升性能。
@@ -103,7 +103,7 @@ ALTER TABLE album ADD INDEX m2(album_type_id,country_id);
 示例中表明，包含更多索引的表中插入数据比原始表中插入慢了4倍。虽然是粗略的测试，但是足够表明在**表上添加索引对写操作的性能有直接的影响**
 ##### 重复索引
 在众多索引优化技术中，最简单的就是删除重复索引。例如：一个索引与主码或者某些其他索引的子集相匹配。任何包含在其他索引的最左边部分中的索引都属于重复索引，且不会被使用。示例：
-![duplicate_index](35e48191/duplicate_index.jpg)
+![duplicate_index](https://img.nimbusk.cc/posts/v1/12cb9d6fcb019991dc664a2a6aab874e45a377a2e8461a24d6681cdabcb8f14e.jpg)
 #### DDL影响
 随着表大小的不断增长，对性能的影响也不断加大。根据标准的升级法则，任何DML操作都会导致所有语句被阻塞；档在InnoDB中使用默认的公共表空间配置的时候。MySQL会为你的表创建一份备份。如果表的大小有200GB，那么在执行ALTER TABLE时你需要至少200GB额外的磁盘空间。使用InnoDB时，在执行期间这些额外的磁盘空间会被添加到公共表空间中。这部分磁盘空间在命令完成之后不会被文件系统回收，而是当InnoDB需要额外磁盘空间时在内部被重复利用。
 【技巧】 有一些技巧可以让阻塞操作减少到最低限度。你可以选择使用一个高可用性的容错度搞的**主表复制**技术来支持在线变更表结构。
@@ -128,11 +128,11 @@ InnoDB在非主码索引中使用了主码的值，而不是一个指向主码�
 合理的调整你的索引对于优化来说是非常重要的，尤其是对于高吞吐量的应用程序。及时对执行时间的改进仅仅是数毫秒，蛋对于一个每秒执行1000次的查询来说这也非常有意义的性能提升。
 #### 覆盖索引
 示例：针对一个表只有大约500,000行的数据的一个查询。
-查询示例：![covered_index_sample1](35e48191/covered_index_sample1.jpg)
+查询示例：![covered_index_sample1](https://img.nimbusk.cc/posts/v1/56e22b04ff53f02dcfdd5399837e4d8d6dde2c97fbbaa93ed4284af837926004.jpg)
 增加一列索引之后：
-![covered_index_sample2](35e48191/covered_index_sample2.jpg)
+![covered_index_sample2](https://img.nimbusk.cc/posts/v1/b6d95263230affa7c1b113c5abfe6d4e17265ac81e7694261b1ff0673e392cc0.jpg)
 增加覆盖索引之后：
-![covered_index_sample3](35e48191/covered_index_sample3.jpg)
+![covered_index_sample3](https://img.nimbusk.cc/posts/v1/342c00510133faa1318da59fd58b1d950d990c7c3b94a1d90c9bf27121d77231.jpg)
 上述QEP在Extra列中显示了`Using Index`时，这并不意味着在访问底层表数据时使用到了索引，这表示只有这个索引才是满足查询所有需求的。这种索引可以为大型查询或者频繁执行的查询带来显著的性能提升，它被称之为覆盖索引。
 【技巧】 有很多理由可以说服用户不要在SQL查询中使用`SELECT *`。如果在select语句中只包含那些真正需要的列，就能通过创建合适的索引来获得更好的SQL优化。
 【警告】 创建这些索引只是用来描述确认覆盖索引的过程，但在生产环境中它们可能并不是理想的索引。有余数据集大小有限，我们在这些例子中使用了一个长字符列。随着数据容量的增加，尤其是超过内存和磁盘最大容量的时候，为一个大型列创建索引可能会对系统整体性能有影响。**覆盖索引对于那些使用了很多较小长度的主码和外键约束的大型规范化模式来说是理想的优化方式。**
@@ -153,11 +153,11 @@ ALETER TABLE album
 
 ### 内存相关的系统变量
 全局内存缓冲区
-![whole_memory_buffer](35e48191/whole_memory_buffer.jpg)
+![whole_memory_buffer](https://img.nimbusk.cc/posts/v1/f84e4956db18e932893adf636c3efe34a5a5eeab84eef358d3d4ebfaa86198e5.jpg)
 全局/会话内存缓冲区
-![whole_session_buffer](35e48191/whole_session_buffer.jpg)
+![whole_session_buffer](https://img.nimbusk.cc/posts/v1/c1fcfcb866a8e0c14c7ba0de6cbbf162250d843de321caaffee83fd2b22f8d8c.jpg)
 会话缓冲区
-![session_buffer](35e48191/session_buffer.jpg)
+![session_buffer](https://img.nimbusk.cc/posts/v1/2745307578cd2e863c1e49c9146a25a305e33a26c46183a268f8e623393ddf11.jpg)
 【警告】 这4个缓冲区是以每个线程为基础定义的。在MySQL 5.1以及更高的版本中，`sort_buffer_size`缓冲区的默认值可以在128K/256K~2M之间变化。如果一个缓冲区的大小定义为10M或者100M的话，就会对查询和系统性能产线相反的影响。在没有证据能证明性能提升的情况下，最好的方法时恢复这4个变量的默认值来保证总体内存利用率最大。
 
 
@@ -206,7 +206,7 @@ log_output=FILE
 ```
 
 可以通过SLEEP()出来方便的测试慢查询日志的有效性，这个函数也支持毫秒单位。
-![function_sleep](35e48191/function_sleep.jpg)
+![function_sleep](https://img.nimbusk.cc/posts/v1/c685e2510ec00a969d717c430bc6518bdfa44c4c8b846ac26a4f51b9c8f70800.jpg)
 从结果中可以看到，第一个SELECT SLEEP(0.1)语句没有被记录在慢查询日志中，因为他的执行时间小于long_query_time的阀值。
 #### 二进制日志
 MySQL的二进制日志涵盖了所有非SELECT语句，其中包括DML和DDL语句。这个日志功能可以来提供表级别粒度的语句容量的历史分析。UPDATE和DELETE语句的截取内容能够揭示出潜在的可优化索引。二进制日志功能可以通过下面的MySQL配置命令来启用：
@@ -219,7 +219,7 @@ MySQL提供了mysqlbinlog命令来创建MySQL二进制日志中信息的纯文�
 #### 进程列表
 这个样例进程可以找出当前运行的这些时间很长的或者常用的查询。另外，这个命令还可以提供一些执行SQL语句的内部步骤信息。他还是一个找出执行时间很长从而阻塞了其他SQL语句的DML语句的简单方法。
 以上可以通过State的值为`Locked`来判断
-![show_full_processlist](35e48191/show_full_processlist.jpg)
+![show_full_processlist](https://img.nimbusk.cc/posts/v1/d09880ef72a754128e914bf02fa1b2a23e6e86c8ed7cfdc2d71068c620062c63.jpg)
 你也可以通过命令行工具`mysqladmin`来获得进程列表的信息，语法如下：
 ```shell
 $ mysqladmin -uroot -p [-v] processlist
@@ -233,7 +233,7 @@ mysql> SELECT * FROM INFORMATION_SCHEMA.PROCESSLIST;
 #### 引擎状态
 存储引擎持有的SHOW ENGINE[引擎]STATUS命令提供一些额外的SQL信息。默认包含的MySQL存储引擎中，使用这个命令的是InnoDB。这不是一个理想的SQL语句来源，因为它主要展现其他系统的特性；但出于完整性考虑，还是要有这个功能，**因为这是展示出由于某类错误而执行的SQL语句的唯一途径**。
 `SHOW ENGINE INNODB STATUS`命令可以提供SQL语句的详细信息，包括那些运行的SQL语句以及那些导致外键验证失败或者造成死锁的SQL语句。请看下面示例：
-![show_engine_innodb_status](35e48191/show_engine_innodb_status.jpg)
+![show_engine_innodb_status](https://img.nimbusk.cc/posts/v1/8907a9023c9057b78cd981deb77db2124ca75f38c2f2358ccc08bd95d52be3b4.jpg)
 
 #### MySQL连接器
 很多种类的MySQL连接器提供了截取SQL语句的简便方法，例如：Connector/J
@@ -323,7 +323,7 @@ gender2 ENUM ('Male','Female') NOT NULL
 用CHAR(32)来存储MD5值是一个常见的技巧。如果你的应用程序使用VARCHAR(32)，则对每个值的字符串长度都要花费额外的不必要的开销。这个16进制的值可以使用`UNHEX()`和`HEX()`函数来存储在BINARY(16)数据类型中且更为高效。用这种转换可以让每行占用的存储空间从32字节减少到16字节。
 ### 其他SQL优化
 添加索引能够带来显著的性能提升。然而，对关系型数据库来说，最有效的SQL优化方法是完全删除不需要执行的SQL语句。对于一个高度优化的应用程序来说，占总执行时间最大比重的是网络开销。去除sql语句能够减少应用程序的处理时间。对于sql语句来说，其他必要的步骤还包括解析语句、安全许可检查以及生成查询执行计划。如果其中有不必要的语句，那么这些都会为数据库服务器不必要的负担。可以使用分析功能，在查询执行过程中获得这些步骤的详细时间统计。请看下面的例子：
-![show_profile_source_for_query](35e48191/show_profile_source_for_query.jpg)
+![show_profile_source_for_query](https://img.nimbusk.cc/posts/v1/b36251549d62fcea21d8c9fad27c3bf221a29ebe31d0e816ccbcf355676f3e0b.jpg)
 #### 减少SQL语句
 有一些简单的技巧可以用来减少SQL语句：
 - 删除内容重复的SQL语句
@@ -357,9 +357,9 @@ MySQL查询缓存能够为毒操作频繁的环境带来性能提升，且在不
 
 ##### 改进列
 改进的过程一个重要要求就是按顺序截取指定函数中的所有SQL语句。
-![改进列](35e48191/2019-08-25_105114_ScreenShot013.jpg)
+![改进列](https://img.nimbusk.cc/posts/v1/6b6f3e92f6c51bb3732c7f75c44ba86e434bda176f54375a9ad17dbf141f0eb4.jpg)
 ##### 改进连接操作
-![改进连接操作](35e48191/2019-08-25_105224_ScreenShot014.jpg)
+![改进连接操作](https://img.nimbusk.cc/posts/v1/c098b0d7d4773ca17c94b521c195f027bfd5e198902f3c192c830e488bde4742.jpg)
 ##### 重写子查询
 在某些环境下，查询的性能比直接使用一般的表连接要慢的多。请看下面的示例：
 ```sql
@@ -389,7 +389,7 @@ mysql> EXPLAIN table
 ```
 
 例如：
-![explain_sample](35e48191/explain_sample.jpg)
+![explain_sample](https://img.nimbusk.cc/posts/v1/a663b3dac2ab08a8971cfa110f7e3753bf6441bfae30f94000b6d7c3092bf10a.jpg)
 QEP中每个行的所有列表如下所示：
 - id
 - select_type

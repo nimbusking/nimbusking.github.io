@@ -78,7 +78,7 @@ public interface HandlerMapping {
 
 ```
 先来看一下继承图
-![HandlerMapping继承图](b18da5cf/HandlerMapping.jpg)
+![HandlerMapping继承图](https://img.nimbusk.cc/posts/v1/cc856eeb88726ebbd4327df65e4c7c9b339e3afd0874111964208025bcdcebb6.jpg)
 其中：
 - 蓝色框 AbstractHandlerMapping 抽象类，实现了 **“为请求找到合适的 HandlerExecutionChain 处理器执行链”** 对应的的骨架逻辑，而暴露 `getHandlerInternal(HttpServletRequest request)` 抽象方法，交由子类实现
 - AbstractHandlerMapping 的子类，分成两派，分别是
@@ -248,7 +248,7 @@ public class HandlerExecutionChain {
 
 #### HandlerInterceptor 的实现类
 看一下继承图：
-![HandlerInterceptor继承图](b18da5cf/HandlerInterceptor.png)
+![HandlerInterceptor继承图](https://img.nimbusk.cc/posts/v1/023ca17b2129013f3c92cac36197c5bb7c3f90f08d7c75971b3d9343f0bfea9f.png)
 这里面提几个重要的类：
 ##### MappedInterceptor
 org.springframework.web.servlet.handler.MappedInterceptor，实现 HandlerInterceptor 接口，支持地址匹配的 HandlerInterceptor 实现类

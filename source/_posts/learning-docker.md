@@ -278,7 +278,7 @@ sudo docker run hello-world
 # 如果没有hello-world，docker pull 拉一下
 ```
 
-![docker_status](4f507556/docker_status.jpg)
+![docker_status](https://img.nimbusk.cc/posts/v1/95bd2e97b5fa0544dae2a5f87b4119067501c08244d81ae6767c39696730984b.jpg)
 
 ## Docker基础
 docker官方网站：https://docs.docker.com/
@@ -302,7 +302,7 @@ docker官方网站：https://docs.docker.com/
 | docker inspect      | 查看容器详细信息      |
 
 总结开来，可以用下图所示：
-![Docker命令执行](4f507556/Docker命令执行.jpg)
+![Docker命令执行](https://img.nimbusk.cc/posts/v1/6877d2585721ae9735b83cb387d8d9042ab6dda58b1c9ee251a5697cf2c764e0.jpg)
 
 默认情况下，每次重启虚拟机我们都需要手动启动Docker和Docker中的容器。通过命令可以实现开机自启：
 ```shell
@@ -466,7 +466,7 @@ docker核心围绕：镜像、容器、仓库来构建的
 
 ##### 镜像构建
 直接看图，有下面几种：
-![镜像操作](4f507556/镜像操作.jpg)
+![镜像操作](https://img.nimbusk.cc/posts/v1/57a8ef40594227dbe3110b2c8d192d788dd09b385565ebfeb8187a483384e490.jpg)
 
 ```shell
 # Docker镜像的拉取使用docker pull命令
@@ -514,13 +514,13 @@ CMD ["nginx", "-g", "daemon off"]
 ##### 实现原理
 Docker镜像是由一系列镜像层（layer）组成的，每一层代表了镜像构建过程中的一次提交。
 一个示例：
-![一个镜像分层的示例](4f507556/镜像分层的示例.jpg)
+![一个镜像分层的示例](https://img.nimbusk.cc/posts/v1/f9f07bb4aa37241c399ccb346af8e60a3df90846701471a2f3d1bf77b5c63935.jpg)
 
 #### 容器
 通俗的讲，容器是镜像的运行实体，而镜像是静态的只读文件，容器带有运行时，即容器运行着真正的应用进程。
 容器有初建、运行、停止、暂停和删除五种状态
 在容器内部，无法看到主机上的进程、环境变量、网络等信息
-![容器组成示意图](4f507556/容器组成示意图.jpg)
+![容器组成示意图](https://img.nimbusk.cc/posts/v1/8b7c91dbde47b5b39f1b092358421db0ef8a2faf6727a420b6dc96034fdba318.jpg)
 
 ##### 容器的生命周期
 1. created: 初建状态
@@ -529,14 +529,14 @@ Docker镜像是由一系列镜像层（layer）组成的，每一层代表了镜
 4. paused: 暂停状态
 5. deleted: 删除状态
 
-![容器的生命周期](4f507556/容器的生命周期.jpg)
+![容器的生命周期](https://img.nimbusk.cc/posts/v1/75e618fdb1644e7ddcae152463ba80ebeabce8c7fdde5a67d9c13c0db25bd490.jpg)
 
 
 #### 仓库
 类似于代码仓库，Docker的镜像仓库用来存储和分发Docker镜像，其中可以分为公共镜像仓库和私有镜像仓库。
 
 ### Docker架构
-![Docker架构图](4f507556/docker架构图.jpg)
+![Docker架构图](https://img.nimbusk.cc/posts/v1/4b68a068f548263a18b22ba514e8d754a6e768a60f8c6b7f7986e26010e14843.jpg)
 经典的C/S架构模式，客户端负责发送指令，服务的负责接收和处理指令。
 
 Docker客户端是一种泛称：
@@ -628,7 +628,7 @@ psql -U postgres -W
 ```
 
 输入密码，登录成功
-![登录成功](4f507556/MyCapture_2025-04-28_22-12-55.jpg)
+![登录成功](https://img.nimbusk.cc/posts/v1/825ee5bba674c90c1265f63da0b2bc86511f4e155e2aecff222b70add741b520.jpg)
 
 #### 6. 创建新用户
 根据第五步，先切换到 Linux 用户 postgres，并执行如下 psql。
@@ -643,7 +643,7 @@ GRANT ALL PRIVILEGES ON DATABASE nimbuskdb TO nimbusk;  # 将 testdb 数据库�
 
 #### 7. 客户端链接验证
 这个没啥，找个你常用的链接验证即可
-![Navicat链接验证](4f507556/MyCapture_2025-04-28_22-15-26.jpg)
+![Navicat链接验证](https://img.nimbusk.cc/posts/v1/2a90e8399a34b0de562a7ecb3124363ac44476ee8ca78925eb7296315cee036f.jpg)
 
 
 ### 搭建redis伪集群
@@ -869,9 +869,9 @@ done
 #### 验证安装结果
 浏览器直接访问如下地址：
 http://your_ip:8081/commands/server_stats
-![docker_server_stat1](4f507556/docker_server_stat1.jpg)
-![docker_server_stat2](4f507556/docker_server_stat2.jpg)
-![docker_server_stat3](4f507556/docker_server_stat3.jpg)
+![docker_server_stat1](https://img.nimbusk.cc/posts/v1/34968b51515f0f15d2a3cb0d72b4f2e9b0482637a7bd93d5c5dcac4f6f29bf1e.jpg)
+![docker_server_stat2](https://img.nimbusk.cc/posts/v1/c95c0a773ae5314d491b8cdd228141ceaaeccafa9dc11397b880f1ce1b1a6254.jpg)
+![docker_server_stat3](https://img.nimbusk.cc/posts/v1/c1d92e61f371c5284c41dc7144d187933a2b4ef0593e972338b7b715f3c275f6.jpg)
 
 
 ### 安装MQTT消息中间件
@@ -1063,7 +1063,7 @@ docker-compose up -d
 InfluxDB 2.x 自带功能强大的管理面板。打开浏览器访问：
 `http://<你的服务器IP>:8086`
 如下图所示，就有一个这样的管理页面，有这个就不需要第三方工具了：
-![infuxdb](4f507556/infuxdb.jpg)
+![infuxdb](https://img.nimbusk.cc/posts/v1/baa04dc552f24242a42035654b2ef2facf3a8b009e1a991724aaf7a98f98c016.jpg)
 
 如果你在 `docker-compose` 中配置了 `INIT_MODE`，直接用设置的用户名密码登录即可；如果没有配置，页面会引导你进行首次设置。
 

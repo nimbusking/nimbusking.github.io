@@ -312,7 +312,7 @@ Spring IoC 中 Bean 的加载过程，在整个过程中，Bean 的实例化前�
 
 ## Spring AOP 概述
 先来看看下面这个AOP API相关总览：
-![Spring_AOP_API总览](a46a5ca9/Spring_AOP_API.jpg)
+![Spring_AOP_API总览](https://img.nimbusk.cc/posts/v1/aff825cacfedec17372370b26269f898b128674084f36d7e60e449161cf91425.jpg)
 导图分享链接：https://www.processon.com/view/link/673c6b265b61580d25932440?cid=673c39e7ede085743dbf0e5f
 
 上面这张图片列出了 Spring AOP 涉及到的大部分 API，接下来依次简单看一下主要功能：
@@ -377,7 +377,7 @@ public class AopAutoConfiguration {
 ```
 只要存在 EnableAspectJAutoProxy、Aspect、Advice、AnnotatedElement 四个 Class 对象，且 spring.aop.auto 配置为 true（没有配置则为 true），那么就会加载 AopAutoConfiguration 当前这个 Bean，而内部又使用了 @EnableAspectJAutoProxy 注解，那么表示开启 AOP。
 ### 类图
-![AbstractAutoProxyCreator](a46a5ca9/AbstractAutoProxyCreator.jpg)
+![AbstractAutoProxyCreator](https://img.nimbusk.cc/posts/v1/222d9a31edd8addb2bd63ee619db50634346f3fa0f43ab90cda33130f1518f3e.jpg)
 - 【重点】 `org.springframework.aop.framework.autoproxy.AbstractAutoProxyCreator`：AOP 自动代理的抽象类，完成主要的逻辑实现，提供一些骨架方法交由子类完成
 - `org.springframework.aop.framework.autoproxy.BeanNameAutoProxyCreator`：仅支持指定 `List<String> beanNames` 完成自动代理，需要指定 interceptorNames 拦截器
 - 【重点】 `org.springframework.aop.framework.autoproxy.AbstractAdvisorAutoProxyCreator`：支持从当前 Spring 上下文获取所有 Advisor 对象，存在能应用与 Bean 的 Advisor 则创建代理对象

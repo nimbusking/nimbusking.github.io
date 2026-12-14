@@ -50,7 +50,7 @@ npm install hexo-algolia --save
 关于hexo语法，插件什么的，这里不再赘述，瞅瞅官网什么，再本地init一个测试blog即可，语法不是很复杂。常用的，就那么几个。
 #### github托管源码
 先上我的仓库的图：
-![我的博客源码目录结构](178a5861/github.png)
+![我的博客源码目录结构](https://img.nimbusk.cc/posts/v1/d9b095e48f7b50a847c6d724973e83e7feed2d090475d49d661979384d6a24c5.png)
 
 最主要的就是：source目录下的文章
 其余有几个配置文件，分别说明一下：
@@ -133,12 +133,12 @@ deploy:
 作为一个自建博客，免费方案的这个流量绰绰有余。
 #### 配置大体流程
 注册进入之后，点击左侧Sites选项卡，下面“Add new site”，按照步骤关联github指定仓库接口。
-![新建站点](178a5861/netlify_add_site.png)
+![新建站点](https://img.nimbusk.cc/posts/v1/9424ce2059190ed6b61f37da9b39c4cf6190444b80a707ed54c017ddb1858e26.png)
 
 随后需要在左侧的Domains新增你需要关联的域名，也非常简单，跟着填就行了：
-![新建域名](178a5861/netlify_add_domain1.png)
+![新建域名](https://img.nimbusk.cc/posts/v1/e90827009c403bc0d69d1c5462c608bd9eaf4cd0619b657bd23e38d89f2036a8.png)
 创建好之后，点击进来会看到你的dns记录，这个记录如果你要有其它使用，譬如CDN加速啥的，你可能会用到
-![DNS记录](178a5861/netlify_add_site.png)
+![DNS记录](https://img.nimbusk.cc/posts/v1/9424ce2059190ed6b61f37da9b39c4cf6190444b80a707ed54c017ddb1858e26.png)
 
 ##### 效果
 
@@ -210,10 +210,10 @@ npm install hexo-theme-next@8.21.0
 
 【解决办法】 你本地运行之后，在你的浏览器中直接输入：http://localhost:4000/search.xml
 看看有没有报错，我的就报错了如下图所示：
-![运行报错](178a5861/MyCapture_2026-05-15_16-18-52.jpg) 
+![运行报错](https://img.nimbusk.cc/posts/v1/efb7069f5edb9ddcdfdce01495185c57ee68fc4d35b1e60e554fec20f4da4f54.jpg) 
 
 然后在浏览器中右键将这个search.xml保存到本地，根据这个报错行坐标定位报错行：
-![报错行](178a5861/MyCapture_2026-05-15_17-32-36.jpg)
+![报错行](https://img.nimbusk.cc/posts/v1/d35f21a767144e171cb5ad1bf8e038512002bd45a9d371c1b7d55a83aba7437f.jpg)
 
 **明显就是这行有问题，你看颜色就能直观看出来**
 【问题原因】 这篇文章中用了特殊的xml语法，导致了search.xml存在语法错误了，去文章中修改了就可以了。

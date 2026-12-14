@@ -35,7 +35,7 @@ export function regular(file) {
   return fs.readFileSync(file)
 }
 export function readSource(o) {
-  const file = path.join('source/_posts',o.slug,path.basename(o.path))
+  const file = path.join('media/posts',o.slug,path.basename(o.path))
   const body = regular(file)
   assert(body.length === o.bytes && hash(body) === o.sha256, '核准图片已变化')
   return body

@@ -120,7 +120,7 @@ VMware Workstation Pro 是全球最流行的桌面虚拟化软件之一，它允
 > 💡 如何确认虚拟化是否已启用？
 >
 > 在 Windows 中打开**任务管理器**（`Ctrl + Shift + Esc`），切换到"**性能**"标签页，选中"**CPU**"，查看右下角的"**虚拟化**"状态。如果显示"已启用"，则说明 BIOS 设置正确。如下图所示：
-> ![虚拟化打开](65cd2699/virtual_on.png)
+> ![虚拟化打开](https://img.nimbusk.cc/posts/v1/b3dd77dfc35404a1db8b5ca64850db5c7824b434449f3209e54e6379b1e80390.png)
 
 ### 汉化文件准备
 这里我具体不列举，如果你真的有需要，单独网页检索一下汉化的方式。
@@ -141,7 +141,7 @@ https://profile.broadcom.com/web/registration
 ```
 
 如下图所示：
-![注册页面](65cd2699/broadcom_registration_web.png)
+![注册页面](https://img.nimbusk.cc/posts/v1/8fa97f63f451694c19a8677d3ddd9974c1499f48910d86766a0c3f22ed65aca1.png)
 
 ### 填写注册信息
 
@@ -188,17 +188,17 @@ https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Works
 3. 点击 **"HERE"** 链接跳转到免费产品页面
 
 如下图所示：
-![下载入口](65cd2699/download_click.png)
+![下载入口](https://img.nimbusk.cc/posts/v1/89f4b4a1852ea363ca04cbc0626217ba2c0168f168f05a9fdbb9870cdc2c8b30.png)
 
 ### 选择版本并下载
 
 1. 在免费下载页面找到 **"VMware Workstation Pro"** 并点击
     直接找右下角 
-    ![下载链接](65cd2699/vmware_workstation_pro_download_link.png)
+    ![下载链接](https://img.nimbusk.cc/posts/v1/77b01bd35615274be3a4c4d89f1664e504ac5b776141bcef77e2492fc5f36be1.png)
 2. 选择最新版本 **"VMware Workstation Pro 26H1 for Windows"**（Windows 用户）或 **"for Linux"**（Linux 用户）
-    ![下载版本](65cd2699/download_version.png)
+    ![下载版本](https://img.nimbusk.cc/posts/v1/76dec1b669c1600f10e3b0661b982d35123338d89fb5e81cb76f8e42d9b59181.png)
     点击具体版本页面
-    ![点击版本](65cd2699/click_download_page.png)
+    ![点击版本](https://img.nimbusk.cc/posts/v1/76b936ed4418600556ac8b6c4281834b12f8ea627a16dba683f13c92283cc6a7.png)
 3. 选择具体小版本号（通常选择最新的 Build 即可）
 4. 进入下载详情页后，**先点击蓝色的 "Terms and Conditions" 超链接**阅读条款
 5. 阅读完毕后，勾选 **"I agree to the Terms and Conditions"** 复选框
@@ -213,7 +213,7 @@ https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Works
 ### 下载的时候提示错误
 如果你下载的时候，提示：*Account verification is Pending. Please try after some time.*
 如下图所示：
-![下载验证提醒](65cd2699/download_verify_warning.png)
+![下载验证提醒](https://img.nimbusk.cc/posts/v1/3b8ec9f1d9d0ce2559ca75b5b89b6938d3867949497bf64fdd9dcae3bea20cfa.png)
 用下面的油猴脚本，截止笔者测试日期（2026-06-15）目前能解决：
 
 PS：油猴的具体用法参考我的另外一篇文章：https://nimbusk.cc/b67c451a.html
@@ -319,7 +319,7 @@ VMware Workstation 与 Windows 自带的 Hyper-V 存在冲突。如果 Hyper-V �
 3. 点击"确定"，等待系统完成更改
 4. 根据提示**重启电脑**
 
-![Windows 功能关闭](65cd2699/windows_optionalfeatures.png)
+![Windows 功能关闭](https://img.nimbusk.cc/posts/v1/03f6e14ce5337141a28fa1c1e8aca8d77dea698c7df3c23d52f7efe7f6100304.png)
 
 #### 方法二：通过命令行关闭
 
@@ -649,7 +649,7 @@ Windows 将自动执行以下步骤（约需 10–20 分钟，取决于你的硬
 2. 输入快照名称（如"Clean Install - 2026-06-15"）和描述（如"干净系统+VMware Tools+系统更新完成"）
 3. 点击 **"Take Snapshot"**
 
-![快照管理页面](65cd2699/snapshot.png)
+![快照管理页面](https://img.nimbusk.cc/posts/v1/d95a1754d1ef802b43f6e4387c701f3a1db91b50e5bc9db89bcb861355069223.png)
 
 **恢复快照：**
 - 菜单 **VM → Snapshot → Snapshot Manager**（或按 `Ctrl + M`）
@@ -768,7 +768,7 @@ Windows 将自动执行以下步骤（约需 10–20 分钟，取决于你的硬
 
 ### 遇到安装过程中windows蓝屏
 如果你装win11，不论是business版本镜像，还是LSTC版本镜像，在vmware workstation pro中，启动启动就蓝屏了，或者如下图所示的样子：
-![蓝屏报错](65cd2699/windows_crash_dump_code.png)
+![蓝屏报错](https://img.nimbusk.cc/posts/v1/c6ff5c895327db979014881fa7f31abec60354f0069fef750795d39b95942db2.png)
 
 具体代码是：**Stop code: WHEA_UNCORRECTABLE_ERROR (0x124)**
 这个问题，我目前还没有仔细分析crash的minidump，但是通过我反复比对，基本可以确认，这个就是**底层的兼容性问题**。
@@ -778,7 +778,7 @@ Windows 将自动执行以下步骤（约需 10–20 分钟，取决于你的硬
 解决方案应该有两个：
     - 迁移虚拟镜像目录到固态硬盘上
     - 重新安装镜像，不是通过典型（typical）安装，而是通过自定义（custom）安装，到磁盘格式这一个配置的时候，选SATA模式，如下图所示：
-        ![默认格式nvme](65cd2699/default_nvme.png)
+        ![默认格式nvme](https://img.nimbusk.cc/posts/v1/797988fc2620f214e74ebf2f22bfde405215e8bdedd4018e03cde35ee7c1f2a7.png)
 
 我没试第一个，我是新建的虚拟机系统，我直接删了重新装了，通过第二个方式解决了，没有蓝屏报错自动重启了。
 **如果你遇到了相同的情况，不妨试试看。**

@@ -20,10 +20,10 @@ categories: B站
 ### 笔记
 本篇笔记完全记录一下视频中所陈述的观点，先不讨论其它与否。
 #### 导图全图
-![朋克手机不需要饭圈文化](667d5e1a/朋克手机不需要饭圈文化.jpg)
+![朋克手机不需要饭圈文化](https://img.nimbusk.cc/posts/v1/924f4543e7d09d8033f12f98d419f5ff3331658f49cfa760c751b6bf25395842.jpg)
 #### 思维导图附件
 基于视频整理
-[XMind附件下载](667d5e1a/朋克手机不需要饭圈文化（by 半佛仙人）.xmind)
+[XMind附件下载](https://img.nimbusk.cc/files/v1/58052f7a316ff6256d4b574eb6b4de45b8d6dd44f1f975ab1bc59ce74a4f5b95.xmind)
 
 ### 延伸
 #### 什么是“饭圈”？

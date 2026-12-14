@@ -32,13 +32,13 @@ MyBatis 提供了一级缓存和二级缓存
   在 Executor 执行器（SimpleExecutor）中有一个 Cache 对象中，默认**就是一个 HashMap 存储缓存数据**，执行数据库查询操作前，**如果在一级缓存中有对应的缓存数据，则直接返回，不会去访问数据库**
   默认的缓存区域为SESSION，表示开启一级缓存，可以设置为STATEMENT，执行完查询后会清空一级缓存，所有的数据库更新操作也会清空一级缓存
   - **缺陷：**在多个 SqlSession 会话时，**可能导致数据的不一致性**，某一个 SqlSession 更新了数据而其他 SqlSession 无法获取到更新后的数据，出现数据不一致性，这种情况是不允许出现了，**所以我们通常选择“关闭”一级缓存**
-  ![MyBatis一级缓存示意图](35e49e17/MyBatis一级缓存示意图.jpg)
+  ![MyBatis一级缓存示意图](https://img.nimbusk.cc/posts/v1/c5ab45d5aa3aae0f6e8db1a0632b4effd041ad826f14343cc1db7202b3eb3a7d.jpg)
 - 二级缓存
   在 Executor 执行器（CachingExecutor）中有一个 **TransactionalCacheManager** 对象中，可以在**一定程度上解决**的一级缓存中多个 SqlSession 会话可能会导致数据不一致的问题，就是**将一个 XML 映射文件中定义的缓存对象放在全局对象中，对于同一个 Mapper 接口都是使用这个 Cache 对象，不管哪个 SqlSession 都是使用该 Cache 对象**
   执行数据库查询操作前，如果在二级缓存中有对应的缓存数据，则直接返回，没有的话则去一级缓存中获取，如果有对应的缓存数据，则直接返回，不会去访问数据库
   默认全局开启，需要在每个 XML 映射文件中定义
   - 缺陷：对于不同的 XML 映射文件，如果某个的 XML 映射文件修改了相应的数据，其他的 XML 映射文件获取到的缓存数据就可能不是最新的，也出现了脏读的问题，当然你可以所有的 XML 映射文件都通过`<cache-ref />`来使用同一个 Cache 对象，不过这样太局限了，且缓存的数据仅仅是保存在了本地内存中，**对于当前高并发的环境下是无法满足要求的，所以我们通常不使用MyBatis的缓存**
-  ![MyBatis二级缓存示意图](35e49e17/MyBatis二级缓存示意图.jpg)
+  ![MyBatis二级缓存示意图](https://img.nimbusk.cc/posts/v1/dead96c9932f301eae0199dd8a50800a56f85dd4111217e96a10be7aa08b835d.jpg)
 
 ### #{} 和 ${} 的区别
 两者在 MyBatis 中都可以作为 SQL 的参数占位符，在处理方式上不同
@@ -57,7 +57,7 @@ MyBatis 提供了以下几种动态 SQL 的标签：`<if />、<choose />、<when
 
 **每个 Mapper 接口都会创建一个动态代理对象（JDK 动态代理）**，代理类会拦截接口的方法，找到对应的 MappedStatement 对象，然后执行数据库相关操作
 执行流程如下：
-![Mapper执行流程](35e49e17/Mapper执行流程.jpg)
+![Mapper执行流程](https://img.nimbusk.cc/posts/v1/c184cc1374a39ac01a8d650b3c52e5c904aacdae1385a16825daa253a20bb52f.jpg)
 
 ### 在Spring中Mapper接口是如何被注入的？
 通过 SqlSession 的 `getMapper(Class<T> type)` 方法，可以获取到 Mapper 接口的动态代理对象，那么在 Spring 中是如何将 Mapper 接口注入到其他 Spring Bean 中的呢？
@@ -329,9 +329,9 @@ public abstract class AbstractRoutingDataSource extends AbstractDataSource imple
 
 ## 整体架构
 项目源码结构一览
-![mybatis源码结构](35e49e17/mybatis源码结构.jpg)
+![mybatis源码结构](https://img.nimbusk.cc/posts/v1/12e212e1b51c30dea55df3ca2a7481e58882a240774b4a55745200885de19901.jpg)
 MyBatis 的整体架构分为三层：基础支持层、核心处理层和接口层
-![MyBatis架构图](35e49e17/MyBatis架构图.jpg)
+![MyBatis架构图](https://img.nimbusk.cc/posts/v1/9d5b7d73a190994a712265c58ae7797688b5209fd6885d4cf3643e978633a298.jpg)
 每个模块分层介绍如下：
 ### 接口层
 接口层，**核心为 SqlSession 接口**，该接口定义了 MyBatis 暴露给应用程序调用的 API，也就是上层应用与 MyBatis 交互的桥梁。*接口层在接收到调用请求时，会调用核心处理层的相应模块来完成具体的数据库操作*
@@ -429,7 +429,7 @@ MyBatis支持三种数据源配置，分别为`UNPOOLED、POOLED和JNDI`。内�
 
 ### 加载Mapper接口与映射文件
 我们先看看一个示例的mapper文件
-![mybatis-mapper-xml-sample](35e49e17/mybatis-mapper-xml-sample.jpg)
+![mybatis-mapper-xml-sample](https://img.nimbusk.cc/posts/v1/07fd0ae3c84952bd55880b997498477b440c7d8bf32449b9ab22149f589aa69c.jpg)
 这个过程里面主要涉及下面一些类：
 - **org.apache.ibatis.builder.xml.XMLConfigBuilder**：根据配置文件进行解析，开始Mapper接口与XML映射文件的初始化，生成Configuration全局配置对象
 - **org.apache.ibatis.binding.MapperRegistry**：Mapper接口注册中心，将Mapper接口与其动态代理对象工厂进行保存，这里我们解析到的Mapper接口需要往其进行注册
@@ -652,7 +652,7 @@ public void parse() {
   ```
   这里面呢，就是处理mapper文件的具体步骤。对应的功能也非常清楚，我们就挑常见的继续看看。
   `resultMapElements(List<XNode> list)`方法用于解析`<resultMap />`节点，最后会调用`resultMapElement()`方法逐个解析生成`ResultMap`对象
-  ![XMLMapperBuilder解析mapper文件时序流程](35e49e17/XMLMapperBuilder解析mapper文件时序流程.jpg)
+  ![XMLMapperBuilder解析mapper文件时序流程](https://img.nimbusk.cc/posts/v1/8830e243f6abdfd57025cd3cd8d6d90bc7dc18dabc95443bc6777cafcdb656ca.jpg)
   看看resultMapElements方法：
   ```java
   private ResultMap resultMapElement(XNode resultMapNode, List<ResultMapping> additionalResultMappings,
@@ -841,7 +841,7 @@ public void parseStatementNode() {
 
 ## MyBatis-SQL执行过程
 MyBatis中SQL执行的整体过程如下图所示：
-![MyBatis的SQL执行过程](35e49e17/MyBatis的SQL执行过程.jpg)
+![MyBatis的SQL执行过程](https://img.nimbusk.cc/posts/v1/373a8fb30700c9f3e72371bf5705f6fc9e4b875cceb73ff4689207f491b77b2a.jpg)
 在 SqlSession 中，会将执行 SQL 的过程交由Executor执行器去执行，过程大致如下：
 1. 通过DefaultSqlSessionFactory创建与数据库交互的 SqlSession “会话”，其内部会创建一个Executor执行器对象
 2. 然后Executor执行器通过StatementHandler创建对应的java.sql.Statement对象，并通过ParameterHandler设置参数，然后执行数据库相关操作

@@ -1,7 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { candidates, assetRoute, checkSignature } from '../tools/site-posts.mjs'
-import { routes, sizes } from '../tools/site-snapshot.mjs'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { candidates, assetRoute, checkSignature, isPostAssetURL } from '../tools/site-posts.mjs'
+import { inventory, routes, sizes } from '../tools/site-snapshot.mjs'
 
 test('附件路由按页面解相对路径，保留大小写和同名异目录，仅解码一次', () => {
   const page = 'post/1abc.html'
@@ -15,6 +18,54 @@ test('附件路由按页面解相对路径，保留大小写和同名异目录�
   assert.throws(() => assetRoute('//img.nimbusk.cc/mb/full/invalid.webp', page), /图片域名/)
   assert.deepEqual(candidates('data:image/png;base64,AA== 1x, 图%20A.png 2x'), ['data:image/png;base64,AA==', '图%20A.png'])
   assert.deepEqual(candidates('A.jpg, B.jpg 320w, C.jpg 640w'), ['A.jpg', 'B.jpg', 'C.jpg'])
+})
+
+test('文章只接受精确的图床对象路径，查询串、片段不改变资源归属', () => {
+  const page = 'post/1abc.html'
+  const host = 'https://img.nimbusk.cc/'
+  const hash = 'a0'.repeat(32)
+  const image = host + 'posts/v1/' + hash
+  const file = host + 'files/v1/' + hash
+  for (const ext of ['jpg', 'png', 'gif', 'webp']) {
+    const link = image + '.' + ext + '?a=1&b=2#view'
+    assert(isPostAssetURL(link, true))
+    assert.equal(assetRoute(link, page, true), undefined)
+  }
+  for (const ext of ['pdf', 'zip', '7z', 'xmind', 'mmap', 'csv', 'exe', 'dll']) {
+    const link = file + '.' + ext + '#page=1'
+    assert(isPostAssetURL(link))
+    assert.equal(assetRoute(link, page), undefined)
+    assert.throws(() => assetRoute(link, page, true), /图片域名/)
+  }
+  for (const link of [
+    image + '.pdf', file + '.webp', file + '.xlsx', image + '.png/extra',
+    host + 'mb/full/' + hash + '.webp', image.slice(0, -1) + '.png', image + '0.png',
+    image.replace(hash, hash.toUpperCase()) + '.png', image.replace('v1/', 'v2/../v1/') + '.png',
+    image.replace('https:', '') + '.png', image.replace('https:', 'http:') + '.png',
+    image.replace('img.', 'user@img.') + '.png', image.replace('.cc/', '.cc:443/') + '.png',
+  ]) {
+    assert(!isPostAssetURL(link))
+    assert.throws(() => assetRoute(link, page), /图片域名/)
+  }
+})
+
+test('普通页面允许文章图片及下载，拒绝主板资源、非法图床地址和下载文件作为图片', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'site-inventory-')) + '/'
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
+  const check = html => {
+    fs.writeFileSync(dir + 'index.html', html)
+    return inventory(dir)
+  }
+  const key = 'a'.repeat(64)
+  const image = 'https://img.nimbusk.cc/posts/v1/' + key + '.webp'
+  const file = 'https://img.nimbusk.cc/files/v1/' + key + '.pdf'
+  const board = 'https://img.nimbusk.cc/mb/full/' + key + '.webp'
+  assert(check('<img data-src="' + image + '"><a href="' + file + '#page=2">下载</a>')['index.html'])
+  for (const html of [
+    '<img data-src="' + board + '">', '<img srcset="' + image + ' 1x, ' + board + ' 2x">',
+    "<a href='" + board + "'>", '<img src="' + file + '">', '<img src="' + image + '.bad">',
+    '<div id="mb-catalog">', '<script src="/motherboard/static/app.js">',
+  ]) assert.throws(() => check(html), /index\.html/)
 })
 
 test('旧快照无 legacy 仍有效，新的物理归属不得重复', () => {

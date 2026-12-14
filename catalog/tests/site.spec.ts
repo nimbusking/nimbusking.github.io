@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { Data, Picture, RemoteImage } from '../src/catalog.ts'
 import { buildData } from '../tools/data.mjs'
+import { isPostAssetURL } from '../tools/site-posts.mjs'
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -234,6 +235,7 @@ test('数据失败、重试、脚本禁用', async ({ page, browser }) => {
 test('普通页面、文章及目录不请求主板资源', async ({ page }) => {
   const requests: string[] = []
   page.on('request', (r) => {
+    if (isPostAssetURL(r.url()) && !new URL(page.url()).pathname.startsWith('/motherboard/')) return
     if (r.url().includes('/motherboard/static/') || isPhoto(r.url())) requests.push(r.url())
   })
   for (const p of [

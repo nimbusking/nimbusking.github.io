@@ -59,7 +59,7 @@ Spring Cloud 的本质是**屏蔽分布式系统的复杂性**。它将复杂的
 
 
 ## 总结
-![spring cloud整体](3b599cdb/Gemini_Generated_Image_p2n2lkp2n2lkp2n2.png)
+![spring cloud整体](https://img.nimbusk.cc/posts/v1/65439b3bcfe17966039ed63fbe3d1352e09abc42d524af3681107cb7d93d91ec.png)
 
 # 服务治理 - Eureka 核心解析
 

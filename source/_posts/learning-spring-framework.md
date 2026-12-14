@@ -396,7 +396,7 @@ Spring Bean 的初始化流程围绕 `AbstractApplicationContext.refresh()` 方�
 
 ### SpringBean生命周期
 大体分为5个大的步骤，如下图所示：
-![SpringBean生命周期](f5eb228d/SpringBean生命周期.jpg)
+![SpringBean生命周期](https://img.nimbusk.cc/posts/v1/0f1e7103c575388985b8bd454da6285d78b4a69ae4128cd4682be632a3df875c.jpg)
 
 #### BeanDefinition定义
 
@@ -445,7 +445,7 @@ ScannedGenericBeanDefinition    -[#000082,plain]-^  GenericBeanDefinition
 
 ### 基于XML的Bean的解析
 一图总结：
-![XML方式加载BeanDefinition流程](f5eb228d/XML方式加载.jpg)
+![XML方式加载BeanDefinition流程](https://img.nimbusk.cc/posts/v1/90c6e57bf2c427895fe6d0aa90249570cf39387d03e25fa7e1ed4f5e2aa4837d.jpg)
 #### component:scan标签
 通过ContextNamespaceHandler注册了很多BeanDefinitionParser类
 ```java
@@ -481,7 +481,7 @@ public class ContextNamespaceHandler extends NamespaceHandlerSupport {
 2. 注册内置的后置处理器：this.reader = new AnnotatedBeanDefinitionReader(this);
 3. 注册包扫描器：this.scanner = new ClassPathBeanDefinitionScanner(this);
 具体步骤如下图所示：
-![AnnotationConfigApplicationContext初始化准备](f5eb228d/AnnotationConfigApplicationContext初始化准备.jpg)
+![AnnotationConfigApplicationContext初始化准备](https://img.nimbusk.cc/posts/v1/bc484767bbdcdd98b8f6f92a9f85e1c021501bb33032cb89df23c733d26cdee9.jpg)
 
 ##### 关于DefaultListableBeanFactory
 IOC容器的核心的Bean工厂实现
@@ -753,7 +753,7 @@ return
 ##### invokeBeanFactoryPostProcessors(beanFactory)
 执行 BeanFactoryPostProcessor 处理器，包含初始化 BeanDefinitionRegistryPostProcessor 处理器。
 这里面用到一个委托Delegate设计模式类：PostProcessorRegistrationDelegate，这个类用于 AbstractApplicationContext 的后处理器处理，这里面有俩核心的public方法：
-![PostProcessorRegistrationDelegate结构](f5eb228d/structure_of_PostProcessorRegistrationDelegate.jpg)
+![PostProcessorRegistrationDelegate结构](https://img.nimbusk.cc/posts/v1/27d8ff4e99232e5c0470c5ddfa2b6887f03b453f070b32969efb92b4d6ea1177.jpg)
 先看invokeBeanFactoryPostProcessors方法，另外一个在下面介绍：
 - 方法签名：```public static void invokeBeanFactoryPostProcessors(ConfigurableListableBeanFactory beanFactory, List<BeanFactoryPostProcessor> beanFactoryPostProcessors)```
 具体执行步骤如下：
@@ -1538,7 +1538,7 @@ MVC 模式有助于分离应用程序的不同方面，如输入逻辑，业务�
 
 #### 描述一下 Spring MVC 的工作流程
 Spring MVC 也是基于 Servlet 来处理请求的，主要通过 DispatcherServlet 这个 Servlet 来处理请求，处理过程需要通过九大组件来完成，先看到下面这个流程图：
-![SpringMVC工作流程](f5eb228d/SpringMVC工作流程.jpg)
+![SpringMVC工作流程](https://img.nimbusk.cc/posts/v1/a07a053485aa7dfa16ce3668f6184d2a7bd08f08cbe0ef9b05a249dfbcc502fe.jpg)
 大体的步骤如下：
 1. 用户的浏览器发送一个请求，这个请求经过互联网到达了我们的服务器。Servlet 容器（如常见的Tomcat）首先接待了这个请求，并将该请求委托给 `DispatcherServlet` 进行处理。
 2. DispatcherServlet 将该请求传给了处理器映射组件 `HandlerMapping`，并获取到适合该请求的 `HandlerExecutionChain` 拦截器和处理器对象。
@@ -1800,7 +1800,7 @@ org.springframework.web.SpringServletContainerInitializer
 ```
 
 如下图所示：
-![SpringServletContainerInitializer](f5eb228d/spring-web对应的SpringServletContainerInitializer.jpg)
+![SpringServletContainerInitializer](https://img.nimbusk.cc/posts/v1/6673531f5f7007fc2ff8ec0b0790451aec5c9ae4728fe65efe1d68162a0d802a.jpg)
 我们来看看，这个类的实现
 ```java
 // 删除了类和方法注释，其实这两段注释，非常详细的解释了这个类以及这个onStartUp方法具体是要干嘛的。
@@ -1854,7 +1854,7 @@ public class SpringServletContainerInitializer implements ServletContainerInitia
 
 ##### WebApplicationInitializer
 先来看看这个类的继承图：
-![WebApplicationInitializer](f5eb228d/WebApplicationInitializer.png)
+![WebApplicationInitializer](https://img.nimbusk.cc/posts/v1/ef148775923b247bb4766a20ecb955068c940927d1916b169db33a3342f0a23f.png)
 这里面出现了一个身影：`AbstractDispatcherServletInitializer`，这个类如果不熟悉，那大名鼎鼎的`DispatcherServlet`你一定不陌生。
 **而`AbstractDispatcherServletInitializer` 便是无 `web.xml` 前提下，创建 `DispatcherServlet` 的关键**，相关代码如下：
 ```java
@@ -2082,7 +2082,7 @@ class TomcatStarter implements ServletContainerInitializer {
 在前文中的web.xml中可以看到，Root WebApplicationContext 容器的初始化，通过 `ContextLoaderListener` 来实现。在 Servlet 容器启动时，例如 Tomcat、Jetty 启动后，**则会被 ContextLoaderListener 监听到，从而调用 contextInitialized(ServletContextEvent event) 方法，初始化 Root WebApplicationContext 容器**。
 ##### ContextLoaderListener监听器
 我们先看看该监听器的继承图：
-![ContextLoaderListener](f5eb228d/ContextLoaderListener.jpg)
+![ContextLoaderListener](https://img.nimbusk.cc/posts/v1/445796f431dc209fbdd3c231b87a80c014d1470b597fa4c0412c5da1ffe53dba.jpg)
 org.springframework.web.context.ContextLoaderListener 类，实现 javax.servlet.ServletContextListener 接口，继承 ContextLoader 类，实现 Servlet 容器启动和关闭时，分别初始化和销毁 WebApplicationContext 容器，代码如下：
 
 ```java
@@ -2342,7 +2342,7 @@ protected void configureAndRefreshWebApplicationContext(ConfigurableWebApplicati
 咱们接着顺着web.xml的内容，往下看看：
 在web.xml中，我们已经看到，除了会初始化一个 Root WebApplicationContext 容器外，**还会往 Servlet 容器的 ServletContext 上下文中注入一个 DispatcherServlet 对象，初始化该对象的过程也会初始化一个 Servlet WebApplicationContext 容器**。
 先看看DispatcherServlet继承图：
-![DispatchSevlet](f5eb228d/DispatchSevlet.jpg)
+![DispatchSevlet](https://img.nimbusk.cc/posts/v1/7d7a3aa599d3a9ddae152acb6b27547b7c190b5d0c0a28da87ed0b9ad2936275.jpg)
 可以看到 DispatcherServlet 是一个 Servlet 对象，在注入至 Servlet 容器会**调用其 init 方法**，完成一些初始化工作
 - HttpServletBean ，负责将 ServletConfig 设置到当前 Servlet 对象中，它的 Java doc：
 ```java
@@ -2956,7 +2956,7 @@ protected void doService(HttpServletRequest request, HttpServletResponse respons
 
 #### doDispatch方法 【核心】
 开始之前，再次唠叨回顾一下前文中的SpringMVC请求分发图：
-![SpringMVC工作流程](f5eb228d/SpringMVC工作流程.jpg)
+![SpringMVC工作流程](https://img.nimbusk.cc/posts/v1/a07a053485aa7dfa16ce3668f6184d2a7bd08f08cbe0ef9b05a249dfbcc502fe.jpg)
 接着我们来看一下这个方法的核心代码：
 ```java
 protected void doDispatch(HttpServletRequest request, HttpServletResponse response) throws Exception {
@@ -3074,7 +3074,7 @@ protected void doDispatch(HttpServletRequest request, HttpServletResponse respon
 14. finally 代码块，异步处理，暂时忽略，如果是涉及到文件的请求，则清理相关资源
 
 我们来总结一下：
-![doDispatch执行流程](f5eb228d/doDispatch执行流程.jpg)
+![doDispatch执行流程](https://img.nimbusk.cc/posts/v1/d9592d8206c9c7986285c503c72cda5eca678e47f7e2e531ac213c93cdf4bb18.jpg)
 
 #### 九大组件
 为了节省本文篇幅，这部分内容独立到单独文章中：

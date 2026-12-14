@@ -44,11 +44,11 @@ A multi-channel network (MCN) is an organization that works with video platforms
 
 ### 半佛老师视频文稿
 先上截图：
-![xmind截图](e3d04027/mcn_xmind.jpg)
+![xmind截图](https://img.nimbusk.cc/posts/v1/6b05e95c0dfb14b643bf600fdbbe056c047c740272eeb0e44ad5b80d683fe387.jpg)
 文稿基于半佛老师视频截图，加上部分个人格式上的整理而出，添加了一些剪切画，如：数字序号等
-[文稿全图](e3d04027/MCN避坑指南.jpg)
-[XMind附件下载](e3d04027/MCN闭坑指南.xmind)
-[Mindmanager版本下载](e3d04027/MCN闭坑指南.mmap)
+[文稿全图](https://img.nimbusk.cc/posts/v1/8eaf0904d14ed5fe336eefbc5b46acb011723ae32f57d422c6646131b29e785c.jpg)
+[XMind附件下载](https://img.nimbusk.cc/files/v1/691a25ecb389668e083fe55c8f6573ce25c836d926f279a8adf4743f8e7ccc60.xmind)
+[Mindmanager版本下载](https://img.nimbusk.cc/files/v1/6e973ec499e7d442be25b85e43906406de73c69d70350b3032b0cfe721bd3fcc.mmap)
 Mindmanager在线预览图
 
 

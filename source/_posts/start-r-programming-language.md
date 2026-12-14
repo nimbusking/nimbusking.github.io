@@ -37,37 +37,37 @@ R是一个基础的环境程序，是运行R语言脚本必须的基础运行时
 ##### 下载R安装包
 1. 打开R的官网：https://www.r-project.org/
 2. 在左侧菜单栏中找到下载(download)，点击 *CRAN*，打开镜像网站列表页面，如下图所示：
-![R语言主站](a93eddc5/mainsite_of_r_project.jpg)
+![R语言主站](https://img.nimbusk.cc/posts/v1/1325457a8a32afbc31e12ebe5757a980f96e03f38bd37778c5913aa09a53a10f.jpg)
 3. 找到中国站点，列了很多国内大学及机构的站点，像清华、中科大、同济，随笔找一个点击连接，如下图所示：
-![下载](a93eddc5/mirror_site_of_r_download_page.jpg)
+![下载](https://img.nimbusk.cc/posts/v1/cffef2338818e3e42ad60f87685c481167a55b6006ac6316b01d50f998ce7197.jpg)
 4. 选择指定平台的R语言平台，如果是windows的就选择 *Download R for Windows*就是，如下图所示：
-![windows](a93eddc5/different_platform_of_r.jpg)
+![windows](https://img.nimbusk.cc/posts/v1/1a071de6944f09f6eccc78d54dc0f0a868fc6662aad4776b44fac28630bd6c01.jpg)
 5. 选择R的版本，直接单击*base*即可
-![version](a93eddc5/different_version_of_r.jpg)
+![version](https://img.nimbusk.cc/posts/v1/6513582e85b7f628fcd17df93efc5d38f80fccbcb651abc07ec12f01412b6486.jpg)
 6. 直接单击*Download R 3.6.2 for Windows*开始下载
 
 ##### 安装
 基本一路 **next**下去即可，有三步提一下
 1. 安装路径，默认C盘，选择你指定的盘路径即可：
-![安装路径](a93eddc5/install_select_install_path.jpg)
+![安装路径](https://img.nimbusk.cc/posts/v1/faef540e837114fc522ea2e37f9a7e4cd120382fb2374d733e8da5c42c79f4ea.jpg)
 2. 选择组件，默认全部勾选即可
 3. 启动选项，选择第二个：*No(接受默认选择)*即可
-![启动选项](a93eddc5/install_start_option.jpg)
+![启动选项](https://img.nimbusk.cc/posts/v1/5f0acd6556e77c3e5428d9812b5161c73a903389bb2bf2ea3a89ff4f7e1a680a.jpg)
 
 #### 安装RStudio
 ##### 下载RStudio安装包
 1. 打开RStudio官网：https://rstudio.com/products/rstudio/download/
 2. 点击页面中 *Free*下的 *DOWNLOAD*按钮，跳转到下载页面
-![下载rstudio](a93eddc5/download_site_of_rstudio.jpg)
+![下载rstudio](https://img.nimbusk.cc/posts/v1/06c19efddd907922d92a06894913ba4027384d3e63be8ca02525f2404bec1153.jpg)
 3. 选择你需要的版本，如windows版本
-![选择指定版本](a93eddc5/select_different_version_of_rstudio.jpg)
+![选择指定版本](https://img.nimbusk.cc/posts/v1/a152733f4634aed7c7b6f3251a233427fe7f3cbcbb8af0acc24f933443cfd18e.jpg)
 
 ##### 安装
 过程很简单，除了第一步你需要选择安装路径之外，其余默认即可，过程3步就可以安装完成。
 此过程就不贴安装过程了。
 ##### 基本运行调试
 运行RStudio（页面没有快捷方式的话，去开始菜单栏里找一下），如下图所示：
-![主界面](a93eddc5/rstudio_main_page.jpg)
+![主界面](https://img.nimbusk.cc/posts/v1/7de9f2e0638695c03deefa325eaf6806a6efe81059a93aa595b18d58f2cfb9a0.jpg)
 在左侧的 *Console*选项卡下，闪烁的光标后输入：*1+1*后，按键盘 *回车(Enter)*，如果下一行显示[1] 2，证明安装好了。
 
 ### R语言语法操作相关
@@ -114,10 +114,10 @@ library(dplyr)
 第一次运行，控制台中键入上述代码后，会自动联网下载相应类库并安装
 ##### 分析汇总域名频率分布柱状图
 分析完成后的展示，如下图所示：
-![柱状图1](a93eddc5/Histogram_email_domain_frequence.jpg)
+![柱状图1](https://img.nimbusk.cc/posts/v1/38c16f320b0561e6ee03cc598e972ef58da22d948bce454c1d62dcb709662290.jpg)
 ##### 分析域名对应国家出现频率
 分析完成后的展示，如下图所示：
-![柱状图2](a93eddc5/Histogram_email_domain_site_frequence.jpg)
+![柱状图2](https://img.nimbusk.cc/posts/v1/42a73d417708831271019b3d22fb847d6ac2037894a15ebffc08e5b6d601d526.jpg)
 ##### 结论
 排名第一的居然是it（意大利），其次是德国、英国、美国、捷克...
 ##### 完整代码
@@ -208,16 +208,16 @@ head(splitted_email_czech, 10)
 
 ##### 概念相关
 ###### 贝叶斯定理
-![贝叶斯定理](a93eddc5/Bayes_Theorem.jpg)
+![贝叶斯定理](https://img.nimbusk.cc/posts/v1/9e85ded086cc67666233582c8265d0be28f97f4e80ad3429b99581647782d288.jpg)
 
 ###### 伯努利分布
-![伯努利分布](a93eddc5/Bernoulli_distribution.jpg)
+![伯努利分布](https://img.nimbusk.cc/posts/v1/e97e0ef8f131e908629cfc7d57b226b98934903852c419967118e3ffe6e2e15b.jpg)
 
 ###### 二项式定理
-![二项式定理](a93eddc5/Binomial_pdf.jpg)
+![二项式定理](https://img.nimbusk.cc/posts/v1/8b517ea6943bb1a98b3d894ef97cc8a69e8f3f8e5a2597f24007e06da190b20e.jpg)
 
 ###### β分布
-![β定理](a93eddc5/Beta_pdf.jpg)
+![β定理](https://img.nimbusk.cc/posts/v1/a27b0f55a7d20e7c75c2f1cc06895e37349013fba74c0d75c00ab34856cf92e9.jpg)
 
 ##### 探究课题
 通过模拟硬币反转来绘制这项后验概率的更新图
@@ -242,13 +242,13 @@ for (N in n_trials) {
 }
 ```
 观察每次样本数后的的分布图
-![1](a93eddc5/AutoCapture_2019-12-28_014018.jpg)
-![2](a93eddc5/AutoCapture_2019-12-28_014024.jpg)
-![3](a93eddc5/AutoCapture_2019-12-28_014028.jpg)
-![4](a93eddc5/AutoCapture_2019-12-28_014034.jpg)
-![5](a93eddc5/AutoCapture_2019-12-28_014039.jpg)
-![6](a93eddc5/AutoCapture_2019-12-28_014044.jpg)
-![7](a93eddc5/AutoCapture_2019-12-28_014049.jpg)
+![1](https://img.nimbusk.cc/posts/v1/87f07f60d13f449496d044a2e63e2ac2de81dceddb0481d4b5a33c6f4e282296.jpg)
+![2](https://img.nimbusk.cc/posts/v1/c3041cec783799dc4f0768e3b10957899d209eb425cfa1ee1d8a1e125ddfc016.jpg)
+![3](https://img.nimbusk.cc/posts/v1/6b376b1057909da3e7c02dfe522219381c16070c42c91e2efe93d99e2430eb3a.jpg)
+![4](https://img.nimbusk.cc/posts/v1/e6e5f4e8c7a1e8436c37ed5d3b99475bae11b7ff4779072dce1cde686c8b5cf6.jpg)
+![5](https://img.nimbusk.cc/posts/v1/990c97cd536a0e77ffa0b572f3a2869feeb99b12f2d039bc7b836ef488722605.jpg)
+![6](https://img.nimbusk.cc/posts/v1/a6824ca7fe6f2ea5f70d2647aa7d654adb289ce32acd97c557355a1b9939a367.jpg)
+![7](https://img.nimbusk.cc/posts/v1/5a9f8496e0dd04b472ff6134af0ce8b033fbb0c538a7b1e18979b36d242ff343.jpg)
 
 可以看出，随着样本数的不断增加，可以得出概率越来越趋近p = 0.5，尽管不是全部。
 
@@ -259,10 +259,10 @@ for (N in n_trials) {
 - P(X)
 
 推理如下图所示：
-![Bayesian Inference1](a93eddc5/Bayesian_Inference1.jpg)
+![Bayesian Inference1](https://img.nimbusk.cc/posts/v1/f92003eaec548e9f5571d94fa460ba4ce617416d2ba799efd90879ece54ad194.jpg)
 
 近似为：P(X| ~ A) = 0.5，因此：
-![Bayesian Inference2](a93eddc5/Bayesian_Inference2.jpg)
+![Bayesian Inference2](https://img.nimbusk.cc/posts/v1/41bb922d78a5a0ac98e15533326b6162a0b059111649e78fe912abde94ca41ec.jpg)
 
 演示代码为：
 ```R
@@ -270,11 +270,11 @@ p <- seq(0, 1, length.out = 50)
 plot(p, 2*p/(1+p),col='blue',type='l',xlab = 'Prior',ylab = 'Posterior')
 ```
 RStudio中演示为
-![Bayesian Inference3](a93eddc5/Bayesian_Inference3.jpg)
+![Bayesian Inference3](https://img.nimbusk.cc/posts/v1/cf6055eb24a3754f8ac31455e0c38d8e510424d4c4474f972c9e7732674213fb.jpg)
 
 ##### 泊松分布
 ###### 概率质量函数
-![probability mass function](a93eddc5/probability_mass_function.jpg)
+![probability mass function](https://img.nimbusk.cc/posts/v1/47b2c9f663909b4ed7995cdafccf9ccb8d8837dfb1032caab15768399b48eff1.jpg)
 
 示例代码：
 ```R
@@ -285,11 +285,11 @@ barplot(dpois(a, lambda[2]), names.arg = a, col = '#A60628', add = T)
 legend('topright', c('lambda=1.5', 'lambda=4.25'), fill = c('#348ABD', '#A60628'))
 ```
 
-![Poisson Distribution](a93eddc5/Poisson_Distribution.jpg)
+![Poisson Distribution](https://img.nimbusk.cc/posts/v1/c1b64b170f661d7fb4f8bcf0c19bcb0b4b4cdeb4d165038d818f283118ff961b.jpg)
 
 ##### 指数分布
 ###### 概率密度函数
-![probability density function](a93eddc5/probability_density_function.jpg)
+![probability density function](https://img.nimbusk.cc/posts/v1/f76f9871545bdfcf90e486d510ee275d650c5f3c471f4db09973942a0de9274a.jpg)
 
 示例代码：
 ```R
@@ -299,7 +299,7 @@ plot(a, dexp(a, 0.5), col='#348ABD', type = 'l', xlab = 'z', ylab = 'PDF at z', 
 lines(a, dexp(a, 1), col='#A60628')
 ```
 
-![Exponential Distribution](a93eddc5/Exponential_Distribution.jpg)
+![Exponential Distribution](https://img.nimbusk.cc/posts/v1/374ece452ae7d50d7940d069e09299daaa205ee7fd6752a40cf5a77db1daef80.jpg)
 
 ### 引用
 [1] R (programming language):[EB/OL]. 2004.10[2019-12]. https://en.wikipedia.org/wiki/R_(programming_language)

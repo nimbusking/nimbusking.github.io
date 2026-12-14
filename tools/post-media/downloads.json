@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "base": "https://img.nimbusk.cc/",
+  "files": [
+    {
+      "file": "learning-mysql-how-to-run/A_critique_of_ANSI_SQL_isolation_levels.pdf",
+      "path": "post/109c2b6b/A_critique_of_ANSI_SQL_isolation_levels.pdf",
+      "bytes": 254239,
+      "sha256": "daa8ed45e3110ae066ccc6313dca4ba5f9202db0fd7ebd7043ec6bca096f9b0a",
+      "key": "files/v1/daa8ed45e3110ae066ccc6313dca4ba5f9202db0fd7ebd7043ec6bca096f9b0a.pdf"
+    },
+    {
+      "file": "learning-zookeeper/Eventually Consistent - Revisited _ All Things Distributed.pdf",
+      "path": "post/324f2c0b/Eventually%20Consistent%20-%20Revisited%20_%20All%20Things%20Distributed.pdf",
+      "bytes": 302868,
+      "sha256": "e1e848e3deef3b42f7e30391791d891bcfb3b600a24a8bf2d786f97e2584af6b",
+      "key": "files/v1/e1e848e3deef3b42f7e30391791d891bcfb3b600a24a8bf2d786f97e2584af6b.pdf"
+    },
+    {
+      "file": "learning-zookeeper/Introduce BASE different with ACID.pdf",
+      "path": "post/324f2c0b/Introduce%20BASE%20different%20with%20ACID.pdf",
+      "bytes": 413943,
+      "sha256": "0c61890a77072489cbfdd63f9862b1def68701fc9b0ac34fb70fa57e81a09af1",
+      "key": "files/v1/0c61890a77072489cbfdd63f9862b1def68701fc9b0ac34fb70fa57e81a09af1.pdf"
+    },
+    {
+      "file": "learning-zookeeper/The Part-Time Parliament.pdf",
+      "path": "post/324f2c0b/The%20Part-Time%20Parliament.pdf",
+      "bytes": 568998,
+      "sha256": "cd9544e9615bcd417a2c10063671cecca0b28ad4bc5db3f64467a83ecc7028d3",
+      "key": "files/v1/cd9544e9615bcd417a2c10063671cecca0b28ad4bc5db3f64467a83ecc7028d3.pdf"
+    },
+    {
+      "file": "learning-zookeeper/chubby-osdi06.pdf",
+      "path": "post/324f2c0b/chubby-osdi06.pdf",
+      "bytes": 117687,
+      "sha256": "0747c84a49d32744a2744e2f2951b05fb7a0829ce44afb0b700833eb2bb3ecdd",
+      "key": "files/v1/0747c84a49d32744a2744e2f2951b05fb7a0829ce44afb0b700833eb2bb3ecdd.pdf"
+    },
+    {
+      "file": "learning-zookeeper/paxos-simple.pdf",
+      "path": "post/324f2c0b/paxos-simple.pdf",
+      "bytes": 95019,
+      "sha256": "c83b5141257730d6fd20097ef17ebd02a02dfcb1809bad5873b7739659bb3f2b",
+      "key": "files/v1/c83b5141257730d6fd20097ef17ebd02a02dfcb1809bad5873b7739659bb3f2b.pdf"
+    },
+    {
+      "file": "learning-zookeeper/time-clocks.pdf",
+      "path": "post/324f2c0b/time-clocks.pdf",
+      "bytes": 854562,
+      "sha256": "c55e7cab4230aa3d7126748a149b2db6f0d7a67296d5eccfdd50a210299a96b2",
+      "key": "files/v1/c55e7cab4230aa3d7126748a149b2db6f0d7a67296d5eccfdd50a210299a96b2.pdf"
+    },
+    {
+      "file": "bilibili-banfo-vol34/朋克手机不需要饭圈文化（by 半佛仙人）.xmind",
+      "path": "post/667d5e1a/%E6%9C%8B%E5%85%8B%E6%89%8B%E6%9C%BA%E4%B8%8D%E9%9C%80%E8%A6%81%E9%A5%AD%E5%9C%88%E6%96%87%E5%8C%96%EF%BC%88by%20%E5%8D%8A%E4%BD%9B%E4%BB%99%E4%BA%BA%EF%BC%89.xmind",
+      "bytes": 752196,
+      "sha256": "58052f7a316ff6256d4b574eb6b4de45b8d6dd44f1f975ab1bc59ce74a4f5b95",
+      "key": "files/v1/58052f7a316ff6256d4b574eb6b4de45b8d6dd44f1f975ab1bc59ce74a4f5b95.xmind"
+    },
+    {
+      "file": "tools-totalcommand/treecopyplus.zip",
+      "path": "post/6b8bb59/treecopyplus.zip",
+      "bytes": 97911,
+      "sha256": "4ac2c7fcd167ccf445a825d71983a72a1ae6b91ad8465df68c4b206adf015540",
+      "key": "files/v1/4ac2c7fcd167ccf445a825d71983a72a1ae6b91ad8465df68c4b206adf015540.zip"
+    },
+    {
+      "file": "geekbang-ruanyiming-es/movies.csv",
+      "path": "post/70b658a/movies.csv",
+      "bytes": 484688,
+      "sha256": "c47b783f23eb304413307e1bb05335e427737da20ec8d3c0e96335567dd5f3dc",
+      "key": "files/v1/c47b783f23eb304413307e1bb05335e427737da20ec8d3c0e96335567dd5f3dc.csv"
+    },
+    {
+      "file": "tools-tips/winsdksetup.exe",
+      "path": "post/a4b1030a/winsdksetup.exe",
+      "bytes": 1446968,
+      "sha256": "a8e6b6cc2dcec9fdd4c35553a4cbf288c9ce5e4761d7a2762f06a3a95f1e530d",
+      "key": "files/v1/a8e6b6cc2dcec9fdd4c35553a4cbf288c9ce5e4761d7a2762f06a3a95f1e530d.exe"
+    },
+    {
+      "file": "scala-akka-index/the-reactive-manifesto-2.0.pdf",
+      "path": "post/b709cacd/the-reactive-manifesto-2.0.pdf",
+      "bytes": 110613,
+      "sha256": "843b4805d027fc07992de1f4b475eb70fa989337e9d058fb2400ac83fe0b4bcb",
+      "key": "files/v1/843b4805d027fc07992de1f4b475eb70fa989337e9d058fb2400ac83fe0b4bcb.pdf"
+    },
+    {
+      "file": "soft-routing/mkcert_10years.zip",
+      "path": "post/c07c0078/mkcert_10years.zip",
+      "bytes": 5302943,
+      "sha256": "c19b30e2c3fd4bcf89c4376c6038aceffdd8e835102036939c60b505ab0d4bb6",
+      "key": "files/v1/c19b30e2c3fd4bcf89c4376c6038aceffdd8e835102036939c60b505ab0d4bb6.zip"
+    },
+    {
+      "file": "english-bilibili-engrabbit/语法合集.xmind",
+      "path": "post/d3bb2988/%E8%AF%AD%E6%B3%95%E5%90%88%E9%9B%86.xmind",
+      "bytes": 1083865,
+      "sha256": "d11e533901e79ff5a33fc0adf34d78ce46dfc65c5328b59c8b900b15cbacd742",
+      "key": "files/v1/d11e533901e79ff5a33fc0adf34d78ce46dfc65c5328b59c8b900b15cbacd742.xmind"
+    },
+    {
+      "file": "learning-java-jvm/hsdis-amd64.dll",
+      "path": "post/d7ba81a7/hsdis-amd64.dll",
+      "bytes": 2198079,
+      "sha256": "9dad8de5529ec4104fbf8ff5ef0ca6796a52d059dab3ff2bf8ef0a465f7720e6",
+      "key": "files/v1/9dad8de5529ec4104fbf8ff5ef0ca6796a52d059dab3ff2bf8ef0a465f7720e6.dll"
+    },
+    {
+      "file": "bilibili-banfo-mcn/MCN闭坑指南.mmap",
+      "path": "post/e3d04027/MCN%E9%97%AD%E5%9D%91%E6%8C%87%E5%8D%97.mmap",
+      "bytes": 100787,
+      "sha256": "6e973ec499e7d442be25b85e43906406de73c69d70350b3032b0cfe721bd3fcc",
+      "key": "files/v1/6e973ec499e7d442be25b85e43906406de73c69d70350b3032b0cfe721bd3fcc.mmap"
+    },
+    {
+      "file": "bilibili-banfo-mcn/MCN闭坑指南.xmind",
+      "path": "post/e3d04027/MCN%E9%97%AD%E5%9D%91%E6%8C%87%E5%8D%97.xmind",
+      "bytes": 1181747,
+      "sha256": "691a25ecb389668e083fe55c8f6573ce25c836d926f279a8adf4743f8e7ccc60",
+      "key": "files/v1/691a25ecb389668e083fe55c8f6573ce25c836d926f279a8adf4743f8e7ccc60.xmind"
+    },
+    {
+      "file": "start-hexo-travisci/hexo_github_pages.7z",
+      "path": "post/e62993b1/hexo_github_pages.7z",
+      "bytes": 528116,
+      "sha256": "7e064e247b83669fce2e5a4b1f685486b8acdeb2609180cc0910aea4d618a53b",
+      "key": "files/v1/7e064e247b83669fce2e5a4b1f685486b8acdeb2609180cc0910aea4d618a53b.7z"
+    }
+  ]
+}
