@@ -26,6 +26,7 @@ test('文章只接受精确的图床对象路径，查询串、片段不改变�
   const hash = 'a0'.repeat(32)
   const image = host + 'posts/v1/' + hash
   const file = host + 'files/v1/' + hash
+  const named = host + 'files/v2/' + hash + '/' + 'b'.repeat(64)
   for (const ext of ['jpg', 'png', 'gif', 'webp']) {
     const link = image + '.' + ext + '?a=1&b=2#view'
     assert(isPostAssetURL(link, true))
@@ -37,7 +38,16 @@ test('文章只接受精确的图床对象路径，查询串、片段不改变�
     assert.equal(assetRoute(link, page), undefined)
     assert.throws(() => assetRoute(link, page, true), /图片域名/)
   }
+  for (const ext of ['pdf', 'zip', '7z', 'xmind', 'mmap', 'csv']) {
+    const link = named + '.' + ext + '?v=1#page=2'
+    assert(isPostAssetURL(link))
+    assert.equal(assetRoute(link, page), undefined)
+    assert.throws(() => assetRoute(link, page, true), /图片域名/)
+  }
   for (const link of [
+    named + '.exe', named + '.dll', named + '.webp', named + '/x.zip',
+    named.slice(0, -1) + '.mmap', named.replace('v2/', 'v1/') + '.pdf',
+    file.replace('v1/', 'v2/') + '.pdf', named.replace(hash, hash.toUpperCase()) + '.pdf',
     image + '.pdf', file + '.webp', file + '.xlsx', image + '.png/extra',
     host + 'mb/full/' + hash + '.webp', image.slice(0, -1) + '.png', image + '0.png',
     image.replace(hash, hash.toUpperCase()) + '.png', image.replace('v1/', 'v2/../v1/') + '.png',

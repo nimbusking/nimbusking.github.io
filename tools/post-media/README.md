@@ -4,7 +4,7 @@
 
 存量文章在 [Markdown 原稿](../../source/_posts/) 中直接引用 `https://img.nimbusk.cc/`。推送到 main 后，[Pages 工作流](../../.github/workflows/autodeploy.yml) 执行 `npm run build`，直接发布 `public/`。构建时不上传到 R2、不改写文章链接，也不读取 `POST_IMAGES_LOCAL`。原来的文章图片和主板图片工作流只在[归档目录](../../.github/archived-workflows/)保留。
 
-本地短链仍按 Hexo 的 `post_asset_folder` 规则使用。例如，文章 `source/_posts/example.md` 的 `abbrlink` 为 `deadf00d`，把新图放到 `source/_posts/example/figure.png`，在正文使用 `![示意图](deadf00d/figure.png)`。同名目录里的附件会随 Hexo 构建输出。仅在本机留存的新附件也要在提交前换成已验证的远端链接，并检查 Git 暂存区。当前没有自动上传或自动忽略新文件的插件。
+本地短链仍按 Hexo 的 `post_asset_folder` 规则使用。例如，文章 `source/_posts/example.md` 的 `abbrlink` 为 `deadf00d`，把新图放到 `source/_posts/example/figure.png`，在正文使用 `![示意图](deadf00d/figure.png)`。同名目录里的附件会随 Hexo 构建输出。仅在本机留存的新附件也要在提交前换成已验证的远端链接，并检查 Git 暂存区。可按[本机附件上传手册](../local-r2/README.md)在个人配置中启用本机处理，先运行 `npm run r2:plan`，再用 `npm run build:local` 上传、验真、精确排除原件并将短链换成公开地址。默认关闭，CI 强制跳过。新下载使用 `files/v2/`，以下存量清单仍保持只读。
 
 ## 存量归档
 

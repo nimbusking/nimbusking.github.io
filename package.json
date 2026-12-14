@@ -4,6 +4,12 @@
   "private": true,
   "scripts": {
     "build": "hexo generate",
+    "build:local": "node tools/local-r2/cli.cjs local",
+    "r2:plan": "node tools/local-r2/cli.cjs plan",
+    "r2:check": "node tools/local-r2/cli.cjs check",
+    "r2:audit": "node tools/local-r2/cli.cjs audit",
+    "r2:restore": "node tools/local-r2/cli.cjs restore",
+    "test:r2": "node --test tools/local-r2/*.test.cjs",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"
@@ -30,6 +36,11 @@
     "hexo-theme-next": "^8.27.0",
     "hexo-word-counter": "^0.2.0",
     "htmlparser2": "7.2.0",
-    "lozad": "^1.16.0"
+    "lozad": "^1.16.0",
+    "micromark": "4.0.2",
+    "micromark-util-normalize-identifier": "2.0.1",
+    "moment-timezone": "0.5.46",
+    "parse5": "7.3.0",
+    "yaml": "2.9.1"
   }
 }

@@ -82,8 +82,9 @@ export function candidates(value) {
 // path, protocol-relative link or dot segment into an approved object key.
 const postImage = /^https:\/\/img\.nimbusk\.cc\/posts\/v1\/[a-f0-9]{64}\.(?:jpg|png|gif|webp)(?:[?#].*)?$/
 const postFile = /^https:\/\/img\.nimbusk\.cc\/files\/v1\/[a-f0-9]{64}\.(?:pdf|zip|7z|xmind|mmap|csv|exe|dll)(?:[?#].*)?$/
+const namedFile = /^https:\/\/img\.nimbusk\.cc\/files\/v2\/[a-f0-9]{64}\/[a-f0-9]{64}\.(?:pdf|zip|7z|xmind|mmap|csv)(?:[?#].*)?$/
 export function isPostAssetURL(value, imageOnly = false) {
-  return postImage.test(value) || (!imageOnly && postFile.test(value))
+  return postImage.test(value) || (!imageOnly && (postFile.test(value) || namedFile.test(value)))
 }
 
 export function assetRoute(value, page, imageOnly = false) {

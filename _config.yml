@@ -141,3 +141,21 @@ filter_optimize:
 
 tag_plantuml:
   type: static
+
+# 本机附件上传，建议只在个人覆盖文件中开启。此处只填环境变量名。
+local_r2:
+  enable: false
+  bucket: nimbusk-media
+  public_base: https://img.nimbusk.cc/
+  image_prefix: posts/v1/
+  download_prefix: files/v2/
+  account_id_env: R2_ACCOUNT_ID
+  access_key_id_env: R2_ACCESS_KEY_ID
+  secret_access_key_env: R2_SECRET_ACCESS_KEY
+  credentials_file_env: R2_CREDENTIALS_FILE
+  state_dir_env: HEXO_R2_STATE_DIR
+  image_max_mib: 32
+  download_max_mib: 64
+  concurrency: 3
+  request_timeout_ms: 30000
+  max_attempts: 4
