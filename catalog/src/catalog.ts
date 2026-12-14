@@ -59,6 +59,7 @@ export type Board = {
   runs?: Record<string, { text: string; strike: boolean }[]>
   supplements?: { sheet: string; cell: string; text: string; key: string | null; status: string }[]
   links: Record<string, { url: string; source: string }>
+  sources?: string[]
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean }>
   media?: Record<string, Picture>
@@ -69,7 +70,7 @@ export type Data = {
   platform: string
   name: string
   profile?: CpuProfile
-  source: { attribution: string; asOf: string } & Partial<ProfileInfo>
+  source: { attribution: string; asOf: string; kind?: 'vendor' } & Partial<ProfileInfo>
   hosts: string[] | Am5Catalog['hosts']
   aliases: { brands: Record<string, string>; forms: Record<string, string>; series: Record<string, string> }
   fields: Field[]
@@ -249,6 +250,7 @@ export function equal(boards: Board[], k: string) {
           b.runs?.[k]?.map(r => [tidy(r.text), r.strike]),
           supplements(b, k).map(s => [s.status, tidy(s.text)]),
           b.links[k]?.url,
+          k === 'product_page' ? b.sources : undefined,
           tidy(b.issues[k]),
           b.edits?.[k] && [tidy(b.edits[k].reason), b.edits[k].evidence],
         ]),
@@ -266,7 +268,7 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
     throw Error('数据版本不兼容')
   if ('contract' in data) validateAM5(data)
   else {
-    if (platform !== 'lga1700' || data.fields.length !== 64 ||
+    if (!['lga1700', 'lga1851'].includes(platform) || data.fields.length !== 64 ||
         new Set(data.fields.map(f => f.key)).size !== 64 || !Array.isArray(data.hosts))
       throw Error('数据版本不兼容')
     validateIntel(data, data.hosts)
@@ -289,10 +291,12 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
   return { ...data, boards: sanitized }
 }
 function validateIntel(data: Data, hosts: string[]) {
+  const vendor = data.platform === 'lga1851'
+  const id = new RegExp('^' + data.platform + '-[0-9]{6}$')
   const url = (s: string) => {
     const u = new URL(s)
     if (
-      !['https:', 'http:'].includes(u.protocol) ||
+      !(vendor ? ['https:'] : ['https:', 'http:']).includes(u.protocol) ||
       !hosts.includes(u.hostname) ||
       u.username ||
       u.password ||
@@ -303,7 +307,8 @@ function validateIntel(data: Data, hosts: string[]) {
   }
   for (const b of data.boards) {
     if (
-      !/^lga1700-\d{6}$/.test(b.id) ||
+      !id.test(b.id) ||
+      (vendor && (!b.links?.product_page || data.source.kind !== 'vendor')) ||
       !b.normalized ||
       !b.raw.model ||
       data.fields.some((f) => !Object.hasOwn(b.raw, f.key)) ||
@@ -311,6 +316,7 @@ function validateIntel(data: Data, hosts: string[]) {
     )
       throw Error('记录不完整')
     Object.values(b.links).forEach((l) => url(l.url))
+    b.sources?.forEach(url)
     Object.values(b.edits || {}).forEach((e) => url(e.evidence))
   }
 }
@@ -505,9 +511,12 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
   }
   const field = (b: Board, f: Field) => {
     const k = f.key
-    if (f.role === 'reference') return b.links[k]?.url || b.issues[k] || '未提供'
+    if (f.role === 'reference') {
+      const links = [b.links[k]?.url, ...(k === 'product_page' ? b.sources ?? [] : [])].filter(Boolean)
+      return links.join('\n') || b.issues[k] || '未提供'
+    }
     const details = [b.issues[k], quantityNote(b, k)]
-    if (source?.sheet) {
+    if (source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
       if (b.edits?.[k]) details.push(b.edits[k].reason)
     }

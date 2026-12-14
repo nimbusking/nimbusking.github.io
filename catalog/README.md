@@ -1,5 +1,7 @@
 # 主板数据库维护手册
 
+[LGA1851 收录范围、公开资料与更新流程](LGA1851_DATA.md)
+
 [校订与图片纠偏记录](CORRECTIONS.md) · [逐图核对](IMAGE_REVIEW.md) · [本地验收结果](VERIFICATION.md) · [OpenSpec](../openspec/changes/add-motherboard-catalog/proposal.md)
 
 [AM5 数据维护](AM5_DATA.md) · [AM5 校订与隔离](AM5_CORRECTIONS.md) · [AM5 逐图核对](AM5_IMAGE_REVIEW.md) · [AM5 验收](AM5_VERIFICATION.md) · [AM5 OpenSpec](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/proposal.md)
@@ -8,7 +10,9 @@
 
 继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel、转码图片或配置 R2 凭据。** 附件继续放在同名目录，重命名时同步正文引用并保留需要兼容的旧文件。主板媒体任务失败不影响文章使用已提交快照发布。
 
-从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录。平台标题指向原始路径，B760、Z790 与三组 CPU 直接打开相应结果。只有进入 `/motherboard/lga1700/` 或 `/motherboard/am5/` 后才会加载 Vue、局部样式和本平台的一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
+从全站主菜单选择“主板参数查询”，位置在“首页”和“关于”之间。手机上先展开左上角菜单。入口由 [NexT 菜单配置](../_config.next.yml) 管理。`/motherboard/` 是静态目录。点击平台标题进入查询页，也可以直接点 Intel 芯片组或 AMD 处理器组查看筛选结果。只有进入具体平台页面后才会加载 Vue、局部样式和本平台的一份 JSON。直接把 HTML 当成本机文件打开会受到同源限制，请通过站点预览。
+
+LGA1851 使用与 LGA1700 相同的 13 组、64 项公开字段。详情及对比页保留厂商资料、手册、补充来源和限制说明。资料不足时显示“未提供”。该平台目前只提供参数查询，图片浏览适用于 LGA1700 和 AM5。
 
 AM5 首次访问按处理器选表。7000 / 9000 系列查看 Raphael，8700G、8600G、8700F、8400F 查看 Phoenix 1，8500G、8300G 查看 Phoenix 2。同一型号在不同表中的接线或带宽可能不同，不能把三表条数相加当成独立型号数。切表只携带仍适用的条件。收藏、候选与偏好按视图保存，分享链接指定的视图优先，浏览器后退能返回原视图及详情。资料取自各表标明的日期，选购时还需核对修订号、厂商手册和处理器支持列表。
 
@@ -25,6 +29,7 @@ AM5 首次访问按处理器选表。7000 / 9000 系列查看 Raphael，8700G、
 ```bash
 npm --prefix catalog ci
 npm --prefix catalog run dev
+PLATFORM=lga1851 npm --prefix catalog run dev
 PLATFORM=am5 npm --prefix catalog run dev
 PLATFORM=am5 MEDIA=approved npm --prefix catalog run dev
 ```
@@ -38,7 +43,7 @@ npm --prefix catalog run release -- --platform lga1700 --media approved --delive
 
 `release` 先检查工作区的现有清单，在 `catalog/.work/` 生成干净候选，检查后切换 `source/motherboard/` 和 [release.json](release.json)。清单区分当前文件、上版依赖和[冻结的历史资源](media/legacy.json)，同路径只保存一份。未登记文件、手改快照或损坏文件会阻止替换。先从同一已知版本找回对应文件和清单，再重建。不要直接编辑静态包。若切换中断并留下 `catalog/.work/release.pending`，先确认没有任务仍在运行，保留临时目录，执行 `npm --prefix catalog run release -- --recover` 后用 `check:release` 复核。
 
-## Intel 校订与更新原表
+## Intel LGA1700 校订与更新原表
 
 1. 数据源为 Andyskiwis 整理的 Sheet1，原表于 2024-10-09 停更。`platforms/lga1700/fields.json` 按 A 至 BW 定义 75 列。原始 479 行包含被隐藏的 369 行。对同版数据做更正，在 [overrides.json](platforms/lga1700/overrides.json) 中逐条记录原值、目标、单元格、ID、依据和确认程度。不得直接覆盖 `source.json` 中的原值。变更后执行 `node catalog/tools/corrections.mjs` 更新留痕，校对报告中的统计与文字说明。
 2. 只有更新来源才需工作簿。把 `XLSX` 设为仓库外的工作簿路径。运行下列只读抽取命令。输出在 `catalog/.work/lga1700/`，原图不进入文字导入流程。
@@ -56,7 +61,7 @@ sha256sum catalog/platforms/lga1700/source.json
 ```
 
 5. 复查结果后更新 `review.json` 中的 source 摘要，核对归属、原值与版本后再迁移校订。若原图仍在审核，使用无图模式。新输入要同步更新对应的黄金测试与校订记录。
-6. 添加平台时在 `platforms/index.json` 注册唯一 slug、名称和适配器。按现有目录准备字段、别名、稳定身份和版本基准。当前有 LGA1700 与 AM5 两种适配器。不同的表格结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本，不能只改平台名套用旧列。按新 slug 运行 release，检查旧平台路由和数据不变。
+6. 添加平台时在 `platforms/index.json` 注册唯一 slug、名称和适配器。按现有目录准备字段、别名、稳定身份和版本基准。LGA1700 与 AM5 读取工作簿快照，LGA1851 读取按品牌整理的公开资料。不同的数据结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本。按新 slug 运行 release，检查旧平台路由和数据不变。
 
 ## 图片独立处理与撤销
 

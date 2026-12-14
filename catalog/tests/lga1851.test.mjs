@@ -1,0 +1,65 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { buildData } from '../tools/data.mjs'
+import { directoryEntry } from '../tools/directory.mjs'
+import { csv, engine, initial, valid } from '../src/catalog.ts'
+
+const slug = 'lga1851'
+const data = valid(JSON.parse(buildData(slug)), slug, true)
+const api = engine(data)
+const board = id => api.byId.get(slug + '-' + String(id).padStart(6, '0'))
+const result = (filters, q = '') => api.query({ ...initial(), filters, q }).result
+
+test('LGA1851 复用 Intel 字段，各型号可追溯，修订版各自保留编号', () => {
+  assert.deepEqual(data.fields, JSON.parse(buildData('lga1700')).fields)
+  assert.equal(new Set(data.fields.map(f => f.group)).size, 13)
+  assert.equal(data.boards.length, 353)
+  assert.equal(api.hasMedia, false)
+  for (const b of data.boards) {
+    assert.deepEqual(Object.keys(b.raw), data.fields.map(f => f.key))
+    assert(b.links.product_page.url.startsWith('https://'))
+    assert.equal(b.raw.memory_type, 'DDR5')
+    for (const k of ['m2_count','sata_count','pcie_x16_count']) assert(Number.isInteger(b.normalized[k].value))
+    assert(b.raw.m2_layout && b.raw.ethernet)
+  }
+  assert.match(board(200).raw.model, /Rev. 1\.0/)
+  assert.match(board(201).raw.model, /Rev. 1\.2\/1\.3/)
+  assert.notEqual(board(200).links.product_page.url, board(201).links.product_page.url)
+  const broken = structuredClone(data)
+  broken.boards[0].sources = ['javascript:void(0)']
+  assert.throws(() => valid(broken, slug), /链接异常/)
+  assert.throws(() => valid(data, 'lga1700'))
+  assert.throws(() => buildData(slug, true), /核准图集/)
+})
+
+test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => {
+  const { counts } = api.query(initial())
+  assert.deepEqual(counts.chipset, { Z890:123, B860:156, H810:59, W880:9, Q870:6 })
+  assert.deepEqual(counts.brand, { asus:74, msi:55, gigabyte:81, asrock:60, asrockrack:6,
+    colorful:26, maxsun:29, biostar:7, jingyue:5, nzxt:2, ecs:8 })
+  const html = directoryEntry(data)
+  for (const chipset of Object.keys(counts.chipset)) assert(html.includes('chipset=' + chipset))
+  assert.doesNotMatch(html, /停更|原表|Andyskiwis/)
+  assert.equal(result({ chipset:['B860'], form:['matx'], slots:['4'], brand:['asus'] }).length, 12)
+  assert(result({}, '微星 迫击炮 B860').includes(board(101)))
+  assert(result({}, '华擎 太极').includes(board(210)))
+  assert.equal(board(239).normalized.wifi, 'onboard')
+  assert.equal(board(240).normalized.wifi, 'optional')
+  assert.equal(board(305).normalized.wifi, 'unknown')
+})
+
+test('保留板载数、转接与共享限制，缺失值不命中已知数量筛选', () => {
+  assert.deepEqual(board(64).normalized.m2_count, { value:4, status:'conditional', withCard:6 })
+  assert(!result({m2Min:['5']}).includes(board(64)))
+  assert.equal(board(75).normalized.m2_count.withCard, 8)
+  assert.equal(board(346).normalized.m2_count.value, 4)
+  assert.equal(board(342).normalized.sata_count.value, 0)
+  assert(!result({sataMin:['1']}).includes(board(342)))
+  assert.equal(board(14).normalized.pcie_x16_count.value, 0)
+  assert.equal(result({pcbMin:['0']}).length, data.boards.filter(b => b.raw.pcb_layers !== null).length)
+  assert.deepEqual(board(210).normalized.rear_usb_total, {a:0,c:10})
+  const text = csv([board(210)],data.fields,data.source)
+  assert.match(text, /使用 M2_2 时/)
+  assert(text.includes(board(210).links.product_page.url))
+  assert.doesNotMatch(text, /原表版本|原行号/)
+})

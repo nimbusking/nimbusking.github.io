@@ -1,0 +1,84 @@
+import assert from 'node:assert/strict'
+
+// Only the column definitions are shared with the spreadsheet. Each fact
+// belongs to a model (including its revision) and its own vendor references.
+export function build1851({ get, fields, name, safe, sha, count, quantity }) {
+  const catalog = get('catalog')
+  const { asOf, vendors, forms, series } = catalog
+  const identities = get('identities')
+  const aliases = { brands: {}, forms, series }
+  const boards = [], seen = new Set(), inputs = {}
+  const references = { product_page: '厂商资料', manual_en: '英文手册', manual_zh_cn: '简体中文手册' }
+  const keys = new Set(fields.map(f => f.key))
+  assert.equal(keys.size, 64)
+  assert.equal(new Set(fields.map(f => f.group)).size, 13)
+  for (const [brand, vendor] of Object.entries(vendors)) {
+    aliases.brands[brand] = vendor.label
+    const rows = get(brand)
+    inputs[brand] = rows
+    assert.equal(rows.length, vendor.count, brand)
+    for (const item of rows) {
+      const { notes = {}, sources = [], ...values } = item
+      const { model, chipset, form_factor, memory_type, dimm_slots, wifi } = values
+      const key = brand + '/' + model.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
+      assert.equal(values.brand.toLowerCase().replaceAll(' ', ''), brand)
+      assert(!seen.has(key) && Object.hasOwn(identities, key), '型号重复或未分配编号 ' + key)
+      seen.add(key)
+      const serial = identities[key]
+      assert(Number.isInteger(serial) && serial > 0 && serial < 1000000)
+      assert(model.trim() && /^(Z890|B860|H810|Q870|W880)$/.test(chipset), key)
+      assert(Object.hasOwn(forms, form_factor) && memory_type === 'DDR5', key)
+      assert([2, 4].includes(dimm_slots), key)
+      assert(values.pcb_layers === undefined || (Number.isInteger(values.pcb_layers) && values.pcb_layers > 0), key)
+      assert(wifi === undefined || /^(?:OPT|NONE$|\d+ versions)|Wi-Fi/.test(wifi), key)
+      assert(values.product_page && Array.isArray(sources), key)
+      const raw = Object.fromEntries(fields.map(f => [f.key, null]))
+      const links = {}, annotations = {}
+      const verify = url => {
+        assert(typeof url === 'string' && url.startsWith('https://'), key)
+        safe(url, vendor.hosts)
+      }
+      sources.forEach(verify)
+      for (const [k, value] of Object.entries(values)) {
+        assert(keys.has(k) && (Number.isFinite(value) || (typeof value === 'string' && value.trim())), key + '/' + k)
+        if (Object.hasOwn(references, k)) {
+          verify(value)
+          raw[k] = references[k]
+          links[k] = { url: value, source: 'vendor' }
+        } else raw[k] = value
+      }
+      for (const [k, text] of Object.entries(notes)) {
+        assert(keys.has(k) && typeof text === 'string' && text.trim(), key)
+        annotations[k] = [{ cell: '规格', text }]
+      }
+      const normalized = {
+        brand, chipset, form: forms[form_factor], memory: memory_type,
+        slots: String(dimm_slots),
+        wifi: !wifi ? 'unknown' : wifi.startsWith('OPT') ? 'optional' : wifi === 'NONE' ? 'none'
+          : /^\d+ versions/.test(wifi) ? 'versions' : 'onboard',
+        pcb_layers: raw.pcb_layers === null ? quantity(null, 'missing') : quantity(raw.pcb_layers),
+      }
+      const usb = /^(\d+)A(?:(\d+)C)?$/.exec(raw.rear_usb_total)
+      if (usb) {
+        const ports = [raw.rear_usb_a_10g, raw.rear_usb_a_5g, raw.rear_usb_a_480m]
+        if (ports.every(n => Number.isInteger(n) || n === 'X')) {
+          assert.equal(ports.reduce((sum, n) => sum + (n === 'X' ? 0 : n), 0), +usb[1], key)
+        }
+        normalized.rear_usb_total = { a: +usb[1], c: +(usb[2] || 0) }
+      }
+      for (const k of ['m2_count', 'sata_count', 'pcie_x16_count']) {
+        normalized[k] = raw[k] === null ? quantity(null, 'missing') : count(raw[k], k === 'm2_count')
+        if (notes[k] && normalized[k].value !== null) normalized[k].status = 'conditional'
+      }
+      boards.push({
+        id: 'lga1851-' + String(serial).padStart(6, '0'), row: serial, raw, normalized,
+        notes: annotations, links, issues: {}, ...(sources.length && { sources }),
+      })
+    }
+  }
+  assert.equal(new Set(Object.values(identities)).size, Object.keys(identities).length, '编号重复')
+  const hosts = [...new Set(Object.values(vendors).flatMap(v => v.hosts))]
+  const source = { attribution: '厂商公开规格与手册', asOf, kind: 'vendor',
+    sha256: sha(JSON.stringify({ inputs, identities, catalog, fields })) }
+  return { schemaVersion: 1, platform: 'lga1851', name, source, aliases, fields, hosts, boards }
+}

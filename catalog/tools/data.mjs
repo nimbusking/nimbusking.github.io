@@ -1,4 +1,5 @@
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
+import { build1851 } from './lga1851-data.mjs'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -76,6 +77,12 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
   const external = ['dual', 'remote'].includes(delivery)
   assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
   const get = (name) => read('platforms/' + slug + '/' + name)
+  if (slug === 'lga1851') {
+    assert.equal(platforms[slug].adapter, slug)
+    assert(!media, 'LGA1851 尚无核准图集')
+    const fields = read('platforms/lga1700/fields').filter(f => ['reference', 'value'].includes(f.role))
+    return serialize(build1851({ get, fields, name: platforms[slug].name, safe, sha, count, quantity }))
+  }
   if (slug === 'am5') {
     assert.equal(platforms[slug].adapter, slug)
     const fileHash = key => sha(readFileSync(root + 'platforms/am5/' + key + '.json'))

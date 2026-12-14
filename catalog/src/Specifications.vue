@@ -3,6 +3,7 @@ import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import { equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
+const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
@@ -203,7 +204,7 @@ function shortcuts(e: KeyboardEvent) {
             </button>
             <strong v-else>{{ val(b, 'model') }}</strong>
             <div class="mb-muted">
-              {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template>原表第 {{ b.row }} 行 · {{ b.id }}
+              {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
             </div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
@@ -270,7 +271,12 @@ function shortcuts(e: KeyboardEvent) {
               <a v-if="b.links[f.key]" :href="b.links[f.key].url" target="_blank" rel="noopener noreferrer"
                 >{{ val(b, f.key) || '查看资料' }} ↗</a
               >
-              <span v-else>{{ val(b, f.key) }} · 未提供可用链接</span>
+              <span v-else>{{ val(b, f.key) ? val(b, f.key) + ' · ' : '' }}未提供可用链接</span>
+              <template v-if="f.key === 'product_page'">
+                <div v-for="url in b.sources" :key="url">
+                  <a :href="url" target="_blank" rel="noopener noreferrer">补充资料 · {{ domain(url) }} ↗</a>
+                </div>
+              </template>
             </template>
             <span v-else class="mb-value">{{ val(b, f.key) ?? '未提供' }}</span>
             <div v-if="quantityNote(b, f.key)" class="mb-alert">{{ quantityNote(b, f.key) }}</div>
@@ -287,7 +293,7 @@ function shortcuts(e: KeyboardEvent) {
               {{ s.cell }} 原表附注，待核对 · {{ s.text }}
             </div>
             <div v-if="b.issues[f.key]" class="mb-alert">{{ f.col }}{{ b.row }} · {{ b.issues[f.key] }}</div>
-            <details v-for="n in b.notes[f.key]" :key="n.cell">
+            <details v-for="n in b.notes[f.key]" :key="n.cell" :open="source.kind === 'vendor'">
               <summary>{{ n.cell }} 批注</summary>
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>
             </details>

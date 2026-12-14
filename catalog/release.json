@@ -1,15 +1,18 @@
 {
   "modes": {
     "lga1700": "approved",
-    "am5": "approved"
+    "am5": "approved",
+    "lga1851": "off"
   },
   "inputs": {
     "lga1700": "863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df",
-    "am5": "d3172dce14b9e5fae525243b5b918fae90aef7b6c2da0bc558a95007b73527a5"
+    "am5": "d3172dce14b9e5fae525243b5b918fae90aef7b6c2da0bc558a95007b73527a5",
+    "lga1851": "20c6e156383ab6add34622f86ed669cc81e9d6a54dc7b49156b694c2dc13dd2c"
   },
   "delivery": {
     "lga1700": "remote",
-    "am5": "remote"
+    "am5": "remote",
+    "lga1851": "none"
   },
   "bindings": {
     "am5": {
@@ -32,19 +35,23 @@
   "current": {
     "am5/index.md": {
       "bytes": 749,
-      "sha256": "14b1c0853a6e5eab8b9843cf0dec3ca616562293a53394f3dc07a1ddf0d0c4f3"
+      "sha256": "4460b53072847a9670ae5b4f3f76eac08af447a99ddfb0ca7c015bbd113f88d8"
     },
     "index.md": {
-      "bytes": 3136,
-      "sha256": "5eae37d98e49a21e90d76a92cafef4435e795bb7c1da9a97aac3e526b8b2fc0d"
+      "bytes": 4157,
+      "sha256": "3f541a6a40fe16c159c27098eacdd07b58bb5b6180f64c99dd4caa811e0c103c"
     },
     "lga1700/index.md": {
       "bytes": 751,
-      "sha256": "a0922f7849fa9e9589b04c615cec6745ecadb417d7aa75e59dac468d1f17ca14"
+      "sha256": "bdc5786b55a327bc717ffaadfc290ba307e4f55b49662c9e954f7e874154e40e"
     },
-    "static/assets/main-BQbWYfu6.js": {
-      "bytes": 149236,
-      "sha256": "71e0b28b2bba6b4f34f855bd74cbfd57cafe54257bd8f40b2a73f8a39565a9a2"
+    "lga1851/index.md": {
+      "bytes": 751,
+      "sha256": "77e6d37e3565568fa0a6521b8e7b5530508b8f3ac06616e58c2d3285eb30e344"
+    },
+    "static/assets/main-BRC8Eiua.js": {
+      "bytes": 150660,
+      "sha256": "e8453c3bca03ed1b62a07f417db79edb74f4109c8c2b2457517e2ed0ea5aed90"
     },
     "static/assets/main-GPnfgd1o.css": {
       "bytes": 11778,
@@ -61,6 +68,10 @@
     "static/data/lga1700.03a1af6c83afb312.json": {
       "bytes": 1637971,
       "sha256": "03a1af6c83afb31299afc57d48690b962523383e3c67481e05b445855a16af7b"
+    },
+    "static/data/lga1851.fdd839e003e1cae6.json": {
+      "bytes": 914801,
+      "sha256": "fdd839e003e1cae6d44803a4aa20bf21e8e9a6852491d8e42f42726240d76bab"
     },
     "static/images/0032c669677da7af018e69eb.webp": {
       "bytes": 5734,
@@ -4635,26 +4646,30 @@
       "sha256": "ff60774a8731b16aaeb637747690c95f6c523a58a9574972bf686d27f124c833"
     }
   },
-  "parentReleaseSha256": "e3f71e182cf2aa5fc3f1b820a06e5ea4bbaa90d88acec6fe65a8dc330003fbf8",
+  "parentReleaseSha256": "fe30179e7e0a466b4f3a3b5ffbfcedf0882a7126a0a51606b3517a475c8ec1c1",
   "previous": {
-    "static/assets/main-BOE7sKET.css": {
-      "bytes": 10985,
-      "sha256": "804b6d03bdf84c7f4c29dac43b9ef9141158e35777d77d63bea2ece93f852921"
-    },
-    "static/assets/main-ClevXBla.js": {
-      "bytes": 106397,
-      "sha256": "89e262f6eaea68df56e5e0a0f7a9e1d5828b35eefb89227c465e7c9fb9dff1a3"
+    "static/assets/main-BQbWYfu6.js": {
+      "bytes": 149236,
+      "sha256": "71e0b28b2bba6b4f34f855bd74cbfd57cafe54257bd8f40b2a73f8a39565a9a2"
     }
   },
   "legacy": {},
   "previousDependencies": {
     "files": [
-      "static/assets/main-BOE7sKET.css",
-      "static/assets/main-ClevXBla.js",
+      "static/assets/main-BQbWYfu6.js",
+      "static/assets/main-GPnfgd1o.css",
       "static/assets/vue-license.txt",
+      "static/data/am5.7857e24d5f2014c8.json",
       "static/data/lga1700.03a1af6c83afb312.json"
     ],
     "bindings": {
+      "am5": {
+        "issuer": "local-r2",
+        "delivery": "remote",
+        "receiptSha256": "35dbe5b5262dbe9711583af4e9caae3734979855f0eb195669dfaaddecc41051",
+        "planSha256": "c38cb722f66cc7eb773ea890f0be414cdc6dfaf228215f375850cc02b768355d",
+        "parentReleaseSha256": "e3f71e182cf2aa5fc3f1b820a06e5ea4bbaa90d88acec6fe65a8dc330003fbf8"
+      },
       "lga1700": {
         "issuer": "actions-v1",
         "delivery": "remote",
@@ -4665,6 +4680,7 @@
     }
   },
   "retiredLegacy": [
+    "static/assets/main-BOE7sKET.css",
     "static/assets/main-CFFxu_6S.js",
     "static/data/lga1700.3a70fd23575cbaeb.json",
     "static/assets/main-8wuh2Zbh.js",

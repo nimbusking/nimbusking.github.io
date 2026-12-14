@@ -23,6 +23,7 @@ const { data, rev, mediaIssue, store, notice } = defineProps<{
   data: Data; rev: string; mediaIssue: boolean; store: Preferences; notice: string
 }>()
 const { fields, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
+const vendor = data.source.kind === 'vendor'
 const prefix = data.profile ? data.profile + ':' : ''
 const message = ref(notice),
   fallback = ref(''),
@@ -255,7 +256,7 @@ async function share() {
 function download() {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(
-    new Blob([csv(filtered.value.result, visible.value, data.profile ? data.source : undefined)], { type: 'text/csv;charset=utf-8' }),
+    new Blob([csv(filtered.value.result, visible.value, data.profile || vendor ? data.source : undefined)], { type: 'text/csv;charset=utf-8' }),
   )
   a.download = [data.platform, data.profile, filtered.value.result.length].filter(Boolean).join('-') + '.csv'
   a.click()
@@ -271,6 +272,10 @@ function download() {
       </h2>
       <div v-if="data.profile" class="mb-muted">
         {{ data.source.sheet }} · 收录 {{ data.boards.length }} 条 · {{ data.source.attribution }} 整理 · 原表版本 {{ data.source.asOf }}
+      </div>
+      <div v-else-if="vendor" class="mb-muted">
+        收录 {{ data.boards.length }} 条（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
+        <div>点击型号查看规格和厂商链接。“未提供”表示资料不足，不能据此判断主板缺少该功能。</div>
       </div>
       <div v-else class="mb-muted">
         收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}
@@ -316,7 +321,7 @@ function download() {
           type="search"
           aria-label="搜索主板"
           :value="draft"
-          :placeholder="data.profile ? '搜索型号、品牌或参数，如 华硕 B650' : '搜索型号、品牌或参数，如 AX211'"
+          :placeholder="data.profile ? '搜索型号、品牌或参数，如 华硕 B650' : vendor ? '搜索型号、品牌或参数，如 微星 B860' : '搜索型号、品牌或参数，如 AX211'"
           @compositionstart="stopSearch()"
           @compositionend="draft = ($event.target as HTMLInputElement).value; search()"
           @input="draft = ($event.target as HTMLInputElement).value; if (!($event as InputEvent).isComposing) search()"
@@ -377,7 +382,7 @@ function download() {
       <button v-for="{ k, x } in active" :key="k + x" @click="filter(k, x)">{{ label(k, x) }} ×</button>
     </div>
     <div class="mb-row mb-bar" ref="results" tabindex="-1">
-      <strong role="status" data-count>共 {{ filtered.result.length }} {{ data.profile ? '条' : '款' }}</strong>
+      <strong role="status" data-count>共 {{ filtered.result.length }} {{ data.profile || vendor ? '条' : '款' }}</strong>
       <button
         :aria-pressed="only"
         @click="only = !only; update()"
@@ -433,7 +438,7 @@ function download() {
         v-model="state.sort"
         @change="state.desc = false; update()"
       >
-        <option value="">原表顺序</option>
+        <option value="">{{ vendor ? '默认顺序' : '原表顺序' }}</option>
         <option v-for="f in data.fields.filter((f) => f.sortable)" :key="f.key" :value="f.key">
           {{ f.label }}
         </option>
@@ -444,7 +449,7 @@ function download() {
         <select aria-label="每页" v-model.number="state.size" @change="update()">
           <option v-for="x in [20, 50, 100]" :key="x">{{ x }}</option>
         </select>
-        {{ data.profile ? '条' : '款' }}</label
+        {{ data.profile || vendor ? '条' : '款' }}</label
       >
     </div>
     <div v-if="pageRows.length && state.gallery" class="mb-gallery" role="list" aria-label="查询结果">
@@ -623,7 +628,8 @@ function download() {
     <details>
       <summary>数据与本机设置</summary>
       <p>
-        原表的产品定位为作者个人意见。仅显示已核对的图片。分享链接不含收藏，CSV
+        <template v-if="vendor">以厂商资料为主，部分元件参考拆解样板。产品定位按系列标注，供电组合不能直接换算成实际相数。部分地区型号及修订版尚未收录。</template>
+        <template v-else>原表的产品定位为作者个人意见。仅显示已核对的图片。</template>分享链接不含收藏，CSV
         包含所有匹配行和已选列。数据版本 {{ rev }}。
       </p>
       <button @click="forget">{{ data.profile ? '清除当前视图的收藏、选择与偏好' : '清除本平台收藏、选择与偏好' }}</button>

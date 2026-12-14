@@ -1,0 +1,129 @@
+{
+  "asOf": "2026-12-14",
+  "vendors": {
+    "asus": {
+      "label": "华硕",
+      "count": 74,
+      "hosts": [
+        "dlcdnets.asus.com",
+        "rog.asus.com",
+        "rog.asus.com.cn",
+        "unikoshardware.com",
+        "www.asus.com",
+        "www.asus.com.cn"
+      ]
+    },
+    "msi": {
+      "label": "微星",
+      "count": 55,
+      "hosts": [
+        "download-2.msi.com",
+        "download.msi.com",
+        "ipc.msi.com",
+        "post.smzdm.com",
+        "tech4gamers.com",
+        "www.msi.com"
+      ]
+    },
+    "gigabyte": {
+      "label": "技嘉",
+      "count": 81,
+      "hosts": [
+        "download.gigabyte.com",
+        "www.gigabyte.com",
+        "www.tomshardware.com"
+      ]
+    },
+    "asrock": {
+      "label": "华擎",
+      "count": 60,
+      "hosts": [
+        "download.asrock.com",
+        "pg.asrock.com",
+        "post.smzdm.com",
+        "wccftech.com",
+        "www.asrock.com",
+        "www.tomshardware.com"
+      ]
+    },
+    "colorful": {
+      "label": "七彩虹",
+      "count": 26,
+      "hosts": [
+        "download.colorful.cn",
+        "www.colorful.cn"
+      ]
+    },
+    "maxsun": {
+      "label": "铭瑄",
+      "count": 29,
+      "hosts": [
+        "download.maxsun.com.cn",
+        "www.maxsun.com",
+        "www.maxsun.com.cn"
+      ]
+    },
+    "biostar": {
+      "label": "映泰",
+      "count": 7,
+      "hosts": [
+        "unikoshardware.com",
+        "www.biostar.com.tw"
+      ]
+    },
+    "jingyue": {
+      "label": "精粤",
+      "count": 5,
+      "hosts": [
+        "jginyue.com.cn"
+      ]
+    },
+    "nzxt": {
+      "label": "恩杰",
+      "count": 2,
+      "hosts": [
+        "cdn-g.nzxt.com",
+        "nzxt.com",
+        "support.nzxt.com"
+      ]
+    },
+    "asrockrack": {
+      "label": "华擎服务器",
+      "count": 6,
+      "hosts": [
+        "download.asrock.com",
+        "www.asrockrack.com"
+      ]
+    },
+    "ecs": {
+      "label": "精英",
+      "count": 8,
+      "hosts": [
+        "campaign.ecs.com.tw"
+      ]
+    }
+  },
+  "forms": {
+    "ATX": "atx",
+    "M-ATX": "matx",
+    "Mini-ITX": "itx",
+    "Extended-ATX": "eatx",
+    "Deep Mini-ITX": "deep-itx",
+    "Thin Mini-ITX": "thin-itx",
+    "Mini-STX": "stx"
+  },
+  "series": {
+    "mortar": "迫击炮",
+    "tomahawk": "战斧",
+    "taichi": "太极",
+    "steel legend": "钢铁传奇",
+    "aorus": "雕",
+    "battle-ax": "战斧",
+    "icraft": "电竞之心",
+    "terminator": "终结者",
+    "challenger": "挑战者",
+    "tuf gaming": "电竞特工",
+    "rog strix": "猛禽",
+    "vulcan": "火神"
+  }
+}

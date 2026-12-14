@@ -4,7 +4,7 @@ layout: page
 header: false
 comments: false
 toc: false
-description: 筛选主板型号，查看接口、供电、扩展槽和原表批注，最多对比四款规格。
+description: 筛选主板型号，查看接口、供电、扩展槽和规格说明，最多对比四款规格。
 ---
 
 {% raw %}
