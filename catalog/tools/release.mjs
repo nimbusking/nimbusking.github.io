@@ -57,6 +57,7 @@ for (const slug of Object.keys(modes).sort()) {
   }
   assert.equal(modes[slug],'approved')
   if (slug === 'am5') assert.equal(mode,'remote','AM5 仅交付已验真的远程大图')
+  if (slug === 'lga1851') assert.equal(mode,'remote','LGA1851 仅交付已验真的远程大图')
   const fresh = slug === platform && Boolean(receipt)
   const binding = ['remote','dual'].includes(mode)
     ? fresh ? candidateBinding(receipt,previousHash) : previousBindings[slug]

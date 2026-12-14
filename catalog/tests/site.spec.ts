@@ -9,6 +9,7 @@ import path from 'node:path'
 const home = '/motherboard/lga1700/'
 const live = JSON.parse(fs.readFileSync('release.json', 'utf8'))
 const media = live.modes.lga1700 === 'approved'
+const has1851 = live.modes.lga1851 === 'approved'
 const remoteBase = 'https://img.nimbusk.cc/mb/full/'
 const localBase = '/motherboard/static/images/'
 const expectedLarge = (image: Picture['large']) =>
@@ -16,9 +17,9 @@ const expectedLarge = (image: Picture['large']) =>
 const isPhoto = (url: string) => url.includes(localBase) || url.startsWith('https://img.nimbusk.cc/')
 const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).digest('hex')
 const approved = new Map<string, { w: number; h: number }>()
-if (media) {
-  const delivery = live.delivery.lga1700
-  const reg = checkPlatform('lga1700',delivery,bindings(live).lga1700)
+for (const slug of ['lga1700','lga1851']) {
+  if (live.modes[slug] !== 'approved') continue
+  const reg = checkPlatform(slug,live.delivery[slug],bindings(live)[slug])
   for (const image of reg.objects) approved.set(image.sha256, image)
 }
 
@@ -660,14 +661,15 @@ test('外置大图地址异常只隔离对应图种，另一图的缩略图失�
   await expect(page.locator('[data-field]')).toHaveCount(64)
 })
 
-test('LGA1851 查询、来源、对比、分享和导出不依赖其他平台或图片', async ({ page }) => {
+test('LGA1851 查询、来源、对比、分享和导出只依赖本平台数据', async ({ page }) => {
   const requests: string[] = []
   page.on('request', r => requests.push(r.url()))
   const url = '/motherboard/lga1851/'
   const app = page.locator('#mb-catalog')
-  await page.goto(url + '?v=1&gallery=1')
+  await page.goto(url)
   await expect(app.locator('[data-count]')).toHaveText('共 353 条')
-  await expect(app).not.toContainText(/停更|原表|图片浏览/)
+  await expect(app).not.toContainText(/停更|原表/)
+  expect(requests.filter(isPhoto)).toEqual([])
   await app.getByLabel('搜索主板').fill('微星 B860 迫击炮')
   await expect(app.locator('#lga1851-000101')).toBeVisible()
   const download = page.waitForEvent('download')
@@ -684,6 +686,43 @@ test('LGA1851 查询、来源、对比、分享和导出不依赖其他平台或
   await expect(app.locator('[data-field="m2_count"]')).toContainText('6x or 8x by card')
   await page.setViewportSize({ width:360, height:820 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
-  expect(requests.filter(isPhoto)).toEqual([])
+  expect(requests.filter(u => u.startsWith(remoteBase))).toEqual([])
   expect(requests.filter(u => u.includes('/motherboard/static/data/')).every(u => u.includes('/lga1851.'))).toBe(true)
+})
+
+test('LGA1851 画廊按需加载，放大、切换图种和缺图降级', async ({page}) => {
+  const photos: string[] = []
+  page.on('request', r => { if (isPhoto(r.url())) photos.push(r.url()) })
+  const url = '/motherboard/lga1851/?v=1&gallery=1'
+  await page.goto(url)
+  const app = page.locator('#mb-catalog')
+  if (!has1851) {
+    await expect(app.locator('.mb-list')).toBeVisible()
+    await expect(app.locator('#mb-gallery-mode')).toHaveCount(0)
+    return
+  }
+  await expect(app.locator('.mb-card')).toHaveCount(20)
+  await click(page, 'images-both')
+  await expect(app.locator('[data-count]')).toHaveText('共 280 条')
+  await page.reload()
+  await expect(app.locator('[data-filter="images-both"]')).toHaveAttribute('aria-pressed', 'true')
+  const front = app.locator('#mb-card-lga1851-000001-board')
+  await front.scrollIntoViewIfNeeded()
+  await expect(front.locator('img')).toHaveAttribute('src', /static\/images\/[a-f0-9]{24}\.webp$/)
+  expect(photos.length).toBeGreaterThan(0)
+  expect(photos.every(u => new URL(u).pathname.startsWith(localBase))).toBe(true)
+  await front.click()
+  const dialog = app.locator('dialog')
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('alt', /EX-B860M-V5 PLUS 主板外观/)
+  await dialog.getByText('后置接口').click()
+  await expect(dialog.locator('.mb-stage img')).toHaveAttribute('alt', /EX-B860M-V5 PLUS 后置接口/)
+  await expect.poll(() => photos.filter(u => u.startsWith(remoteBase)).length).toBe(2)
+  await page.keyboard.press('Escape')
+  await app.getByText('← 返回').click()
+  await expect(front).toBeFocused()
+  await page.setViewportSize({width:360,height:820})
+  await page.goto(url + '&brand=ecs')
+  await expect(app.locator('[data-count]')).toHaveText('共 8 条')
+  await expect(app.getByText(/暂无核准图片/)).toHaveCount(8)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })

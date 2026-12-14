@@ -1,5 +1,5 @@
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
-import { build1851 } from './lga1851-data.mjs'
+import { build1851, check1851Images } from './lga1851-data.mjs'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -79,9 +79,16 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
   const get = (name) => read('platforms/' + slug + '/' + name)
   if (slug === 'lga1851') {
     assert.equal(platforms[slug].adapter, slug)
-    assert(!media, 'LGA1851 尚无核准图集')
     const fields = read('platforms/lga1700/fields').filter(f => ['reference', 'value'].includes(f.role))
-    return serialize(build1851({ get, fields, name: platforms[slug].name, safe, sha, count, quantity }))
+    const data = build1851({ get, fields, name: platforms[slug].name, safe, sha, count, quantity })
+    if (media) {
+      const boards = new Map(data.boards.map(b => [b.id, b]))
+      const photos = get('media')
+      check1851Images(photos, boards, data.source.sha256, safe)
+      addPictures(photos.items, boards, imageHashes, external)
+      if (external) data.schemaVersion = 2
+    }
+    return serialize(data)
   }
   if (slug === 'am5') {
     assert.equal(platforms[slug].adapter, slug)
@@ -181,12 +188,6 @@ function attachMedia(get, boards, all, base, imageHashes, external) {
     seen = new Set()
   assert.equal(policy.sha256, m.sha256)
   const digest = /^[a-f0-9]{64}$/
-  // Keep full checksums for release validation, outside the browser payload.
-  function publicImage({ file, w, h, sha256 }) {
-    if (imageHashes.has(file)) assert.equal(imageHashes.get(file), sha256)
-    imageHashes.set(file, sha256)
-    return { file, w, h }
-  }
   const am5 = Boolean(base.profiles)
   const placements = [...m.omitted, ...m.items]
   if (am5) checkAM5Images(placements, policy, boards, all, base.profiles)
@@ -215,11 +216,25 @@ function attachMedia(get, boards, all, base, imageHashes, external) {
         (!p.caption || typeof p.caption === 'string'),
       p.ref,
     )
+    if (am5) assert(p.large.w * p.large.h <= 16_777_216, '大图像素超限')
+  }
+  addPictures(m.items, boards, imageHashes, external)
+}
+
+function addPictures(items, boards, imageHashes, external) {
+  const digest = /^[a-f0-9]{64}$/
+  // Keep full checksums for release validation, outside the browser payload.
+  function publicImage({ file, w, h, sha256 }) {
+    if (imageHashes.has(file)) assert.equal(imageHashes.get(file), sha256)
+    imageHashes.set(file, sha256)
+    return { file, w, h }
+  }
+  for (const p of items) {
+    const b = boards.get(p.target)
     for (const v of [p.thumb, p.large]) {
       assert(digest.test(v.sha256) && v.file === v.sha256.slice(0, 24) + '.webp')
       assert([v.w, v.h].every((x) => Number.isInteger(x) && x > 0))
     }
-    if (am5) assert(p.large.w * p.large.h <= 16_777_216, '大图像素超限')
     assert(p.thumb.w <= Math.min(360, p.large.w) && p.thumb.h <= Math.min(320, p.large.h))
     assert(b && ['board', 'rear_io'].includes(p.role) && p.reason && p.original)
     b.media ??= {}

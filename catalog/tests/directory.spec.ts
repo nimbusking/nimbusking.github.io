@@ -3,9 +3,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const home = '/motherboard/'
+const hasGallery = JSON.parse(fs.readFileSync('release.json', 'utf8')).modes.lga1851 === 'approved'
 const hrefs = ['lga1700/', 'lga1700/?v=1&chipset=B760', 'lga1700/?v=1&chipset=Z790',
   'am5/', 'am5/?v=1&cpu=raphael', 'am5/?v=1&cpu=phoenix1', 'am5/?v=1&cpu=phoenix2',
-  'lga1851/', ...['Z890','B860','H810','Q870','W880'].map(chip => 'lga1851/?v=1&chipset=' + chip)]
+  'lga1851/', ...(hasGallery ? ['lga1851/?v=1&gallery=1'] : []),
+  ...['Z890','B860','H810','Q870','W880'].map(chip => 'lga1851/?v=1&chipset=' + chip)]
 async function directory(page: Page) {
   const requests: string[] = []
   await page.addInitScript(() => {
@@ -92,9 +94,12 @@ for (const width of [360,768,1440]) {
 }
 test('三个平台的直达链接使用真实筛选条件',async ({page}) => {
   const area = await directory(page)
-  for(const [i,n] of [[1,125],[2,111],[4,149],[5,95],[6,95],[8,123],[9,156],[10,59],[11,6],[12,9]]) {
+  const counts = [479,125,111,0,149,95,95,353,...(hasGallery ? [353] : []),123,156,59,6,9]
+  for(const [i,n] of counts.entries()) {
+    if (!hrefs[i].includes('?')) continue
     await area.locator('a').nth(i).click()
     await expect(page.locator('[data-count]')).toContainText('共 '+n+' ')
+    if (hrefs[i].includes('gallery=1')) await expect(page.locator('.mb-gallery')).toBeVisible()
     await page.goto(home)
   }
 })

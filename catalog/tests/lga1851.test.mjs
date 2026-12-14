@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildData } from '../tools/data.mjs'
+import { buildData, read, safe } from '../tools/data.mjs'
+import { check1851Images } from '../tools/lga1851-data.mjs'
 import { directoryEntry } from '../tools/directory.mjs'
 import { csv, engine, initial, valid } from '../src/catalog.ts'
 
@@ -29,7 +30,32 @@ test('LGA1851 复用 Intel 字段，各型号可追溯，修订版各自保留�
   broken.boards[0].sources = ['javascript:void(0)']
   assert.throws(() => valid(broken, slug), /链接异常/)
   assert.throws(() => valid(data, 'lga1700'))
-  assert.throws(() => buildData(slug, true), /核准图集/)
+})
+
+test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字版参数', () => {
+  const photos = valid(JSON.parse(buildData(slug, true, new Map(), 'remote')), slug, true)
+  assert.equal(photos.schemaVersion, 2)
+  assert.equal(photos.boards.filter(b => b.media?.board).length, 287)
+  assert.equal(photos.boards.filter(b => b.media?.rear_io).length, 280)
+  const gallery = engine(photos)
+  assert.deepEqual(gallery.query(initial()).counts.images, {both:280,board:7,none:66})
+  const state = gallery.decode(new URLSearchParams('v=1&gallery=1&images=both&images=board'), '', assert.fail)
+  assert.equal(gallery.query(state).result.length, 287)
+  assert.equal(api.options.images, undefined)
+  assert.deepEqual(photos.boards.map(({media, ...b}) => b), data.boards)
+  assert.equal(photos.boards.find(b => b.row === 1).media.board.large.source, 'r2-v1')
+  assert.match(photos.boards.find(b => b.row === 328).media.board.caption, /6\.0/)
+  assert.equal(photos.boards.find(b => b.row === 345).media, undefined)
+  assert.match(directoryEntry(photos), /gallery=1/)
+  assert.doesNotMatch(directoryEntry(data), /gallery=1/)
+  const m = read('platforms/lga1851/media')
+  const check = () => check1851Images(m,api.byId,data.source.sha256,safe)
+  check()
+  const missing = m.omitted.pop()
+  assert.throws(check, /缺少审核/)
+  m.omitted.push(missing)
+  m.items[0].evidence = 'https://example.com/other.webp'
+  assert.throws(check, /未核准地址/)
 })
 
 test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => {

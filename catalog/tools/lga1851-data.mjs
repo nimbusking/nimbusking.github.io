@@ -82,3 +82,47 @@ export function build1851({ get, fields, name, safe, sha, count, quantity }) {
     sha256: sha(JSON.stringify({ inputs, identities, catalog, fields })) }
   return { schemaVersion: 1, platform: 'lga1851', name, source, aliases, fields, hosts, boards }
 }
+
+// Product galleries can be on a regional site, with files on a separate CDN.
+// These domains are used for provenance checks only. The browser never hotlinks.
+const galleries = {
+  asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
+    'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn'],
+  msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'storage-asset.msi.com'],
+  gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com'],
+  asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
+  colorful: ['www.colorful.cn'],
+  maxsun: ['www.maxsun.com', 'cdn.shopify.com'],
+  biostar: ['www.biostar-europe.com'],
+  nzxt: ['nzxt.com'],
+  jingyue: ['www.jginyue.com', 'jginyue.com'],
+}
+
+export function check1851Images(media, boards, version, safe) {
+  assert.equal(media.sha256, version, '图集与主板数据版本不匹配')
+  const seen = new Set()
+  for (const p of [...media.items, ...media.omitted]) {
+    const key = p.target + ':' + p.role
+    assert(boards.has(p.target) && ['board','rear_io'].includes(p.role) &&
+      typeof p.reason === 'string' && p.reason.trim() && !seen.has(key), key)
+    seen.add(key)
+  }
+  assert.equal(seen.size, boards.size * 2, '型号或图种缺少审核结论')
+  const digest = /^[a-f0-9]{64}$/
+  for (const p of media.items) {
+    const brand = boards.get(p.target).normalized.brand
+    for (const url of [p.ref, p.evidence]) {
+      assert(url.startsWith('https://') && galleries[brand], p.target)
+      safe(url, galleries[brand])
+    }
+    assert(digest.test(p.original) && digest.test(p.rgba) &&
+      /^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(p.file) && p.file.startsWith(p.original), p.target)
+    const rect = /^(\d+)x(\d+)\+(\d+)\+(\d+)$/.exec(p.crop)
+    assert(rect && Number.isInteger(p.width) && Number.isInteger(p.height), p.target)
+    const [w, h, x, y] = rect.slice(1).map(Number)
+    assert(w > 0 && h > 0 && x + w <= p.width && y + h <= p.height, p.target)
+    assert(p.rotate === 0 || (p.role === 'rear_io' && p.rotate === -90))
+    assert(p.large.w <= 2048 && p.large.h <= 2048 && (p.role === 'board' || p.large.w >= p.large.h), p.target)
+    assert(!p.caption || typeof p.caption === 'string')
+  }
+}

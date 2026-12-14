@@ -46,6 +46,7 @@ try {
   const policyPath = local + 'media/policy.json'
   const rules = JSON.parse(fs.readFileSync(policyPath))
   assert.throws(()=>rel('am5','approved','--delivery','local'),/AM5 仅交付/)
+  assert.throws(()=>rel('lga1851','approved','--delivery','local'),/LGA1851 仅交付/)
   const unexpected = live + 'static/assets/unexpected.txt'
   fs.writeFileSync(unexpected,'unknown')
   assert.throws(check,/未登记/)
@@ -77,7 +78,7 @@ try {
 
   // Withdraw a unique image globally and just one relationship for a
   // shared image. The other platform must retain its own receipt.
-  for (const slug of ['am5','lga1700']) {
+  for (const slug of ['lga1851','am5','lga1700']) {
     if (!original[slug]) continue
     const key = original[slug].receiptSha256
     const record = local+'media/receipts/'+key+'.json'
@@ -101,7 +102,7 @@ try {
       assert(index>=0)
       const [item] = m.items.splice(index,1)
       const {target,thumb,large,rgba,...placement} = item
-      m.omitted.push({...placement,reason:'撤回演练'})
+      m.omitted.push(slug === 'lga1851' ? {target,role:item.role,reason:'撤回演练'} : {...placement,reason:'撤回演练'})
       return item
     }
     const removed = withdraw(false), shared = withdraw(true)

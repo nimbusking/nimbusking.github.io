@@ -75,6 +75,8 @@ const pageRows = computed(() =>
 )
 const cards = computed(() => pageRows.value.map((board) => ({
   board,
+  sharedCaption: vendor && board.media?.board?.caption === board.media?.rear_io?.caption
+    ? board.media?.board?.caption : undefined,
   images: pictureRoles.flatMap(({ key, label }) => {
     const image = board.media?.[key]
     return image ? [{ key, label, image }] : []
@@ -276,6 +278,7 @@ function download() {
       <div v-else-if="vendor" class="mb-muted">
         收录 {{ data.boards.length }} 条（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
         <div>点击型号查看规格和厂商链接。“未提供”表示资料不足，不能据此判断主板缺少该功能。</div>
+        <div v-if="hasMedia">图片来自厂商官网，点击图片可放大查看。不同批次的外观与接口可能有差异。</div>
       </div>
       <div v-else class="mb-muted">
         收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}
@@ -452,8 +455,8 @@ function download() {
         {{ data.profile || vendor ? '条' : '款' }}</label
       >
     </div>
-    <div v-if="pageRows.length && state.gallery" class="mb-gallery" role="list" aria-label="查询结果">
-      <div v-for="{ board: b, images } in cards" :key="b.id" :data-row="b.row" class="mb-card" role="listitem">
+    <div v-if="pageRows.length && state.gallery" class="mb-gallery" :class="{ 'mb-vendor-gallery': vendor }" role="list" aria-label="查询结果">
+      <div v-for="{ board: b, images, sharedCaption } in cards" :key="b.id" :data-row="b.row" class="mb-card" role="listitem">
         <div class="mb-muted">
           {{ label('brand', String(b.normalized.brand)) }} · {{ show(b, 'form_factor') }} ·
           <template v-if="data.profile">{{ data.source.sheet }} · {{ show(b, 'dimm_slots') }} 槽</template>
@@ -481,14 +484,17 @@ function download() {
               :height="image.thumb.h"
               @error="failedThumbs.add(image.thumb.file)"
             />
-            <svg aria-hidden="true" viewBox="0 0 24 24">
+            <svg v-if="!vendor || key === 'board'" aria-hidden="true" viewBox="0 0 24 24">
               <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" />
             </svg>
           </button>
         </div>
         <small v-else>暂无核准图片，可点击型号查看参数</small>
-        <template v-for="{ key, label, image } in images" :key="key">
-          <small v-if="image.caption">{{ label }} · {{ image.caption }}</small>
+        <small v-if="sharedCaption">{{ sharedCaption }}</small>
+        <template v-else>
+          <template v-for="{ key, label, image } in images" :key="key">
+            <small v-if="image.caption">{{ label }} · {{ image.caption }}</small>
+          </template>
         </template>
         <div class="mb-row">
           <small v-if="Object.keys(b.issues).length" class="mb-alert">待确认</small>

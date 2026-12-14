@@ -39,6 +39,8 @@ export function directoryEntry(data) {
   assert(Object.hasOwn(platforms,slug) && /^[a-z0-9-]+$/.test(slug))
   const intel = slug !== 'am5'
   const title = escapeHTML(platforms[slug].name) + ' 主板参数查询'
+  const gallery = slug === 'lga1851' && data.boards.some(b => b.media)
+    ? ' <a href="/motherboard/lga1851/?v=1&amp;gallery=1">浏览主板和后置接口图片</a>' : ''
   const intro = slug === 'lga1851'
     ? 'Intel 800 系列，收录 ' + data.boards.length + ' 条 DDR5 主板记录，含单列的修订版。'
     : intel ? 'Intel 600 / 700 系列，收录 ' + data.boards.length + ' 款。可按 DDR4、DDR5 筛选。'
@@ -48,6 +50,6 @@ export function directoryEntry(data) {
   const links = intel ? chipsets.map(key => shortcut(data,'chipset',key))
     : ['raphael','phoenix1','phoenix2'].map(key => shortcut(data,'cpu',key))
   return '<section aria-labelledby="mb-' + slug + '"><header role="heading" aria-level="2" id="mb-' + slug + '"><a href="/motherboard/' +
-    slug + '/">' + title + '</a></header><p>' + intro + '</p><ul' + list + '>' + links.join('') +
+    slug + '/">' + title + '</a></header><p>' + intro + gallery + '</p><ul' + list + '>' + links.join('') +
     '</ul><p class="mb-version">' + sourceNote(data) + '</p></section>'
 }

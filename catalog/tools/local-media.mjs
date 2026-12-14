@@ -19,7 +19,7 @@ const { positionals, values } = parseArgs({allowPositionals:true, options:{
 const [operation] = positionals
 const slug = values.platform
 const offline = operation === 'plan'
-assert(slug === 'am5' && positionals.length === 1 && ['plan','complete','recheck'].includes(operation))
+assert(['am5','lga1851'].includes(slug) && positionals.length === 1 && ['plan','complete','recheck'].includes(operation))
 assert(offline ? !values.plan : /^[a-f0-9]{64}$/.test(values.plan), '请先核准完整计划摘要')
 const config = validate(readSite(repo,true))
 if (!offline) {
@@ -40,7 +40,8 @@ assert(offline || values.plan === key, '计划变动，请重新复核')
 const groups = batches(config,reg.objects)
 const originals = new Map()
 for (const {file,original} of media.items) {
-  assert(/^xl\/media\/image[1-9]\d*\.(png|jpeg)$/.test(file))
+  if (slug === 'lga1851') assert(/^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(file))
+  else assert(/^xl\/media\/image[1-9]\d*\.(png|jpeg)$/.test(file))
   if (!originals.has(file)) originals.set(file,sha(regular(path.join(backup,path.basename(file)))))
   assert.equal(originals.get(file),original,'原图备份损坏')
 }

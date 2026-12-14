@@ -321,6 +321,13 @@
     margin-top: 3px;
     font-size: 13px;
   }
+  .mb-vendor-gallery {
+    align-items: stretch;
+  }
+  .mb-vendor-gallery .mb-card .mb-row {
+    margin-top: auto;
+    padding-top: 3px;
+  }
   .mb-card-images {
     display: grid;
     gap: 5px;

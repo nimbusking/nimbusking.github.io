@@ -106,6 +106,7 @@ export const labels: Record<string, string> = {
   slots: '内存槽',
   brand: '品牌',
   wifi: '无线',
+  images: '图片',
   usb4: '后置 USB4',
   bclk: '外置时钟',
   m2Min: '板载 M.2',
@@ -323,10 +324,14 @@ function validateIntel(data: Data, hosts: string[]) {
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')
 export function engine(data: Data) {
-  const dimensions = data.profile ? am5Facets : facets
   const filterLabels: Record<string, string> = data.profile ? { ...labels, m2Min: '原表 M.2 基础数' } : labels
   const byId = new Map(data.boards.map((b) => [b.id, b]))
   const hasMedia = data.boards.some((b) => pictureRoles.some(({ key }) => b.media?.[key]))
+  const dimensions = data.profile ? am5Facets
+    : hasMedia && data.source.kind === 'vendor' ? [...facets, 'images'] : facets
+  const imageLabels: Record<string, string> = {
+    both: '主板和接口图', board: '仅主板图', rear_io: '仅接口图', none: '暂无图片',
+  }
   const fields = new Map(data.fields.map((f) => [f.key, f]))
   const brands = new Map(
     Object.entries(data.aliases.brands).flatMap(
@@ -349,8 +354,14 @@ export function engine(data: Data) {
       return [b.id, terms.join('\0')]
     }),
   )
-  const choice = (b: Board, k: string) =>
-    k === 'review' ? (Object.keys(b.issues).length ? 'pending' : 'clear') : String(b.normalized[k])
+  function choice(b: Board, k: string) {
+    if (k === 'review') return Object.keys(b.issues).length ? 'pending' : 'clear'
+    if (k === 'images') {
+      if (b.media?.board) return b.media.rear_io ? 'both' : 'board'
+      return b.media?.rear_io ? 'rear_io' : 'none'
+    }
+    return String(b.normalized[k])
+  }
   const options: Record<string, string[]> = {}
   for (const k of dimensions) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
   options.review = options.review.includes('pending') ? ['pending'] : []
@@ -364,6 +375,8 @@ export function engine(data: Data) {
         return data.aliases.brands[x]
       case 'wifi':
         return wireless[x]
+      case 'images':
+        return imageLabels[x]
       case 'usb4':
       case 'bclk':
         return compact ? states[x] : labels[k] + ' ' + states[x]
