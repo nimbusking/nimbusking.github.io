@@ -1,6 +1,6 @@
 # Design
 
-**设计已审核通过。** 本文保留审核时的设计和基线。实施结果见[验收记录](../../../catalog/AM5_VERIFICATION.md)，实际操作以[维护手册](../../../catalog/README.md)为准。
+**设计已审核通过。** 本文保留审核时的设计和基线。实施结果见[验收记录](../../../../catalog/AM5_VERIFICATION.md)，实际操作以[维护手册](../../../../catalog/README.md)为准。
 
 [提案](proposal.md) · [原表与字段](data-contract.md) · [本地图床与快照](media-contract.md) · [验收矩阵](verification.md) · [实施清单](tasks.md)
 
@@ -10,10 +10,10 @@
 
 | 已有实现 | 本次要处理的限制 |
 | --- | --- |
-| [入口模板](../../../catalog/templates/index.md)与[发布器](../../../catalog/tools/release.mjs) | 入口由发布器拼接 Markdown，查询页和入口都使用“停更”文案。`source/motherboard/` 是受摘要保护的产物。 |
-| [导入器](../../../catalog/tools/import_xlsx.py)与[数据构建](../../../catalog/tools/data.mjs) | 假设 Intel 单表、75 列、64 个公开字段、身份含内存代际。单纯拼接富文本会丢失 Phoenix 的删除线。 |
-| [查询引擎](../../../catalog/src/catalog.ts)、[应用](../../../catalog/src/App.vue)与[详情](../../../catalog/src/Specifications.vue) | 已能执行筛选、比较和图片查看。校验器、默认列、筛选项、图卡、搜索示例、来源和本机状态仍有单平台假设。 |
-| [本地附件插件](../../../tools/local-r2/README.md)与[主板维护手册](../../../catalog/README.md) | 插件明确排除主板，原主板工作流已归档。旧收据绑定整份平台注册表，目录或脚本变化也会触发重新签收。 |
+| [入口模板](../../../../catalog/templates/index.md)与[发布器](../../../../catalog/tools/release.mjs) | 入口由发布器拼接 Markdown，查询页和入口都使用“停更”文案。`source/motherboard/` 是受摘要保护的产物。 |
+| [导入器](../../../../catalog/tools/import_xlsx.py)与[数据构建](../../../../catalog/tools/data.mjs) | 假设 Intel 单表、75 列、64 个公开字段、身份含内存代际。单纯拼接富文本会丢失 Phoenix 的删除线。 |
+| [查询引擎](../../../../catalog/src/catalog.ts)、[应用](../../../../catalog/src/App.vue)与[详情](../../../../catalog/src/Specifications.vue) | 已能执行筛选、比较和图片查看。校验器、默认列、筛选项、图卡、搜索示例、来源和本机状态仍有单平台假设。 |
+| [本地附件插件](../../../../tools/local-r2/README.md)与[主板维护手册](../../../../catalog/README.md) | 插件明确排除主板，原主板工作流已归档。旧收据绑定整份平台注册表，目录或脚本变化也会触发重新签收。 |
 
 ## Goals / Non-Goals
 

@@ -1,8 +1,16 @@
 # AM5 与主板目录实施验收
 
-2026-12-14 · [设计与恢复路径](../openspec/changes/add-am5-motherboard-catalog/design.md) · [验收矩阵](../openspec/changes/add-am5-motherboard-catalog/verification.md) · [维护手册](README.md)
+2026-12-14 · [设计与恢复路径](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/design.md) · [验收矩阵](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/verification.md) · [维护手册](README.md)
 
-已在本地完成双平台构建与核验。获准的 AM5 大图已公开到 R2。未发布博客，线上路由和 Pages 仍待部署后抽查。
+[主板数据库](https://nimbusk.cc/motherboard/)已上线。核准的 286 张 AM5 无损大图已通过本地插件发布到 R2，站内保留缩略图。
+
+## 线上验收
+
+2026-12-14 10:14 UTC，[发布提交 257d9d9](https://github.com/nimbusking/nimbusking.github.io/commit/257d9d9a7a72fcb98b4191b76d84f29d1d167f0e)的 [GitHub Pages 构建与部署](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49262634063)均成功。发布前再次执行 `npm run r2:plan`，文章通道扫描 121 份文档，候选原件与对象均为 0。主板走独立的本地图集通道。
+
+- 使用 Chrome 访问正式域名。目录的两个平台链接和五个快捷入口均指向预期地址。实测 [AM5](https://nimbusk.cc/motherboard/am5/) 首次选表和切表，三组记录分别为 149、95、95，仅请求一份 AM5 数据。刷新 [Phoenix 2 的 B650 分享链接](https://nimbusk.cc/motherboard/am5/?v=1&cpu=phoenix2&chipset=B650)后仍为 44 条。
+- [Intel LGA1700](https://nimbusk.cc/motherboard/lga1700/) 的 B760、Z790 快捷入口分别显示 125、111 款，原两项对比地址可读 64 个字段。[工具Tips](https://nimbusk.cc/post/a4b1030a.html)访问成功，保留唯一主板菜单，未请求主板数据或图片。
+- 分别在 `am5-000001`、`lga1700-000001` 的详情中打开主板正面图。核对同源缩略图及公开大图的响应和 SHA-256。实测放大图解码为 900 × 995 和 1150 × 1125 像素。线上共享 JS、CSS 与两个平台的 JSON 均逐字节匹配发布清单。
 
 ## 对照基线
 

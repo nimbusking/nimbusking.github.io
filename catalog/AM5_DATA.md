@@ -1,6 +1,6 @@
 # AM5 数据维护
 
-[字段与原表契约](../openspec/changes/add-am5-motherboard-catalog/data-contract.md) · [逐项审核记录](AM5_CORRECTIONS.md) · [发布手册](README.md)
+[字段与原表契约](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/data-contract.md) · [逐项审核记录](AM5_CORRECTIONS.md) · [发布手册](README.md)
 
 ## 本次核对
 

@@ -2,7 +2,7 @@
 
 [校订与图片纠偏记录](CORRECTIONS.md) · [逐图核对](IMAGE_REVIEW.md) · [本地验收结果](VERIFICATION.md) · [OpenSpec](../openspec/changes/add-motherboard-catalog/proposal.md)
 
-[AM5 数据维护](AM5_DATA.md) · [AM5 校订与隔离](AM5_CORRECTIONS.md) · [AM5 逐图核对](AM5_IMAGE_REVIEW.md) · [AM5 验收](AM5_VERIFICATION.md) · [AM5 OpenSpec](../openspec/changes/add-am5-motherboard-catalog/proposal.md)
+[AM5 数据维护](AM5_DATA.md) · [AM5 校订与隔离](AM5_CORRECTIONS.md) · [AM5 逐图核对](AM5_IMAGE_REVIEW.md) · [AM5 验收](AM5_VERIFICATION.md) · [AM5 OpenSpec](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/proposal.md)
 
 ## 平常写文章
 

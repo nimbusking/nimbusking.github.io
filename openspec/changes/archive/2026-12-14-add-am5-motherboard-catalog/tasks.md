@@ -1,6 +1,6 @@
 # Tasks
 
-**用户已批准实施，并单独批准上传核准图片和双端验真。** 验收编号见[验收矩阵](verification.md)，实测结果见[实施验收](../../../catalog/AM5_VERIFICATION.md)。不含推送或 Pages 部署。
+**实施、图集上传与博客发布均已获准并完成。** 验收编号见[验收矩阵](verification.md)，实测结果见[实施验收](../../../../catalog/AM5_VERIFICATION.md)。
 
 ## 1. 固定 Intel 和图片凭证兼容基线
 
@@ -53,4 +53,4 @@
 
 ## Workflow follow-up
 
-- 获准发布后按既有流程核对 Pages 提交与线上抽样结果。归档前复核本次规格与先前尚未归档的变更，保留原审核及图片证据。
+- [Pages 部署](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49262634063)成功。已核对线上路由、查询、图片和文章。本次单独归档 4 项能力，未合并其他活动变更，保留原审核及图片证据。

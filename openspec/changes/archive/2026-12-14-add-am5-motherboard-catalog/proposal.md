@@ -22,15 +22,15 @@ AM5 原表按 CPU 分三张表，同一型号的长槽带宽、M.2 接线和限�
 
 ### Modified Capabilities
 
-无。仓库 `openspec/specs/` 尚无已归档主规格。原[主板查询](../add-motherboard-catalog/proposal.md)、[图片迁移](../integrate-r2-blog-media/proposal.md)和[本机附件](../add-local-r2-attachments/proposal.md)均为独立变更。本提案只定义本次增量和兼容边界，不修改它们的进度。
+无。仓库 `openspec/specs/` 尚无已归档主规格。原[主板查询](../../add-motherboard-catalog/proposal.md)、[图片迁移](../../integrate-r2-blog-media/proposal.md)和[本机附件](../../add-local-r2-attachments/proposal.md)均为独立变更。本提案只定义本次增量和兼容边界，不修改它们的进度。
 
 ## Impact
 
 | 范围 | 影响 |
 | --- | --- |
-| 设计阶段 | 只新增本目录中的 OpenSpec 文件。后续用户批准了实施、核准图片上传与验真，未要求部署。 |
+| 设计阶段 | 只新增本目录中的 OpenSpec 文件。后续依次获准实施、上传核准图片并验真、发布到博客。 |
 | 实施范围 | 调整 `catalog/` 的数据、前端、模板、媒体与回归工具，扩展 `tools/local-r2/` 的受限传输能力，由发布工具生成 `source/motherboard/` 和清单。 |
 | 维持原状 | Intel 路径、数据、历史链接及本机状态，文章、菜单、主题、根依赖、日常 Hexo 生成和 Pages 部署。无新增后端，无工作簿下载。 |
 | 对外影响 | 获准发布的规格、资料链接与图片可公开访问。工作簿、候选图、未确认链接、私有备份与凭据不进公开快照。 |
 
-本提案已通过审核。[详细设计](design.md)与[实施验收](../../../catalog/AM5_VERIFICATION.md)分别记录评审基线和交付结果。另附[原表与字段契约](data-contract.md)、[本地图床与快照](media-contract.md)、[验收矩阵](verification.md)和[实施清单](tasks.md)。
+本提案已通过审核。[详细设计](design.md)与[实施验收](../../../../catalog/AM5_VERIFICATION.md)分别记录评审基线和交付结果。另附[原表与字段契约](data-contract.md)、[本地图床与快照](media-contract.md)、[验收矩阵](verification.md)和[实施清单](tasks.md)。

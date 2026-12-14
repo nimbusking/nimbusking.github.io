@@ -1,6 +1,6 @@
 # AM5 主板图片核对记录
 
-[审核清单](platforms/am5/media.json) · [图片规则](platforms/am5/media-policy.json) · [本地验真与交付](../openspec/changes/add-am5-motherboard-catalog/media-contract.md)
+[审核清单](platforms/am5/media.json) · [图片规则](platforms/am5/media-policy.json) · [本地验真与交付](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/media-contract.md)
 
 来源为 Andyskiwis 的 AM5 工作簿，文件 SHA-256 为 `d3172dce14b9e5fae525243b5b918fae90aef7b6c2da0bc558a95007b73527a5`。以下为图片归属及本地转码结果。对外发布另以本机传输报告、双端验真凭证及发布清单为准。
 
