@@ -34,20 +34,22 @@ export function regular(file) {
   assert(st.isFile() && st.nlink === 1 && fs.realpathSync(file) === path.resolve(file), '路径必须是独立普通文件')
   return fs.readFileSync(file)
 }
+export const archive = process.env.POST_MEDIA_ARCHIVE
 export function readSource(o) {
-  const file = path.join('media/posts',o.slug,path.basename(o.path))
+  assert(archive, '请将 POST_MEDIA_ARCHIVE 指向仓库外的文章备份目录')
+  const file = path.join(archive,o.slug,path.basename(o.path))
   const body = regular(file)
   assert(body.length === o.bytes && hash(body) === o.sha256, '核准图片已变化')
   return body
 }
-export function verifySources() {
+export function verifySources({ requireFiles = true } = {}) {
   for (const o of images) {
     const md = regular('source/_posts/' + o.slug + '.md').toString('utf8')
     const front = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(md)?.[1]
     assert(front && !/^published:\s*false\s*$/im.test(front) &&
       /^abbrlink:\s*['"]?([a-f0-9]+)['"]?\s*$/m.exec(front)?.[1] === o.path.split('/')[1],
       '核准文章或 abbrlink 不匹配 ' + o.path)
-    readSource(o)
+    if (requireFiles || archive) readSource(o)
   }
 }
 export function checkReceipt(r, fresh = false) {

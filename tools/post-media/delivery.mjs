@@ -14,6 +14,10 @@ const bytes = value => Buffer.byteLength(value)
 // attachments and images without a confirmed reference, stay on Pages.
 export function prepare(input, output, receipt, {strict=false}={}) {
   checkReceipt(receipt,strict)
+  return buildCandidate(input, output, images, strict)
+}
+
+export function buildCandidate(input, output, inventory, strict = false) {
   input = fs.realpathSync(input)
   output = path.resolve(output)
   assert(!fs.existsSync(output) && !output.startsWith(input + path.sep))
@@ -30,7 +34,7 @@ export function prepare(input, output, receipt, {strict=false}={}) {
   assert(files.has('index.html') && files.has('search.json'))
   const eligible = new Map()
   const fallback = []
-  for (const o of images) {
+  for (const o of inventory) {
     if (!o.referenced) continue
     if (files.get(o.path) !== o.bytes || hash(regular(path.join(input,o.path))) !== o.sha256) {
       fallback.push(o.path)

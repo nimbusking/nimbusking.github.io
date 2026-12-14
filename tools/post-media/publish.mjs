@@ -31,7 +31,7 @@ function progress(event) {
   fs.appendFileSync('post-report/'+command+'.ndjson',JSON.stringify(event)+'\n')
 }
 async function main() {
-  verifySources()
+  verifySources({ requireFiles: !['plan', 'public'].includes(command) })
   console.log({ plan:digest, images:images.length, objects:objects.length, bytes, pilot:pilot.length })
   if (command === 'plan') return
   const online = command !== 'public'
