@@ -77,10 +77,19 @@ export function inspectVariant(bytes, pic, large) {
 }
 
 // Build from reviewed target IDs, never from loose files or workbook anchor order.
-export function registry(slugs) {
+export function registry(slugs, remoteReceiptSha256) {
   const rules = policy(), hashes = new Map(), pictures = new Map(), refs = [], routes = new Map()
   const files = new Set(['platforms/index.json','media/policy.json','media/legacy.json','package.json','package-lock.json'])
   legacyIndex(hashes)
+  // Only remote snapshots can omit originals. Reconstruct the object list
+  // from approved relationships, borrowing only length and alpha from the
+  // content-addressed receipt. The caller binds it to the complete plan.
+  const archived = new Map()
+  if (remoteReceiptSha256) {
+    const record = evidence('receipts', remoteReceiptSha256)
+    assert(record.status === 'verified' && record.base === base, '外图验真记录无效')
+    for (const obj of record.objects) archived.set(obj.sha256, obj)
+  }
   for (const slug of [...slugs].sort()) {
     buildData(slug, true, hashes)
     const folder = 'platforms/' + slug + '/'
@@ -92,14 +101,28 @@ export function registry(slugs) {
         register(hashes, pic.sha256)
         assert(!rules.revokedHashes.includes(pic.sha256), '已撤内容 ' + pic.file)
         const name = sourceFile(slug, pic.file)
-        const bytes = regular(name)
-        inspectVariant(bytes, pic, variant === 'large')
-        if (variant === 'thumb') continue
-        const obj = { ...pic, bytes: bytes.length, format:'webp', mime:'image/webp',
-          key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:true, alpha:Boolean(bytes[24] & 16) }
+        if (variant === 'thumb') {
+          inspectVariant(regular(name), pic, false)
+          continue
+        }
+        const obj = { ...pic, format:'webp', mime:'image/webp',
+          key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:true }
+        if (remoteReceiptSha256 && !fs.lstatSync(root + name, { throwIfNoEntry:false })) {
+          const known = archived.get(pic.sha256)
+          assert(known && Number.isSafeInteger(known.bytes) && known.bytes >= 26 && known.bytes <= 16_777_216 &&
+            typeof known.alpha === 'boolean', '缺少已核准大图 ' + pic.file)
+          obj.bytes = known.bytes
+          obj.alpha = known.alpha
+          checkObject(known, obj)
+        } else {
+          const bytes = regular(name)
+          inspectVariant(bytes, pic, true)
+          obj.bytes = bytes.length
+          obj.alpha = Boolean(bytes[24] & 16)
+          routes.set(pic.sha256, name)
+        }
         if (pictures.has(pic.sha256)) assert.deepEqual(pictures.get(pic.sha256), obj, '共图元数据不一致')
         pictures.set(pic.sha256, obj)
-        routes.set(pic.sha256, name)
       }
       refs.push({ slug, target:item.target, role:item.role, ref:item.ref, original:item.original,
         thumb:item.thumb.sha256, large:item.large.sha256 })
@@ -118,7 +141,11 @@ export function registry(slugs) {
     assert.equal(objects.reduce((n,v) => n+v.bytes,0),531771098)
   }
   assert(objects.length > 0)
-  return { inputs, refs, objects, readSource: obj => regular(routes.get(obj.sha256)) }
+  const localObjects = objects.filter(obj => routes.has(obj.sha256))
+  return { inputs, refs, objects, localObjects, readSource(obj) {
+    assert(routes.has(obj.sha256), '缺少大图原件 ' + obj.file)
+    return regular(routes.get(obj.sha256))
+  } }
 }
 
 export function makePlan(reg, { toolCommit, inputCommit, parentReleaseSha256, delivery }) {
@@ -136,6 +163,12 @@ export function receiptHeader(plan) {
   return { ...fields, planSha256:digest(plan), status:'verified', verifiedObjects:plan.expectedObjects }
 }
 
+function checkObject(result, obj) {
+  assert.equal(result.alpha,obj.alpha,'透明度与核准对象不符')
+  assert.deepEqual(result, { ...obj, https:true, redirects:0, status:200,
+    cacheControl, publicVerified:true, storeVerified:true }, '未验真或对象不符 ' + obj.file)
+}
+
 export function checkReceipt(e, plan, objects, fresh = false) {
   const { run, attempt, verifiedAtUtc, objects:results, ...header } = e
   assert.deepEqual(header, receiptHeader(plan), '验真记录或发布基线不符')
@@ -144,12 +177,7 @@ export function checkReceipt(e, plan, objects, fresh = false) {
   assert(Number.isFinite(time) && new Date(time).toISOString() === verifiedAtUtc)
   if (fresh) assert(time <= Date.now() && Date.now()-time <= 86400000, '验真记录过期')
   assert(results.length === plan.expectedObjects && objects.length === results.length, '对象数不符')
-  for (let i=0; i<objects.length; i++) {
-    const result = results[i]
-    assert.equal(result.alpha,objects[i].alpha,'透明度与核准对象不符')
-    assert.deepEqual(result, { ...objects[i], https:true, redirects:0, status:200,
-      cacheControl, publicVerified:true, storeVerified:true }, '未验真或对象不符 ' + objects[i].file)
-  }
+  for (let i=0; i<objects.length; i++) checkObject(results[i],objects[i])
 }
 
 export function evidence(kind, hash) {

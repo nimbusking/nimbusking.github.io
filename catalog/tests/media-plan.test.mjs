@@ -1,10 +1,12 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { read, sha } from '../tools/data.mjs'
+import fs from 'node:fs'
+import { root, read, sha } from '../tools/data.mjs'
 import { digest, registry, register, makePlan, checkReceipt, receiptHeader, cacheControl,
-  regular, legacyIndex, sourceFile } from '../tools/media-plan.mjs'
+  regular, legacyIndex, sourceFile, verifyBinding } from '../tools/media-plan.mjs'
 
-const images = registry(['lga1700'])
+const release = read('release')
+const images = registry(['lga1700'], release.delivery.lga1700 === 'remote' ? release.receiptSha256 : undefined)
 const plan = makePlan(images, {toolCommit:'c'.repeat(40), inputCommit:'b'.repeat(40),
   parentReleaseSha256:sha(regular('release.json')), delivery:read('media/policy').legacy === 'retain' ? 'dual' : 'remote'})
 test('O1/O3 归属以核准目标为准，跨库同一对象只存一次，短名冲突停止', () => {
@@ -23,6 +25,29 @@ test('O1/O3 归属以核准目标为准，跨库同一对象只存一次，短�
   assert.throws(()=>register(seen,hash.slice(0,24)+'0'.repeat(40)), /短名冲突/)
   assert.throws(()=>sourceFile('lga1700','../hidden.webp'))
   assert.throws(()=>sourceFile('not-approved',images.objects[0].file))
+})
+
+test('远程大图绑定核准计划与收据，缺失原件不能用于本地发布或上传', () => {
+  const mode = release.delivery.lga1700
+  if (mode === 'remote') {
+    const record = verifyBinding(images, release, mode, false)
+    assert.equal(record.verifiedObjects, images.objects.length)
+    const items = read('platforms/lga1700/media').items
+    for (const ref of ['D60', 'BD60', 'BD345', 'E233', 'BD117']) {
+      const { large, rgba } = items.find(item => item.ref === ref)
+      const obj = images.objects.find(o => o.sha256 === large.sha256)
+      assert.equal(obj.rgbaSha256, rgba)
+      assert.equal(obj.alpha, ref !== 'BD117')
+    }
+    assert.throws(() => verifyBinding(images, {...release, parentReleaseSha256:'0'.repeat(64)}, mode, false))
+    const absent = images.objects.find(o => !images.localObjects.includes(o))
+    if (absent) {
+      assert.throws(() => registry(['lga1700']), /ENOENT/)
+      assert.throws(() => images.readSource(absent), /缺少大图原件/)
+    }
+  }
+  assert.equal(images.localObjects.length, images.objects.filter(o =>
+    fs.existsSync(root + sourceFile('lga1700',o.file))).length)
 })
 
 test('P3 全量清单一一绑定，拒绝错域、过期、缺失、伪成功及旧输入', () => {

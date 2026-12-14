@@ -188,8 +188,8 @@ export function addPost(dir, stage = 'add') {
   const png = dir + 'source/images/favicon-' + (stage === 'add' ? '16x16' : '32x32') + '-next.png'
   fs.copyFileSync(png, folder + original)
   if (stage === 'rename') fs.copyFileSync(png, folder + image)
-  const archive = new URL('../../media/posts/scala-akka-index/the-reactive-manifesto-2.0.pdf', import.meta.url)
-  fs.copyFileSync(archive, folder + pdf)
+  // Check attachment routing, signature and bytes without a production download.
+  fs.writeFileSync(folder + pdf, '%PDF-1.4\n% Short-link test\n%%EOF\n')
   const url = id + '/' + encodeURIComponent(image)
   const download = id + '/' + encodeURIComponent(pdf)
   const source = [

@@ -2,7 +2,6 @@ import { Readable } from 'node:stream'
 import { EventEmitter } from 'node:events'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { setTimeout as wait } from 'node:timers/promises'
 import { CACHE_CONTROL, inspectWebp, uploadObjects, verifyPublic } from '../tools/media-transfer.mjs'
@@ -42,17 +41,6 @@ test('O2 透明像素的 RGB、摘要、VP8L、尺寸和透明度必须逐一匹
     const damaged = Buffer.from(bytes)
     damaged[index] ^= 0x80
     await assert.rejects(inspectWebp(damaged, { ...sample, sha256: sha(damaged) }))
-  }
-})
-
-test('O2 验真四个核准样本和无透明像素的图', async () => {
-  const folder = new URL('../platforms/lga1700/', import.meta.url)
-  const { items } = JSON.parse(readFileSync(new URL('media.json', folder)))
-  for (const ref of ['D60', 'BD60', 'BD345', 'E233', 'BD117']) {
-    const { large, rgba } = items.find((p) => p.ref === ref)
-    const source = readFileSync(new URL('images/' + large.file, folder))
-    const got = await inspectWebp(source, { ...large, rgbaSha256: rgba, bytes: source.length })
-    assert.equal(got.alpha, ref !== 'BD117')
   }
 })
 
@@ -229,14 +217,22 @@ test('P3 拒绝重定向、错误状态、HTML 伪 200、改码、截断和政�
 })
 
 test('P3 并发上限、稳定顺序、批次中断及从头核对已存项', async () => {
-  const folder = new URL('../platforms/lga1700/', import.meta.url)
-  const { items } = JSON.parse(readFileSync(new URL('media.json', folder)))
+  // Five distinct 1x1 opaque VP8L fixtures keep transport tests independent
+  // of the archived originals and exercise the complete pixel decoder.
+  const pixels = [
+    ['ff0000ff', 'UklGRhwAAABXRUJQVlA4TA8AAAAvAAAAAAcQ/Y/+ByKi/wEA'],
+    ['008000ff', 'UklGRhwAAABXRUJQVlA4TA8AAAAvAAAAAAdQwIj+ByKi/wEA'],
+    ['0000ffff', 'UklGRhwAAABXRUJQVlA4TA8AAAAvAAAAAAcQ0f/+ByKi/wEA'],
+    ['ffffffff', 'UklGRh4AAABXRUJQVlA4TBEAAAAvAAAAAAfQ//73v/+BiOh/AAA='],
+    ['000000ff', 'UklGRhoAAABXRUJQVlA4TA4AAAAvAAAAAAcQEf0PRET/Aw=='],
+  ]
   const sources = new Map()
-  const objects = ['BD332', 'BD331', 'BD441', 'BD445', 'BD117'].map(ref => {
-    const { large, rgba } = items.find(p => p.ref === ref)
-    const body = readFileSync(new URL('images/' + large.file, folder))
-    sources.set(large.sha256, body)
-    return { ...sample, ...file(large.sha256), ...large, bytes: body.length, rgbaSha256: rgba, alpha: ref !== 'BD117' }
+  const objects = pixels.map(([rgba, encoded]) => {
+    const body = Buffer.from(encoded, 'base64')
+    const hash = sha(body)
+    sources.set(hash, body)
+    return { ...sample, ...file(hash), w: 1, h: 1, bytes: body.length,
+      rgbaSha256: sha(Buffer.from(rgba, 'hex')), alpha: false }
   })
   let active = 0, peak = 0
   const request = async ({ url }) => {

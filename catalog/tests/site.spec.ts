@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test'
 import type { Data, Picture, RemoteImage } from '../src/catalog.ts'
 import { buildData } from '../tools/data.mjs'
+import { registry, verifyBinding } from '../tools/media-plan.mjs'
 import { isPostAssetURL } from '../tools/site-posts.mjs'
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
@@ -14,10 +15,28 @@ const expectedLarge = (image: Picture['large']) =>
   'file' in image ? localBase + image.file : remoteBase + image.sha256 + '.webp'
 const isPhoto = (url: string) => url.includes(localBase) || url.startsWith('https://img.nimbusk.cc/')
 const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).digest('hex')
-const approved: Set<string> = new Set(media
-  ? JSON.parse(fs.readFileSync('platforms/lga1700/media.json', 'utf8')).items
-      .map((item: { large: { sha256: string } }) => item.large.sha256)
-  : [])
+const approved = new Map<string, { w: number; h: number }>()
+if (media) {
+  const delivery = live.delivery.lga1700
+  const reg = registry(['lga1700'], delivery === 'remote' ? live.receiptSha256 : undefined)
+  if (delivery === 'remote' || delivery === 'dual') verifyBinding(reg, live, delivery, false)
+  for (const image of reg.objects) approved.set(image.sha256, image)
+}
+
+function mockLarge(digest: string, { w, h }: { w: number; h: number }) {
+  const file = 'platforms/lga1700/images/' + digest.slice(0, 24) + '.webp'
+  if (fs.existsSync(file)) {
+    const body = fs.readFileSync(file)
+    expect(hash(body)).toBe(digest)
+    return body
+  }
+  expect(live.delivery.lga1700).toBe('remote')
+  // A solid black VP8L fixture has one symbol per channel. Its bitstream is
+  // independent of the dimensions stored in the two 14-bit header fields.
+  const body = Buffer.from('524946461a000000574542505650384c0e0000002f00000000071011fd0f4444ff03', 'hex')
+  body.writeUInt32LE((w - 1) | ((h - 1) << 14), 21)
+  return body
+}
 
 async function isolate(page: Page) {
   await page.route('**/*', async (route) => {
@@ -25,10 +44,9 @@ async function isolate(page: Page) {
     if (u.hostname === '127.0.0.1') return route.continue()
     // Serve only the exact approved R2 request, never a live bucket or a path from the page.
     const digest = /^https:\/\/img\.nimbusk\.cc\/mb\/full\/([0-9a-f]{64})\.webp$/.exec(u.href)?.[1]
-    if (digest && approved.has(digest) && route.request().method() === 'GET') {
-      const body = fs.readFileSync('platforms/lga1700/images/' + digest.slice(0, 24) + '.webp')
-      expect(hash(body)).toBe(digest)
-      return route.fulfill({ body, contentType: 'image/webp' })
+    const dimensions = digest && approved.get(digest)
+    if (digest && dimensions && route.request().method() === 'GET') {
+      return route.fulfill({ body: mockLarge(digest, dimensions), contentType: 'image/webp' })
     }
     const file = '.work/cdn/' + path.basename(u.pathname)
     if (u.host === 'cdnjs.cloudflare.com' && u.pathname.endsWith('.js')) {
@@ -513,10 +531,10 @@ test('窄屏对比中查看与拖动大图，读取失败可重试', async ({ pa
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })
 
-// Exercise the real application against an in-memory v2 fixture even while the
-// committed release still uses local images. Keep the JSON digest check active.
+// Exercise the real application against an in-memory v2 fixture, including
+// when testing a restored local snapshot. Keep the JSON digest check active.
 async function remoteFixture(page: Page, invalid = false) {
-  const data: Data = JSON.parse(buildData('lga1700', true, new Map(), 'dual'))
+  const data: Data = JSON.parse(buildData('lga1700', true, new Map(), 'remote'))
   expect(data.schemaVersion).toBe(2)
   const { board, rear_io } = data.boards[0].media!
   if (invalid) (board.large as RemoteImage).sha256 += '?x'

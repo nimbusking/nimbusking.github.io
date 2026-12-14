@@ -46,11 +46,11 @@ if (!check) {
 } else assert(!media && !platform && !target && !receipt, '检查模式禁止更改交付选项')
 const enabled = Object.keys(modes).filter(s => modes[s] === 'approved')
 const remote = enabled.filter(s => ['dual','remote'].includes(delivery[s]))
-const reg = enabled.length ? registry(enabled) : null
+const key = receipt ?? old.receiptSha256
+const reg = enabled.length ? registry(enabled, enabled.every(s => delivery[s] === 'remote') ? key : undefined) : null
 const external = {}
 if (remote.length) {
   assert(remote.length === enabled.length && new Set(remote.map(s => delivery[s])).size === 1, '外部对象须联合验收')
-  const key = receipt ?? old.receiptSha256
   assert(key, '缺少成功清单')
   const e = evidence('receipts', key)
   Object.assign(external, { receiptSha256:key, planSha256:e.planSha256 })

@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import { buildData, sha, root } from './tools/data.mjs'
+import { buildData, sha, root, read } from './tools/data.mjs'
 import fs from 'node:fs'
 export default defineConfig({
   plugins: [
@@ -9,7 +9,9 @@ export default defineConfig({
       name: 'local-catalog',
       configureServer(server) {
         const slug = process.env.PLATFORM || 'lga1700'
-        const content = buildData(slug, process.env.MEDIA === 'approved')
+        const media = process.env.MEDIA === 'approved'
+        const delivery = media && read('release').delivery?.[slug] === 'remote' ? 'remote' : undefined
+        const content = buildData(slug, media, new Map(), delivery)
         const src = '/motherboard/static/data/' + slug + '.' + sha(content).slice(0, 16) + '.json'
         server.middlewares.use((req, res, next) => {
           if (req.url === src) {

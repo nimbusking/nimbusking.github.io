@@ -38,21 +38,24 @@ try {
   assert.throws(check,/未完成切换/)
   run('--recover')
   check()
+  const originalReceipt = manifest().receiptSha256
+  const path = local + 'platforms/lga1700/media.json'
+  const m = JSON.parse(fs.readFileSync(path))
+  const hasOriginals = m.items.every(item => fs.existsSync(local + 'platforms/lga1700/images/' + item.large.file))
   rel('off')
   const text = find('.json')
-  rel('approved')
-  assert(find('.webp'))
+  check()
   const policyPath = local + 'media/policy.json'
   const originalPolicy = JSON.parse(fs.readFileSync(policyPath))
   const {registry, makePlan, digest, canonical, receiptHeader, cacheControl} = await import(local+'tools/media-plan.mjs')
   // The records below exist only in this disposable copy. They are never valid
   // for activation: there is no corresponding trusted GitHub run.
   function simulate(delivery) {
-    const reg = registry(['lga1700'])
+    const reg = registry(['lga1700'], originalReceipt)
     const plan = makePlan(reg, { toolCommit:'1'.repeat(40), inputCommit:'2'.repeat(40),
       parentReleaseSha256:sha(fs.readFileSync(local+'release.json')),delivery })
     const receipt = { ...receiptHeader(plan), run:1, attempt:1, verifiedAtUtc:new Date().toISOString(),
-      objects:reg.objects.map(o => ({ ...o, alpha:!!(reg.readSource(o)[24]&16), https:true,
+      objects:reg.objects.map(o => ({ ...o, https:true,
         status:200,redirects:0,cacheControl,storeVerified:true,publicVerified:true })) }
     for (const [dir,object] of [['plans',plan],['receipts',receipt]]) {
       const folder = local+'media/'+dir+'/'
@@ -63,6 +66,27 @@ try {
   }
   function activate(mode, key) {
     run('--platform','lga1700','--media','approved','--delivery',mode,'--receipt',key)
+  }
+  function publish() {
+    if (hasOriginals) rel('approved')
+    else activate('remote', simulate('remote'))
+  }
+  if (!hasOriginals) {
+    // A receipt can rebuild the external URLs, never replace local or dual bytes.
+    const before = sha(fs.readFileSync(local + 'release.json'))
+    assert.throws(() => rel('approved'), /ENOENT/)
+    assert.throws(() => activate('dual', originalReceipt), /ENOENT/)
+    assert.equal(sha(fs.readFileSync(local + 'release.json')), before)
+    check()
+  }
+  publish()
+  assert(find('.webp'))
+  check()
+  if (!hasOriginals) {
+    const record = local + 'media/receipts/' + manifest().receiptSha256 + '.json'
+    fs.renameSync(record, record + '.hold')
+    assert.throws(check, /ENOENT/)
+    fs.renameSync(record + '.hold', record)
   }
   assert.throws(() => activate('dual','0'.repeat(64)))
   if (originalPolicy.legacy === 'retain') {
@@ -89,8 +113,6 @@ try {
     fs.writeFileSync(policyPath,fs.readFileSync(root+'media/policy.json'))
     rel('approved')
   }
-  const path = local + 'platforms/lga1700/media.json'
-  const m = JSON.parse(fs.readFileSync(path))
   // Remove one shared and one unique reference. Preserve any files still in use.
   const uses = (v) => m.items.filter((other) => other.large.file === v.large.file).length
   function withdraw(shared) {
@@ -108,12 +130,17 @@ try {
     revokedRelations:[...originalPolicy.revokedRelations, shared.target+':'+shared.role]}))
   assert.throws(check,/已撤/)
   fs.writeFileSync(path, JSON.stringify(m))
-  rel('approved')
+  publish()
+  check()
+  const data = fs.readFileSync(live + find('.json'), 'utf8')
   for (const p of [removed.thumb, removed.large]) {
     assert(!fs.existsSync(live + 'static/images/' + p.file))
     assert(!JSON.stringify(manifest()).includes(p.file))
+    assert(!data.includes(p.sha256))
   }
-  for (const p of [shared.thumb, shared.large]) assert(fs.existsSync(live + 'static/images/' + p.file))
+  assert(fs.existsSync(live + 'static/images/' + shared.thumb.file))
+  assert.equal(fs.existsSync(live + 'static/images/' + shared.large.file), hasOriginals)
+  assert(data.includes(hasOriginals ? shared.large.file : shared.large.sha256))
   const tool = local + 'tools/release.mjs'
   const program = fs.readFileSync(tool, 'utf8')
   assert(program.includes('600000000'))
@@ -125,7 +152,7 @@ try {
   assert(!JSON.stringify([manifest().current,manifest().previous]).includes('.webp'))
   check()
   assert.equal(sha(fs.readFileSync(root + 'release.json')), backup)
-  console.log('中断恢复、双份、远程、撤回、预算与无图回退演练通过', read('release').modes)
+  console.log('中断恢复、撤回、预算与无图回退演练通过', hasOriginals ? '含本地大图' : '仅远程大图')
 } finally {
   fs.rmSync(temp, { recursive: true, force: true })
 }

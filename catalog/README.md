@@ -65,13 +65,13 @@ npm --prefix catalog run media -- --platform lga1700 --xlsx "$XLSX"
 
 ## 主板图片发布和恢复
 
-**LGA1700 放大图使用 R2（`remote`）。** 核准输入在 `catalog/platforms/lga1700/images/`。Hexo 只发布 `source/motherboard/` 快照。v2 数据中的 954 处引用对应 857 张 R2 大图。站内保留 857 张缩略图。旧站内大图直链已退役。遇到旧页面无法打开图片时请刷新查询页。站内主板 WebP 上限 600,000,000 B，整站上限 900,000,000 B，均计入兼容文件。R2 另计。普通列表不请求图片。缩略图从站内读取，主动放大才读 `https://img.nimbusk.cc/mb/full/<完整 SHA-256>.webp`。超时 15 秒、解码失败或尺寸不符时可保留预览、重试或关闭，参数不受影响。
+**LGA1700 放大图使用 R2（`remote`）。** Git 在 `catalog/platforms/lga1700/images/` 保留缩略图，大图原件单独备份在仓库外。Hexo 只发布 `source/motherboard/` 快照。v2 数据中的 954 处引用对应 857 张 R2 大图。站内保留 857 张缩略图。旧站内大图直链已退役。遇到旧页面无法打开图片时请刷新查询页。站内主板 WebP 上限 600,000,000 B，整站上限 900,000,000 B，均计入兼容文件。R2 另计。普通列表不请求图片。缩略图从站内读取，主动放大才读 `https://img.nimbusk.cc/mb/full/<完整 SHA-256>.webp`。超时 15 秒、解码失败或尺寸不符时可保留预览、重试或关闭，参数不受影响。
 
-1. **准备。** 在干净副本执行 `npm --prefix catalog run check:media` 核验核准图和 RGBA，再用 `MEDIA_DELIVERY=remote npm --prefix catalog run media:plan` 查看本地计划。两者均不上传。新增或替换按新内容摘要生成新键，禁止覆盖旧键。
+1. **准备。** 在干净副本执行 `npm --prefix catalog run check:media` 核验缩略图、大图清单及回读收据。存在本地大图时同时复核字节和 RGBA，再用 `MEDIA_DELIVERY=remote npm --prefix catalog run media:plan` 查看本地计划。两者均不上传。新增或替换按新内容摘要生成新键，禁止覆盖旧键。
 2. **本地上传与验真。** [原手动发布工作流](../.github/archived-workflows/media-publish.yml)已归档。GitHub Actions 不再提供 R2 上传入口。新增对象在本地处理，逐一核对存储端和公开域的内容与摘要，再更新快照。旧脚本中的 Actions 写入和签收流程仅用于追溯首批迁移。下文的收据及回退记录对应此前已发布的主板图集。
 3. **放行。** 首批 `complete` 逐一核验存储端和公开 HTTPS 的 857 个对象、954 条关联。样本及分批报告不能发布。用可信运行的计划、收据及核准输入复建候选，核对运行与摘要。首次激活须使用 24 小时内的有效收据，合并前在候选副本执行 `npm --prefix catalog run verify:public` 全量联网复验。通过回归并获准切换后，单独合并媒体 PR，由原 main 部署发布。媒体任务本身不部署。首次双份切换依据[首批全量记录](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49165679420)。本次清理通过[全量只读复验](https://github.com/nimbusking/nimbusking.github.io/actions/runs/49168585554)。后续变更须基于当前主线重新规划。用 `complete` 核对并按需新增对象，只读复验用 `recheck`。将匹配的计划和收据置于 `catalog/media/plans/` 和 `catalog/media/receipts/` 后，使用 `npm --prefix catalog run release -- --platform lga1700 --media approved --delivery remote --receipt "$K"` 重建，`K` 为该次收据文件的完整 SHA-256。按候选清单核对快照后再提 PR。
 4. **兼容和回收。** [本次决定](https://github.com/nimbusking/nimbusking.github.io/pull/9)批准跳过建议的 30 天观察，按 [retire](media/policy.json) 从 Pages 移出 857 张站内大图及 5 份旧依赖，共 535,307,582 B。只清理前一份清单中的过期文件。新图集仍需单独决定兼容期与退役范围。仅新域名无法转发旧主站路径。不得直接清空 WebP、删除核准输入或自动清桶。
-5. **回退与撤图。** 在最新文章基线上用上方 `local` 命令重建获准同源图集。同源恢复后若需再次启用外图，先确认全部应保留的本地图已恢复，再在保留撤权列表的前提下将策略切回 `retain`，清空 retirementApproval 并再次生成 `local` 快照。检查通过后以该基线重新走首期双份验真流程。容量不足改用 `off`，已承诺的旧链仍计入预算。仍超限则停止发布，保留上一有效站点。单条撤图将记录从 `items` 移至 `omitted`，保留定位和原因，并在策略 `revokedRelations` 登记 `目标ID:图种`，共图的有效引用保留。全局禁止还须核查所有关联、缩略图和大图，登记 `revokedHashes`。同步校订记录和测试，复核被退役的旧 JSON。任何恢复都不得绕过撤权或覆盖新文章。外部对象清理、缓存处置另行审批。
+5. **回退与撤图。** 将备份中的大图放回 `catalog/platforms/lga1700/images/`，核对摘要后在最新文章基线上用上方 `local` 命令重建获准同源图集。上传、双份发布和同源恢复都需要实际原件。同源恢复后若需再次启用外图，先确认全部应保留的本地图已恢复，再在保留撤权列表的前提下将策略切回 `retain`，清空 retirementApproval 并再次生成 `local` 快照。检查通过后以该基线重新走首期双份验真流程。容量不足改用 `off`，已承诺的旧链仍计入预算。仍超限则停止发布，保留上一有效站点。单条撤图将记录从 `items` 移至 `omitted`，保留定位和原因，并在策略 `revokedRelations` 登记 `目标ID:图种`，共图的有效引用保留。全局禁止还须核查所有关联、缩略图和大图，登记 `revokedHashes`。同步校订记录和测试，复核被退役的旧 JSON。任何恢复都不得绕过撤权或覆盖新文章。外部对象清理、缓存处置另行审批。
 
 详见[发布与回退手册](../openspec/changes/integrate-r2-blog-media/runbook.md)和[数据契约](../openspec/changes/integrate-r2-blog-media/data-contract.md)。
 

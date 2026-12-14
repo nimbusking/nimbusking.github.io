@@ -177,7 +177,8 @@ if (release.receiptSha256) {
   if (release.receiptSha256 !== JSON.parse(before).receiptSha256) {
     assert.equal(release.parentReleaseSha256,sha(before),'验真后发布基线已更新')
     const slugs = Object.keys(release.delivery).filter(k => ['dual','remote'].includes(release.delivery[k]))
-    const receipt = verifyBinding(registry(slugs),release,release.delivery[slugs[0]],true)
+    const mode = release.delivery[slugs[0]]
+    const receipt = verifyBinding(registry(slugs, mode === 'remote' ? release.receiptSha256 : undefined),release,mode,true)
     if (process.env.GITHUB_ACTIONS === 'true') {
       await requireRun({id:receipt.run,head:receipt.toolCommit,attempt:receipt.attempt,
         label:'receipt-'+release.receiptSha256})

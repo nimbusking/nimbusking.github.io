@@ -16,9 +16,10 @@ const folder = root + '.work/media-run/'
 const localRelease = read('release')
 const L = sha(regular('release.json'))
 const git = (...args) => execFileSync('git',args,{cwd:root+'..',encoding:'utf8',maxBuffer:16e6}).trim()
-const T = git('rev-parse','HEAD')
+const T = ['check','public'].includes(command) ? null : git('rev-parse','HEAD')
 const C = env.MEDIA_INPUT_COMMIT || T
-const delivery = env.MEDIA_DELIVERY || 'dual'
+const mode = localRelease.delivery?.lga1700
+const delivery = env.MEDIA_DELIVERY || (mode === 'remote' ? 'remote' : 'dual')
 const phase = env.MEDIA_PHASE || 'plan'
 const samples = ['2a2571a278603b5c3441c421','3faaeddb10ffa4b019160a73','5fe032ca7539ef8e7723b7b9','eac4a51d897e55fdf32797e6']
 
@@ -104,19 +105,24 @@ async function run() {
     trusted()
     prepareInputs()
   }
-  const reg = registry(['lga1700'])
+  // Never synthesize upload inputs. Offline checks and a read-only public
+  // verification can rely on the existing snapshot's pinned evidence.
+  const archived = !active && mode === 'remote' && (command !== 'plan' || delivery === 'remote')
+  const reg = registry(['lga1700'], archived ? localRelease.receiptSha256 : undefined)
+  if (archived) verifyBinding(reg,localRelease,mode,false)
   if (command === 'check' || command === 'public') {
-    const mode = localRelease.delivery?.lga1700
     if (command === 'public') {
       assert(['dual','remote'].includes(mode),'当前快照没有外部大图')
-      const record = verifyBinding(reg,localRelease,mode,false)
-      await verifyPublic(reg.objects.map((o,i) => ({...o,alpha:record.objects[i].alpha})))
+      if (!archived) verifyBinding(reg,localRelease,mode,false)
+      await verifyPublic(reg.objects)
       console.log('公开域名全量复验通过',reg.objects.length)
       return
     }
-    const objects = await inspect(reg,reg.objects)
+    await inspect(reg,reg.localObjects)
+    const objects = reg.objects
     console.log('核准大图',objects.length,'引用',reg.refs.length,'字节',objects.reduce((n,o)=>n+o.bytes,0),
-      '含透明像素',objects.filter(o=>o.alpha).length)
+      '含透明像素',objects.filter(o=>o.alpha).length,'本地解码',reg.localObjects.length,
+      '仅验收据',objects.length - reg.localObjects.length)
     return
   }
   assert(active || command === 'plan','未知操作')

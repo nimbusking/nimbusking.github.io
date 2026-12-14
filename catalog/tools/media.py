@@ -86,6 +86,7 @@ def main(platform, path, fresh=False):
     current = folder/"media.json"
     if current.exists():
         manifest = load(current)
+        remote = load(ROOT/"release.json").get("delivery", {}).get(platform) == "remote"
         require(manifest["sha256"] == policy["sha256"], "复核表已过期")
         by_key = {(a["ref"],a["file"]):a for a in candidates}
         require(len(by_key) == len(items), "锚点和文件不能唯一定位")
@@ -93,7 +94,10 @@ def main(platform, path, fresh=False):
             original = by_key.pop((p["ref"],p["file"]))
             require(all(original[k] == p[k] for k in original if k!="reason"), p["ref"])
             for k in ("thumb","large"):
-                require(digest(folder/"images"/p[k]["file"]) == p[k]["sha256"], p[k]["file"])
+                local = folder/"images"/p[k]["file"]
+                if remote and k == "large" and not local.is_symlink() and not local.exists():
+                    local = images/p[k]["file"]  # Regenerated from the pinned workbook above.
+                require(not local.is_symlink() and digest(local) == p[k]["sha256"], p[k]["file"])
         for p in manifest["omitted"]:
             require(p["reason"] and by_key.pop((p["ref"],p["file"]))["original"] == p["original"],p["ref"])
         require(not by_key,"复核遗漏")
