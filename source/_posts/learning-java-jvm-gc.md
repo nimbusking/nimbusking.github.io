@@ -18,34 +18,34 @@ categories: Java系列
 <!-- more -->
 
 ### 标记复制算法
-![标记复制算法](e4c87989/标记-复制算法.png)
+![标记复制算法](https://img.nimbusk.cc/posts/v1/ce3fd50e0524d0ba9a74ab18e4530eafeed43b75d11b0fe604d629294442b212.png)
 ### 标记清除算法
 算法分为“标记”和“清除”阶段：标记存活的对象， 统一回收所有未被标记的对象(一般选择这种)；也可以反过来，标记出所有需要回收的对象，在标记完成后统一回收所有被标记的对象 。它是最基础的收集算法，比较简单，但是会带来两个问题：
 1) 效率问题（如果标记的对象太多，效率不高）
 2) 空间问题（标记清楚后会产生大量的不连续的碎片）
-![标记-清除算法](e4c87989/标记-清除算法.png)
+![标记-清除算法](https://img.nimbusk.cc/posts/v1/7d318343209087398ce90f31ca3764cd3d62ec3af57b9efafc40febbbf75796d.png)
 ### 标记整理算法
 根据老年代的特点提出的一种标记算法，标记过程仍然与“标记-清除”算法一样，**但后续步骤不是直接对可回收对象回收，而是让所有存活的对象向一端移动**，然后直接清理掉端边界以外的内存。
-![标记-整理算法](e4c87989/标记-整理算法.png)
+![标记-整理算法](https://img.nimbusk.cc/posts/v1/07e56c52bb67ed2c3145235eadeb0c158e50714ebf639fd3209e3fb6d310f1c5.png)
 
 ## 垃圾收集器
 目前常见的几种
-![常见的几种垃圾收集器](e4c87989/常见的几种垃圾收集器.png)
+![常见的几种垃圾收集器](https://img.nimbusk.cc/posts/v1/7be0a24578421553991a592d78bd7e976e9264e7ab1aee50c4436445ad134d56.png)
 没有完美的垃圾收集器，只能做的是，我们根据不同场景实现去选择不同的垃圾收集器场景。
 
 ### Serial收集器（-XX:+UseSerialGC -XX:+UseSerialOldGC）
 Serial（串行）收集器是最基本、历史最悠久的垃圾收集器了。大家看名字就知道这个收集器是一个单线程收集器了。它的 “单线程” 的意义不仅仅意味着它只会使用一条垃圾收集线程去完成垃圾收集工作，更重要的是它在进行垃圾收集工作的时候必须暂停其他所有的工作线程（ "Stop The World" ），直到它收集结束。
 **新生代采用复制算法，老年代采用标记-整理算法。**
-![Serial收集器](e4c87989/Serial收集器.png)
+![Serial收集器](https://img.nimbusk.cc/posts/v1/560a3dbfb294ef837c4d296dab1dc61456ae1874fe5999da3aa0382ef773bb11.png)
 
 ### Parallel Scavenge收集器（-XX:+UseParallelGC -XX:+UseParallelOldGC）
-![ParallelScavenge收集器](e4c87989/ParallelScavenge收集器.png)
+![ParallelScavenge收集器](https://img.nimbusk.cc/posts/v1/27831a136de5d3cebca153b40177f52da9007e2a20ffe7f5ea9ae5dc394e7ab6.png)
 **jdk1.8默认的新生代/老年代的两个收集器**
 
 ### ParNew收集器（-XX:UseParNewGC）
 ParNew收集器其实跟Parallel收集器很类似，区别主要在于它**可以和CMS收集器配合使用。**
 **新生代采用复制算法，老年代采用标记-整理算法。**
-![ParNew收集器](e4c87989/ParNew收集器.png)
+![ParNew收集器](https://img.nimbusk.cc/posts/v1/7a5a9950c743039851275a7861b8ae61d489a155b76714bcae23132912ff12a8.png)
 
 ### CMS收集器（+XX:+UseConcMarkSweepGC）
 主要使用在老年代，与ParNew配合在新生代收集使用。
@@ -58,7 +58,7 @@ CMS（Concurrent Mark Sweep）收集器是一种以**获取最短回收停顿时
 3) **重新标记**：重新标记阶段就是为了**修正并发标记期间**因为用户程序继续运行而导致标记产生变动的那一部分对象的标记记录，这个阶段的停顿时间一般会比初始标记阶段的时间稍长，远远比并发标记阶段时间短。主要用到**三色标记**里的增量更新算法做重新标记。
 4) **并发清理**：开启用户线程，同时GC线程开始对未标记的区域做清扫。这个阶段如果有新增对象会被标记为黑色不做任何处理。
 5) **并发重置**：重置本次GC过程中的标记数据。
-![CMS收集器](e4c87989/CMS收集器.png)
+![CMS收集器](https://img.nimbusk.cc/posts/v1/79ea8580c649fa9486528a3429acecd89c67449627f6e3491f59f0740d2fbd24.png)
 主要优点：并发收集、低停顿
 几个明显的缺点：
 + 对CPU资源敏感（和服务抢资源）

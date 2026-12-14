@@ -31,16 +31,16 @@ categories: 站点
 在配置actions脚本的时候，需要在仓库的Settings界面先配置两处东西
 ### 仓库Settings界面
 点开你的仓库，点开Settings
-![仓库Settings](9bb5c5d6/Github Repository Setttings.png)
+![仓库Settings](https://img.nimbusk.cc/posts/v1/5c3e11d0b3da66d5daef5c96aea4b2d656e8835f21c5186debf467fc7e8b5e8a.png)
 
 注意圈出来的两个地方，我们需要先设置一下
 1. Deploy keys
 	这个地方，将刚才*准备过程*中新生成的公钥（id_rsa.pub文件中），不漏的copy上，完了点击右上角的“Add depoly key”之后，在下图中填上，标题随便，Key就是刚才你粘贴的那个公钥内容。
-	![AddDeployKeys](9bb5c5d6/AddDeployKeys.png)
+	![AddDeployKeys](https://img.nimbusk.cc/posts/v1/6ff05d72a705891680bc6e96219dff72cf2eb179b22bb43c7a3363ca366547c1.png)
 	**注意勾上写权限**
 2. Secrets and variables
 	这个里面主要设置一些变量相关的内容，步骤不多赘述。这里主要是配置一些，在hexo配置文件中使用到的一些变量相关的值，特别是一些插件的client_id，授权密钥相关的敏感信息都可以放在这个里面配置。在后面配置脚本的时候，可以看到在哪里用到。
-	![secrets and variables](9bb5c5d6/secrets and variables.png)
+	![secrets and variables](https://img.nimbusk.cc/posts/v1/1b9de442efebfcf5d7899291603178154a808f7fe602a1a4c7deea1f2382341b.png)
 
 	其中有一个变量，DEPLOY_KEY是上面生成的私钥（id_rsa文件中），完整复制进去即可。
 
@@ -175,7 +175,7 @@ Error: Process completed with exit code 1.
 **第四个错误：**
 日志没找到，是部署的错误，大致意思是当前页面缺少安全规则，导致不能部署。
 在github-pages的设置页面里面，配上指定的tag rule就行了
-![配置部署规则](9bb5c5d6/2024-11-07_230306.jpg)
+![配置部署规则](https://img.nimbusk.cc/posts/v1/81789312ff6666c97437edde13e3ac5654af139d135f2070be8d94ce40320a0e.jpg)
 
 **第五个错误：**
 自己手欠，手动更新了package.json里面的插件版本，导致渲染后的abbrlink的图片链接失效了，具体现象就是：

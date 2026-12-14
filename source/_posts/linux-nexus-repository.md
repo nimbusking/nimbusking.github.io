@@ -59,7 +59,7 @@ tcp        0      0 0.0.0.0:8081            0.0.0.0:*               LISTEN      
 
 启动nexus之后，在浏览器访问http://ip:8081端口，ip就是你服务器的ip，访问之后，单击页面右上角的Sign in
 初次登录会提示一个获取admin用户的默认密码路径，如下图所示：
-![admin初始密码](f3b827b0/03c5869d4ef5c4b3ee329ea106999903.png)
+![admin初始密码](https://img.nimbusk.cc/posts/v1/c6fdcd10914b2d81c336bd1e41647d4c809ab0ee1a20e6c0b5db09f138baa423.png)
 
 按指定的路径，cat即可，获取到初始化admin用户密码之后就可以登录了，登录后会提示重置admin用户密码。
 在Configure Anonymous Access时，按需选择，如果允许匿名访问私服，则可以允许，反之选择disable。
@@ -179,18 +179,18 @@ Could not transfer artifact org.apache.curator:curator-recipes:pom:2.11.0 from/t
 ### 1. 升级3.7.0版本
 [官方下载3.7.0的win版本](https://sonatype-download.global.ssl.fastly.net/repository/downloads-prod-group/3/nexus-3.70.3-01-java11-win64.zip)
 解压到你本地目录，如下图所示：
-![win本地目录](f3b827b0/MyCapture_2025-04-12_11-47-24.jpg)
+![win本地目录](https://img.nimbusk.cc/posts/v1/48c63017b79792f6c4b9e3d48ca58eba32cc42832967280dac09adf1c3ec6c7d.jpg)
 
 - 此时，将之前老版本的nexus的【sonatype-work】目录，全部下载并覆盖3.70版本的同目录。
 - 打开命令行，CD到nexus-3.70.3-01\bin目录下，直接运行：``` nexus.exe /run ```，第一次运行稍等，差不多看到下图且控制台没有明显报错，即代表启动成功
-    ![启动成功](f3b827b0/MyCapture_2025-04-12_11-51-34.jpg)
+    ![启动成功](https://img.nimbusk.cc/posts/v1/c748ca078ed69004c135a5945476f1e60fa635660004133a2b2ecc1fc7b19634.jpg)
 
 ### 2. 登录3.70版本控制台
 - 浏览器打开：http://127.0.0.1:8081/
 - 输入之前老版本的nexus的admin用户和密码（因为是整个目录覆盖的，这些账户密码不变）
 - 打开路径：设置（上方齿轮按钮） -> System -> Tasks -> Create task
 - 任务选择：**Admin-Export databases for backup**，其余的直接参考下图设置即可
-    ![配置导出任务](f3b827b0/MyCapture_2025-04-12_11-55-05.jpg)
+    ![配置导出任务](https://img.nimbusk.cc/posts/v1/398bac5f8f7f6aed2aba51addf08d64e434adcbe3ab6b635773c47975a9413c0.jpg)
 - 创建后，手工点击：Run按钮，等待Status Running变为Status Waiting及Last result Ok的出现。
 - 命令行停止nexus程序：ctrl + C中断即可。
 
@@ -207,7 +207,7 @@ Could not transfer artifact org.apache.curator:curator-recipes:pom:2.11.0 from/t
     ```
 - 提示 Do you want to continue [y/n]?是，输入y，然后等到数据库迁移完成。
 - 迁移成功如下图所示，在这个目录下会生成一个```nexus.mv.db```文件，这个就是迁移后的H2数据库文件，后面要用到：
-    ![迁移成功](f3b827b0/MyCapture_2025-04-12_12-10-04.jpg)
+    ![迁移成功](https://img.nimbusk.cc/posts/v1/b4d930d74d17755cf7d35c3d5c82c53ce4d15389aba81e7a79cff588132e017f.jpg)
 
 #### 运行BC加密错误
 如果你运行上面工具报错了，提示下面内容 ```JCE cannot authenticate the provider BC```：
@@ -256,7 +256,7 @@ Caused by: java.lang.SecurityException: JCE cannot authenticate the provider BC
         nexus.secrets.file=/home/nexus/sonatype-work/secrets/file.json
         ```
     - 关于第二行说明：因为高版本的nexus是需要我们配置自定义外置的密钥的，属于一个增强安全的配置。如果不配置就会看到下面一个告警，配置细节看下一小结详细介绍：
-        ![Default Secret告警](f3b827b0/MyCapture_2025-04-12_11-05-56.jpg)
+        ![Default Secret告警](https://img.nimbusk.cc/posts/v1/c3352291c04ec72c20b7c7ccc04000575df0dba2778a031a4b6c3fc6655b99da.jpg)
 - 配置好之后，就可以直接nexus start启动了
     - 前文中涉及到的自启动服务，已经相关软链，对应修改即可。
 
@@ -283,7 +283,7 @@ active与id的值保持一致
 
 - 强制请求刷新，让配置生效。这部需要做，不然你配的这个不会生效的。
     启动后，登录后台，F12随意找一笔请求，如下图所示：
-    ![随意一笔请求](f3b827b0/MyCapture_2025-04-12_11-18-29.jpg)
+    ![随意一笔请求](https://img.nimbusk.cc/posts/v1/ea48123882909e7c5e35ba9a8977712da9ce115c352d980dc22a21a55f429175.jpg)
     拿到：NX-ANTI-CSRF-TOKEN
 - 再你的服务后台curl一笔请求, NX-ANTI-CSRF-TOKEN换成你拿到的，secretKeyId就是上面配置的file.json文件中配置的：
     ```shell
@@ -299,13 +299,13 @@ active与id的值保持一致
     ```
 - 重启服务
 - 再次登录后台admin，此时应该就会弹框，如下图所示：
-    ![输入密码授权](f3b827b0/MyCapture_2025-04-12_11-17-20.jpg)
+    ![输入密码授权](https://img.nimbusk.cc/posts/v1/d3731a318a25d09bf7718747a29a991d8697a414c14cab9064591520438d7566.jpg)
 - 输入密码授权之后，就可以了。此时后台密码就重新加密了
 
 
 ### 5. 启动新服务
 启动好之后，登录后就如下：
-![新版本nexus服务首页](f3b827b0/MyCapture_2025-04-12_11-02-31.jpg)
+![新版本nexus服务首页](https://img.nimbusk.cc/posts/v1/f3f24fd75fd6917f977d335276b7d9d07d816b33bb8c329726ed3905604e835f.jpg)
 
 至此升级完成。
 

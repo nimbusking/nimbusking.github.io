@@ -2409,13 +2409,13 @@ struct sdshdr {
 
 ##### 跳表结构示例
 {% gp 7-2 %}
-![skiplist_search](c35d37e7/skiplist_search.webp)
-![skiplist_insert](c35d37e7/skiplist_insert.webp)
-![skiplist_delete1](c35d37e7/skiplist_delete1.webp)
-![skiplist_delete2](c35d37e7/skiplist_delete2.webp)
-![skiplist_delete3](c35d37e7/skiplist_delete3.webp)
-![skiplist_delete4](c35d37e7/skiplist_delete4.webp)
-![skiplist_delete5](c35d37e7/skiplist_delete5.webp)
+![skiplist_search](https://img.nimbusk.cc/posts/v1/f91af0146311b0c26b971a112fd88835d8c01064ee4115039616ae9d9f81c2a4.webp)
+![skiplist_insert](https://img.nimbusk.cc/posts/v1/ab586f9a5151d1d7625544776cb739c1734138f3d542ada14b160ccc5061fbeb.webp)
+![skiplist_delete1](https://img.nimbusk.cc/posts/v1/c9465f2103b4c0516f534c89c14afcb12ec3a7e5f66ed287cda7c0f54d3eaed5.webp)
+![skiplist_delete2](https://img.nimbusk.cc/posts/v1/ab43c03399ec0d64a35b404f5683019989b74587c2b4c4799762e92cb25f31b4.webp)
+![skiplist_delete3](https://img.nimbusk.cc/posts/v1/9f443f109c0378733fd5f8415b41ebfb52b0997fd4ac10b04e67f756f78e5fb7.webp)
+![skiplist_delete4](https://img.nimbusk.cc/posts/v1/451a0771bdc01b47a5a0226955956109d2ede3944bdda0a5b60285f710a6b2ab.webp)
+![skiplist_delete5](https://img.nimbusk.cc/posts/v1/227834208d0aaa0774bdfbfb7e0a8a427281b6be49189145065d01dab00e05c5.webp)
 {% endgp %}
 
 ##### Redis选择跳跃表的原因
@@ -2573,10 +2573,10 @@ Redis作为高性能内存数据库，需保证高可用性，因此**采用渐�
 
 一则rehash工作示意图：
 {% gp 4-2 %}
-![rehash_step1](c35d37e7/rehash_step1.png)
-![rehash_step2](c35d37e7/rehash_step2.png)
-![rehash_step3](c35d37e7/rehash_step3.png)
-![rehash_step4](c35d37e7/rehash_step4.png)
+![rehash_step1](https://img.nimbusk.cc/posts/v1/82d81fbd95fb8f220b3c24ca30d6ce59a6d4f59fceb88f4af2f5aae2bacaa953.png)
+![rehash_step2](https://img.nimbusk.cc/posts/v1/3967dfa5c7442f76bdc38a0ffc5e0d6431e9eb8ae96c083bd57cc19f187f5ad1.png)
+![rehash_step3](https://img.nimbusk.cc/posts/v1/9b5859b73c2e5168fdd5bccc5165ff69f9e05fba6569b76dc57d29804a245991.png)
+![rehash_step4](https://img.nimbusk.cc/posts/v1/a2da50397e40d7b7f53f86f3aadc09f2ab21d10b7074ec05a5e19ee99732e49f.png)
 {% endgp %}
 
 ##### 扩容与缩容的触发条件
@@ -3220,7 +3220,7 @@ Redis 和 Memcached 都是高性能的内存缓存系统，但它们在功能、
 
 ## 数据结构
 这部分主要以3.0版本介绍为主，会穿插补充跟6.0版本差异的数据结构
-![新旧redis版本数据结构差异](c35d37e7/新旧redis版本数据结构差异.jpg)
+![新旧redis版本数据结构差异](https://img.nimbusk.cc/posts/v1/1a6af3e0d0a81e80c16af9c797ead73484923371860492b5ea668bcdc90eed20.jpg)
 
 ### 简单动态字符串
 Redis没有直接使用C语言传统的字符串表示（以空字符结尾的字符数组，以下简称C字符串），而是自己构建了一种名为**简单动态字符串（simple dynamic string，SDS）的抽象类型，并将SDS用作Redis的默认字符串表示。**
@@ -3245,14 +3245,14 @@ struct sdshdr
   char buf[];
 };
 ```
-![SDS结构示例](c35d37e7/SDS结构示例.jpg)
+![SDS结构示例](https://img.nimbusk.cc/posts/v1/625a72fbfcf3a6130ff37e90a39583e69f061659a98fbd6d23cad534ab1a883a.jpg)
 
 #### 为什么要设计SDS
 ##### 常数复杂度取字符串长度
 因为C字符串并不记录自身的长度信息，所以为了获取一个C字符串的长度，程序必须遍历整个字符串，对遇到的每个字符进行计数，直到遇到代表字符串结尾的空字符为止，这个操作的**复杂度为O(N)**。
-![C字符串计算过程示例](c35d37e7/C字符串计算过程示例.jpg)
+![C字符串计算过程示例](https://img.nimbusk.cc/posts/v1/f048239b45e4523bec8ae7b6bd4489711c8cc697251ec32419c53fa030318ab5.jpg)
 和C字符串不同，因为SDS在1en属性中记录了SDS本身的长度，所以获取一个SDS长度的复杂度仅为O(1)。举个例子，对于下图所示的SDS来说，程序只要访问SDS的len属性，就可以立即知道SDS的长度为5字节
-![5字节长的SDS](c35d37e7/5字节长的SDS.jpg)
+![5字节长的SDS](https://img.nimbusk.cc/posts/v1/fd1f9683608b5d00a22e6b95438558979ca08f1b5d052b4930687ca6a93a74cc.jpg)
 
 ##### 杜绝缓冲区溢出
 这部分也得益于SDS记录长度，当发现空间不够存储时，会扩容，然后再进行操作。

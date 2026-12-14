@@ -182,7 +182,7 @@ Stream 的操作分为两大类：**中间操作（Intermediate operations）和
 |  中间操作      | 只对操作进行了记录，即只会返回一个流，不会进行计算操作 | 可以分为无状态（Stateless）与有状态（Stateful）操作，前者是指元素的处理不受之前元素的影响，后者是指该操作只有拿到所有元素之后才能继续下去。 |
 |  终结操作      | 终结操作是实现了计算操作 | 可以分为短路（Short-circuiting）与非短路（Unshort-circuiting）操作，前者是指遇到某些符合条件的元素就可以得到最终结果，后者是指必须处理完所有元素才能得到最终结果。 |
 
-![Stream操作分类](4a0d265b/Stream操作分类.jpg)
+![Stream操作分类](https://img.nimbusk.cc/posts/v1/513eb23c3cb54563e761c22ddeae9111d7f85e4814f93f11b9bea3f52a79edf6.jpg)
 
 ### Stream相关源码实现
 先来看看几个类继承图：
@@ -312,10 +312,10 @@ public static <T> Stream<T> stream(Spliterator<T> spliterator, boolean parallel)
 
 在idea中有个非常可视化的调试工具，可以方便的看出这个数据在stream流计算下的过程，可以很方便的观察每个步骤处理的结果：
 点击调试面板的三个点：
-![调试面板](4a0d265b/debug1.jpg)
+![调试面板](https://img.nimbusk.cc/posts/v1/fbc9087938558074eae985f1a22796f7bd4d0f834e710a79a1bfedd3cd4ed3a1.jpg)
 在弹开的页面中选择“Trace Current Stream Chain”：
-![Trace Current Stream Chain](4a0d265b/debug2.jpg)
+![Trace Current Stream Chain](https://img.nimbusk.cc/posts/v1/729033cc4498a5a9e41bc1e49ab5e8fdecc2b1c6c5c59911ffcb9a9fd7518637.jpg)
 默认弹出的页面是：
-![默认弹出页面](4a0d265b/debug3.jpg)
+![默认弹出页面](https://img.nimbusk.cc/posts/v1/9f185f18dcb9510b00e9c57cb84085e7df2e1657c88cbe522f3fbbaf52362076.jpg)
 此时你可以选择不同的tab页来观察每个步骤的数据的变化情况，同时你也可以点击左下角的“Flat Mode”来改变试图：
-![Flat Mode](4a0d265b/debug4.jpg)
+![Flat Mode](https://img.nimbusk.cc/posts/v1/9d0de2df327a33d61eba24204791ee8c16b35acb15d87ba8f4e73a11cfcf23a7.jpg)

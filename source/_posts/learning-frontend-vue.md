@@ -31,21 +31,21 @@ PS：对照下文的示例代码结合起来看
 		- 简单的逻辑计算
 	- methods封装
 	- 响应式：
-		![一个响应式示例](128e050c/一个响应式示例.jpg)
+		![一个响应式示例](https://img.nimbusk.cc/posts/v1/06b97f4012f268363ae2c5800827f34e486ff583005ec9bc81340a7550f8bce1.jpg)
 - 2. 计算属性（conputed）：计算属性具有缓存特性
 - 3. 侦听器：监听数据变动，主要是用在除了更新页面数据之外，还要处理一些额外的动作的时候，用到这个功能。
 - 4. 内容指令：简化了一些元素处理方式（封装了）
 	- 内容指令
 	- 渲染指令
 		一个v-if的示例
-		![一个vif的示例](128e050c/一个vif的示例.jpg)
+		![一个vif的示例](https://img.nimbusk.cc/posts/v1/80128028c64a2c49a76284cdc8bbc4e287ef29f2e50b64fc8ad0a46ad0cb62dd.jpg)
 
 		一个vshow示例
-		![一个vshow示例](128e050c/一个vshow示例.jpg)
+		![一个vshow示例](https://img.nimbusk.cc/posts/v1/2bd1cd79a803dfe49b3a88a572cc54e503d576ec686f06727659177976f3539c.jpg)
 	- 属性指令
 	- 事件指令
 		一个事件绑定的示例
-		![一个事件绑定的示例](128e050c/一个事件绑定的示例.jpg)
+		![一个事件绑定的示例](https://img.nimbusk.cc/posts/v1/1f92fa892b82e2e882a2c97049606ce5cac21ad4d07825f71cab61ef8b4492f0.jpg)
 	- 表单指令：只能使用在表单元素，v-modle来实现双向绑定效果。实例中是通过一个input框（数据）与一个p标签（视图），当绑定同一个响应式数据inputValue的时候，这时候就可以通过修改input内容，来同时可以和视图**联动变化**
 - 5. 修饰符：实现一些与指令相关的常用操作，目标简化代码与DOM操作
 
@@ -186,7 +186,7 @@ npm install @vue/cli -g
 vue create my-vue-project
 ```
 生成后的项目，如下下图所示结构：
-![vue_create创建](128e050c/vue_create创建.jpg)
+![vue_create创建](https://img.nimbusk.cc/posts/v1/c21664e658c8832984dbc23ca11a8662020af9793b517d9431d75dd15c8a401f.jpg)
 
 细致解答
 

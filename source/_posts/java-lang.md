@@ -45,7 +45,7 @@ Appendable append(CharSequence csq, int start, int end) throws IOException;
 Appendable append(char c) throws IOException;
 ```
 ###### 继承图谱
-![hierachy_appendable](56093694/hierachy_appendable.jpg)
+![hierachy_appendable](https://img.nimbusk.cc/posts/v1/eee2bd53308ff9005ef4ab69f1563734d3be8ae879d881ce3074d5b7e03944f8.jpg)
 
 
 ##### AutoCloseable

@@ -354,9 +354,9 @@ https://dev.mysql.com/doc/refman/8.4/en/linux-installation-apt-repo.html
     sudo dpkg -i mysql-apt-config_0.8.36-1_all.deb
     ```
     可以确认下面的安装内容，如果需要选择特定版本：
-    ![apt配置页面](1458180/config_mysql_apt_config.jpg)
+    ![apt配置页面](https://img.nimbusk.cc/posts/v1/c7d9f03ab0fc970837f9b5012f6f36060f25f299fb2efeaa570016f356526912.jpg)
     一般默认即可：
-    ![选择指定版本](1458180/select_target_version_of_mysql.jpg)
+    ![选择指定版本](https://img.nimbusk.cc/posts/v1/9deb1ccda1f992b3adb1a9ac1316d5fd1a597ffa59e2d59c6cf14ad0afcca67f.jpg)
 
 - 按上下键把光标移动到 OK，按回车保存退出。
 - 更新 APT 缓存
@@ -382,7 +382,7 @@ sudo apt install -y mysql-server=8.4.8-1ubuntu24.04
 ```
 
 如下图所示，设置好root密码即可安装：
-![设置root密码](145818e1/set_root_password.jpg)
+![设置root密码](https://img.nimbusk.cc/posts/v1/63b791d2785f7b61dd3be9660be8f025d4309b979bef9c2f9a150297947b2d84.jpg)
 
 #### 卸载MySQL
 - 先查询mysql所有已安装的包
@@ -390,7 +390,7 @@ sudo apt install -y mysql-server=8.4.8-1ubuntu24.04
     dpkg -l | grep mysql
     ```
     如下图所示：
-    ![所有安装版本](1458180/all_setup_version_of_mysql.jpg)
+    ![所有安装版本](https://img.nimbusk.cc/posts/v1/41b460fd18ee3eeef9daf8b388d59ebb09e08dbd9479cad1c962f927da2b0388.jpg)
 
 - 使用 sudo apt-get remove 命令，卸载掉上面查询到的所有安装的包
     ```shell
@@ -460,8 +460,7 @@ FLUSH PRIVILEGES;
 编译方法来自于《深入理解JAVA虚拟机 第三版》，详细请参考该书中第一章，1.6小节的相关说明
 #### 准备源码包
 根据书中的说明，推荐直接通过网页下载，具体方法如下：
-去链接**https://hg.openjdk.java.net/jdk/jdk12/** 访问，点击左侧的**Browse**后，在下方有个zip压缩包，直接点击下载即可。如下图所示：
-![下载openjdk12源码压缩包](145818e1/2021-05-08_165324.png)
+去链接**https://hg.openjdk.java.net/jdk/jdk12/** 访问，点击左侧的**Browse**后，在下方有个zip压缩包，直接点击下载即可。
 #### 系统需求
 
 ## 相关命令

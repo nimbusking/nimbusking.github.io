@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { sha } from './data.mjs'
+import { candidates, isPostAssetURL } from './site-posts.mjs'
 
 const prefix = 'motherboard/'
 const txt = file => fs.readFileSync(file, 'utf8')
@@ -25,7 +26,18 @@ export function inventory(dir) {
     assert(stat.isFile() && stat.nlink === 1 && !/(?:\.xlsx?|\.pem|\.key|(?:^|\/)\.env(?:\..*)?)$/i.test(rel), rel)
     const data = fs.readFileSync(file)
     if (rel.endsWith('.html') && !rel.startsWith(prefix)) {
-      assert(!/id="mb-catalog"|\/motherboard\/static\/|(?:src|href)="(?:https:)?\/\/img\.nimbusk\.cc\//.test(data.toString()), rel)
+      const html = data.toString()
+      assert(!/\bid\s*=\s*["']mb-catalog["']|\/motherboard\/static\//i.test(html), rel)
+      // Include lazy-loading attributes and excerpts on the home page and pagination.
+      const attributes = /\b(src|href|srcset|data-target)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>"']+))/gi
+      for (const [, attr, double, single, bare] of html.matchAll(attributes)) {
+        const value = (double ?? single ?? bare).trim()
+        if (!/img\.nimbusk\.cc/i.test(value)) continue
+        for (const url of /^srcset$/i.test(attr) ? candidates(value) : [value]) {
+          if (URL.parse(url, 'https://nimbusk.cc/')?.hostname === 'img.nimbusk.cc')
+            assert(isPostAssetURL(url, /^src/i.test(attr)), '非文章图床资源 ' + rel)
+        }
+      }
     }
     files[rel] = { sha: sha(data), bytes: data.length }
   }

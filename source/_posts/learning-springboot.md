@@ -656,7 +656,7 @@ Spring Boot 提供了 Maven 插件 **spring-boot-maven-plugin**，可以很方�
 
 通过 Spring Boot 插件生成的 jar 包是如何运行，并启动 Spring Boot 应用的呢？
 先来看一个SpringBoot打包出来的jar包，我们来看看内部结构
-![ABootJarFile](f52b8ac8/ABootJarFile.jpg)
+![ABootJarFile](https://img.nimbusk.cc/posts/v1/b8b164fe02003b82242889641996ae9f0139bf4724877581cf9e1aa3f95961d8.jpg)
 其中：
 1. **BOOT-INF 目录**：里面保存了我们自己 Spring Boot 项目编译后的所有文件，其中 classes 目录下面就是编译后的 .class 文件，包括项目中的配置文件等，lib 目录下就是我们引入的第三方依赖
 2. **META-INF 目录**：通过 **MANIFEST.MF** 文件提供 jar 包的元数据，声明 jar 的启动类等信息。每个 Java jar 包应该是都有这个文件的，参考 Oracle 官方对于 jar 的说明，里面有一个 **Main-Class 配置用于指定启动类**
@@ -703,7 +703,7 @@ Main-Class: org.springframework.boot.loader.JarLauncher # spring-boot-loader 中
 2. **Java 规定可执行器的 jar 包禁止嵌套其它 jar 包**，在 BOOT-INF/lib 目录下有我们 Spring Boot 应用依赖的所有第三方 jar 包，因此spring-boot-loader 项目自定义实现了 ClassLoader 实现类 `LaunchedURLClassLoader`，**支持加载 BOOT-INF/classes 目录下的 .class 文件，以及 BOOT-INF/lib 目录下的 jar 包**。
 
 ### JarLauncher
-![JarLauncher](f52b8ac8/JarLauncher.jpg)
+![JarLauncher](https://img.nimbusk.cc/posts/v1/20a4e78281b62b95d69744166445cd64b1a5cd0571db4ab248dc95e5c8ad6a0f.jpg)
 上面的 WarLauncher 是针对 war 包的启动类，和 JarLauncher 差不多，感兴趣的可以看一看，这里我们直接来看到 JarLauncher 这个类
 ```java
 public class JarLauncher extends ExecutableArchiveLauncher {
@@ -1899,7 +1899,7 @@ class ProfileCondition implements Condition {
 
 ### SpringBootCondition 的完善
 Spring Boot 为了满足更加丰富的 Condition 场景，对 Spring 的 Condition 接口进行了扩展，提供更多的实现类，如下：
-![SpringBootCondition](f52b8ac8/SpringBootCondition.jpg)
+![SpringBootCondition](https://img.nimbusk.cc/posts/v1/d66f98eab6c700287df2bcca369c83bbd08d6cbc4586b8ca13961627b0ad777c.jpg)
 上面仅列出了部分 SpringBootCondition 的子类，同时这些子类与对应的注解配置一起使用
 - @ConditionalOnClass：必须都存在指定的 Class 对象们
 - @ConditionalOnMissingClass：指定的 Class 对象们必须都不存在

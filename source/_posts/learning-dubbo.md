@@ -192,7 +192,7 @@ Dubbo 不推荐使用 Redis 作为注册中心，主要基于以下原因：
 ## Dubbo服务注册与发现过程
 Dubbo 的启动与注册流程是服务提供者和消费者在分布式系统中协同工作的关键步骤。
 注册发现整体流程如下图所示：
-![dubbo-architecture](8f9cfb6c/dubbo-architecture.webp)
+![dubbo-architecture](https://img.nimbusk.cc/posts/v1/d13da50b8918fe1e384b00a04323962c042eed714e02331dffd94c9874a0e83c.webp)
 以下是 Dubbo 启动与注册的详细流程：
 ### **1. 服务提供者启动与注册流程**
 
@@ -303,7 +303,7 @@ Dubbo 的启动与注册流程包括：
 ## 请求调用过程
 在 Dubbo 中，请求的调用链路涉及多个组件和步骤，从消费者发起请求到服务提供者处理请求并返回结果，整个过程是高度模块化和可扩展的。
 总体调用流程如下图所示：
-![Dubbo总体调用过程](8f9cfb6c/dubbo总体调用过程.jpg)
+![Dubbo总体调用过程](https://img.nimbusk.cc/posts/v1/8b9170e74e9b27ca918a10a6a1451379d3f27c403ebcd2cf34dec23d5740e3f8.jpg)
 以下是 Dubbo 请求调用链路的详细流程：
 ### **1. 消费者端调用链路**
 #### **1.1 发起调用**

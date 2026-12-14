@@ -5,29 +5,8 @@ import { createHash } from 'node:crypto'
 import { createRequire } from 'node:module'
 import { sha } from './data.mjs'
 
-// The exception register is scoped to the referring article and target, not an
-// entire extension, directory or host. Empty references do not orphan a file.
-const known = new Map([
-  ['6fac06a2/6fac06a2/40.png', 'L1'],
-  ['b7d5f78e/b7d5f78e/PixPin_2025-09-12_15-49-02', 'L2'],
-  ['1458180/145818e1/set_root_password.jpg', 'L3'],
-  ['1458180/145818e1/2021-05-08_165324.png', 'L4'],
-  ['109c2b6b/109c2b6b\\A_critique_of_ANSI_SQL_isolation_levels.pdf', 'L5'],
-  ['d7ba81a7/d7ba81a7/logfile.log', 'L6'],
-  ['a4b1030a/a4b1030a/winsdksetup.exe', 'T1'],
-  ['d7ba81a7/d7ba81a7/hsdis-amd64.dll', 'T2'],
-])
 const site = 'https://nimbusk.cc/'
 const read = file => fs.readFileSync(file, 'utf8')
-// Existing PNGs with JPEG suffixes are byte-pinned separately from the L/T
-// reference issues. Signatures are a local check, not HTTP Content-Type proof.
-const pngAsJpg = new Map([
-  ['post/9848073c/linear-strcture-storage-sample.jpg', '1b5c833c4294ca3714fe9e79c901efa66de479ca833adec1024d95c122529377'],
-  ['post/109c2b6b/mcvv版本链迭代过程.jpg', '332f26a94bbaf78c1f82a41af51c6a4d1fa6239b0f7fe0b28dd9d1d5dfafaa84'],
-  ['post/35e48191/SHOW_INDEX_STATUS.jpg', '92658d2a830f36a5f640cdeab4fbd3c4fc1afc5db78edbcc7faa757ddf5c0559'],
-  ['post/35e48191/EXPLAIN_SQL1.jpg', 'e56d3c73accc7a6fbff402e8b5b77d1c0072341cf9e3b58d348a6f314c5636a7'],
-  ['post/35e48191/EXPLAIN_SQL2.jpg', '868790c4591b7c8373b4f135d53d5864531c8090c0cca7f6663f2aab0c633890'],
-])
 const signatures = {
   jpg: 'ffd8ff', jpeg: 'ffd8ff', png: '89504e470d0a1a0a', gif: '47494638', pdf: '255044462d',
   zip: '504b', mmap: '504b', xmind: '504b', '7z': '377abcaf271c', exe: '4d5a', dll: '4d5a',
@@ -35,7 +14,6 @@ const signatures = {
 export function checkSignature(route, data) {
   const format = path.extname(route).slice(1).toLowerCase()
   const header = data.toString('hex', 0, 12)
-  if (pngAsJpg.has(route) && pngAsJpg.get(route) === sha(data)) return 'png'
   if (Object.hasOwn(signatures, format)) assert(header.startsWith(signatures[format]), '附件签名异常 ' + route)
   if (format === 'webp') assert(/^52494646.{8}57454250$/.test(header), 'WebP 签名异常 ' + route)
 }
@@ -47,7 +25,7 @@ export function articleSource(dir) {
   const crc32 = require('hexo-abbrlink/lib/crc32')
   const files = fs.readdirSync(dir + 'source/_posts/', { recursive: true, withFileTypes: true })
   const posts = new Map(), folders = new Map(), attachments = new Map()
-  const resources = [], signatureExceptions = []
+  const resources = []
   for (const entry of files) {
     const file = path.join(entry.parentPath, entry.name)
     if (entry.isDirectory()) continue
@@ -73,11 +51,11 @@ export function articleSource(dir) {
     const url = 'post/' + id + '/' + path.relative(folder, file)
     assert(!attachments.has(url), url)
     const data = fs.readFileSync(file)
-    if (checkSignature(url, data)) signatureExceptions.push(url)
+    checkSignature(url, data)
     attachments.set(url, { sha: sha(data), bytes: data.length })
     used.add(id)
   }
-  return { posts, attachments, folders: used.size, signatureExceptions: signatureExceptions.sort(), Parser: require('htmlparser2').Parser }
+  return { posts, attachments, folders: used.size, Parser: require('htmlparser2').Parser }
 }
 
 // srcset URLs may themselves contain commas (notably data URLs). Read the URL
@@ -100,11 +78,22 @@ export function candidates(value) {
   return urls
 }
 
-export function assetRoute(value, page) {
+// Match the original spelling so URL normalization cannot turn an unrelated
+// path, protocol-relative link or dot segment into an approved object key.
+const postImage = /^https:\/\/img\.nimbusk\.cc\/posts\/v1\/[a-f0-9]{64}\.(?:jpg|png|gif|webp)(?:[?#].*)?$/
+const postFile = /^https:\/\/img\.nimbusk\.cc\/files\/v1\/[a-f0-9]{64}\.(?:pdf|zip|7z|xmind|mmap|csv|exe|dll)(?:[?#].*)?$/
+export function isPostAssetURL(value, imageOnly = false) {
+  return postImage.test(value) || (!imageOnly && postFile.test(value))
+}
+
+export function assetRoute(value, page, imageOnly = false) {
   if (!value || /^(?:data:|mailto:|tel:|javascript:|#)/i.test(value)) return
   const url = URL.parse(value, site + page)
   if (!url) return // Unparseable external prose links are outside the attachment namespace.
-  assert(url.hostname !== 'img.nimbusk.cc', '文章不应调用图片域名 ' + page)
+  if (url.hostname === 'img.nimbusk.cc') {
+    assert(isPostAssetURL(value, imageOnly), '文章引用未获准的图片域名路径 ' + page)
+    return
+  }
   if (url.origin !== site.slice(0, -1) || !url.pathname.startsWith('/post/')) return
   if (!/^\/post\/[^/]+(?:\/|%5C).+/i.test(url.pathname)) return
   return url.pathname.slice(1).split('/').map(part => {
@@ -127,7 +116,7 @@ function references(Parser, html, page, visit) {
         if (key === 'content' && !(name === 'meta' && /^(?:og:image|twitter:image)(?::url)?$/.test(meta))) continue
         const values = key.endsWith('srcset') ? candidates(attrs[key]) : [attrs[key]]
         for (const value of values) {
-          const route = assetRoute(value, page)
+          const route = assetRoute(value, page, name === 'img' || name === 'source' || key === 'content')
           if (route) visit(route, name, key === 'content' ? meta : key)
         }
       }
@@ -144,7 +133,7 @@ export function checkArticles(output, files, input, fixture) {
   assert.deepEqual(Object.keys(files).filter(k => k.startsWith('post/')).sort(), expected, '文章与附件路由不匹配')
   assert.deepEqual(search.map(entry => entry.url).sort(), pages.map(k => '/' + k).sort(), '搜索路由不匹配')
   for (const [key, info] of attachments) assert.deepEqual(files[key], info, '附件字节不符 ' + key)
-  const direct = new Set(), exceptions = new Set(), fixtureRefs = new Set(), observed = new Set()
+  const direct = new Set(), fixtureRefs = new Set()
   let comments = 0
   for (const entry of search) {
     const page = entry.url.slice(1), id = page.slice(5, -5)
@@ -159,14 +148,8 @@ export function checkArticles(output, files, input, fixture) {
     if (post.comments) comments++
     const visit = (route, tag, attr) => {
       const image = tag === 'img' || tag === 'source'
-      if (!attachments.has(route) || (image && !/\.(?:gif|png|webp|jpe?g|svg|avif)$/i.test(route))) {
-        const exception = known.get(id + '/' + route.slice(5))
-        assert(exception, '未登记附件异常 ' + page + ' ' + attr + ' → ' + route)
-        const instance = [exception, tag, attr].join('/')
-        assert(!observed.has(instance), '历史附件异常新增重复引用 ' + instance)
-        observed.add(instance)
-        exceptions.add(exception)
-      }
+      assert(attachments.has(route), '缺少文章附件 ' + page + ' ' + attr + ' → ' + route)
+      if (image) assert(/\.(?:gif|png|webp|jpe?g|svg|avif)$/i.test(route), '图片类型错误 ' + route)
       if ((tag === 'a' && attr === 'href') || (image && ['src', 'data-src'].includes(attr))) direct.add(route)
       if (fixture?.id === id) fixtureRefs.add(attr + ':' + route)
     }
@@ -183,8 +166,7 @@ export function checkArticles(output, files, input, fixture) {
   }
   return {
     posts: posts.size, search: search.length, folders, attachments: attachments.size, comments,
-    signatureExceptions: input.signatureExceptions,
-    exceptions: [...exceptions].sort(), unmatched: [...attachments.keys()].filter(k => !direct.has(k)).sort(),
+    unmatched: [...attachments.keys()].filter(k => !direct.has(k)).sort(),
   }
 }
 
@@ -206,7 +188,8 @@ export function addPost(dir, stage = 'add') {
   const png = dir + 'source/images/favicon-' + (stage === 'add' ? '16x16' : '32x32') + '-next.png'
   fs.copyFileSync(png, folder + original)
   if (stage === 'rename') fs.copyFileSync(png, folder + image)
-  fs.copyFileSync(posts + 'scala-akka-index/the-reactive-manifesto-2.0.pdf', folder + pdf)
+  const archive = new URL('../../media/posts/scala-akka-index/the-reactive-manifesto-2.0.pdf', import.meta.url)
+  fs.copyFileSync(archive, folder + pdf)
   const url = id + '/' + encodeURIComponent(image)
   const download = id + '/' + encodeURIComponent(pdf)
   const source = [
