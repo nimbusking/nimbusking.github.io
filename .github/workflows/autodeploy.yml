@@ -27,19 +27,11 @@ jobs:
         uses: actions/cache@v5
         with:
           path: node_modules
-          key: ${{ runner.OS }}-npm-cache
-          restore-keys: |
-            ${{ runner.OS }}-npm-cache
+          key: ${{ runner.OS }}-node-modules-${{ hashFiles('package-lock.json') }}
       - name: Install Dependencies
         run: |
           # npm install https://github.com/foreveryang321/hexo-asset-image.git --save
           npm install
-      - name: Replace some vars
-        run: |
-          # 处理自定义配置
-          git clone -b customer_config https://github.com/nimbusking/nimbusking.github.io.git temp
-          cp -f ./temp/post-meta.njk ./node_modules/hexo-theme-next/layout/_partials/post
-          rm -rf ./temp
       - name: Build
         run: npm run build
       - name: Upload Pages artifact
