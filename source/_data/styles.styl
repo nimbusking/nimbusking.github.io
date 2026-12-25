@@ -1,0 +1,22 @@
+// 首页置顶标记：把主题默认的图钉换成橙色“置顶”小标签
+.post-sticky-flag {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 1px solid #eb6d39;
+  border-radius: 4px;
+  color: #eb6d39;
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 20px;
+  vertical-align: middle;
+  transform: none;
+
+  .fa-thumbtack {
+    display: none;
+  }
+
+  &::before {
+    content: '置顶';
+  }
+}
