@@ -142,6 +142,10 @@ filter_optimize:
 tag_plantuml:
   type: static
 
+# 图片懒加载，由 hexo-renderer-marked 输出浏览器原生的 loading="lazy"
+marked:
+  lazyload: true
+
 # 本机附件上传，建议只在个人覆盖文件中开启。此处只填环境变量名。
 local_r2:
   enable: false
