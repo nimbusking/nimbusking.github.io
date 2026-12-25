@@ -1,7 +1,7 @@
 ---
 title: 主板数据库
 layout: page
-comments: false
+comments: true
 toc: false
 ---
 
