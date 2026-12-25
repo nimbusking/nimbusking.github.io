@@ -140,6 +140,6 @@ catalog/node_modules/.bin/playwright install chromium
 npm --prefix catalog run test:e2e
 ```
 
-`check:site` 从当前内容派生两份临时博客，仅移除对照组的主板页面、入口和直拷规则。两边使用站点的四个同名图标、同一份博客依赖、占位配置和 `origin/customer_config` 模板。若缺少该远程引用，先获取 customer_config 分支或用 `CATALOG_TEMPLATE` 指定本地已核实的提交。`--with-post` 额外模拟同期新增文章和附件变化。`check:site:media` 保持博客内容相同，分别装入指定基线和候选的主板快照，核对路由、媒体、容量与 tar 大小。常规检查的候选站保存在 `catalog/.work/site/`，可用 `python3 -m http.server 4187 --bind 127.0.0.1 --directory catalog/.work/site` 查看。
+`check:site` 从当前内容派生两份临时博客，仅移除对照组的主板页面、入口和直拷规则。两边使用站点的四个同名图标、同一份博客依赖、占位配置和 NexT 原版模板。`--with-post` 额外模拟同期新增文章和附件变化。`check:site:media` 保持博客内容相同，分别装入指定基线和候选的主板快照，核对路由、媒体、容量与 tar 大小。常规检查的候选站保存在 `catalog/.work/site/`，可用 `python3 -m http.server 4187 --bind 127.0.0.1 --directory catalog/.work/site` 查看。
 
 主板工程及生成快照一起评审，与文章和其他工作流分开提交。核对[只读检查](../.github/workflows/catalog-check.yml)实际已运行。直接推送 main 仍触发整站部署，无法替代 PR 校验。部署后核对提交、模板、Pages 运行、目录及分享页，并按[验收矩阵](../openspec/changes/integrate-r2-blog-media/verification.md)复验。

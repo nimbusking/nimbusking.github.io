@@ -32,10 +32,6 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: 固定公开主题模板
-        run: |
-          git fetch --no-tags --depth=1 https://github.com/nimbusking/nimbusking.github.io.git refs/heads/customer_config
-          echo "CATALOG_TEMPLATE=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
       - name: 重建主板数据与前端
         run: |
           if ! command -v magick && ! command -v convert; then

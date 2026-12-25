@@ -9,11 +9,8 @@ import { isMediaAdapter, inventory, checkSnapshot, compareBlog, postRoute, sizes
 
 const repo = root + '../'
 const git = (...args) => execFileSync('git', args, { cwd: repo, encoding: 'utf8', maxBuffer: 8e6 })
-const head = git('rev-parse', 'HEAD').trim(),
-  templateRef = process.env.CATALOG_TEMPLATE || 'origin/customer_config'
+const head = git('rev-parse', 'HEAD').trim()
 const commit = ref => git('rev-parse', '--verify', '--end-of-options', ref + '^{commit}').trim()
-const templateId = commit(templateRef)
-const template = git('show', templateId + ':post-meta.njk')
 const sourceRef = commit(process.env.CATALOG_BASE || 'HEAD')
 const changed = git('diff', '--name-only', '-z', sourceRef, '--').split('\0').filter(Boolean)
 const config = '_config.yml', about = 'source/about/index.md', theme = '_config.next.yml'
@@ -78,7 +75,6 @@ function generate(dir, snapshot, stage) {
     .map(name => path.resolve(deps, 'hexo-theme-next/source/images', name)))
   cp(deps, dir + 'node_modules', src => !defaults.has(path.resolve(src)))
   assert(fs.realpathSync(dir + 'node_modules/.bin/hexo').startsWith(dir + 'node_modules/'), 'Hexo 必须来自博客副本')
-  fs.writeFileSync(dir + 'node_modules/hexo-theme-next/layout/_partials/post/post-meta.njk', template)
   for (const name of ['package.json', 'package-lock.json', config, theme, '_config.landscape.yml', 'themes', 'scaffolds', 'source']) {
     cp(repo + name, dir + name, src => !src.endsWith('/source/motherboard'))
   }
@@ -90,9 +86,6 @@ function generate(dir, snapshot, stage) {
   }
   const fixture = stage ? addPost(dir, stage) : null
   const input = articleSource(dir)
-  fs.writeFileSync(dir + theme, txt(dir + theme)
-    .replaceAll('GITALK_CLIENT_ID', 'test-client')
-    .replaceAll('GITALK_CLIENT_SECRET', 'test-placeholder'))
   const log = fs.openSync(dir + 'build.log', 'w')
   try {
     // Competing source/404.html and source/404/index.md must be compared in full.
@@ -158,7 +151,7 @@ export function checkSite(media) {
   if (!media) negatives(a, b)
   const suffix = (media ? '-media' : '') + (withPost ? '-with-post' : '') + '.json'
   const report = {
-    head, base: sourceRef, template: templateId, templateHash: sha(template), node: process.version,
+    head, base: sourceRef, node: process.version,
     npm: execFileSync('npm', ['--version'], { encoding: 'utf8' }).trim(),
     versions: Object.fromEntries(['hexo', 'hexo-theme-next'].map(pkg =>
       [pkg, JSON.parse(txt(deps + '/' + pkg + '/package.json')).version])),

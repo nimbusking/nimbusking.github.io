@@ -1,7 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
-import { createHash } from 'node:crypto'
 import { createRequire } from 'node:module'
 import { sha } from './data.mjs'
 
@@ -142,10 +141,10 @@ export function checkArticles(output, files, input, fixture) {
     const html = read(output + page)
     assert.equal(entry.title, post.title, '搜索标题变化 ' + page)
     assert(html.includes('rel="canonical" href="' + site + page + '"'), '永久链接错误 ' + page)
-    const config = JSON.parse(html.match(/<script class="next-config" data-name="gitalk" type="application\/json">(.+?)<\/script>/)?.[1] || '{}')
-    assert.equal(config.repo, 'blog_comments', page)
-    assert.equal(config.path_md5, createHash('md5').update(entry.url).digest('hex'), '评论 ID 变化 ' + page)
-    assert.equal(html.includes('class="comments gitalk-container"'), post.comments, '评论开关变化 ' + page)
+    const config = JSON.parse(html.match(/<script class="next-config" data-name="giscus" type="application\/json">(.+?)<\/script>/)?.[1] || '{}')
+    assert.equal(config.repo, 'nimbusking/blog_comments', page)
+    assert.equal(config.mapping, 'pathname', '评论映射变化 ' + page)
+    assert.equal(html.includes('class="comments giscus-container"'), post.comments, '评论开关变化 ' + page)
     if (post.comments) comments++
     const visit = (route, tag, attr) => {
       const image = tag === 'img' || tag === 'source'
