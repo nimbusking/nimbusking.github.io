@@ -106,12 +106,7 @@ theme: next
 
 plugins:
   hexo-footnotes
-# Deployment
-## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: git
-  repo: git@github.com:nimbusking/nimbusking.github.io.git
-  branch: gh-pages
+# 发布由 .github/workflows/autodeploy.yml 完成，推送 main 即可
 
 filter_optimize:
   enable: false

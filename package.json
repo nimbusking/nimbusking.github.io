@@ -11,7 +11,6 @@
     "r2:restore": "node tools/local-r2/cli.cjs restore",
     "test:r2": "node --test tools/local-r2/*.test.cjs",
     "clean": "hexo clean",
-    "deploy": "hexo deploy",
     "server": "hexo server"
   },
   "hexo": {
@@ -21,7 +20,6 @@
     "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
     "hexo-cli": "^4.3.2",
-    "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
     "hexo-generator-index": "^4.0.0",
@@ -41,7 +39,12 @@
     "micromark": "4.0.2",
     "micromark-util-normalize-identifier": "2.0.1",
     "moment-timezone": "0.5.46",
-    "parse5": "7.3.0",
+    "parse5": "8.1.1",
     "yaml": "2.9.1"
+  },
+  "overrides": {
+    "@next-theme/utils": {
+      "js-yaml": "4.3.3"
+    }
   }
 }
