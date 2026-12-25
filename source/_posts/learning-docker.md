@@ -2,7 +2,7 @@
 title: docker学习实战
 abbrlink: 4f507556
 date: 2024-12-12 16:04:00
-updated: 2026-01-28 15:50:58
+updated: 2026-12-25 11:46:31
 tags:
   - docker
   - linux
@@ -1053,7 +1053,7 @@ services:
       - DOCKER_INFLUXDB_INIT_RETENTION=30d
 ```
 
-### 3. 启动容器
+#### 3. 启动容器
 在 `docker-compose.yml` 所在目录下执行：
 ```bash
 docker-compose up -d
@@ -1410,6 +1410,304 @@ services:
 SSH_PORT = 2222
 SSH_LISTEN_PORT = 2222
 ```
+
+### 安装mysql
+使用 MySQL 8.4（LTS）单机版，通过 docker-compose 部署，数据挂载在本地目录。
+
+#### 1. 准备目录和密码文件
+密码单独放在 `.env` 文件里，不写进 `docker-compose.yml`：
+```bash
+mkdir -p ~/mysql/data && cd ~/mysql
+
+# 生成随机密码，并限制只有当前用户可读
+echo "MYSQL_ROOT_PASSWORD=$(openssl rand -hex 16)" > .env
+chmod 600 .env
+```
+
+#### 2. 创建 `docker-compose.yml`
+在 `~/mysql` 目录下创建，内容如下：
+```yaml
+services:
+  mysql:
+    image: mysql:8.4.13@sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea
+    container_name: mysql
+    restart: always
+    stop_grace_period: 60s
+    environment:
+      TZ: Asia/Shanghai
+      # 密码在同目录的 .env 文件里，只在第一次初始化时生效
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?missing}
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+      start_interval: 2s
+```
+
+其中：
+- `image` 写成 `版本号@sha256:指纹`，用来锁定镜像。升级时**两个要一起改**，只改版本号不生效
+- `stop_grace_period` 给 MySQL 留出 60 秒正常关闭的时间，避免被强制结束
+- `start_interval` 需要 Docker 25 及以上版本，低版本删掉这一行即可
+
+#### 3. 启动容器
+```bash
+docker compose up -d
+
+# 查看运行状态，STATUS 中出现 healthy 就对了
+docker ps --filter name=mysql
+```
+
+#### 4. 创建数据库和用户
+先用 root 登录，密码是 `.env` 里的 `MYSQL_ROOT_PASSWORD`：
+```bash
+# 字符集参数不能省，否则中文可能乱码
+docker exec -it mysql mysql --default-character-set=utf8mb4 -uroot -p
+```
+
+再创建业务库和普通用户，该用户只能访问这一个库：
+```sql
+CREATE DATABASE nimbusk CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+CREATE USER 'nimbusk'@'%' IDENTIFIED BY 'your_password';
+GRANT ALL PRIVILEGES ON nimbusk.* TO 'nimbusk'@'%';
+```
+
+#### 5. 客户端连接验证
+JDBC 连接串如下：
+```text
+jdbc:mysql://<你的服务器IP>:3306/nimbusk?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+```
+
+PS：
+- 如果 Java 或 DBeaver 报 `Public Key Retrieval is not allowed`，检查连接参数里有没有 `allowPublicKeyRetrieval=true&useSSL=false`
+- 很老的客户端可能连不上，因为 8.4 默认关闭了旧的密码验证方式（`mysql_native_password`），升级驱动即可
+- 这里没有启用加密连接，只适合内网使用，不要把 3306 端口映射到公网
+
+#### 6. 常用运维操作
+
+| 需求 | 命令 |
+| :--- | :--- |
+| **查看日志** | `docker logs --tail 100 mysql` |
+| **重启** | `docker compose restart` |
+| **修改 `docker-compose.yml` 后生效** | `docker compose up -d` |
+
+备份数据库，导出文件在用户主目录下：
+```bash
+cd ~ && (umask 077; docker exec mysql sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysqldump -uroot --default-character-set=utf8mb4 --single-transaction --routines --events --triggers --databases nimbusk' > nimbusk-$(date +%F).sql)
+```
+
+PS：初始化之后再改密码，要登录 MySQL 用 `ALTER USER` 修改，只改 `.env` 不生效。另外，上面的备份命令用的是容器环境变量里的初始密码，改过 root 密码后要换成新密码。
+
+### 安装elasticsearch
+单节点部署 Elasticsearch 9.5.8，并安装 IK 中文分词插件和 Kibana。**三者的版本必须完全一致。**
+
+#### 1. 检查系统参数
+Elasticsearch 要求 `vm.max_map_count` 不低于 262144：
+```bash
+sysctl vm.max_map_count
+
+# 如果低于 262144，执行下面的命令，重启后依然有效
+echo 'vm.max_map_count=262144' | sudo tee /etc/sysctl.d/99-elasticsearch.conf
+sudo sysctl --system
+```
+
+#### 2. 准备目录和IK插件
+我这里把数据放在单独的数据盘 `/mnt/data` 上，按你的实际路径修改，后面 `docker-compose.yml` 中的路径也要对应：
+```bash
+mkdir -p ~/elasticsearch/ik && cd ~/elasticsearch
+
+# 数据目录的属主 UID 必须是 1000，即容器内 elasticsearch 用户的 UID
+sudo mkdir -p /mnt/data/elasticsearch/data
+sudo chown 1000:1000 /mnt/data/elasticsearch/data
+
+# 下载 IK 插件，并校验文件
+curl -fL -o ik/analysis-ik.zip https://release.infinilabs.com/analysis-ik/stable/elasticsearch-analysis-ik-9.5.8.zip
+echo "11a238011e99c5042d4b8c576719176fe99f93cd9ca311f679cdca411ed85d8e  ik/analysis-ik.zip" | sha256sum -c
+```
+
+#### 3. 创建密码文件
+```bash
+cat > .env <<EOF
+ELASTIC_PASSWORD=$(openssl rand -hex 16)
+KIBANA_SYSTEM_PASSWORD=$(openssl rand -hex 16)
+KIBANA_KEY1=$(openssl rand -hex 32)
+KIBANA_KEY2=$(openssl rand -hex 32)
+KIBANA_KEY3=$(openssl rand -hex 32)
+EOF
+chmod 600 .env
+```
+
+其中：
+- `ELASTIC_PASSWORD`：管理员 `elastic` 的密码，登录 Kibana 也用它
+- `KIBANA_SYSTEM_PASSWORD`：内置用户 `kibana_system` 的密码，只供 Kibana 连接 Elasticsearch，不要用来登录
+- `KIBANA_KEY1`、`KIBANA_KEY2`、`KIBANA_KEY3`：Kibana 的加密密钥，每个至少 32 个字符，生成后不要改动或丢失
+
+#### 4. 编写 Dockerfile
+在官方镜像的基础上安装 IK 插件，创建 `Dockerfile`：
+```dockerfile
+FROM elasticsearch:9.5.8@sha256:99d92f415d850f5b96e395b444c765d8ac06d3c9b8e64c36fa7b15aae52fbd5a
+COPY ik/analysis-ik.zip /tmp/analysis-ik.zip
+RUN bin/elasticsearch-plugin install --batch file:///tmp/analysis-ik.zip
+```
+
+再创建 `.dockerignore`，避免把 `.env` 等无关文件带进构建过程：
+```text
+*
+!Dockerfile
+!ik/analysis-ik.zip
+```
+
+#### 5. 创建 `docker-compose.yml`
+```yaml
+name: elasticsearch
+services:
+  elasticsearch:
+    build: .
+    image: elasticsearch-ik:9.5.8   # 官方 9.5.8 + IK 分词，见 Dockerfile
+    pull_policy: never
+    container_name: elasticsearch
+    restart: unless-stopped
+    stop_grace_period: 60s
+    environment:
+      TZ: Asia/Shanghai
+      node.name: es01
+      cluster.name: es-study
+      discovery.type: single-node
+      ES_JAVA_OPTS: -Xms2g -Xmx2g
+      ELASTIC_PASSWORD: ${ELASTIC_PASSWORD:?missing}   # 只在第一次初始化时生效
+      xpack.security.enabled: "true"
+      xpack.security.http.ssl.enabled: "false"   # 仅内网学习用，未加密
+    mem_limit: 4g
+    memswap_limit: 4g
+    ulimits:
+      nofile: 65535
+    ports:
+      - "9200:9200"
+    volumes:
+      - type: bind
+        source: /mnt/data/elasticsearch/data
+        target: /usr/share/elasticsearch/data
+        bind:
+          create_host_path: false   # 数据盘没挂上时拒绝启动，避免写到系统盘
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs -m 5 -u elastic:$$ELASTIC_PASSWORD 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=3s' >/dev/null"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+      start_interval: 3s
+
+  kibana:
+    image: kibana:9.5.8@sha256:481b5db45aa27b36f76680b7c7c3438c88a097773cb999790bfb70f59e3e7e41
+    container_name: kibana
+    restart: unless-stopped
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    environment:
+      TZ: Asia/Shanghai
+      SERVER_NAME: kibana
+      SERVER_HOST: 0.0.0.0
+      SERVER_PUBLICBASEURL: http://192.168.x.x:5601   # 改成你的服务器IP
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+      ELASTICSEARCH_USERNAME: kibana_system
+      ELASTICSEARCH_PASSWORD: ${KIBANA_SYSTEM_PASSWORD:?missing}
+      I18N_LOCALE: zh-CN
+      TELEMETRY_OPTIN: "false"
+      XPACK_SECURITY_ENCRYPTIONKEY: ${KIBANA_KEY1:?missing}
+      XPACK_ENCRYPTEDSAVEDOBJECTS_ENCRYPTIONKEY: ${KIBANA_KEY2:?missing}
+      XPACK_REPORTING_ENCRYPTIONKEY: ${KIBANA_KEY3:?missing}
+    mem_limit: 1536m
+    memswap_limit: 1536m
+    ports:
+      - "5601:5601"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s -m 5 http://localhost:5601/api/status | grep -q '\"level\":\"available\"'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+      start_interval: 5s
+```
+
+PS：Elasticsearch 的内存上限是 4G（其中堆内存 2G），Kibana 是 1.5G，根据你的机器配置按需调整。
+
+#### 6. 启动并设置账号密码
+首次部署要分步启动，不能一次全部拉起。
+
+**第一步：构建镜像，启动 Elasticsearch**
+```bash
+docker compose build
+docker compose up -d elasticsearch
+
+# 等 STATUS 中出现 (healthy)，再执行下一步
+docker ps --filter name=elasticsearch
+```
+
+**第二步：设置 `kibana_system` 的密码**
+漏了这步 Kibana 会连不上：
+```bash
+. ./.env
+curl -u "elastic:$ELASTIC_PASSWORD" -H 'Content-Type: application/json' \
+  -X POST http://127.0.0.1:9200/_security/user/kibana_system/_password \
+  -d "{\"password\":\"$KIBANA_SYSTEM_PASSWORD\"}"
+```
+
+**第三步：启动 Kibana**
+```bash
+docker compose up -d kibana
+```
+
+#### 7. 验证安装结果
+在 `~/elasticsearch` 目录下执行：
+```bash
+. ./.env
+
+# 不带密码访问，返回 401 说明认证已生效
+curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:9200
+
+# 查看集群状态
+curl -u "elastic:$ELASTIC_PASSWORD" 'http://127.0.0.1:9200/_cluster/health?pretty'
+
+# 测试 IK 分词，能按中文词语切分就对了
+curl -u "elastic:$ELASTIC_PASSWORD" -H 'Content-Type: application/json' \
+  -X POST 'http://127.0.0.1:9200/_analyze?pretty' \
+  -d '{"analyzer":"ik_smart","text":"我在学习分布式搜索引擎"}'
+```
+
+再用浏览器访问 Kibana，使用 `elastic` 用户登录：
+- 首页：`http://<你的服务器IP>:5601`
+- 开发工具：`http://<你的服务器IP>:5601/app/dev_tools`
+
+PS：这里没有启用 HTTPS，只适合内网学习使用，不要把 9200 和 5601 端口映射到公网。
+
+#### 8. 常用运维操作
+以下命令在 `~/elasticsearch` 目录下执行：
+
+| 需求 | 命令 |
+| :--- | :--- |
+| **查看日志** | `docker logs --tail 100 elasticsearch`（Kibana 同理） |
+| **停止，释放内存，数据不丢** | `docker compose stop` |
+| **再次启动** | `docker compose start` |
+| **修改 `docker-compose.yml` 后生效** | `docker compose up -d` |
+
+PS：
+- `restart: unless-stopped` 表示开机自启，但手动停止过的容器不会自启
+- 改密码要在服务里改，只改 `.env` 不生效。`kibana_system` 的密码两边都要改，再执行 `docker compose up -d kibana` 重建容器
+- 升级时 Elasticsearch、Kibana、IK 要一起升，镜像的版本号和指纹也要一起改，然后重新执行 `docker compose build`。数据升级后通常不能直接退回旧版本，升级前先备份
+
+#### 9. 常见问题
+
+| 现象 | 原因和处理 |
+| :--- | :--- |
+| 新建索引后集群变成 `yellow` | 单节点放不下副本，属于正常现象，建索引时设置 `number_of_replicas: 0` 即可 |
+| Elasticsearch 启动失败，提示数据目录不存在 | 数据盘没有挂载，先检查 `/mnt/data` |
+| Kibana 提示未就绪 | Elasticsearch 刚启动，等待约 1 分钟。一直不就绪的话，检查 `kibana_system` 的密码有没有设置 |
 
 ---
 
