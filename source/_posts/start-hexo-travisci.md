@@ -110,8 +110,8 @@ git clone你的那个空[username].github.io项目到本地的某个目录下
 没啥说的，cd到目录下，hexo init
 ### 拷贝源文件
 主要涉及到你之前的hexo工程中的配置文件，像我主要有两个：
-- ```.config.yml```
-- ```.config.next.yml``` (next主题的配置文件)
+- `.config.yml`
+- `.config.next.yml` (next主题的配置文件)
 
 剩下就是你的source目录下所有东西
 

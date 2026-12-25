@@ -62,6 +62,12 @@ fs.promises.writeFile = async (file, ...args) => {
   if (typeof file === 'string' && file.endsWith('/public/post/deadf00d.html')) kill('output')
   return asyncWrite(file, ...args)
 }
+// hexo-fs 5（Hexo 8）改用回调式 writeFile
+const callbackWrite = fs.writeFile
+fs.writeFile = (file, ...args) => {
+  if (typeof file === 'string' && file.endsWith('/public/post/deadf00d.html')) kill('output')
+  return callbackWrite(file, ...args)
+}
 const write = fs.writeFileSync
 fs.writeFileSync = (file, ...args) => {
   const result = write(file, ...args)
