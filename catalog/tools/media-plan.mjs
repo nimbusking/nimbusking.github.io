@@ -190,6 +190,11 @@ export function evidence(kind, hash) {
   return value
 }
 
+export function originalOverrides(bytes) {
+  const over = JSON.parse(bytes)
+  return JSON.stringify({...over, edits:over.edits.filter(e => !Object.hasOwn(e,'reviewed'))}, null, 2)
+}
+
 export function verifyBinding(reg, binding, delivery, fresh) {
   const plan = evidence('plans', binding.planSha256)
   const receipt = evidence('receipts', binding.receiptSha256)
@@ -197,7 +202,7 @@ export function verifyBinding(reg, binding, delivery, fresh) {
   assert.equal(plan.parentReleaseSha256, binding.parentReleaseSha256)
   assert(!fresh && frozen[delivery] === binding.receiptSha256, '归档收据不可用于新激活')
   const inputs = reg.inputs.map(item => {
-    // Only project the two historical files. Each result must still match
+    // Only project the three historical files. Each result must still match
     // the original SHA-256 inside the immutable plan bound by the receipt.
     let text
     if (item.path === 'platforms/index.json') text = JSON.stringify({ lga1700: platforms.lga1700 })
@@ -206,6 +211,9 @@ export function verifyBinding(reg, binding, delivery, fresh) {
       retirementApproval:delivery === 'dual' ? null : 'https://github.com/nimbusking/nimbusking.github.io/issues/9',
       revokedRelations:[], revokedHashes:[]
     }, null, 2)
+    // Text corrections added after the receipt carry their own review date.
+    // Images and their targets live in media.json and stay bound as before.
+    else if (item.path === 'platforms/lga1700/overrides.json') text = originalOverrides(regular(item.path))
     else return item
     const bytes = Buffer.from(text + '\n')
     return {path:item.path, bytes:bytes.length, sha256:sha(bytes)}

@@ -116,9 +116,9 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
   expect(content.charCodeAt(0)).toBe(65279)
   expect(content.split('\r\n').length).toBe(127)
   for (const [key, n] of [
-    ['memory-DDR5', 73],
-    ['form-matx', 58],
-    ['slots-4', 33],
+    ['memory-DDR5', 69],
+    ['form-matx', 54],
+    ['slots-4', 31],
     ['brand-asus', 8],
   ] as const) {
     await click(page, key)

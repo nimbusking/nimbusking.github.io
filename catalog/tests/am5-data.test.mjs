@@ -12,7 +12,7 @@ const r = row => at('raphael', row)
 
 test('工作簿审批和永久身份复核不依赖原件', () => {
   assert.equal(sha(buildData('lga1700',true,new Map(),'remote')),
-    '03a1af6c83afb31299afc57d48690b962523383e3c67481e05b445855a16af7b')
+    '9b7fae36a2ebb7c781d9bf5fafe40f22ce04f20a444e988ed936accab926c78a')
   const fingerprint = key => sha(readFileSync(root + folder + key + '.json'))
   for (const [file, patch] of [
     ['source', s => s.rows[0].raw.model = '更名'],

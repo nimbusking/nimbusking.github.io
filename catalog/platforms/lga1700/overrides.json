@@ -193,6 +193,39 @@
       "confidence": "confirmed"
     },
     {
+      "id": "lga1700-000136",
+      "cell": "AA147",
+      "key": "memory_type",
+      "before": "DDR5",
+      "after": "DDR4",
+      "reason": "型号后缀 D4，华硕规格页列 2 条 DDR4 插槽。原表误填 DDR5。",
+      "evidence": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-ayw-wifi-d4/techspec/",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-25"
+    },
+    {
+      "id": "lga1700-000141",
+      "cell": "AA152",
+      "key": "memory_type",
+      "before": "DDR5",
+      "after": "DDR4",
+      "reason": "型号后缀 D4，华硕规格页列 2 条 DDR4 插槽。原表误填 DDR5。",
+      "evidence": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4/techspec/",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-25"
+    },
+    {
+      "id": "lga1700-000148",
+      "cell": "AA159",
+      "key": "memory_type",
+      "before": "DDR5",
+      "after": "DDR4",
+      "reason": "型号标明 DDR4，厂商规格为 DDR4 内存插槽。原表误填 DDR5。",
+      "evidence": "https://www.gigabyte.com/Motherboard/B760M-DS3H-DDR4-rev-10/sp",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-25"
+    },
+    {
       "id": "lga1700-000149",
       "cell": "BU160",
       "key": "product_page",
@@ -281,6 +314,17 @@
       "reason": "采用 BU 型号，板型、内存和同一行的手册标识相符。",
       "evidence": "https://www.colorful.cn/home/Product?id=887&mid=84",
       "confidence": "confirmed"
+    },
+    {
+      "id": "lga1700-000320",
+      "cell": "AA331",
+      "key": "memory_type",
+      "before": "DDR5",
+      "after": "DDR4",
+      "reason": "型号标明 DDR4，厂商规格为 DDR4 内存插槽。原表误填 DDR5。",
+      "evidence": "https://www.gigabyte.com/Motherboard/B760M-GAMING-X-AX-DDR4/sp",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-25"
     },
     {
       "id": "lga1700-000326",

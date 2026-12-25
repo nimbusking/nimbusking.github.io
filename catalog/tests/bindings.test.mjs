@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { buildData, sha } from '../tools/data.mjs'
-import { evidence, registry, verifyBinding } from '../tools/media-plan.mjs'
+import { evidence, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
 import { bindings, candidateBinding, checkLocal, checkPlatform, localPlan, localReceipt } from '../tools/media-bindings.mjs'
 import { mediaTargets } from '../tools/media-publish.mjs'
 import { isMediaAdapter } from '../tools/site-snapshot.mjs'
@@ -25,6 +25,27 @@ for (const [delivery,key,policy] of [
   assert.throws(()=>checkPlatform('am5','remote',b))
   for (const changed of [{refs:r.refs.slice(1)},{objects:r.objects.slice(1)},{inputs:r.inputs.slice(1)}])
     assert.throws(()=>verifyBinding({...r,...changed},b,delivery,false))
+})
+
+test('增补的文字校订不影响图片收据，改动原有条目仍被拦截', () => {
+  const plan = evidence('plans','a58d8283d44c815e79d847921a234a6bf4b46ab503b62777709793f19727d3b2')
+  const locked = plan.inputs.find(i=>i.path==='platforms/lga1700/overrides.json').sha256
+  const over = JSON.parse(regular('platforms/lga1700/overrides.json'))
+  const hash = value => sha(originalOverrides(JSON.stringify(value)) + '\n')
+  const later = over.edits.filter(e=>e.reviewed)
+  assert(later.length >= 4 && later.every(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed)))
+  assert.equal(hash(over),locked)
+  for (const change of [
+    o=>o.edits.find(e=>!e.reviewed).after='X',
+    o=>o.edits.find(e=>!e.reviewed).reviewed='2026-12-25',
+    o=>o.edits.splice(o.edits.findIndex(e=>!e.reviewed),1),
+    o=>delete o.edits.find(e=>e.reviewed).reviewed,
+    o=>o.sha256='0'.repeat(64),
+  ]) {
+    const copy = structuredClone(over)
+    change(copy)
+    assert.notEqual(hash(copy),locked)
+  }
 })
 
 test('新收据绑定完整对象、关系、平台、核验时窗、父清单和两端结果', () => {

@@ -19,14 +19,16 @@ const data=JSON.parse(buildData(slug,true))
 const byId=new Map(data.boards.map(b=>[b.id,b]))
 const fields=new Map(data.fields.map(f=>[f.key,f]))
 const cell=v=>v===null?'空白':'`'+String(v).replaceAll('\n',' / ').replaceAll('|','｜')+'`'
+const later=Map.groupBy(edits.filter(e=>e.reviewed),e=>e.reviewed)
+const added=[...later].map(([date,list])=>date+' 增补 '+list.length+' 项。').join('')
 const retained=edits.filter(e=>e.before===e.after).length
 const inferred=edits.filter(e=>e.confidence==='inferred').length
 const row=values=>'| '+values.map(v=>String(v).replaceAll('|','｜').replace(/\s*\n\s*/g,' ')).join(' | ')+' |'
 const lines=[
   '# LGA1700 数据校订记录','',
-  '复核日期 '+reviewed+'。原表由 Andyskiwis 整理，停更于 2024-10-09。原文件未修改。','',
+  '复核日期 '+reviewed+'。'+added+'原表由 Andyskiwis 整理，停更于 2024-10-09。原文件未修改。','',
   '工作簿 SHA-256 为 `'+sha256+'`。','',
-  '本次复核共 '+edits.length+' 项。'+(edits.length-retained-inferred)+' 项确定改值，'+inferred+' 项为有标识的推定值，'+retained+' 项核对后保留原值。公开页显示校订值，展开对应单元格的“校订”或“已核对”可查依据。旧错误地址仅作文本留档。','',
+  '累计复核 '+edits.length+' 项。'+(edits.length-retained-inferred)+' 项确定改值，'+inferred+' 项为有标识的推定值，'+retained+' 项核对后保留原值。公开页显示校订值，展开对应单元格的“校订”或“已核对”可查依据。旧错误地址仅作文本留档。','',
   'A51 从 Z690 归入 Z790。原表中两组各有 98 和 110 款，校订后为 97 和 111 款。B760 与 Z790 的并集合计由 235 款变为 236 款。D337 校订型号后仍归 B760。原表的四组同名记录均保留独立 ID。','',
   '## 参数与资料','',
   '| 原位置 | 主板与编号 | 原值 | 处理结果 | 说明 |','| --- | --- | --- | --- | --- |'
