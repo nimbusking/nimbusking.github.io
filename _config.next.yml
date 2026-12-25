@@ -833,7 +833,7 @@ firestore:
 # Show Views / Visitors of the website / page with busuanzi.
 # For more information: http://ibruce.info/2015/04/04/busuanzi/
 busuanzi_count:
-  enable: false
+  enable: true
   total_visitors: true
   total_visitors_icon: fa fa-user
   total_views: true
@@ -908,6 +908,8 @@ tidio:
 # ---------------------------------------------------------------
 
 vendors:
+  # 用 Vercount 替代不蒜子，兼容 busuanzi_* 标签。https://github.com/EvanNotFound/vercount
+  busuanzi: https://events.vercount.one/js
   # The CDN provider of NexT internal scripts.
   # Available values: local | jsdelivr | unpkg | cdnjs | custom
   # Warning: If you are using the latest master branch of NexT, please set `internal: local`
