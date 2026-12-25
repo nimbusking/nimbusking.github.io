@@ -292,7 +292,7 @@ test('首页后的主板菜单直达原目录，关于正文不再放入口', as
   await page.setViewportSize({ width: 360, height: 790 })
   await page.goto('/post/a4b1030a.html')
   await expect(link).toBeHidden()
-  await page.locator('.site-nav-toggle .toggle').click()
+  await page.locator('.site-nav-toggle').click()
   await expect(link).toBeVisible()
   await link.click()
   await expect(page).toHaveURL('/motherboard/')

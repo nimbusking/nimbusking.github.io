@@ -158,7 +158,7 @@ export function checkArticles(output, files, input, fixture) {
   }
   if (fixture) {
     for (const [file, attrs] of [
-      [fixture.image, ['data-src', 'srcset', 'data-srcset', 'og:image', 'twitter:image']],
+      [fixture.image, ['src', 'srcset', 'data-srcset', 'og:image', 'twitter:image']],
       [fixture.pdf, ['href', 'data-target']],
     ]) {
       for (const key of attrs) assert(fixtureRefs.has(key + ':post/' + fixture.id + '/' + file), '夹具引用失效 ' + key)
