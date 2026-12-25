@@ -728,7 +728,7 @@ livere_uid: # <your_uid>
 # Gitalk
 # For more information: https://gitalk.github.io
 gitalk:
-  enable: true
+  enable: false
   github_id: nimbusking
   repo: blog_comments
   client_id: GITALK_CLIENT_ID
@@ -745,6 +745,25 @@ gitalk:
   # For example:
   # body: Comments for post ${title}, see ${url}
   body:
+
+# Giscus（hexo-next-giscus 插件），评论存放在 blog_comments 仓库的 Discussions，首次评论时自动创建
+# For more information: https://giscus.app
+giscus:
+  enable: true
+  repo: nimbusking/blog_comments
+  repo_id: MDEwOlJlcG9zaXRvcnkzMzQ0MzE5MDk=
+  category: Announcements
+  category_id: DIC_kwDOE-8Gpc4DOXaI
+  # 用文章路径匹配讨论，改文章标题不影响已有评论
+  mapping: pathname
+  strict: 0
+  reactions_enabled: 1
+  emit_metadata: 0
+  # 跟随系统深浅色，与主题的 darkmode 一致
+  theme: preferred_color_scheme
+  lang: zh-CN
+  input_position: top
+  loading: lazy
 
 # Utterances
 # For more information: https://utteranc.es
