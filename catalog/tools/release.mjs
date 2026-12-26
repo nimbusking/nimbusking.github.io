@@ -9,7 +9,7 @@ import { policy, digest, sourceFile, regular, inspectVariant } from './media-pla
 import { preserve, physical, installSnapshot, recover } from './media-history.mjs'
 import { valid } from '../src/catalog.ts'
 import { bindings, candidateBinding, checkPlatform } from './media-bindings.mjs'
-import { directoryEntry, sourceNote, escapeHTML } from './directory.mjs'
+import { directory, sourceNote, escapeHTML } from './directory.mjs'
 
 const {
   values: { platform, media, check, delivery: target, receipt, recover: restore },
@@ -149,7 +149,7 @@ for (const slug of Object.keys(modes).sort((a,b) => Number(b === 'lga1700') - Nu
   assert(['off', 'approved'].includes(modes[slug]))
   const content = buildData(slug, modes[slug] === 'approved', imageHashes, delivery[slug])
   const data = valid(JSON.parse(content), slug, true)
-  entries.push(directoryEntry(data))
+  entries.push(data)
   const json = 'data/' + slug + '.' + sha(content).slice(0, 16) + '.json'
   inputs[slug] = data.source.sha256
   save(output + '/' + json, content)
@@ -175,7 +175,7 @@ for (const slug of Object.keys(modes).sort((a,b) => Number(b === 'lga1700') - Nu
     }),
   )
 }
-save(dir + '/index.md', template('index', { entries: entries.join('\n\n') }))
+save(dir + '/index.md', template('index', directory(entries)))
 const current = scan(dir)
 
 const core = {modes, inputs, delivery, bindings:verified, legacyPolicy:rules.legacy, withdrawalsSha256:digest(rules), current}

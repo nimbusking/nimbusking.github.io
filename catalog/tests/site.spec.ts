@@ -283,7 +283,7 @@ test('首页后的主板菜单直达原目录，关于正文不再放入口', as
   await link.click()
   await expect(page).toHaveURL('/motherboard/')
   await expect(link).toHaveClass(/menu-item-active/)
-  await page.locator('.post-body a[href="' + home + '"]').click()
+  await page.locator('.mb-table a[href="' + home + '"]').click()
   await count(page, 479)
   await expect(link).toHaveClass(/menu-item-active/)
 

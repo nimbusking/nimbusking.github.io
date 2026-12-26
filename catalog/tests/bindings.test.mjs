@@ -5,7 +5,7 @@ import { evidence, originalOverrides, registry, regular, verifyBinding } from '.
 import { bindings, candidateBinding, checkLocal, checkPlatform, localPlan, localReceipt } from '../tools/media-bindings.mjs'
 import { mediaTargets } from '../tools/media-publish.mjs'
 import { isMediaAdapter } from '../tools/site-snapshot.mjs'
-import { directoryEntry, shortcut } from '../tools/directory.mjs'
+import { directory, shortcut, tableRow, timelineStop } from '../tools/directory.mjs'
 
 for (const [delivery,key,policy] of [
   ['remote','a918ebc2ea4d5ccb301b37a1371b85975fed6d98f62f7472477c0617197cc18b','98c50559'],
@@ -127,13 +127,27 @@ test('新收据绑定完整对象、关系、平台、核验时窗、父清单�
   assert.throws(()=>checkPlatform('am5','remote',undefined))
 })
 
-test('目录只生成指定平台，拒绝无效筛选或空结果', () => {
+test('目录只生成指定平台，拒绝无效筛选、空结果和未归类的芯片组', () => {
   const intel = JSON.parse(buildData('lga1700')), amd = JSON.parse(buildData('am5'))
-  assert.doesNotMatch(directoryEntry(intel),/am5|Phoenix/)
-  assert.doesNotMatch(directoryEntry(amd),/lga1700|停更/)
-  assert.throws(()=>shortcut(intel,'chipset','invalid'))
-  assert.throws(()=>shortcut(amd,'cpu','__proto__'))
-  assert.throws(()=>shortcut({...amd,boards:[]},'cpu','phoenix1'))
+  assert.doesNotMatch(tableRow(intel) + timelineStop(intel),/am5|处理器而异/)
+  assert.doesNotMatch(tableRow(amd) + timelineStop(amd),/lga1700|停更/)
+  assert.throws(()=>shortcut(intel,{chipset:'invalid'},'x'))
+  assert.throws(()=>shortcut(amd,{cpu:'__proto__'},'x'))
+  assert.throws(()=>shortcut({...amd,boards:[]},{cpu:'phoenix1'},'x'))
+  const extra = structuredClone(intel)
+  extra.boards[0].normalized.chipset = 'Z999'
+  assert.throws(()=>tableRow(extra),/芯片组未归类/)
+})
+
+test('目录按平台发布时间从早到晚排列，两种视图的链接一致', () => {
+  const data = ['lga1851','am5','lga1700'].map(slug => JSON.parse(buildData(slug)))
+  const { rows, stops, sources } = directory(data)
+  const hrefs = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1])
+  for (const html of [rows, stops, sources])
+    assert.deepEqual(['LGA1700','AM5','LGA1851'].map(s => html.indexOf(s)).toSorted((a,b) => a - b),
+      ['LGA1700','AM5','LGA1851'].map(s => html.indexOf(s)))
+  assert.deepEqual(hrefs(rows).sort(), hrefs(stops).sort())
+  assert.match(sources, /Andyskiwis 整理。 原表于 2024-10-09 停更/)
 })
 
 test('博客对照仅允许本次适配器的五个文件', () => {

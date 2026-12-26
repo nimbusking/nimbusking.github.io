@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { buildData, read, safe } from '../tools/data.mjs'
 import { check1851Images } from '../tools/lga1851-data.mjs'
-import { directoryEntry } from '../tools/directory.mjs'
+import { tableRow, timelineStop } from '../tools/directory.mjs'
 import { csv, engine, initial, valid } from '../src/catalog.ts'
 
 const slug = 'lga1851'
@@ -46,8 +46,8 @@ test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字
   assert.equal(photos.boards.find(b => b.row === 1).media.board.large.source, 'r2-v1')
   assert.match(photos.boards.find(b => b.row === 328).media.board.caption, /6\.0/)
   assert.equal(photos.boards.find(b => b.row === 345).media, undefined)
-  assert.match(directoryEntry(photos), /gallery=1/)
-  assert.doesNotMatch(directoryEntry(data), /gallery=1/)
+  for (const view of [tableRow, timelineStop]) assert.match(view(photos), /gallery=1/)
+  assert.doesNotMatch(tableRow(data), /gallery=1/)
   const m = read('platforms/lga1851/media')
   const check = () => check1851Images(m,api.byId,data.source.sha256,safe)
   check()
@@ -63,7 +63,7 @@ test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => 
   assert.deepEqual(counts.chipset, { Z890:123, B860:156, H810:59, W880:9, Q870:6 })
   assert.deepEqual(counts.brand, { asus:74, msi:55, gigabyte:81, asrock:60, asrockrack:6,
     colorful:26, maxsun:29, biostar:7, jingyue:5, nzxt:2, ecs:8 })
-  const html = directoryEntry(data)
+  const html = tableRow(data) + timelineStop(data)
   for (const chipset of Object.keys(counts.chipset)) assert(html.includes('chipset=' + chipset))
   assert.doesNotMatch(html, /停更|原表|Andyskiwis/)
   assert.equal(result({ chipset:['B860'], form:['matx'], slots:['4'], brand:['asus'] }).length, 12)

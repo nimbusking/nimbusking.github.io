@@ -16,40 +16,71 @@ export function sourceNote(data) {
   return author + ' 整理。<br>Raphael ' + date(raphael) + '，' + versions + '。'
 }
 
-export function shortcut(data, key, value) {
-  const cpu = key === 'cpu'
-  assert(key === (data.platform === 'am5' ? 'cpu' : 'chipset'))
-  const params = new URLSearchParams({v:'1',[key]:value})
-  const view = project(data,cpu ? params.get(key) : undefined)
+// 首页按平台发布时间排列。收据锁定 platforms/index.json，展示信息单独放在这里。
+const info = {
+  lga1700: { vendor:'Intel', socket:'LGA1700', released:'2021-11', cpu:'酷睿 12 / 13 / 14 代', memory:'DDR4 / DDR5', unit:'款',
+    tiers:[['Z790','Z690'], ['B760','B660','H770','H670'], ['H610'], []] },
+  am5: { vendor:'AMD', socket:'AM5', released:'2022-09', cpu:'锐龙 7000 / 8000G / 9000', memory:'DDR5', unit:'款', profile:'raphael',
+    tiers:[['X870E','X870','X670E','X670'], ['B650E','B650E/X870','B650'], ['A620','X600'], []] },
+  lga1851: { vendor:'Intel', socket:'LGA1851', released:'2024-10', cpu:'酷睿 Ultra 200S', memory:'DDR5', unit:'条',
+    tiers:[['Z890'], ['B860'], ['H810'], ['Q870','W880']] },
+}
+const tierNames = ['高端', '主流', '入门', '商用 / 工作站']
+
+// 用查询页的同一套代码核对每个直达链接，条件失效或结果为空就中止发布。
+export function shortcut(data, filter, label) {
+  const params = new URLSearchParams({ v:'1', ...filter })
+  const view = project(data, filter.cpu)
   const api = engine(view)
-  const state = api.decode(params,'',assert.fail)
-  if (cpu) assert.equal(view.profile,value)
-  else assert.deepEqual(state.filters[key],[value], '快捷筛选未生效')
-  const {result} = api.query(state)
-  assert(result.length && result.every(b => (cpu ? b.profile : b.normalized[key]) === value),'快捷入口无有效结果')
-  const label = cpu ? view.source.hint : value
-  const description = cpu ? escapeHTML(view.source.sheet) + ' · ' + result.length + ' 条'
-    : result.length + (data.platform === 'lga1851' ? ' 条' : ' 款')
-  return '<li><a href="/motherboard/' + data.platform + '/?' + escapeHTML(params) + '">' +
-    escapeHTML(label) + '</a><span>' + description + '</span></li>'
+  const state = api.decode(params, '', assert.fail)
+  if (filter.cpu) assert.equal(view.profile, filter.cpu)
+  if (filter.chipset) assert.deepEqual(state.filters.chipset, [filter.chipset], '快捷筛选未生效')
+  const { result } = api.query(state)
+  assert(result.length && result.every(b => (!filter.cpu || b.profile === filter.cpu) &&
+    (!filter.chipset || b.normalized.chipset === filter.chipset)), '快捷入口无有效结果')
+  return '<a' + (filter.gallery ? ' class="mb-pics"' : '') + ' href="/motherboard/' + data.platform + '/?' + escapeHTML(params) + '">' + escapeHTML(label) +
+    (filter.gallery ? '' : ' <i>' + result.length + '</i>') + '</a>'
 }
 
-export function directoryEntry(data) {
-  const slug = data.platform
-  assert(Object.hasOwn(platforms,slug) && /^[a-z0-9-]+$/.test(slug))
-  const intel = slug !== 'am5'
-  const title = escapeHTML(platforms[slug].name) + ' 主板参数查询'
-  const gallery = slug === 'lga1851' && data.boards.some(b => b.media)
-    ? ' <a href="/motherboard/lga1851/?v=1&amp;gallery=1">浏览主板和后置接口图片</a>' : ''
-  const intro = slug === 'lga1851'
-    ? 'Intel 800 系列，收录 ' + data.boards.length + ' 条 DDR5 主板记录，含单列的修订版。'
-    : intel ? 'Intel 600 / 700 系列，收录 ' + data.boards.length + ' 款。可按 DDR4、DDR5 筛选。'
-    : '同款主板的 PCIe 带宽和 M.2 接线可能随 CPU 改变。请按型号选择视图。'
-  const chipsets = slug === 'lga1851' ? ['Z890','B860','H810','Q870','W880'] : ['B760','Z790']
-  const list = slug === 'lga1851' ? ' class="mb-chipsets"' : intel ? '' : ' class="mb-cpus"'
-  const links = intel ? chipsets.map(key => shortcut(data,'chipset',key))
-    : ['raphael','phoenix1','phoenix2'].map(key => shortcut(data,'cpu',key))
-  return '<section aria-labelledby="mb-' + slug + '"><header role="heading" aria-level="2" id="mb-' + slug + '"><a href="/motherboard/' +
-    slug + '/">' + title + '</a></header><p>' + intro + gallery + '</p><ul' + list + '>' + links.join('') +
-    '</ul><p class="mb-version">' + sourceNote(data) + '</p></section>'
+function parts(data) {
+  const slug = data.platform, p = info[slug]
+  assert(Object.hasOwn(platforms,slug) && /^[a-z0-9-]+$/.test(slug) && p)
+  const cpu = p.profile ? { cpu:p.profile } : {}
+  const boards = project(data, p.profile).boards
+  // 新增芯片组必须先归档次，避免各档数量加起来与总数不符。
+  assert.deepEqual([...new Set(boards.map(b => b.normalized.chipset))].sort(), p.tiers.flat().sort(), '芯片组未归类')
+  const extra = p.profile ? Object.keys(data.profiles).map(key =>
+    shortcut(data, { cpu:key }, project(data,key).source.hint)) : []
+  return {
+    ...p,
+    title:'<div class="mb-name" role="heading" aria-level="2"><a href="/motherboard/' + slug + '/">' + p.vendor + ' ' + p.socket + '</a></div>',
+    tiers:p.tiers.map(list => list.map(chipset => shortcut(data, { ...cpu, chipset }, chipset))),
+    count:'<b>' + boards.length + '</b> ' + p.unit,
+    gallery:data.boards.some(b => b.media) ? shortcut(data, { ...cpu, gallery:'1' }, '看图片') : '',
+    cpus:extra.length ? '<div class="mb-cpus"><span>接线因处理器而异，按型号看</span>' + extra.join('') + '</div>' : '',
+  }
+}
+
+export function tableRow(data) {
+  const p = parts(data)
+  return '<tr><th scope="row">' + p.title + '<div>' + p.cpu + '</div><div class="mb-dim">' + p.released.slice(0,4) + ' 年 · ' + p.memory +
+    '</div><div>' + p.count + ' ' + p.gallery + '</div>' + p.cpus + '</th>' + p.tiers.map((list,i) =>
+    '<td data-tier="' + tierNames[i] + '"' + (list.length ? '>' + list.join('') : ' class="mb-none">无') + '</td>').join('') + '</tr>'
+}
+
+export function timelineStop(data) {
+  const p = parts(data)
+  return '<li class="mb-' + p.vendor.toLowerCase() + '"><time datetime="' + p.released + '">' + p.released.slice(0,4) + '</time><div class="mb-stop">' +
+    p.title + '<div>' + p.cpu + '，' + p.memory + '</div><div>' + p.count + ' ' + p.gallery + '</div><div class="mb-chips">' +
+    p.tiers.flat().join('') + '</div>' + p.cpus + '</div></li>'
+}
+
+export function directory(list) {
+  const order = [...list].sort((a,b) => info[a.platform].released.localeCompare(info[b.platform].released))
+  return {
+    head:tierNames.map(name => '<th scope="col">' + name + '</th>').join(''),
+    rows:order.map(tableRow).join('\n'),
+    stops:order.map(timelineStop).join('\n'),
+    sources:order.map(data => '<li><b>' + info[data.platform].socket + '</b> ' + sourceNote(data).replace('<br>',' ') + '</li>').join('\n'),
+  }
 }
