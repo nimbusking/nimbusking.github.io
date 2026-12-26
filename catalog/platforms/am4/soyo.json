@@ -1,0 +1,849 @@
+[
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 B350M",
+    "product_page": "https://www.soyocn.net/2018/0713/2572.html",
+    "chipset": "B350",
+    "cpu_support": "锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G1.0G，2000 用 G1.2G。A、3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2018/0410/2552.html"
+    ],
+    "core": {
+      "chipset": "B350",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B350D4+ 魔声版",
+    "product_page": "https://www.soyocn.net/2017/1018/2519.html",
+    "chipset": "B350",
+    "cpu_support": "锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G1.6G，2000 用 G1.7G。A、3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2017/0901/2500.html"
+    ],
+    "core": {
+      "chipset": "B350",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-GAMING B350",
+    "product_page": "https://www.soyocn.net/2017/0413/2453.html",
+    "chipset": "B350",
+    "cpu_support": "A 系列、锐龙 1000、2000",
+    "form_factor": "ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "2x",
+    "pcie_x16_count": "3x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "vga": "1× DVI",
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "ethernet": "1× 1GbE",
+    "notes": {
+      "cpu_support": "2000 用 G1.8G。2000G、3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2017/0426/2458.html"
+    ],
+    "core": {
+      "chipset": "B350",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "unknown",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "wifi": "none",
+      "sata": 4,
+      "m2": 2,
+      "x16": 3,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B450M D4 PRO",
+    "product_page": "https://www.soyocn.net/2025/0903/2906.html",
+    "chipset": "B450",
+    "cpu_support": "锐龙 2000、3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "OPT · 无线网卡插槽",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "1000 厂商标称支持，AMD 未列入。A、1000、2000G、3000G、5000G 系列未确认。",
+      "model": "涵盖版本及别名：SY-炎龙 B450M-D4 PRO"
+    },
+    "sources": [
+      "https://www.soyocn.net/2025/0917/2913.html"
+    ],
+    "core": {
+      "chipset": "B450",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "yes",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "optional",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 4,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-经典 B450M",
+    "product_page": "https://www.soyocn.net/2023/0414/2887.html",
+    "chipset": "B450",
+    "cpu_support": "锐龙 3000（部分）、4000、5000（部分）、5000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×4-pin",
+    "notes": {
+      "cpu_support": "锐龙 3000、5000 仅确认 3600、5600。B2.2G 优化 4000、5000G 与 NVMe 的兼容性。A、1000、2000、2000G、3000G 系列未确认，不支持 3400G、3200G。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2023/0404/2886.html"
+    ],
+    "core": {
+      "chipset": "B450",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "partial",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "partial",
+        "R5000G": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 4,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-炎龙 B550M-ARGB (V1)",
+    "product_page": "https://www.soyocn.net/2025/1106/2925.html",
+    "chipset": "B550",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "OPT · M.2",
+    "sata_count": "4x",
+    "rear_usb_total": "5A1C",
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "pcie_x16_generations": "1× PCIe 4.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie_x16_count": "1x",
+    "notes": {
+      "cpu_support": "A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2025/1106/2924.html"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "optional",
+      "sata": 4,
+      "m2": null,
+      "x16": 1,
+      "usb_a": 5,
+      "usb_c": 1
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-焱龙 B550M ARGB",
+    "product_page": "https://www.soyocn.net/2025/0902/2905.html",
+    "chipset": "B550",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "OPT · M.2",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "optional",
+      "sata": 4,
+      "x16": 1,
+      "usb_a": 8,
+      "usb_c": 0,
+      "m2": null
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-焱龙 B550M",
+    "product_page": "https://www.soyocn.net/2020/0616/2787.html",
+    "chipset": "B550",
+    "cpu_support": "锐龙 3000、5000（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 4.0 / SATA",
+    "pcie_x16_count": "2x",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "5000 仅确认 5600X。A、1000、2000、2000G、3000G、4000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2020/0615/2786.html"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "partial",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 2,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 A320M.2-VH",
+    "product_page": "https://www.soyocn.net/2020/0108/2768.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G、3000、4000（部分）、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×4-pin",
+    "notes": {
+      "cpu_support": "B2.0G 支持锐龙 1000 至 5000 的非 APU 型号，4000 仅部分支持。该版不支持 A 系列、速龙及 APU，升级后不能降级。2000G 需旧版。3000G、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2020/0115/2770.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "partial",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-战龙 A320M-VH",
+    "product_page": "https://www.soyocn.net/2019/0722/2639.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "3000 用 B1.4L，3500X 和 3500 用 B1.5L。2000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2019/0425/2623.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 A320M-VH",
+    "product_page": "https://www.soyocn.net/2018/1228/2607.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000、3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2018/1219/2604.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 A320M-VH M.2",
+    "product_page": "https://www.soyocn.net/2018/1107/2598.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "3000 用 G1.1G，此版不支持 A 系列，升级后不能降级。2000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2018/1110/2600.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 A320M",
+    "product_page": "https://www.soyocn.net/2018/0523/2557.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G1.0G，2000 用 G1.2G。3000 用 G1.5G，此版不支持 A 系列，升级后不能降级。3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2018/0410/2551.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-A320D4+ 魔声版",
+    "product_page": "https://www.soyocn.net/2017/0920/2506.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G1.6G，2000 用 G1.7G。3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2017/0901/2499.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 A520M",
+    "product_page": "https://www.soyocn.net/2020/1023/2794.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "B3.8G 标称 1000 至 5000。1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2020/1030/2795.html"
+    ],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  }
+]

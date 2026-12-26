@@ -1,0 +1,144 @@
+[
+  {
+    "key": "maxsun/msicraftb460mf",
+    "missing": [
+      "chipset",
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/ms挑战者b560mv5",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/ms挑战者h510mfv3",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/ms挑战者h510mfv5",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy狂龙b560mk",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy狂龙h510mhv2",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/sy狂龙h510mhv3",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy经典h510mr",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy里程碑b560m",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  }
+]

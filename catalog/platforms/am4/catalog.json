@@ -1,0 +1,144 @@
+{
+  "asOf": "2026-12-26",
+  "vendors": {
+    "asrock": {
+      "label": "华擎",
+      "count": 115,
+      "hosts": [
+        "asrock.com",
+        "download.asrock.com",
+        "pg.asrock.com",
+        "www.asrock.com"
+      ]
+    },
+    "asus": {
+      "label": "华硕",
+      "count": 115,
+      "hosts": [
+        "dlcdnets.asus.com",
+        "rog.asus.com",
+        "www.asus.com",
+        "www.asus.com.cn"
+      ]
+    },
+    "biostar": {
+      "label": "映泰",
+      "count": 61,
+      "hosts": [
+        "www.biostar-europe.com",
+        "www.biostar-usa.com"
+      ]
+    },
+    "colorful": {
+      "label": "七彩虹",
+      "count": 41,
+      "hosts": [
+        "test.colorful.cn",
+        "www.colorful.cn"
+      ]
+    },
+    "ecs": {
+      "label": "精英",
+      "count": 7,
+      "hosts": [
+        "campaign.ecs.com.tw",
+        "www.ecs.com.tw"
+      ]
+    },
+    "evga": {
+      "label": "EVGA",
+      "count": 2,
+      "hosts": [
+        "www.evga.com"
+      ]
+    },
+    "galaxy": {
+      "label": "影驰",
+      "count": 15,
+      "hosts": [
+        "api.szgalaxy.com",
+        "www.szgalaxy.com"
+      ]
+    },
+    "gigabyte": {
+      "label": "技嘉",
+      "count": 185,
+      "hosts": [
+        "download.gigabyte.com",
+        "www.aorus.com",
+        "www.gigabyte.com"
+      ]
+    },
+    "jingyue": {
+      "label": "精粤",
+      "count": 31,
+      "hosts": [
+        "www.jginyue.com.cn"
+      ]
+    },
+    "maxsun": {
+      "label": "铭瑄",
+      "count": 23,
+      "hosts": [
+        "myshopify.maxsun.com.cn",
+        "www.maxsun.com",
+        "www.maxsun.com.cn"
+      ]
+    },
+    "msi": {
+      "label": "微星",
+      "count": 143,
+      "hosts": [
+        "ca.msi.com",
+        "de.msi.com",
+        "download-2.msi.com",
+        "download.msi.cn",
+        "download.msi.com",
+        "es.msi.com",
+        "fr.msi.com",
+        "id.msi.com",
+        "in.msi.com",
+        "jp.msi.com",
+        "kr.msi.com",
+        "latam.msi.com",
+        "ru.msi.com",
+        "storage-asset.msi.com",
+        "uk.msi.com",
+        "us.msi.com",
+        "www.msi.cn",
+        "www.msi.com"
+      ]
+    },
+    "nzxt": {
+      "label": "恩杰",
+      "count": 1,
+      "hosts": [
+        "cdn-g.nzxt.com",
+        "support.nzxt.com"
+      ]
+    },
+    "onda": {
+      "label": "昂达",
+      "count": 41,
+      "hosts": [
+        "www.asrock.com",
+        "www.onda.cn"
+      ]
+    },
+    "soyo": {
+      "label": "梅捷",
+      "count": 15,
+      "hosts": [
+        "www.soyocn.net"
+      ]
+    }
+  },
+  "forms": {
+    "M-ATX": "M-ATX",
+    "Mini-ITX": "Mini-ITX",
+    "ATX": "ATX",
+    "E-ATX": "E-ATX",
+    "Mini-DTX": "Mini-DTX"
+  },
+  "series": {}
+}

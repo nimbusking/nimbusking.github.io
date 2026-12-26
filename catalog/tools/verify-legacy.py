@@ -37,9 +37,14 @@ rows = lines('collect/records')
 records = {r['key']: r for r in rows}
 assert len(records) == len(rows) == len(inventory) and records.keys() == items.keys()
 decisions = lines('collect/resolved') + lines('collect/fixes')
+latest = {}
 for d in decisions:
-    r = records[d['key']]
-    assert r['core'][d['field']] == d['final']
+    pair = d['key'], d['field']
+    if pair in latest and latest[pair] != d['final']:
+        assert latest[pair] == d['before'], pair
+    latest[pair] = d['final']
+for (key, field), value in latest.items():
+    assert records[key]['core'][field] == value, key
 pending = {}
 for key, row in records.items():
     missing = [k for k, v in row['core'].items() if v is None]
@@ -53,7 +58,8 @@ urls = {e['eid']: e['url'] for e in lines('collect/evidence')}
 proof = json.loads((platform / 'evidence.json').read_text())
 series = set(next(r['core']['cpu'] for r in rows if r['core']['cpu']))
 seen = set()
-states = {k: Counter() for k in sorted(series)}
+statuses = ('yes', 'partial', 'no', 'unknown')
+states = {k: Counter(dict.fromkeys(statuses, 0)) for k in sorted(series)}
 links = {'manual_en': '英文手册', 'manual_zh_cn': '简体中文手册', 'product_page': '厂商资料'}
 for board in data['boards']:
     serial = board['row']
@@ -82,6 +88,7 @@ for board in data['boards']:
                 v = links[field]
             assert raw[field] == v, (key, field)
         c = r['core']
+        assert board['cpu'].keys() == series and set(board['cpu'].values()) <= set(statuses), key
         assert board['cpu'] == (c['cpu'] or dict.fromkeys(series, 'unknown')), key
         n = board['normalized']
         for k, field in [('x16','pcie_x16_count'),('m2','m2_count'),('sata','sata_count')]:
@@ -120,4 +127,4 @@ print('验收', len(rows), '裁定及修正', len(decisions), '待补', len(pend
 print('逐项一致，无多出或遗漏。字段', len(fields), '去重引文及图证', len(proof['quotes']),
       'gzip 字节', len(gzip.compress(content)))
 for key, values in states.items():
-    print(key, dict(values))
+    print(key, dict(values), '筛选命中', values['yes'] + values['partial'])

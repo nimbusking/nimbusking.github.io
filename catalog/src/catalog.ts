@@ -205,7 +205,7 @@ const cpuStatus: Record<string,string> = { yes:'支持', partial:'有条件', no
 export function val(b: Board, k: string) {
   if (b.cpu && k === 'cpu_support') {
     const series = info[b.id.slice(0,-7)].processors!
-    return Object.entries(b.cpu).map(([k,v]) => series[k] + cpuStatus[v]).join('、')
+    return Object.keys(series).map(key => series[key] + cpuStatus[b.cpu![key]]).join('、')
   }
   const edit = b.edits?.[k]
   if (b.links[k] && (!edit || edit.value === b.links[k].url))
@@ -236,9 +236,32 @@ export function quantityNote(b: Board, k: string) {
     return '扩展卡 ' + n.onCard + '，板载未确认'
   return ''
 }
+function processorSummary(cpu: Record<string,string>, series: Record<string,string>) {
+  const keys = Object.keys(series)
+  const ryzen = keys.filter(k => series[k].startsWith('锐龙 '))
+  const parts: string[] = []
+  const mark = (key: string) => cpu[key] === 'partial' ? '（有条件）' : ''
+  // 只有相邻且支持条件相同的系列才能共用一个区间。
+  for (let i = 0; i < ryzen.length; i++) {
+    const start = ryzen[i]
+    if (!['yes','partial'].includes(cpu[start])) continue
+    while (i + 1 < ryzen.length && cpu[ryzen[i+1]] === cpu[start]) i++
+    const end = ryzen[i]
+    parts.push(series[start] + (end === start ? '' : ' 至 ' + series[end].slice(3)) + mark(start))
+  }
+  for (const key of keys) {
+    if (!ryzen.includes(key) && ['yes','partial'].includes(cpu[key]))
+      parts.push(series[key].split('（')[0] + mark(key))
+  }
+  const unknown = keys.filter(k => cpu[k] === 'unknown').length
+  if (unknown) parts.push('另有 ' + unknown + ' 项未确认')
+  return parts.join('、') || '不支持'
+}
+
 export function show(b: Board, k: string) {
   if (k === 'cpu_support' && b.cpu) {
     const series = info[b.id.slice(0,-7)].processors!
+    if (Object.keys(series).length > 4) return processorSummary(b.cpu,series)
     return Object.entries(b.cpu).filter(([,v]) => v !== 'no')
       .map(([key,v]) => series[key] + (v === 'yes' ? '' : '（'+cpuStatus[v]+'）')).join('、') || '不支持'
   }
@@ -334,7 +357,7 @@ function validateBoards(data: Data, hosts: string[]) {
       !id.test(b.id) ||
       (processors && (!b.cpu || Object.keys(b.cpu).length !== Object.keys(processors).length ||
         Object.keys(processors).some(k => !Object.hasOwn(cpuStatus,b.cpu![k])))) ||
-      (vendor && (!(b.links?.product_page || (processors && (b.links.manual_en || b.links.manual_zh_cn))) || data.source.kind !== 'vendor')) ||
+      (vendor && (!(b.links?.product_page || (processors && (b.links.manual_en || b.links.manual_zh_cn || b.sources?.length))) || data.source.kind !== 'vendor')) ||
       !b.normalized ||
       !b.raw.model ||
       data.fields.some((f) => !Object.hasOwn(b.raw, f.key)) ||

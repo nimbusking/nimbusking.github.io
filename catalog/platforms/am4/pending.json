@@ -1,0 +1,136 @@
+[
+  {
+    "key": "asus/a320mafpt",
+    "missing": [
+      "chipset",
+      "form",
+      "x16",
+      "sata",
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/primea320mktf",
+    "missing": [
+      "chipset",
+      "form",
+      "memory",
+      "dimm",
+      "x16",
+      "sata",
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/b450md3v",
+    "missing": [
+      "form",
+      "x16",
+      "sata",
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/mschallengera520mkwifi6",
+    "missing": [
+      "wifi",
+      "cpu",
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/msb350fxgamingpro",
+    "missing": [
+      "x16",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msterminatorb550m-v2",
+    "missing": [
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/msterminatorb550mafun",
+    "missing": [
+      "cpu",
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy狂龙a320mvh-v20",
+    "missing": [
+      "m2",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/sy炎龙b550margb",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/sy狂龙a520m-v2",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  }
+]

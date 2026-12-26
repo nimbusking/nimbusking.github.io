@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { gzipSync } from 'node:zlib'
 import { buildData, read, sha } from '../tools/data.mjs'
 import { sameBoard } from '../tools/import-legacy.mjs'
-import { valid, engine, initial, csv, encode, equal, show } from '../src/catalog.ts'
+import { valid, engine, initial, csv, encode, equal, show, val } from '../src/catalog.ts'
 import { registry } from '../tools/media-plan.mjs'
 
 const slug = 'lga1151-300'
@@ -52,14 +52,110 @@ test('仅合并同品牌同型号的等规格修订和渠道版',()=>{
     assert(!sameBoard(a,{...b,...diff}))
 })
 
+test('LGA1200 两代处理器与未确认芯片组',()=>{
+  const content = buildData('lga1200')
+  const data = valid(JSON.parse(content),'lga1200',true)
+  const api = engine(data)
+  assert.equal(data.boards.length,658)
+  assert(gzipSync(content).length <= 400000 && !api.hasMedia)
+  for (const [generation,count,extra] of [[10,654,2],[11,407,8]]) {
+    const state = api.decode(new URLSearchParams('processor='+generation),'',assert.fail)
+    const {result,unknown} = api.query(state)
+    assert.equal(result.length,count)
+    assert.equal(unknown,extra)
+    assert(result.every(b=>['yes','partial'].includes(b.cpu[generation])))
+    assert.equal(api.query({...state,unknown:true}).result.length,count+extra)
+  }
+  const state = api.decode(new URLSearchParams('chipset=unknown'),'',assert.fail)
+  assert.deepEqual(api.query(state).result.map(b=>b.raw.chipset),[null])
+})
+
+const am4 = buildData('am4')
+const boards = valid(JSON.parse(am4),'am4',true)
+const ryzen = engine(boards)
+const hits = {A:[250,139], R1000:[353,129], R2000:[450,99], R2000G:[422,131],
+  R3000:[756,34], R3000G:[592,146], R4000:[724,58], R5000:[743,44], R5000G:[652,130]}
+
+test('AM4 九个系列按固定顺序筛选和分享，未确认单独计数',()=>{
+  assert.equal(boards.boards.length,795)
+  assert.equal(ryzen.displayFields.length,60)
+  assert(gzipSync(am4).length <= 400000 && !ryzen.hasMedia)
+  assert.deepEqual(ryzen.options.processor,Object.keys(hits))
+  for (const [key,[hit,extra]] of Object.entries(hits)) {
+    const s = ryzen.decode(new URLSearchParams('processor='+key),'',assert.fail)
+    const {result,unknown,counts} = ryzen.query(s)
+    assert.equal(counts.processor[key],hit)
+    assert.equal(result.length,hit)
+    assert.equal(unknown,extra)
+    const shared = encode({...s,unknown:true},'')
+    assert.equal(ryzen.query(ryzen.decode(new URLSearchParams(shared),'',assert.fail)).result.length,hit+extra)
+  }
+})
+
+test('AM4 空芯片组仍可筛选为未确认',()=>{
+  const board = structuredClone(boards.boards[0])
+  board.normalized.chipset = 'unknown'
+  board.raw.chipset = null
+  const api = engine({...boards,boards:[board,boards.boards[1]]})
+  const s = api.decode(new URLSearchParams('chipset=unknown'),'',assert.fail)
+  assert.deepEqual(api.query(s).result,[board])
+})
+
+test('AM4 列表按支持状态分段，详情、比较和 CSV 不受键序影响',()=>{
+  const field = 'cpu_support'
+  const all = v => Object.fromEntries(Object.keys(hits).map(k=>[k,v]))
+  const board = cpu => ({...boards.boards[0],cpu})
+  const yes = all('yes')
+  assert.equal(show(board(yes),field),'锐龙 1000 至 5000G、A 系列')
+  const cpu = {...yes,A:'no',R3000:'no',R5000:'partial',R5000G:'unknown'}
+  const a = board(cpu), b = board(Object.fromEntries(Object.entries(cpu).reverse()))
+  assert.equal(show(a,field),'锐龙 1000 至 2000G、锐龙 3000G 至 4000、锐龙 5000（有条件）、另有 1 项未确认')
+  assert.equal(show(board({...yes,A:'partial'}),field),'锐龙 1000 至 5000G、A 系列（有条件）')
+  assert.equal(show(board(all('unknown')),field),'另有 9 项未确认')
+  assert.equal(show(a,field),show(b,field))
+  assert(equal([a,b],field))
+  assert.match(val(b,field),/^A 系列（含同代速龙）不支持、锐龙 1000支持.*锐龙 5000有条件、锐龙 5000G未确认$/)
+  assert(csv([b],[ryzen.fields.get(field)],boards.source).includes(val(a,field)))
+  const record = ({cpu}) => ({item:{brand:'msi',model:'B550'},values:{},core:{cpu},notes:{}})
+  assert(sameBoard(record(a),record(b)))
+  assert(!sameBoard(record(a),record(board(yes))))
+})
+
+test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
+  const content = buildData('lga1151')
+  const api = engine(valid(JSON.parse(content),'lga1151',true))
+  assert(gzipSync(content).length <= 400000 && !api.hasMedia)
+  for (const [generation,count,extra] of [[6,753,80],[7,790,43],[8,37,95],[9,18,114]]) {
+    const state = api.decode(new URLSearchParams('processor='+generation),'',assert.fail)
+    const {result,unknown} = api.query(state)
+    assert.equal(result.length,count)
+    assert.equal(unknown,extra)
+    assert(result.every(b=>['yes','partial'].includes(b.cpu[generation])))
+    if (generation===8) assert(result.some(b=>b.raw.model==='H310CM-HDV/M.2 SE' && b.raw.chipset==='Q270'))
+    assert.equal(api.query({...state,unknown:true}).result.length,count+extra)
+  }
+  const state = api.decode(new URLSearchParams('chipset=unknown'),'',assert.fail)
+  assert.deepEqual(api.query(state).result.map(b=>b.raw.chipset),[null,null,null,null])
+})
+
 const pinned = {
+  lga1151:'3593411b51a3a4f5b8c44119399ba9ff2924c5c9603d69be02d9004e81e5932d',
+  am4:'b5912cbb1918e91dd1ea6aa9105e90ca2b816a9194be1c4600ba11f2c9762fd2',
+  lga1200:'ed83897ffefe176773cf2ccc4354f03a543f33ba132873490b70c49baf9806b5',
+  'lga1151-300':'baab058a800213ad5e84322404804c79a185719f47541fd6bcc89ba855fa8fc3',
   lga1700:'156c9bbf9e3fdb7f4286b24184dd522124492fb958b339318e0cdb426195bc61',
   am5:'ecd292a782c304008b1a8aa427b4c7eb4692acbd847c0724df921f454ee52c5e',
   lga1851:'42d9b797e59f29d5050c3f88d73e7b838d7788c90fefc17a7a99718d73eef44c'
 }
-test('三个旧平台公开数据与收据输入保持接入前字节',()=>{
+test('七个平台公开数据哈希与三平台收据输入',()=>{
   const inputs = []
   for (const [key,hash] of Object.entries(pinned)) {
+    const file = 'static/data/'+key+'.'+hash.slice(0,16)+'.json'
+    assert.equal(read('release').current[file].sha256,hash)
+    if ([slug,'lga1200','am4','lga1151'].includes(key)) {
+      assert.equal(sha(buildData(key)),hash)
+      continue
+    }
     assert.equal(sha(buildData(key,true,new Map(),'remote')),hash)
     const binding = read('release').bindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)

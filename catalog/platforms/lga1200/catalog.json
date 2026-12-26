@@ -1,0 +1,135 @@
+{
+  "asOf": "2026-12-25",
+  "vendors": {
+    "asrock": {
+      "label": "华擎",
+      "count": 91,
+      "hosts": [
+        "asrock.com",
+        "download.asrock.com",
+        "pg.asrock.com",
+        "www.asrock.com"
+      ]
+    },
+    "asus": {
+      "label": "华硕",
+      "count": 118,
+      "hosts": [
+        "dlcdnets.asus.com",
+        "www.asus.com"
+      ]
+    },
+    "biostar": {
+      "label": "映泰",
+      "count": 33,
+      "hosts": [
+        "www.biostar-europe.com"
+      ]
+    },
+    "colorful": {
+      "label": "七彩虹",
+      "count": 55,
+      "hosts": [
+        "www.colorful.cn",
+        "www.colorfulgroup.com"
+      ]
+    },
+    "ecs": {
+      "label": "精英",
+      "count": 8,
+      "hosts": [
+        "campaign.ecs.com.tw",
+        "www.ecs.com.tw"
+      ]
+    },
+    "evga": {
+      "label": "EVGA",
+      "count": 5,
+      "hosts": [
+        "www.evga.com"
+      ]
+    },
+    "galaxy": {
+      "label": "影驰",
+      "count": 20,
+      "hosts": [
+        "api.szgalaxy.com",
+        "www.szgalaxy.com"
+      ]
+    },
+    "gigabyte": {
+      "label": "技嘉",
+      "count": 143,
+      "hosts": [
+        "download.gigabyte.com",
+        "download1.gigabyte.com",
+        "www.gigabyte.com"
+      ]
+    },
+    "jingyue": {
+      "label": "精粤",
+      "count": 11,
+      "hosts": [
+        "jginyue.com.cn"
+      ]
+    },
+    "maxsun": {
+      "label": "铭瑄",
+      "count": 24,
+      "hosts": [
+        "www.maxsun.com",
+        "www.maxsun.com.cn"
+      ]
+    },
+    "msi": {
+      "label": "微星",
+      "count": 88,
+      "hosts": [
+        "download-2.msi.com",
+        "download.msi.cn",
+        "download.msi.com",
+        "ru.msi.com",
+        "www.msi.cn",
+        "www.msi.com"
+      ]
+    },
+    "nzxt": {
+      "label": "恩杰",
+      "count": 2,
+      "hosts": [
+        "assets.cdn.nzxt.com",
+        "cdn-g.nzxt.com",
+        "support.nzxt.com"
+      ]
+    },
+    "onda": {
+      "label": "昂达",
+      "count": 44,
+      "hosts": [
+        "www.onda.cn"
+      ]
+    },
+    "soyo": {
+      "label": "梅捷",
+      "count": 12,
+      "hosts": [
+        "www.soyocn.net"
+      ]
+    },
+    "supermicro": {
+      "label": "超微",
+      "count": 4,
+      "hosts": [
+        "www.supermicro.com"
+      ]
+    }
+  },
+  "forms": {
+    "M-ATX": "M-ATX",
+    "Mini-ITX": "Mini-ITX",
+    "ATX": "ATX",
+    "Mini-STX": "Mini-STX",
+    "E-ATX": "E-ATX"
+  },
+  "series": {}
+}

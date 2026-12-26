@@ -1,0 +1,201 @@
+[
+  {
+    "brand": "Jingyue",
+    "model": "B250M-H",
+    "product_page": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "fan_headers": "2x",
+    "audio_codec_dac": "Realtek ALC897",
+    "m2_layout": "M.2 PCIe（NVMe）",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "vga": "1× VGA + 1× DVI",
+    "hdmi": 1,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 1,
+      "sata": 4,
+      "chipset": null,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B250M-VDH",
+    "product_page": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/38",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "sata_count": "6x",
+    "m2_layout": "M.2 PCIe（NVMe）",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie3_x1": "1x",
+    "fan_headers": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "ethernet": "1× 1GbE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "vga": "1× VGA + 1× DVI",
+    "hdmi": 1,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "精粤标明本板支持第 6 至 9 代。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/30/8f9c8deb2443795c6b05d6670d01ff.jpg"
+    ],
+    "core": {
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "x16": 1,
+      "m2": 1,
+      "sata": 6,
+      "lan": [
+        1
+      ],
+      "chipset": null,
+      "usb_a": 8,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B250M-VDH D3",
+    "product_page": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/39",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "sata_count": "6x",
+    "m2_layout": "M.2 PCIe（NVMe）",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie3_x4": "1x",
+    "fan_headers": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "ethernet": "1× 1GbE",
+    "vga": "1× VGA + 1× DVI",
+    "hdmi": 1,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "精粤标明本板支持第 6 至 9 代。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/09/4dc57bbc14fd8afb2caae4f24950a0.jpg"
+    ],
+    "core": {
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": null,
+      "dimm": 2,
+      "x16": 1,
+      "m2": 1,
+      "sata": 6,
+      "lan": [
+        1
+      ],
+      "chipset": null,
+      "usb_a": 8,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H110-V31",
+    "product_page": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/40",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "ethernet": "1× 1GbE",
+    "vga": "1× VGA",
+    "hdmi": 1,
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "精粤标明本板支持第 6 至 9 代。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/ad/e2dae2db9f4e04667351874b678e60.jpg"
+    ],
+    "core": {
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "chipset": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  }
+]

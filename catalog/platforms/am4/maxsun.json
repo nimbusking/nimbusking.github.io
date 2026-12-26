@@ -1,0 +1,1375 @@
+[
+  {
+    "brand": "Maxsun",
+    "model": "MS-A320D4 Turbo",
+    "product_page": "https://www.maxsun.com.cn/2016/1110/4782.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "2× USB 3.1 + 2× USB 3.0 + 2× USB 2.0（形态未注明）",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G2.0G，2000 用 G2.1G。3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2017/0901/4783.html",
+      "https://myshopify.maxsun.com.cn/search/driversearch.php?procid=4877"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A320M",
+    "product_page": "https://www.maxsun.com.cn/2018/0522/5002.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G1.0G，2000 用 G1.2G。3000 用 G1.5G，此版不支持 A 系列，升级后不能降级。3000G、4000、5000、5000G 系列未确认。",
+      "model": "涵盖版本及别名：MS-Challenger A320M"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2018/0410/4985.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A320M-VH",
+    "product_page": "https://www.maxsun.com.cn/2019/0308/5133.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "速龙 200GE 需 BIOS D1.1G。锐龙 2000、3000G、4000、5000、5000G 未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2018/1218/5106.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "m2": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A320M-VH (R2.0)",
+    "product_page": "https://www.maxsun.com.cn/2019/0823/5205.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "3000 用 B1.2G，3500X 和 3500 用 B1.3G。2000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2019/0820/5203.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A320M-VH M.2",
+    "product_page": "https://www.maxsun.com.cn/2018/1105/5095.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "3000 用 G1.4G，此版不支持 A 系列，升级后不能降级。2000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2018/1110/5099.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A320M.2-VH",
+    "product_page": "https://www.maxsun.com.cn/2020/0109/5490.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G、3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "锐龙 4000、5000 需 BIOS B2.0G。自 B2.0G 起不再支持 A 系列、速龙和其他 APU，升级后不可降级。锐龙 3000G、5000G 未确认。",
+      "model": "涵盖版本及别名：MS-CHALLENGER A320M.2-VH"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2020/0115/5494.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-撼地者 A320M-VH",
+    "product_page": "https://www.maxsun.com.cn/2019/0516/5157.html",
+    "chipset": "A320",
+    "cpu_support": "A 系列、锐龙 1000、2000G、3000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×4-pin",
+    "notes": {
+      "cpu_support": "3000 用 B1.6L，3500X 和 3500 用 B1.7L。2000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2019/0425/5148.html"
+    ],
+    "core": {
+      "chipset": "A320",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "unknown",
+        "R2000G": "yes",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-Challenger A520M-K",
+    "product_page": "https://www.maxsun.com.cn/2026/1026/7006.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "wifi": "OPT · M.2 Key E",
+    "sata_count": "3x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "ethernet": "1× 1GbE",
+    "notes": {
+      "cpu_support": "1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "wifi": "optional",
+      "sata": 3,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-Challenger A520M-K WIFI ARGB",
+    "product_page": "https://www.maxsun.com.cn/2026/0706/6914.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "board_size": "22.5 cm x 18.0 cm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "cpu_power_connectors": "1×8-pin",
+    "debug_indicators": "CPU / DDR / VGA / BOOT",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "[CPU] PCIe 3.0 x16\n[芯片组] PCIe 3.0 x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie3_x1": "1x",
+    "sata_count": "3x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 Key M PCIe 3.0 x4 / SATA · 2242/2280",
+    "ethernet": "1× Realtek RTL8111M 1GbE",
+    "wifi": "Wi-Fi 5 · Realtek RTL8821CE",
+    "audio_codec_dac": "ALC897",
+    "audio_jacks": "3x",
+    "hdmi": 1,
+    "displayport": 1,
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "fan_headers": "3x",
+    "rgb_5v": 2,
+    "notes": {
+      "cpu_support": "1000、2000 系列厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。部分型号可能需更新 BIOS。",
+      "m2_layout": "支持 PCIe 3.0 x4 或 x2，也可使用 SATA 固态硬盘。",
+      "hdmi": "HDMI 1.4，仅在使用带集成显卡的 APU 时可用。",
+      "displayport": "DisplayPort 1.2，仅在使用带集成显卡的 APU 时可用。",
+      "usb_19pin": "可扩展 2 个前置 USB 3.2 Gen 1 接口。",
+      "usb2_9pin": "可扩展 2 个前置 USB 2.0 接口。",
+      "wifi": "支持蓝牙 4.2。",
+      "model": "涵盖版本及别名：MS-Challenger A520M-K WIFI ARGB/ICE"
+    },
+    "sources": [
+      "https://www.maxsun.com/products/ms-challenger-a520m-k-wifi-argb",
+      "https://www.maxsun.com.cn/2026/0626/6903.html"
+    ],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 3,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-Challenger A520M-R WIFI",
+    "product_page": "https://www.maxsun.com.cn/2026/1223/7078.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "2x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie3_x1": "1x",
+    "pci_slots": "0x",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "wifi": "Wi-Fi 5 · Realtek RTL8821CE",
+    "ethernet": "1× Realtek RTL8111M 1GbE",
+    "notes": {
+      "cpu_support": "A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 2,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A520M",
+    "product_page": "https://www.maxsun.com.cn/2020/1024/5545.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "B3.8G 标称 1000 至 5000。1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。",
+      "model": "涵盖版本及别名：MS-Challenger A520M"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2020/1030/5548.html"
+    ],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A520M-K",
+    "product_page": "https://www.maxsun.com.cn/2023/0619/6011.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "wifi": "OPT · M.2 Key E",
+    "sata_count": "3x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "ethernet": "1× 1GbE",
+    "notes": {
+      "cpu_support": "B1.4G 用于 3000 至 5000，B1.51G 限早期处理器，B1.7G 标称全段。1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2023/0530/5991.html"
+    ],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "wifi": "optional",
+      "sata": 3,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 A520M-K WIFI",
+    "product_page": "https://www.maxsun.com.cn/2024/0926/6273.html",
+    "chipset": "A520",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "wifi": "Wi-Fi 5 · RTL8821CE",
+    "sata_count": "3x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "ethernet": "1× 1GbE",
+    "notes": {
+      "cpu_support": "B1.4G 用于 3000 至 5000，B1.51G 限早期处理器，B1.7G 标称全段。1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2023/0530/5991.html"
+    ],
+    "core": {
+      "chipset": "A520",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "wifi": "onboard",
+      "sata": 3,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B350D4 Turbo",
+    "product_page": "https://www.maxsun.com.cn/2016/1110/4906.html",
+    "chipset": "B350",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "2× USB 3.1 + 2× USB 3.0 + 2× USB 2.0（形态未注明）",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000G 用 G2.0G，2000 用 G2.1G。3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2017/0901/4784.html"
+    ],
+    "core": {
+      "chipset": "B350",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 B350M",
+    "product_page": "https://www.maxsun.com.cn/2016/1123/4957.html",
+    "chipset": "B350",
+    "cpu_support": "A 系列、锐龙 1000、2000、2000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "2000 用 G1.1G。3000、3000G、4000、5000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2018/0321/4955.html"
+    ],
+    "core": {
+      "chipset": "B350",
+      "cpu": {
+        "A": "yes",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "yes",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B450M Gaming WIFI",
+    "product_page": "https://www.maxsun.com.cn/2025/1209/6692.html",
+    "chipset": "B450",
+    "cpu_support": "锐龙 2000、3000、4000、5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111M 1GbE",
+    "wifi": "Wi-Fi 5 · Realtek RT8821CE",
+    "sata_count": "2x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 · 2280",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie3_x1": "1x",
+    "pci_slots": "0x",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "notes": {
+      "cpu_support": "1000 厂商标称支持，AMD 未列入。A、1000、2000G、3000G、5000G 系列未确认。",
+      "wifi": "支持蓝牙 4.2。",
+      "model": "涵盖版本及别名：MS-B450M GAMING WIFI ICE"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2026/0112/6732.html"
+    ],
+    "core": {
+      "chipset": "B450",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "yes",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "sata": 2,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-挑战者 B450M",
+    "product_page": "https://www.maxsun.com.cn/2023/0322/5946.html",
+    "chipset": "B450",
+    "cpu_support": "锐龙 1000、2000、3000、4000、5000、5000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×4-pin",
+    "notes": {
+      "cpu_support": "A 系列、锐龙 2000G、3000G 未确认。",
+      "model": "涵盖版本及别名：MS-Challenger B450M、MS-Challenger B450M ICE"
+    },
+    "sources": [
+      "https://www.maxsun.com/products/challenger-b450m"
+    ],
+    "core": {
+      "chipset": "B450",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 4,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B550M GAMING WIFI",
+    "product_page": "https://www.maxsun.com.cn/2025/0324/6442.html",
+    "chipset": "B550",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111H/M 1GbE",
+    "wifi": "Wi-Fi",
+    "sata_count": "2x",
+    "m2_count": "2x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 4.0 x16\nPCIe x4",
+    "pcie_x16_generations": "1× PCIe 4.0",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "notes": {
+      "pcie_layout": "第二槽为开放式短槽，第一槽的 PCIe 4.0 需处理器支持。",
+      "cpu_support": "支持锐龙 3000、4000、5000。锐龙 1000、2000 厂商标称支持，AMD 未列入，尚未确认。A 系列、2000G、3000G、5000G 未确认。",
+      "model": "涵盖版本及别名：MS-B550M GAMING WIFI ICE"
+    },
+    "sources": [
+      "https://www.maxsun.com/products/b550m-gaming-wifi"
+    ],
+    "core": {
+      "chipset": "B550",
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "sata": 2,
+      "m2": 2,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      }
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B550M GAMING WIFI (Ver.V1)",
+    "product_page": "https://www.maxsun.com.cn/2026/1118/7043.html",
+    "chipset": "B550",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111M 1GbE",
+    "wifi": "Wi-Fi 5 · Realtek RTL8821CE",
+    "sata_count": "2x",
+    "m2_count": "2x",
+    "m2_layout": "M.2_A PCIe 4.0 x4 · 2280\nM.2_B PCIe 3.0 x4 · 2280",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 4.0 x16\nPCIe x4",
+    "pcie_x16_generations": "1× PCIe 4.0",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "1×8-pin",
+    "cpu_support": "锐龙 3000、4000、5000",
+    "notes": {
+      "wifi": "支持蓝牙 4.2。",
+      "m2_layout": "两槽均支持 x4 或 x2 模式。",
+      "pcie_layout": "第二槽为开放式短槽，第一槽的 PCIe 4.0 需处理器支持。",
+      "cpu_support": "支持锐龙 3000、4000、5000。锐龙 1000、2000 厂商标称支持，AMD 未列入，尚未确认。A 系列、2000G、3000G、5000G 未确认。",
+      "model": "涵盖版本及别名：MS-B550M GAMING WIFI ICE"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/uploadfile/2026/1214/20261214094810777.jpg",
+      "https://www.maxsun.com.cn/2026/1104/7014.html"
+    ],
+    "core": {
+      "chipset": "B550",
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "sata": 2,
+      "m2": 2,
+      "x16": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      }
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-iCraft B550M",
+    "product_page": "https://www.maxsun.com.cn/2021/1109/5627.html",
+    "chipset": "B550",
+    "cpu_support": "锐龙 5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "ethernet": "1× Realtek 8125B 2.5GbE",
+    "wifi": "OPT · M.2 Key E",
+    "sata_count": "4x",
+    "m2_count": "2x",
+    "pcie_x16_count": "2x",
+    "pci_slots": "0x",
+    "rear_usb_total": "5A1C",
+    "rear_usb_c": "1× 10G",
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_10g": 3,
+    "front_usb_c": "1× 10G",
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "2×8-pin",
+    "notes": {
+      "cpu_support": "不含 3400G 和 3200G。A、1000、2000、2000G、3000、3000G、4000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2021/1108/5621.html",
+      "https://myshopify.maxsun.com.cn/search/driversearch.php?procid=5693"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "optional",
+      "sata": 4,
+      "m2": 2,
+      "x16": 2,
+      "usb_a": 5,
+      "usb_c": 1
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-iCraft B550M WIFI",
+    "product_page": "https://www.maxsun.com.cn/2021/0108/5562.html",
+    "chipset": "B550",
+    "cpu_support": "锐龙 5000",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "ethernet": "1× Realtek 8125B 2.5GbE",
+    "wifi": "Wi-Fi 6 · AX200",
+    "sata_count": "4x",
+    "m2_count": "2x",
+    "pcie_x16_count": "2x",
+    "pci_slots": "0x",
+    "rear_usb_total": "5A1C",
+    "rear_usb_c": "1× 10G",
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_10g": 3,
+    "front_usb_c": "1× 10G",
+    "hdmi": 1,
+    "vga": 0,
+    "displayport": 1,
+    "cpu_power_connectors": "2×8-pin",
+    "notes": {
+      "cpu_support": "不含 3400G 和 3200G。A、1000、2000、2000G、3000、3000G、4000、5000G 系列未确认。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2021/0107/5561.html"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "unknown",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "yes",
+        "R5000G": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "sata": 4,
+      "m2": 2,
+      "x16": 2,
+      "usb_a": 5,
+      "usb_c": 1
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-终结者 B550M",
+    "product_page": "https://www.maxsun.com.cn/2020/0610/5519.html",
+    "chipset": "B550",
+    "board_size": "24.5 cm x 20.0 cm",
+    "audio_codec_dac": "ALC662",
+    "fan_headers": "3x",
+    "cpu_support": "锐龙 3000、4000G、5000、5000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 Key M PCIe 4.0 x4 / SATA · 2242/2280",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1\nPCIe 3.0 x16（x4）",
+    "pcie_x16_generations": "1× PCIe 4.0 + 1× PCIe 3.0",
+    "pcie_x16_bandwidth": "第二槽 x4",
+    "pcie3_x1": "1x",
+    "pcie3_x4": "0x",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "不含 3200G 和 3400G。B4.9G 标称 1000 至 5000。1000、2000 厂商标称支持，AMD 未列入。A、1000、2000、2000G、3000G 系列未确认。",
+      "model": "涵盖版本及别名：MS-Terminator B550M"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2020/0615/5521.html",
+      "https://www.maxsun.com/products/terminator-b550m"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 2,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-终结者 B550M 2.5G",
+    "product_page": "https://www.maxsun.com.cn/2023/0428/5979.html",
+    "chipset": "B550",
+    "board_size": "24.5 cm x 20.0 cm",
+    "audio_codec_dac": "ALC897",
+    "fan_headers": "3x",
+    "cpu_support": "锐龙 3000、4000G、5000、5000G",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× Realtek RTL8125BG 2.5GbE",
+    "wifi": "NONE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 Key M PCIe 4.0 x4 / SATA · 2242/2280",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1\nPCIe 3.0 x16（x4）",
+    "pcie_x16_generations": "1× PCIe 4.0 + 1× PCIe 3.0",
+    "pcie_x16_bandwidth": "第二槽 x4",
+    "pcie3_x1": "1x",
+    "pcie3_x4": "0x",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1×8-pin",
+    "notes": {
+      "cpu_support": "不含 3200G 和 3400G。A、1000、2000、2000G、3000G 系列未确认。",
+      "model": "涵盖版本及别名：MS-Terminator B550M 2.5G"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2023/0318/5942.html",
+      "https://www.maxsun.com/products/ms-terminator-b550m-2-5g"
+    ],
+    "core": {
+      "chipset": "B550",
+      "cpu": {
+        "A": "unknown",
+        "R1000": "unknown",
+        "R2000": "unknown",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "yes",
+        "R5000": "yes",
+        "R5000G": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "sata": 4,
+      "m2": 1,
+      "x16": 2,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  }
+]

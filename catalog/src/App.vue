@@ -25,6 +25,7 @@ const { data, rev, mediaIssue, store, notice } = defineProps<{
 const { fields, displayFields, omitted, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
 const config = info[data.platform]
 const vendor = data.source.kind === 'vendor'
+const unit = config.processors ? config.unit : data.profile || vendor ? '条' : '款'
 const prefix = data.profile ? data.profile + ':' : ''
 const message = ref(notice),
   fallback = ref(''),
@@ -279,7 +280,7 @@ function download() {
         {{ data.source.sheet }} · 收录 {{ data.boards.length }} 条 · {{ data.source.attribution }} 整理 · 原表版本 {{ data.source.asOf }}
       </div>
       <div v-else-if="vendor" class="mb-muted">
-        收录 {{ data.boards.length }} 条（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
+        收录 {{ data.boards.length }} {{ unit }}（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
         <div>点击型号查看规格和厂商链接。“{{ config.processors ? '未确认' : '未提供' }}”表示资料不足，不能据此判断主板缺少该功能。</div>
         <div v-if="hasMedia">图片来自厂商官网，点击图片可放大查看。不同批次的外观与接口可能有差异。</div>
       </div>
@@ -294,7 +295,9 @@ function download() {
       >分享
     </button>
   </header>
-  <p v-if="config.notice && state.view === 'list'" class="mb-hint">{{ config.notice }}</p>
+  <p v-if="config.notice && state.view === 'list'" class="mb-hint">
+    {{ config.notice }}<template v-if="config.related"><a :href="`/motherboard/${config.related.slug}/`">{{ config.related.label }}</a>。{{ config.related.suffix }}</template>
+  </p>
   <slot name="profiles" :state="state" />
   <div v-if="mediaIssue" role="status" class="mb-alert">
     部分图片信息异常，已隐藏相关图片。主板参数仍可使用。
@@ -393,7 +396,7 @@ function download() {
       <button v-for="{ k, x } in active" :key="k + x" @click="filter(k, x)">{{ label(k, x) }} ×</button>
     </div>
     <div class="mb-row mb-bar" ref="results" tabindex="-1">
-      <strong role="status" data-count>共 {{ filtered.result.length }} {{ data.profile || vendor ? '条' : '款' }}</strong>
+      <strong role="status" data-count>共 {{ filtered.result.length }} {{ unit }}</strong>
       <button
         :aria-pressed="only"
         @click="only = !only; update()"
@@ -460,7 +463,7 @@ function download() {
         <select aria-label="每页" v-model.number="state.size" @change="update()">
           <option v-for="x in [20, 50, 100]" :key="x">{{ x }}</option>
         </select>
-        {{ data.profile || vendor ? '条' : '款' }}</label
+        {{ unit }}</label
       >
     </div>
     <div v-if="pageRows.length && state.gallery" class="mb-gallery" :class="{ 'mb-vendor-gallery': vendor }" role="list" aria-label="查询结果">

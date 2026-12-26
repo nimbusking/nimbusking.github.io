@@ -32,11 +32,11 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
       seen.add(key)
       const serial = identities[key]
       assert(Number.isInteger(serial) && serial > 0 && serial < 1000000)
-      assert(model.trim() && tiers.flat().includes(chipset), key)
+      assert(model.trim() && (tiers.flat().includes(chipset) || (processors && chipset == null)), key)
       if (processors) {
         assert(Object.keys(core).length === 12 && Object.values(core).filter(v=>v===null).length < 3, key)
-        assert(values.product_page || values.manual_en || values.manual_zh_cn, key)
-        assert.equal(core.chipset, chipset)
+        assert(values.product_page || values.manual_en || values.manual_zh_cn || sources.length, key)
+        assert.equal(core.chipset, chipset ?? null)
         assert.equal(core.form, form_factor ?? null)
         assert.equal(core.memory, memory_type ?? null)
         assert.equal(core.dimm, dimm_slots ?? null)
@@ -88,6 +88,7 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
       }
       if (processors) {
         board.cpu = core.cpu ?? Object.fromEntries(Object.keys(processors).map(k=>[k,'unknown']))
+        normalized.chipset = chipset ?? 'unknown'
         normalized.form = form_factor ?? 'unknown'
         normalized.memory = memory_type ?? 'unknown'
         normalized.slots = String(dimm_slots ?? 'unknown')

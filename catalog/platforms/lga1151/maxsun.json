@@ -1,0 +1,194 @@
+[
+  {
+    "brand": "Maxsun",
+    "model": "MS-撼地者 H110M Combo (R1.0)",
+    "product_page": "https://www.maxsun.com.cn/2017/1115/4914.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "ethernet": "1× 100MbE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "notes": {
+      "memory_type": "提供 DDR3 和 DDR4 两种插槽，按所用内存类型选择。",
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-撼地者H110N-D3V",
+    "product_page": "https://www.maxsun.com.cn/2018/0818/5067.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "ethernet": "1× 100MbE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "notes": {},
+    "sources": [
+      "https://www.maxsun.com.cn/2018/0817/5066.html"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-撼地者H110N-V3H",
+    "product_page": "https://www.maxsun.com.cn/2018/0911/5074.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "ethernet": "1× 100MbE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "rear_usb_total": "2× USB 2.0（形态未确认） + 2× USB 3.1（形态未确认）",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie2_x1": "0x",
+    "pcie2_x4": "0x",
+    "pcie3_x1": "0x",
+    "pcie3_x4": "0x",
+    "pcie4_x1": "0x",
+    "pcie4_x4": "0x",
+    "wifi": "NONE",
+    "notes": {},
+    "sources": [
+      "https://www.maxsun.com.cn/2018/0911/5075.html"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "usb_c": null,
+      "usb_a": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-里程碑 B250M Gaming R2.0",
+    "product_page": "https://www.maxsun.com.cn/2018/0620/5027.html",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、9 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "ethernet": "1× 1GbE",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× DVI",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "dimm_slots": 2,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "支持 6、7、9 代，处理器功耗上限 100 W。厂商写明支持 9 代 R0 步进，需 BIOS G1.2G。8 代未确认。",
+      "memory_type": "DDR4-2400 需搭配第 7 代 CPU。"
+    },
+    "sources": [
+      "https://www.maxsun.com.cn/2018/0604/5022.html"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  }
+]

@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test'
 import fs from 'node:fs'
+import { info } from '../src/platforms'
 import path from 'node:path'
 
 const home = '/motherboard/'
@@ -11,7 +12,8 @@ const intel1700 = chips('lga1700','',['Z790','Z690','B760','B660','H770','H670',
 const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B650E','B650E/X870','B650','A620','X600'])
 const intel1851 = chips('lga1851','',['Z890','B860','H810','Q870','W880'])
 const pics = { lga1700:gallery('lga1700',''), am5:gallery('am5','&cpu=raphael'), lga1851:gallery('lga1851','') }
-const legacy = ['lga1151-300/', ...chips('lga1151-300','',['Z370','Z390','B360','B365','H370','H310','H310C','H311','C242','C246','Q370'])]
+const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
+  info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...chips(k,'',info[k].tiers.flat())])
 const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851]
 const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851]
 async function directory(page: Page) {
@@ -46,7 +48,8 @@ async function directory(page: Page) {
   await expect(area.locator('.mb-time')).toBeHidden()
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual(list.map(h=>home+h))
-    for (const phrase of ['627 款','酷睿 8 / 9 代','479 款','B760 125','149 款','353 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
+    await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
+    for (const phrase of ['LGA1151（100 / 200 系）','833 款','酷睿 6 / 7 代','795 款','锐龙 1000 至 5000 / A 系列','627 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','479 款','B760 125','149 款','353 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   expect(requests).toEqual([])
@@ -92,14 +95,14 @@ for (const width of [360,768,1440]) {
         expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
         expect(await area.locator('.mb-' + view + ' :is(a,div,td,th)').evaluateAll(ls =>
           ls.filter(el => el.scrollWidth > el.clientWidth + 1 && el.clientWidth).length)).toBe(0)
-        await page.locator('.post-block').screenshot({path:'.work/legacy/program/shots/entry-'+view+'-'+colorScheme+width+'.png'})
+        await page.locator('.post-block').screenshot({path:(process.env.CATALOG_SHOTS || '.work/legacy/program/shots')+'/entry-'+view+'-'+colorScheme+width+'.png'})
       }
     }
     // 时间轴：宽屏 Intel 在左、AMD 在右，窄屏合为一列，始终从早到晚。
     const boxes = await area.locator('.mb-stop').evaluateAll(ls => ls.map(el => el.getBoundingClientRect().toJSON()))
     for (let i=1;i<boxes.length;i++) expect(boxes[i].top).toBeGreaterThan(boxes[i-1].top)
-    if (width === 360) expect(boxes[2].left).toBe(boxes[0].left)
-    else expect(boxes[2].left).toBeGreaterThan(boxes[0].right)
+    if (width === 360) expect(boxes[0].left).toBe(boxes[1].left)
+    else expect(boxes[1].left).toBeGreaterThan(boxes[0].right)
     await area.getByText('按芯片组', {exact:true}).click()
     await area.locator('.mb-table a').first().focus()
     await page.keyboard.press('Tab')
@@ -124,7 +127,7 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
   await page.goto(home)
   await area.getByText('按时间轴', {exact:true}).click()
   await area.locator('.mb-time a').first().click()
-  await expect(page.locator('[data-count]')).toContainText('共 627 ')
+  await expect(page.locator('[data-count]')).toContainText('共 833 ')
   await page.goBack()
   await expect(area.locator('.mb-time')).toBeVisible()
 })

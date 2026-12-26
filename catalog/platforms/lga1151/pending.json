@@ -1,0 +1,367 @@
+[
+  {
+    "key": "asus/b150mvplus",
+    "missing": [
+      "form",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/exb150mv",
+    "missing": [
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/exb250mv",
+    "missing": [
+      "form",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/exb250mv5",
+    "missing": [
+      "form",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/q1704s",
+    "missing": [
+      "chipset",
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "colorful/网驰b250meprov20",
+    "missing": [
+      "chipset",
+      "cpu",
+      "m2",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/msb150d3gamingpro",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150d4gamingpro",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150d4turbo",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150d4turbom2",
+    "missing": [
+      "dimm",
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150mcombo",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150md4turbo",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb150ud4gamingpro",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb250d4l全固版m2",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb250d4turbom2",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb250md4turbo",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msb250mgaming",
+    "missing": [
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4dvr",
+    "missing": [
+      "dimm",
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4l全固版hd",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4l全固版m1",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4l全固版m2",
+    "missing": [
+      "dimm",
+      "m2",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4l全固版m4",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4turbom1",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110d4turbom2",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/msh110m全固版",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/msh110m全固版m1",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msh110zl全固版m4",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/msh110zl全固版m6",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msz170md4turbo",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msz170pro终结者",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/msz270gamingpro",
+    "missing": [
+      "dimm",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "maxsun/ms撼地者h110md44g",
+    "missing": [
+      "chipset",
+      "form",
+      "dimm",
+      "memory",
+      "sata",
+      "x16",
+      "wifi",
+      "m2",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/ms里程碑b250mgaming",
+    "missing": [
+      "dimm",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "onda/h110cd3",
+    "missing": [
+      "lan",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "onda/h110c全固版",
+    "missing": [
+      "lan",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/sythinminih110",
+    "missing": [
+      "cpu",
+      "dimm",
+      "wifi"
+    ]
+  }
+]

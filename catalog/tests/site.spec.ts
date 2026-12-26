@@ -753,13 +753,13 @@ test('300 系无图，处理器多选、未确认、分享、对比和导出', a
   await page.goto(legacy+'?v=1&gallery=1')
   const app = page.locator('#mb-catalog')
   await expect(app).toContainText('与 100/200 系主板的处理器通常不通用')
-  await expect(app.locator('#mb-gallery-mode,.mb-gallery,a[href="/motherboard/lga1151/"]')).toHaveCount(0)
+  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
   const processor = (n:number) => app.locator('[data-filter="processor-'+n+'"]')
   await processor(9).click()
-  await expect(app.locator('[data-count]')).toHaveText('共 600 条')
+  await expect(app.locator('[data-count]')).toHaveText('共 600 款')
   const include = app.getByLabel(/另有 20 款未确认/)
   await include.check()
-  await expect(app.locator('[data-count]')).toHaveText('共 620 条')
+  await expect(app.locator('[data-count]')).toHaveText('共 620 款')
   await processor(8).click()
   await page.reload()
   for (const n of [8,9]) await expect(processor(n)).toHaveAttribute('aria-pressed','true')
@@ -778,13 +778,127 @@ test('300 系无图，处理器多选、未确认、分享、对比和导出', a
 for (const width of [360,768,1440]) test('300 系筛选排版 '+width, async ({page})=>{
   await page.setViewportSize({width,height:960})
   await page.goto(legacy+'?v=1&processor=9')
-  await expect(page.locator('[data-count]')).toHaveText('共 600 条')
+  await expect(page.locator('[data-count]')).toHaveText('共 600 款')
   const expand = page.locator('.mb-collapse')
   if (await expand.isVisible()) await expand.click()
   for (const colorScheme of ['light','dark'] as const) {
     await page.emulateMedia({colorScheme})
     await page.waitForTimeout(500)
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
-    await page.locator('#mb-catalog').screenshot({path:'.work/legacy/program/shots/list-'+colorScheme+width+'.png'})
+    if (!process.env.CATALOG_SHOTS)
+      await page.locator('#mb-catalog').screenshot({path:'.work/legacy/program/shots/list-'+colorScheme+width+'.png'})
   }
+})
+
+for (const width of [360,768,1440]) test('LGA1200 列表与详情 '+width, async ({page})=>{
+  await page.setViewportSize({width,height:960})
+  const app = page.locator('#mb-catalog')
+  await page.goto('/motherboard/lga1200/?v=1&gallery=1')
+  await expect(app).toContainText('收录 658 款')
+  await expect(app).toContainText('11 代请以单板处理器一栏为准')
+  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  const expand = app.locator('.mb-collapse')
+  if (await expand.isVisible()) await expand.click()
+  const chip = app.locator('[data-filter="chipset-unknown"]')
+  await expect(chip).toContainText('未确认')
+  await chip.click()
+  await expect(app.locator('[data-count]')).toHaveText('共 1 款')
+  await expect(app.locator('.mb-model')).toHaveText('SY-狂龙 H510M-H')
+  await chip.click()
+  await app.locator('[data-filter="processor-11"]').click()
+  await expect(app.locator('[data-count]')).toHaveText('共 407 款')
+  await expect(app.getByLabel(/另有 8 款未确认/)).toBeVisible()
+  for (const view of ['list','detail']) {
+    if (view === 'detail') {
+      await app.locator('.mb-model').first().click()
+      await expect(app.locator('.mb-specs')).toBeVisible()
+    }
+    for (const colorScheme of ['light','dark'] as const) {
+      await page.emulateMedia({colorScheme})
+      await page.waitForTimeout(500)
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    }
+  }
+})
+
+for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({page})=>{
+  await page.setViewportSize({width,height:960})
+  const app = page.locator('#mb-catalog')
+  await page.goto('/motherboard/am4/?v=1&gallery=1')
+  await expect(app).toContainText('收录 795 款')
+  await expect(app).toContainText('新处理器常需更新 BIOS')
+  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  const expand = app.locator('.mb-collapse')
+  if (await expand.isVisible()) await expand.click()
+  await expect(app.locator('[data-filter="processor-R5000"]')).toContainText('锐龙 5000')
+  await app.locator('[data-filter="processor-R5000"]').click()
+  await expect(app.locator('[data-count]')).toHaveText('共 743 款')
+  await expect(app.getByLabel(/另有 44 款未确认/)).toBeVisible()
+  for (const view of ['list','detail']) {
+    if (view === 'detail') {
+      await app.locator('.mb-model').first().click()
+      await expect(app.locator('[data-field="cpu_support"] td > .mb-value')).toHaveText(/A 系列.*锐龙 1000.*锐龙 5000G/)
+    }
+    for (const colorScheme of ['light','dark'] as const) {
+      await page.emulateMedia({colorScheme})
+      await page.waitForTimeout(500)
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    }
+  }
+})
+
+test('两组 LGA1151 提示互链', async ({page})=>{
+  await page.goto(legacy)
+  const app = page.locator('#mb-catalog')
+  await app.getByRole('link',{name:'100/200 系页面'}).click()
+  await expect(page).toHaveURL('/motherboard/lga1151/')
+  await app.getByRole('link',{name:'300 系页面'}).click()
+  await expect(page).toHaveURL(legacy)
+})
+
+for (const width of [360,768,1440]) test('100 / 200 系列表与详情 '+width, async ({page})=>{
+  await page.setViewportSize({width,height:960})
+  const app = page.locator('#mb-catalog')
+  await page.goto('/motherboard/lga1151/?v=1&gallery=1')
+  await expect(app).toContainText('收录 833 款')
+  await expect(app).toContainText('少数厂商标明本板扩展支持 8、9 代')
+  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  const expand = app.locator('.mb-collapse')
+  if (await expand.isVisible()) await expand.click()
+  await expect(app.locator('[data-filter="processor-7"]')).toContainText('7 代')
+  await app.locator('[data-filter="processor-7"]').click()
+  await expect(app.locator('[data-count]')).toHaveText('共 790 款')
+  await expect(app.getByLabel(/另有 43 款未确认/)).toBeVisible()
+  for (const view of ['list','detail']) {
+    if (view === 'detail') {
+      await app.locator('.mb-model').first().click()
+      await expect(app.locator('[data-field="cpu_support"] td > .mb-value')).toHaveText(/6 代.*7 代.*8 代.*9 代/)
+    }
+    for (const colorScheme of ['light','dark'] as const) {
+      await page.emulateMedia({colorScheme})
+      await page.waitForTimeout(500)
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+      if (process.env.CATALOG_SHOTS)
+        await app.screenshot({path:path.join(process.env.CATALOG_SHOTS,view+'-'+colorScheme+width+'.png')})
+    }
+  }
+})
+
+test('AM4 和 AM5 各自还原处理器筛选与本地收藏',async ({page})=>{
+  const app = page.locator('#mb-catalog')
+  const am4 = '/motherboard/am4/?v=1&processor=R5000&cpu=raphael'
+  const am5 = '/motherboard/am5/?v=1&cpu=raphael&processor=R5000'
+  const favorite = app.locator('[aria-label^="收藏 "]').first()
+  await page.goto(am4)
+  await expect(app.locator('[data-count]')).toHaveText('共 743 款')
+  await favorite.click()
+  await page.goto(am5)
+  await expect(app.locator('[data-count]')).toContainText('共 149 ')
+  await expect(app.getByText('★ 收藏 0')).toBeVisible()
+  await favorite.click()
+  await page.goto(am4)
+  await expect(app.getByText('★ 收藏 1')).toBeVisible()
+  await favorite.click()
+  await page.goto(am5)
+  await expect(app.getByText('★ 收藏 1')).toBeVisible()
 })

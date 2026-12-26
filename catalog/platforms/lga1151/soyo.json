@@ -1,0 +1,1022 @@
+[
+  {
+    "brand": "Soyo",
+    "model": "SY-B250D4W+ 魔声版",
+    "product_page": "https://www.soyocn.net/2017/0123/2430.html",
+    "chipset": "B250",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "2x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe（NVMe） / SATA",
+    "sata_count": "5x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "cpu_support": "6 代、7 代",
+    "notes": {
+      "cpu_support": "支持 6、7 代，8、9 代未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/uploadfile/2018/0531/20180531104334870.jpg"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 2,
+      "m2": 1,
+      "sata": 5,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B250D4 全固版 V2.0",
+    "product_page": "https://www.soyocn.net/2017/0922/2509.html",
+    "chipset": "B250",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe（NVMe） / SATA",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B250",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 1,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-Gaming Z270",
+    "product_page": "https://www.soyocn.net/2017/0104/2423.html",
+    "chipset": "Z270",
+    "form_factor": "ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "3x",
+    "m2_count": "1x",
+    "sata_count": "6x",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "4x",
+    "usb_19pin": "2x",
+    "notes": {
+      "sata_count": "1 组 SATA Express 按 2 个 SATA 口计入总数。",
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "Z270",
+      "cpu": null,
+      "form": "ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "lan": [
+        1
+      ],
+      "x16": 3,
+      "m2": 1,
+      "sata": 6,
+      "usb_a": 8,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D3+ 魔声版",
+    "product_page": "https://www.soyocn.net/2016/0325/2281.html",
+    "chipset": "B150",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B150",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4+ 魔声版",
+    "product_page": "https://www.soyocn.net/2016/0314/2262.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4+魔声版 S1",
+    "product_page": "https://www.soyocn.net/2016/0531/2311.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4+ 魔声版 V2.0",
+    "product_page": "https://www.soyocn.net/2016/0903/2359.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4 全固版 S2",
+    "product_page": "https://www.soyocn.net/2016/0923/2385.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4 全固版 V2.0",
+    "product_page": "https://www.soyocn.net/2016/0918/2371.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4 全固版 V3.0",
+    "product_page": "https://www.soyocn.net/2017/0727/2488.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110D4 高清版 V2.0",
+    "product_page": "https://www.soyocn.net/2016/0912/2366.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110N+ R2.0",
+    "product_page": "https://www.soyocn.net/2017/0522/2464.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "cpu_support": "7 代",
+    "notes": {
+      "cpu_support": "支持 7 代，DDR4 2400 需搭配 7 代处理器。6、8、9 代未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/uploadfile/2018/1120/20181120101729971.jpg"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110N 全固版",
+    "product_page": "https://www.soyocn.net/2017/0610/2470.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110Z 全固版 V2.0",
+    "product_page": "https://www.soyocn.net/2017/0920/2507.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110Z 全固版 V3.0",
+    "product_page": "https://www.soyocn.net/2017/1018/2517.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "cpu_support": "6 代、7 代",
+    "notes": {
+      "cpu_support": "8、9 代未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/uploadfile/2018/0717/20180717092942806.jpg"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H110Z 全固版 V4.0",
+    "product_page": "https://www.soyocn.net/2017/1106/2532.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "6、7、8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-Thin Mini H110-Aio",
+    "product_page": "https://www.soyocn.net/2016/1116/2421.html",
+    "chipset": "H110",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "0x",
+    "m2_count": "0x",
+    "sata_count": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "notes": {
+      "form_factor": "采用低背的 Thin Mini-ITX 规格。",
+      "cpu_support": "处理器功耗上限为 65 W，6、7、8、9 代未确认。",
+      "memory_type": "使用 SO-DIMM 插槽。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": null,
+      "form": "Mini-ITX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 0,
+      "m2": 0,
+      "sata": 1,
+      "wifi": null,
+      "usb_a": 4,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-Z170D4W+ 魔声版",
+    "product_page": "https://www.soyocn.net/2016/0920/2375.html",
+    "chipset": "Z170",
+    "cpu_support": "7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "2x",
+    "m2_count": "1x",
+    "sata_count": "5x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "支持第 7 代，最低 BIOS 为 A1.1G。第 6、8、9 代未确认。",
+      "rear_usb_total": "4 个 USB 3.0 以外，PS/2 下方另有两个 Type-A 接口。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2016/0920/2381.html"
+    ],
+    "core": {
+      "chipset": "Z170",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 2,
+      "m2": 1,
+      "sata": 5,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-Z170 ZEUS",
+    "product_page": "https://www.soyocn.net/2015/1031/2199.html",
+    "chipset": "Z170",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "3x",
+    "m2_count": "1x",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代最低 BIOS 为 G2.7G。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2015/1104/2200.html"
+    ],
+    "core": {
+      "chipset": "Z170",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "lan": [
+        1
+      ],
+      "x16": 3,
+      "m2": 1,
+      "sata": null,
+      "usb_a": 8,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-战龙 H110M Combo",
+    "product_page": "https://www.soyocn.net/2017/1116/2539.html",
+    "chipset": "H110",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "cpu_support": "6 代、7 代",
+    "notes": {
+      "memory_type": "DDR4 与 DDR3 各一槽。",
+      "cpu_support": "8、9 代未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/uploadfile/2018/0717/20180717093026467.jpg"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-战龙 H110N-D3V",
+    "product_page": "https://www.soyocn.net/2018/0820/2579.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "1x",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-战龙 H110N-V3H",
+    "product_page": "https://www.soyocn.net/2018/0911/2582.html",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "ethernet": "1× 100MbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "usb2_9pin": "1x",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "lan": [
+        0.1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-里程碑 B250M Gaming",
+    "product_page": "https://www.soyocn.net/2017/1018/2518.html",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "hdmi": 0,
+    "vga": "1× DVI",
+    "usb2_9pin": "4x",
+    "usb_19pin": "2x",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 8、9 代未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  }
+]

@@ -34,10 +34,15 @@ function generate(slug) {
   const items = inventory.filter(i=>i.decision==='include')
   const records = new Map(read('collect/records').map(r=>[r.key,r]))
   assert.deepEqual(new Set(records.keys()),new Set(items.map(i=>i.key)))
-  for (const file of ['resolved','fixes']) {
-    for (const d of read('collect/'+file))
-      assert.deepEqual(records.get(d.key).core[d.field],d.final,d.key)
+  // 后续修正须能追溯到原裁定。
+  const decisions = new Map()
+  for (const d of [...read('collect/resolved'),...read('collect/fixes')]) {
+    const key = d.key+':'+d.field
+    if (decisions.has(key) && !isDeepStrictEqual(d.final,decisions.get(key).final)) assert.deepEqual(d.before,decisions.get(key).final,key)
+    decisions.set(key,d)
   }
+  for (const d of decisions.values())
+    assert.deepEqual(records.get(d.key).core[d.field],d.final,d.key)
   const urls = new Map(read('collect/evidence').map(e=>[e.eid,e.url]))
   const pending = [], merged = [], groups = [], proofs = {}, quotes = [], index = new Map()
   const quote = q => {

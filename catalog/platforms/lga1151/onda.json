@@ -1,0 +1,2168 @@
+[
+  {
+    "brand": "Onda",
+    "model": "9D3-DVH",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=491",
+    "chipset": "H100",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 225 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 2.0 x4 / SATA",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "PCIe 与 SATA 模式通过开关切换。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=491"
+    ],
+    "core": {
+      "chipset": "H100",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D3-DVH (VER:2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=542",
+    "chipset": "H100",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 225 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 / SATA",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=542"
+    ],
+    "core": {
+      "chipset": "H100",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D3-DVH (VER:2.00)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=782",
+    "chipset": "H100",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 225 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 2.0 x4 / SATA",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "PCIe 与 SATA 模式通过开关切换。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=782"
+    ],
+    "core": {
+      "chipset": "H100",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D3-VH (Ver 1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=509",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "168 × 196 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 / SATA",
+    "ethernet": "1× 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "PCIe 与 SATA 模式通过跳线切换。",
+      "model": "涵盖版本及别名：9D3-VH (VER:2.0)"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Specifications.aspx?id=546",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=509",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=546"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D4-DVH (VER:1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=496",
+    "chipset": "H100",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 225 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 / SATA",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "随板上芯片组不同可能为 PCIe 2.0 x4，SATA 模式支持自动识别或跳线选择。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=496"
+    ],
+    "core": {
+      "chipset": "H100",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D4-DVH (VER6.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=657",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 225 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=657"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D4-PRO (VER1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=767",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 240 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "ethernet": "1× 1GbE",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 · NVMe",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "vga": "1× VGA",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "audio_jacks": "3x",
+    "usb_c_video": 0,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "支持第 6 至 9 代 Core i3、i5、i7，以及奔腾、赛扬和至强 E 系列。",
+      "rear_usb_total": "另有两个 PS/2、一个串口和一个并口。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=767"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "lan": [
+        1
+      ],
+      "sata": 4,
+      "m2": 1,
+      "x16": 1,
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D4-VH (Ver 1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=510",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "168 × 196 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 / SATA",
+    "ethernet": "1× 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "PCIe 与 SATA 模式通过跳线切换。",
+      "model": "涵盖版本及别名：9D4-VH (Ver 2.0)"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Specifications.aspx?id=547",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=510",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=547"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "9D4-VH (Ver 3.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=615",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "168 × 196 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4 / SATA",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "m2_layout": "PCIe 与 SATA 模式通过跳线切换。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=615"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B150S全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=320",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 175 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 0,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-15 发布的 BIOS 或更高版本。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=320"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B150S全固版 (Ver:2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=348",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 175 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-15 发布的 BIOS 或更高版本。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=348"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B150U D3魔固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=28",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "board_size": "245 × 245 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "6x",
+    "pcie_x16_count": "2x",
+    "pcie_x16_bandwidth": "x16 / x4",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-09 发布的 BIOS 或更高版本。",
+      "memory_type": "四条 DDR3 插槽，厂商列明内存电压范围 1.3 至 1.5 V。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=28"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 6,
+      "x16": 2,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 8,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B150U-D4魔固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=324",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "pci_slots": "1x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "m2_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-23 发布的 BIOS 或更高版本。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=324"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "wifi": null,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B250CS全固版 (Ver:1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=451",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "196 × 168 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe 3.0 x4",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "昂达 BIOS 1.01 明确支持第 6 至 9 代。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=451"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B250C全固版 (Ver:1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=359",
+    "chipset": "B250",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "196 × 168 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "m2_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 1.02。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=359"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": null,
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B250SD3全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=394",
+    "chipset": "B250",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "form_factor": "M-ATX",
+    "board_size": "221 × 177 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "昂达 BIOS 1.03 明确支持第 6 至 9 代。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=394"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "B250S全固版 (Ver:1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=353",
+    "chipset": "B250",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 175 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "m2_count": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 0,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=353"
+    ],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110C",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=346",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 7 代需更新 BIOS。第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=346"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110C+ (Ver：1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=375",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 1.03。6、7、9 代未确认。",
+      "memory_type": "DDR4 和 DDR3 各有一条插槽。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=375"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110C+ (Ver：2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=411",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代奔腾、赛扬需测试版 BIOS 2.01。6、7、9 代未确认。",
+      "memory_type": "DDR4 和 DDR3 各有一条插槽。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=411"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110C (Ver:5.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=352",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "170 × 190 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 7 代需 BIOS 5.01。第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 5.02。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=352"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110C全固版 (Ver:2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=343",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "170 × 190 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "第 7 代需 BIOS 5.01。第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 2.02。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=343"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110H全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=350",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 175 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 7 代需更新 BIOS。第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=350"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=345",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 7 代需更新 BIOS。第 8 代测试版仅限 PCB 5.00、6.00，先核对板号。8、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=345"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M+全固版 (Ver：1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=370",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、7、9 代未确认。",
+      "memory_type": "DDR4 和 DDR3 各有一条插槽。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=370"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M+全固版 (Ver：2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=380",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、7、9 代未确认。",
+      "memory_type": "DDR4 和 DDR3 各有一条插槽。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=380"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none",
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M+全固版 (Ver：5.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=399",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "175 × 220 mm",
+    "memory_type": "DDR4+DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100（B0） 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 5.02。6、7、9 代未确认。",
+      "memory_type": "DDR4 和 DDR3 各有一条插槽。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=399"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4+DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none",
+      "usb_a": null,
+      "usb_c": null
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M (Ver：6.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=367",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=367"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M (Ver：7.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=392",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100（B0） 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=392"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M全固版 (Ver：5.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=355",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=355"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110M全固版 (Ver：6.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=366",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=366"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110P Pro",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=371",
+    "chipset": "H110",
+    "cpu_support": "8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "pci_slots": "2x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8105e 100MbE",
+    "hdmi": 0,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需测试版 BIOS 1.00。6、7、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=371"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        0.1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110SD3-C全固版 (Ver：1.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=391",
+    "chipset": "H110",
+    "cpu_support": "6 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "196 × 168 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代奔腾、赛扬需 BIOS 1.02。7、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=391"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110SD3全固版 (Ver：2.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=383",
+    "chipset": "H110",
+    "cpu_support": "6 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 185 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "fan_headers": "1x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "2x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100、i3-8350K 需对应 PCB 的测试版 BIOS。7、9 代未确认。",
+      "model": "涵盖版本及别名：H110SD3全固版 (Ver：3.0)"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Specifications.aspx?id=389",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=383",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=389"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110SD3全固版 (Ver：5.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=398",
+    "chipset": "H110",
+    "cpu_support": "6 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "第 8 代 i3-8100（B0） 需对应 PCB 的测试版 BIOS。第 8 代奔腾、赛扬需测试版 BIOS 5.01。7、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=398"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "unknown",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 3,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110SE全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=356",
+    "chipset": "H110",
+    "cpu_support": "7 代、8 代（部分）",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 175 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "1x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "notes": {
+      "cpu_support": "第 7 代需更新 BIOS。第 8 代 i3-8100、i3-8350K 需 BIOS 1.01。6、9 代未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=356"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "partial",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110S全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=326",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-13 发布的 BIOS 或更高版本。",
+      "model": "涵盖版本及别名：H110S全固版 (Ver:2.0)"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Specifications.aspx?id=347",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=326",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=347"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H110S全固版 (Ver:3.0)",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=344",
+    "chipset": "H110",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-13 发布的 BIOS 或更高版本。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=344",
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=347"
+    ],
+    "core": {
+      "chipset": "H110",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 1,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "P150S D4魔固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=303",
+    "chipset": "B150",
+    "cpu_support": "6 代、7 代",
+    "form_factor": "M-ATX",
+    "board_size": "185 × 295 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "pci_slots": "2x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "m2_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 6、7 代，第 7 代需更新至 2017-02-23 发布的 BIOS 或更高版本。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=303"
+    ],
+    "core": {
+      "chipset": "B150",
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "no",
+        "9": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 5,
+      "x16": 1,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "P250S魔音版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=362",
+    "chipset": "B250",
+    "cpu_support": "7 代",
+    "form_factor": "M-ATX",
+    "board_size": "185 × 295 mm",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "pcie_x16_count": "3x",
+    "ethernet": "1× Realtek RTL8111e 1GbE",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "fan_headers": "2x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "m2_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "usb_c_video": 0,
+    "wifi": "NONE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "notes": {
+      "cpu_support": "支持第 7 代，第 6、8、9 代未确认。",
+      "m2_count": "不含另列的两个 mSATA 插槽。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B250",
+      "cpu": {
+        "6": "unknown",
+        "7": "yes",
+        "8": "unknown",
+        "9": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "sata": 4,
+      "x16": 3,
+      "m2": 1,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "wifi": "none"
+    }
+  }
+]

@@ -40,7 +40,7 @@ function parts(data) {
   const cpu = p.profile ? { cpu:p.profile } : {}
   const boards = project(data, p.profile).boards
   // 新增芯片组必须先归档次，避免各档数量加起来与总数不符。
-  assert.deepEqual([...new Set(boards.map(b => b.normalized.chipset))].sort(), p.tiers.flat().sort(), '芯片组未归类')
+  assert.deepEqual([...new Set(boards.map(b => b.normalized.chipset).filter(c => !p.processors || c !== 'unknown'))].sort(), p.tiers.flat().sort(), '芯片组未归类')
   const extra = p.profile ? Object.keys(data.profiles).map(key =>
     shortcut(data, { cpu:key }, project(data,key).source.hint)) : []
   return {
