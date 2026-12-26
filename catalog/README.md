@@ -1,5 +1,7 @@
 # 主板数据库维护手册
 
+[LGA1151（300 系）收录、处理器筛选与核对](LGA1151_300_DATA.md)
+
 [LGA1851 收录范围、公开资料与更新流程](LGA1851_DATA.md) · [LGA1851 校订记录](LGA1851_CORRECTIONS.md)
 
 [校订与图片纠偏记录](CORRECTIONS.md) · [逐图核对](IMAGE_REVIEW.md) · [本地验收结果](VERIFICATION.md) · [OpenSpec](../openspec/changes/add-motherboard-catalog/proposal.md)
@@ -45,11 +47,11 @@ npm --prefix catalog run release -- --platform lga1700 --media approved --delive
 
 ## 复核同版数据
 
-三平台的文字修正都追加在各自的 `overrides.json`。保留原始输入和旧校订，记录复核日期、原值、新值、原因和厂商依据。AM5 各处理器视图逐条登记。
+LGA1700、AM5 和 LGA1851 的文字修正都追加在各自的 `overrides.json`。保留原始输入和旧校订，记录复核日期、原值、新值、原因和厂商依据。AM5 各处理器视图逐条登记。
 
 更换手册或产品页地址时，将新地址同时填入 `link` 和 `evidence`，`after` 填显示标签。标签不变时沿用已校订的标签或原表标签。同次复核涉及同一主板的同一字段时，合并为一条并保留原有说明。没有 `link` 的条目沿用原规则。`after` 为网址时保留原标签，只更正标签时沿用原地址。补充手册时，依据须为对应手册的直链。
 
-2026-12-25 的[审核清单](../openspec/changes/audit-motherboard-data/accepted.json)和[链接清单](../openspec/changes/audit-motherboard-data/links.json)均仅录入各自的 `accepted`。重建发布快照后，以下命令更新三份记录并核对[逐字段差异](../openspec/changes/audit-motherboard-data/diff.md)。`CATALOG_BASE` 指向该次修正前的提交。
+2026-12-25 的[审核清单](../openspec/changes/archive/2026-12-25-audit-motherboard-data/accepted.json)和[链接清单](../openspec/changes/archive/2026-12-25-audit-motherboard-data/links.json)均仅录入各自的 `accepted`。重建发布快照后，以下命令更新三份记录并核对[逐字段差异](../openspec/changes/archive/2026-12-25-audit-motherboard-data/diff.md)。`CATALOG_BASE` 指向该次修正前的提交。
 
 ```bash
 node catalog/tools/corrections.mjs
@@ -78,7 +80,7 @@ sha256sum catalog/platforms/lga1700/source.json
 ```
 
 5. 复查结果后更新 `review.json` 中的 source 摘要，核对归属、原值与版本后再迁移校订。若原图仍在审核，使用无图模式。新输入要同步更新对应的黄金测试与校订记录。
-6. 添加平台时在 `platforms/index.json` 注册唯一 slug、名称和适配器。按现有目录准备字段、别名、稳定身份和版本基准。LGA1700 与 AM5 读取工作簿快照，LGA1851 读取按品牌整理的公开资料。不同的数据结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本。按新 slug 运行 release，检查旧平台路由和数据不变。
+6. 新增厂商资料平台在 `src/platforms.ts` 配置，保留收据绑定的原索引。按现有目录准备字段、别名、稳定身份和版本基准。LGA1700 与 AM5 读取工作簿快照，LGA1851 读取按品牌整理的公开资料。不同的数据结构须在导入、`tools/data.mjs` 和 `src/catalog.ts` 增加适配与黄金样本。按新 slug 运行 release，检查旧平台路由和数据不变。
 
 ## 图片独立处理与撤销
 

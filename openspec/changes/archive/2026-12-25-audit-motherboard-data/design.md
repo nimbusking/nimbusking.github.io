@@ -12,7 +12,7 @@
 
 访客看到的值是 `raw` 叠加 `edits[key].value`。下文的 `before` 一律指这个叠加后的值。筛选器使用 `normalized`，两者都要核对。
 
-开始前阅读 [LGA1700 校订记录](../../../catalog/CORRECTIONS.md)、[AM5 数据维护](../../../catalog/AM5_DATA.md)、[AM5 审核记录](../../../catalog/AM5_CORRECTIONS.md)和 [LGA1851 资料说明](../../../catalog/LGA1851_DATA.md)。已校订和已说明的项目不重复上报。
+开始前阅读 [LGA1700 校订记录](../../../../catalog/CORRECTIONS.md)、[AM5 数据维护](../../../../catalog/AM5_DATA.md)、[AM5 审核记录](../../../../catalog/AM5_CORRECTIONS.md)和 [LGA1851 资料说明](../../../../catalog/LGA1851_DATA.md)。已校订和已说明的项目不重复上报。
 
 ## 核对字段
 
@@ -152,4 +152,4 @@ python3 catalog/tools/audit_check.py --platform lga1851
 
 两个新的比对规则都要有测试：改动任何原有内容必须失败。原值、依据和修改原因要像 LGA1700 一样能在页面的“校订”中看到。
 
-重建按[维护手册](../../../catalog/README.md)执行，每个平台用 `--media approved --delivery remote`。测试黄金值只能在逐条确认数据差异仅限已验收清单后更新。
+重建按[维护手册](../../../../catalog/README.md)执行，每个平台用 `--media approved --delivery remote`。测试黄金值只能在逐条确认数据差异仅限已验收清单后更新。

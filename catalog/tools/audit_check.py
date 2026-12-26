@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """核对主板数据审核的产出是否完整、引文是否真实，并生成变更清单 changes.md。不判断结论对错。
 
-规则见 openspec/changes/audit-motherboard-data/design.md。
+规则见 openspec/changes/archive/2026-12-25-audit-motherboard-data/design.md。
 """
 import argparse, hashlib, json, random, re, sys
 from collections import Counter

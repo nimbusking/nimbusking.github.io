@@ -1,7 +1,9 @@
 import { applyReviewed } from './reviewed.mjs'
 import { evidenceHosts, lga1700LinkHosts } from '../src/review-hosts.ts'
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
-import { build1851, check1851Images } from './lga1851-data.mjs'
+import { info } from '../src/platforms.ts'
+import { buildVendor } from './vendor-data.mjs'
+import { check1851Images } from './lga1851-data.mjs'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
@@ -10,6 +12,10 @@ export const root = fileURLToPath(new URL('../', import.meta.url))
 export const read = (file) => JSON.parse(readFileSync(root + file + '.json', 'utf8'))
 export const sha = (data) => createHash('sha256').update(data).digest('hex')
 export const platforms = read('platforms/index')
+// 历史收据绑定原始索引，新平台使用独立配置。
+for (const [slug,p] of Object.entries(info)) {
+  if (p.processors) platforms[slug] = {name:p.vendor+' '+p.socket,adapter:slug}
+}
 export function safe(url, hosts) {
   const u = new URL(url)
   assert(
@@ -79,10 +85,15 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
   const external = ['dual', 'remote'].includes(delivery)
   assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
   const get = (name) => read('platforms/' + slug + '/' + name)
-  if (slug === 'lga1851') {
+  if (!info[slug].profile && !info[slug].workbook) {
     assert.equal(platforms[slug].adapter, slug)
     const fields = read('platforms/lga1700/fields').filter(f => ['reference', 'value'].includes(f.role))
-    const data = build1851({ get, fields, name: platforms[slug].name, safe, sha, count, quantity })
+    if (info[slug].processors) {
+      fields.find(f=>f.key==='vga').label = 'VGA 等显示输出'
+      for (const field of read('platforms/legacy-fields'))
+        fields.splice(fields.findLastIndex(f=>f.group===field.group)+1,0,field)
+    }
+    const data = buildVendor({ slug, get, fields, name: platforms[slug].name, safe, sha, count, quantity })
     if (media) {
       const boards = new Map(data.boards.map(b => [b.id, b]))
       const photos = get('media')
@@ -92,7 +103,7 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
     }
     return serialize(data)
   }
-  if (slug === 'am5') {
+  if (info[slug].profile) {
     assert.equal(platforms[slug].adapter, slug)
     const fileHash = key => sha(readFileSync(root + 'platforms/am5/' + key + '.json'))
     const { payload, boards, definitions, base } = buildAM5(get, platforms[slug].name, sha, external, fileHash)

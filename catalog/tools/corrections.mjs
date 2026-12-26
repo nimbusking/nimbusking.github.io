@@ -1,3 +1,4 @@
+import { info } from '../src/platforms.ts'
 import {read,buildData,root} from './data.mjs'
 import {writeFileSync} from 'node:fs'
 import {val} from '../src/catalog.ts'
@@ -10,19 +11,24 @@ function outcome(e, result, evidence) {
 
 if (process.argv.length > 2) {
   const [, , option, platform] = process.argv
-  if (process.argv.length !== 4 || option !== '--platform' || !['lga1700', 'am5', 'lga1851'].includes(platform))
-    throw Error('用法：node tools/corrections.mjs [--platform lga1700|am5|lga1851]')
-  if (platform === 'lga1851') {
+  if (process.argv.length !== 4 || option !== '--platform' || !Object.hasOwn(info,platform))
+    throw Error('用法：node tools/corrections.mjs [--platform ' + Object.keys(info).join('|') + ']')
+  if (info[platform].processors) {
+    console.log(info[platform].socket,'校订已纳入厂商资料',JSON.parse(buildData(platform)).boards.length,'款')
+    process.exit(0)
+  }
+  if (!info[platform].workbook && !info[platform].profile) {
     const data = JSON.parse(buildData(platform))
-    const edits = read('platforms/lga1851/overrides').edits
+    const title = info[platform].socket
+    const edits = read('platforms/'+platform+'/overrides').edits
     const boards = new Map(data.boards.map(b => [b.id, b]))
     const labels = new Map(data.fields.map(f => [f.key, f.label]))
     const fills = edits.filter(e => e.type === 'fill').length
     const format = v => v === null ? '空白' : '`' + String(v).replaceAll('|', '｜').replaceAll('\n', ' / ') + '`'
     const lines = [
-      '# LGA1851 参数校订记录', '',
-      '[资料说明](LGA1851_DATA.md) · [校订清单](platforms/lga1851/overrides.json)', '',
-      '由 `node catalog/tools/corrections.mjs --platform lga1851` 生成。' +
+      '# ' + title + ' 参数校订记录', '',
+      '[资料说明](' + title + '_DATA.md) · [校订清单](platforms/' + platform + '/overrides.json)', '',
+      '由 `node catalog/tools/corrections.mjs --platform ' + platform + '` 生成。' +
         '共校订 ' + (edits.length - fills) + ' 项，补充 ' + fills + ' 项。品牌原始记录未修改。', '',
     ]
     for (const [id, group] of Map.groupBy(edits, e => e.id)) {
@@ -33,17 +39,17 @@ if (process.argv.length > 2) {
           ...outcome(e, format(e.after), '<' + e.evidence + '>')].join(' | ') + ' |')
       lines.push('')
     }
-    writeFileSync(root + 'LGA1851_CORRECTIONS.md', lines.join('\n'))
+    writeFileSync(root + title + '_CORRECTIONS.md', lines.join('\n'))
     process.exit(0)
   }
-  if (platform === 'am5') {
+  if (info[platform].profile) {
     const { report } = await import('./am5-report.mjs')
-    writeFileSync(root + 'AM5_CORRECTIONS.md', report())
+    writeFileSync(root + info[platform].socket + '_CORRECTIONS.md', report())
     process.exit(0)
   }
 }
 
-const slug='lga1700'
+const slug = Object.keys(info).find(k=>info[k].workbook)
 const {edits,reviewed,sha256}=read('platforms/'+slug+'/overrides')
 const data=JSON.parse(buildData(slug,true))
 const byId=new Map(data.boards.map(b=>[b.id,b]))

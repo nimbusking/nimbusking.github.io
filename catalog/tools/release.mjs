@@ -1,3 +1,5 @@
+import { gzipSync } from "node:zlib"
+import { info } from '../src/platforms.ts'
 import { build } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import fs from 'node:fs'
@@ -56,8 +58,7 @@ for (const slug of Object.keys(modes).sort()) {
     continue
   }
   assert.equal(modes[slug],'approved')
-  if (slug === 'am5') assert.equal(mode,'remote','AM5 仅交付已验真的远程大图')
-  if (slug === 'lga1851') assert.equal(mode,'remote','LGA1851 仅交付已验真的远程大图')
+  if (!info[slug].local) assert.equal(mode,'remote',info[slug].socket+' 仅交付已验真的远程大图')
   const fresh = slug === platform && Boolean(receipt)
   const binding = ['remote','dual'].includes(mode)
     ? fresh ? candidateBinding(receipt,previousHash) : previousBindings[slug]
@@ -145,10 +146,11 @@ save(output + '/assets/vue-license.txt', fs.readFileSync(root + 'node_modules/vu
 const entries = [],
   inputs = {}
 const imageHashes = new Map()
-for (const slug of Object.keys(modes).sort((a,b) => Number(b === 'lga1700') - Number(a === 'lga1700') || a.localeCompare(b))) {
+for (const slug of Object.keys(modes).sort((a,b) => Number(!!info[b].local) - Number(!!info[a].local) || a.localeCompare(b))) {
   assert(['off', 'approved'].includes(modes[slug]))
   const content = buildData(slug, modes[slug] === 'approved', imageHashes, delivery[slug])
   const data = valid(JSON.parse(content), slug, true)
+  if (info[slug].processors) assert(gzipSync(content).length <= 400000, "平台压缩数据超限 " + slug)
   entries.push(data)
   const json = 'data/' + slug + '.' + sha(content).slice(0, 16) + '.json'
   inputs[slug] = data.source.sha256

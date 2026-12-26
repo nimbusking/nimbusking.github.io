@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-import { sha } from './data.mjs'
+import { platforms, sha } from './data.mjs'
 import { candidates, isPostAssetURL } from './site-posts.mjs'
 
 // Only these files share a review range with the catalog. The article
@@ -89,6 +89,7 @@ export function checkSnapshot(output, files, release) {
       assert.equal(refs.length, 3, key)
       for (const ref of refs) assert(release.current[ref], '入口必须指向当前清单 ' + ref)
       const slug = key.split('/')[1]
+      assert(Object.hasOwn(platforms,slug) && Object.hasOwn(release.modes,slug), '未登记平台 ' + slug)
       assert(refs.some(ref => ref.startsWith('static/data/' + slug + '.')), '平台数据错误 ' + key)
       assert(refs.some(ref => ref.endsWith('.js')) && refs.some(ref => ref.endsWith('.css')), key)
     }

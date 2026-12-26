@@ -1,8 +1,8 @@
 <script setup lang="ts">
+import { info } from "./platforms.ts"
 import { ref, computed, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import {
   engine,
-  initial,
   encode,
   csv,
   mins,
@@ -22,7 +22,8 @@ import type { Preferences } from './preferences.ts'
 const { data, rev, mediaIssue, store, notice } = defineProps<{
   data: Data; rev: string; mediaIssue: boolean; store: Preferences; notice: string
 }>()
-const { fields, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
+const { fields, displayFields, omitted, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
+const config = info[data.platform]
 const vendor = data.source.kind === 'vendor'
 const prefix = data.profile ? data.profile + ':' : ''
 const message = ref(notice),
@@ -134,11 +135,12 @@ function filter(k: string, x: string) {
     : a.includes(x)
       ? a.filter((v) => v !== x)
       : [...a, x]
+  if (!state.value.filters.processor?.length) delete state.value.unknown
   update()
 }
 function reset() {
   only.value = false
-  Object.assign(state.value, { filters: {}, sort: '', desc: false })
+  Object.assign(state.value, { filters: {}, unknown:false, sort: '', desc: false })
   clearSearch()
 }
 function order(key: string) {
@@ -233,6 +235,7 @@ function select(id?: string) {
   }
   replace(false)
 }
+const defaults = () => decode(new URLSearchParams(), rev, warn)
 function forget() {
   for (const k of ['favorites', 'preferences', 'selection']) write(k, null)
   if (data.profile && store.read('lastProfile') === data.profile) store.write('lastProfile', null)
@@ -240,7 +243,7 @@ function forget() {
   clearTimeout(timer)
   draft.value = ''
   only.value = false
-  state.value = initial(data.profile)
+  state.value = defaults()
   replace(false)
   warn('本次视图已重置')
 }
@@ -277,7 +280,7 @@ function download() {
       </div>
       <div v-else-if="vendor" class="mb-muted">
         收录 {{ data.boards.length }} 条（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
-        <div>点击型号查看规格和厂商链接。“未提供”表示资料不足，不能据此判断主板缺少该功能。</div>
+        <div>点击型号查看规格和厂商链接。“{{ config.processors ? '未确认' : '未提供' }}”表示资料不足，不能据此判断主板缺少该功能。</div>
         <div v-if="hasMedia">图片来自厂商官网，点击图片可放大查看。不同批次的外观与接口可能有差异。</div>
       </div>
       <div v-else class="mb-muted">
@@ -291,6 +294,7 @@ function download() {
       >分享
     </button>
   </header>
+  <p v-if="config.notice && state.view === 'list'" class="mb-hint">{{ config.notice }}</p>
   <slot name="profiles" :state="state" />
   <div v-if="mediaIssue" role="status" class="mb-alert">
     部分图片信息异常，已隐藏相关图片。主板参数仍可使用。
@@ -324,7 +328,7 @@ function download() {
           type="search"
           aria-label="搜索主板"
           :value="draft"
-          :placeholder="data.profile ? '搜索型号、品牌或参数，如 华硕 B650' : vendor ? '搜索型号、品牌或参数，如 微星 B860' : '搜索型号、品牌或参数，如 AX211'"
+          :placeholder="data.profile ? '搜索型号、品牌或参数，如 华硕 B650' : config.processors ? '搜索型号、品牌或参数' : vendor ? '搜索型号、品牌或参数，如 微星 B860' : '搜索型号、品牌或参数，如 AX211'"
           @compositionstart="stopSearch()"
           @compositionend="draft = ($event.target as HTMLInputElement).value; search()"
           @input="draft = ($event.target as HTMLInputElement).value; if (!($event as InputEvent).isComposing) search()"
@@ -356,11 +360,15 @@ function download() {
             >
               {{ label(k, x, true) }} <small>{{ filtered.counts[k][x] || 0 }}</small>
             </button>
+            <label v-if="k === 'processor' && state.filters.processor?.length">
+              <input type="checkbox" v-model="state.unknown" @change="update()" />
+              包含未确认（另有 {{ filtered.unknown }} 款未确认）
+            </label>
           </div>
         </div>
         <div class="mb-row mb-min">
           <template v-for="(_, k) in mins" :key="k">
-            <label v-if="advanced || k === 'm2Min'"
+            <label v-if="options[k] && (advanced || k === 'm2Min')"
               >{{ labels[k] }}
               <select
                 :aria-label="labels[k]"
@@ -400,14 +408,14 @@ function download() {
     <div v-if="columns" class="mb-box" @keydown.esc="columns = false">
       <div class="mb-row">
         <button
-          @click="state.cols = initial(data.profile).cols; replace()"
+          @click="state.cols = defaults().cols; replace()"
         >
           恢复默认列
         </button>
         <button @click="columns = false">完成</button>
       </div>
       <div class="mb-select">
-        <label v-for="f in data.fields" :key="f.key"
+        <label v-for="f in displayFields" :key="f.key"
           ><input
             type="checkbox"
             :value="f.key"
@@ -442,7 +450,7 @@ function download() {
         @change="state.desc = false; update()"
       >
         <option value="">{{ vendor ? '默认顺序' : '原表顺序' }}</option>
-        <option v-for="f in data.fields.filter((f) => f.sortable)" :key="f.key" :value="f.key">
+        <option v-for="f in displayFields.filter((f) => f.sortable)" :key="f.key" :value="f.key">
           {{ f.label }}
         </option>
       </select>
@@ -533,7 +541,8 @@ function download() {
         </thead>
         <tbody>
           <tr v-for="b in pageRows" :key="b.id" :data-row="b.row">
-            <td v-for="f in visible" :key="f.key" :data-title="short[f.key] || f.label">
+            <td v-for="f in visible" :key="f.key" :data-title="short[f.key] || f.label"
+              :style="config.processors && f.key === 'chipset' ? { whiteSpace: 'nowrap' } : undefined">
               <template v-if="f.key === 'model'">
                 <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">
                   {{ show(b, f.key) }}
@@ -598,12 +607,15 @@ function download() {
     <Specifications
       ref="specs"
       :boards="state.view === 'detail' ? [detail] : chosen"
-      :fields="data.fields"
+      :fields="displayFields"
       :source="data.source"
       :diff="state.view === 'compare' && state.diff"
       @remove="select"
       @detail="navigate('detail', $event)"
     />
+    <p v-if="state.view === 'detail' && omitted.length" class="mb-muted">
+      厂商资料未提供的参数未列出，包括{{ omitted.map(f => f.label).join('、') }}。
+    </p>
   </template>
   <div class="mb-tray" v-if="chosen.length && state.view !== 'compare'">
     <div class="mb-row">
@@ -634,7 +646,8 @@ function download() {
     <details>
       <summary>数据与本机设置</summary>
       <p>
-        <template v-if="vendor">以厂商资料为主，部分元件参考拆解样板。产品定位按系列标注，供电组合不能直接换算成实际相数。部分地区型号及修订版尚未收录。</template>
+        <template v-if="config.processors">处理器按单板厂商资料标注，多选时匹配任一系列。请核对具体型号和 BIOS 版本。</template>
+        <template v-else-if="vendor">以厂商资料为主，部分元件参考拆解样板。产品定位按系列标注，供电组合不能直接换算成实际相数。部分地区型号及修订版尚未收录。</template>
         <template v-else>原表的产品定位为作者个人意见。仅显示已核对的图片。</template>分享链接不含收藏，CSV
         包含所有匹配行和已选列。数据版本 {{ rev }}。
       </p>

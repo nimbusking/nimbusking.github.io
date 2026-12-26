@@ -1,0 +1,7 @@
+[
+  {"key":"cpu_support","label":"支持的处理器","role":"value","group":"基本信息","col":"CPU"},
+  {"key":"pcie2_x4","label":"PCIe 2.0 x4 短槽","role":"value","group":"PCIe 扩展","col":"P24"},
+  {"key":"pcie2_x1","label":"PCIe 2.0 x1 短槽","role":"value","group":"PCIe 扩展","col":"P21"},
+  {"key":"pci_slots","label":"传统 PCI 插槽","role":"value","group":"PCIe 扩展","col":"PCI"},
+  {"key":"u2_ports","label":"U.2 接口","role":"value","group":"存储","col":"U2"}
+]

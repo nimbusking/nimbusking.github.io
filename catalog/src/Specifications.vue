@@ -276,14 +276,20 @@ function shortcuts(e: KeyboardEvent) {
               <a v-if="b.links[f.key]" :href="b.links[f.key].url" target="_blank" rel="noopener noreferrer"
                 >{{ val(b, f.key) || '查看资料' }} ↗</a
               >
-              <span v-else>{{ val(b, f.key) ? val(b, f.key) + ' · ' : '' }}未提供可用链接</span>
-              <template v-if="f.key === 'product_page'">
+              <span v-else>{{ val(b, f.key) ? val(b, f.key) + ' · ' : '' }}{{ b.cpu ? '未确认' : '未提供可用链接' }}</span>
+              <details v-if="b.cpu && f.key === 'product_page' && b.sources?.length">
+                <summary>补充资料（{{ b.sources.length }}）</summary>
+                <div v-for="(url,i) in b.sources" :key="url">
+                  <a :href="url" target="_blank" rel="noopener noreferrer">{{ i+1 }} · {{ domain(url) }} ↗</a>
+                </div>
+              </details>
+              <template v-else-if="f.key === 'product_page'">
                 <div v-for="url in b.sources" :key="url">
                   <a :href="url" target="_blank" rel="noopener noreferrer">补充资料 · {{ domain(url) }} ↗</a>
                 </div>
               </template>
             </template>
-            <span v-else class="mb-value">{{ val(b, f.key) ?? '未提供' }}</span>
+            <span v-else class="mb-value">{{ val(b, f.key) ?? (b.cpu ? '未确认' : '未提供') }}</span>
             <div v-if="quantityNote(b, f.key)" class="mb-alert">{{ quantityNote(b, f.key) }}</div>
             <details v-if="b.runs?.[f.key]">
               <summary>{{ f.col }}{{ b.row }} 原表已划除</summary>

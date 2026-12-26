@@ -1,3 +1,4 @@
+import { info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import { engine, project } from '../src/catalog.ts'
 import { platforms } from './data.mjs'
@@ -7,8 +8,8 @@ export const escapeHTML = text => String(text).replace(/[&<>"'{}]/g, c => entiti
 
 export function sourceNote(data) {
   const author = escapeHTML(data.source.attribution)
-  if (data.platform === 'lga1851') return author + '<br>整理于 ' + escapeHTML(data.source.asOf) + '。'
-  if (data.platform === 'lga1700') return author + ' 整理。<br>原表于 ' + escapeHTML(data.source.asOf) + ' 停更。'
+  if (data.source.kind === 'vendor') return author + '<br>整理于 ' + escapeHTML(data.source.asOf) + '。'
+  if (info[data.platform].workbook) return author + ' 整理。<br>原表于 ' + escapeHTML(data.source.asOf) + ' 停更。'
   const {raphael, phoenix1, phoenix2} = data.profiles
   const date = p => escapeHTML(p.asOf)
   const versions = phoenix1.asOf === phoenix2.asOf ? 'Phoenix 1 / 2 ' + date(phoenix1)
@@ -16,15 +17,6 @@ export function sourceNote(data) {
   return author + ' 整理。<br>Raphael ' + date(raphael) + '，' + versions + '。'
 }
 
-// 首页按平台发布时间排列。收据锁定 platforms/index.json，展示信息单独放在这里。
-const info = {
-  lga1700: { vendor:'Intel', socket:'LGA1700', released:'2021-11', cpu:'酷睿 12 / 13 / 14 代', memory:'DDR4 / DDR5', unit:'款',
-    tiers:[['Z790','Z690'], ['B760','B660','H770','H670'], ['H610'], []] },
-  am5: { vendor:'AMD', socket:'AM5', released:'2022-09', cpu:'锐龙 7000 / 8000G / 9000', memory:'DDR5', unit:'款', profile:'raphael',
-    tiers:[['X870E','X870','X670E','X670'], ['B650E','B650E/X870','B650'], ['A620','X600'], []] },
-  lga1851: { vendor:'Intel', socket:'LGA1851', released:'2024-10', cpu:'酷睿 Ultra 200S', memory:'DDR5', unit:'条',
-    tiers:[['Z890'], ['B860'], ['H810'], ['Q870','W880']] },
-}
 const tierNames = ['高端', '主流', '入门', '商用 / 工作站']
 
 // 用查询页的同一套代码核对每个直达链接，条件失效或结果为空就中止发布。

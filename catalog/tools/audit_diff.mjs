@@ -8,7 +8,7 @@ import { isDeepStrictEqual } from 'node:util'
 import { val } from '../src/catalog.ts'
 
 const repo = fileURLToPath(new URL('../../', import.meta.url))
-const change = 'openspec/changes/audit-motherboard-data/'
+const change = 'openspec/changes/archive/2026-12-25-audit-motherboard-data/'
 const git = (...args) => execFileSync('git', args, { cwd: repo, encoding: 'utf8', maxBuffer: 8e6 })
 const ref = process.env.CATALOG_BASE || (git('ls-tree', 'HEAD', '--', change + 'accepted.json') ? 'HEAD^' : 'HEAD')
 const base = git('rev-parse', '--verify', '--end-of-options', ref + '^{commit}').trim()

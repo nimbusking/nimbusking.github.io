@@ -1,3 +1,4 @@
+import { info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -136,7 +137,8 @@ export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
     const b = regular(path)
     return { path, bytes:b.length, sha256:sha(b) }
   })
-  const initial = inputs.find(i => i.path === 'platforms/lga1700/media.json')
+  const original = [...slugs].find(slug => info[slug].local)
+  const initial = inputs.find(i => i.path === 'platforms/' + original + '/media.json')
   if (slugs.length === 1 && initial?.sha256 === '9ba4cc044efcde0786d0f5481fff8b3f7c987019d7c1d4a4180bfe00b9ff4b5d') {
     assert.equal(objects.length,857)
     assert.equal(refs.length,954)
@@ -219,7 +221,8 @@ export function verifyBinding(reg, binding, delivery, fresh) {
     // Only project the three historical files. Each result must still match
     // the original SHA-256 inside the immutable plan bound by the receipt.
     let text
-    if (item.path === 'platforms/index.json') text = JSON.stringify({ lga1700: platforms.lga1700 })
+    if (item.path === 'platforms/index.json') text = JSON.stringify(Object.fromEntries(
+      Object.entries(platforms).filter(([slug]) => info[slug].local)))
     else if (item.path === 'media/policy.json') text = JSON.stringify({
       version:1, legacy:delivery === 'dual' ? 'retain' : 'retire',
       retirementApproval:delivery === 'dual' ? null : 'https://github.com/nimbusking/nimbusking.github.io/issues/9',

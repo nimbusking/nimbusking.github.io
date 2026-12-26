@@ -1,3 +1,4 @@
+import { info } from './platforms.ts'
 import { evidenceHosts, lga1700LinkHosts } from './review-hosts.ts'
 import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
 
@@ -53,6 +54,7 @@ export function largeImageUrl(image: Picture['large']) {
 export type Notes = Record<string, { text: string; cell: string }[]>
 export type Board = {
   id: string
+  cpu?: Record<string, string>
   row: number
   raw: Record<string, Value>
   notes: Notes
@@ -101,6 +103,7 @@ export function project(data: Payload, profile?: CpuProfile): Data {
   }
 }
 export const labels: Record<string, string> = {
+  processor: '处理器',
   chipset: '芯片组',
   memory: '内存',
   form: '板型',
@@ -154,6 +157,7 @@ const states: Record<string, string> = {
   no: '无',
 }
 export const short: Record<string, string> = {
+  cpu_support: '处理器',
   dimm_slots: '插槽',
   m2_count: 'M.2',
   memory_type: '内存',
@@ -166,6 +170,7 @@ export const short: Record<string, string> = {
 }
 export type State = {
   cpu?: CpuProfile
+  unknown?: boolean
   q: string
   filters: Record<string, string[]>
   sort: string
@@ -196,7 +201,12 @@ export function initial(cpu?: CpuProfile): State {
     diff: false,
   }
 }
+const cpuStatus: Record<string,string> = { yes:'支持', partial:'有条件', no:'不支持', unknown:'未确认' }
 export function val(b: Board, k: string) {
+  if (b.cpu && k === 'cpu_support') {
+    const series = info[b.id.slice(0,-7)].processors!
+    return Object.entries(b.cpu).map(([k,v]) => series[k] + cpuStatus[v]).join('、')
+  }
   const edit = b.edits?.[k]
   if (b.links[k] && (!edit || edit.value === b.links[k].url))
     return b.raw[k] ?? (k === 'manual_en' ? '英文手册' : k === 'manual_zh_cn' ? '简体中文手册' : '查看资料')
@@ -227,13 +237,18 @@ export function quantityNote(b: Board, k: string) {
   return ''
 }
 export function show(b: Board, k: string) {
+  if (k === 'cpu_support' && b.cpu) {
+    const series = info[b.id.slice(0,-7)].processors!
+    return Object.entries(b.cpu).filter(([,v]) => v !== 'no')
+      .map(([key,v]) => series[key] + (v === 'yes' ? '' : '（'+cpuStatus[v]+'）')).join('、') || '不支持'
+  }
   if (k === 'wifi') return wireless[String(b.normalized.wifi)]
   const n = b.normalized[k]
   const note = quantityNote(b, k)
   if (note && k === 'sata_count' && typeof n === 'object' && n.value === null) return note
   if (typeof n === 'object' && n && 'value' in n && n.value !== null)
     return String(n.value) + (n.status === 'conditional' || b.notes[k] ? '*' : '') + (note ? '（' + note + '）' : '')
-  const text = val(b, k) ?? '未提供'
+  const text = val(b, k) ?? (b.cpu ? '未确认' : '未提供')
   if (b.profile && typeof text === 'string' && !['model', 'brand'].includes(k)) {
     const [line, ...more] = text.trim().split(/\r?\n/)
     return line + (more.length ? ' …' : '') + ((b.notes[k] || b.issues[k]) && !line.includes('*') ? '*' : '')
@@ -272,10 +287,12 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
     throw Error('数据版本不兼容')
   if ('contract' in data) validateAM5(data)
   else {
-    if (!['lga1700', 'lga1851'].includes(platform) || data.fields.length !== 64 ||
-        new Set(data.fields.map(f => f.key)).size !== 64 || !Array.isArray(data.hosts))
+    const config = info[platform]
+    const size = config?.processors ? 69 : 64
+    if (!Object.hasOwn(info,platform) || config.profile || data.fields.length !== size ||
+        new Set(data.fields.map(f => f.key)).size !== size || !Array.isArray(data.hosts))
       throw Error('数据版本不兼容')
-    validateIntel(data, data.hosts)
+    validateBoards(data, data.hosts)
   }
   let sanitized: Board[] | undefined
   for (const [index, b] of data.boards.entries()) {
@@ -294,13 +311,14 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
   onInvalidMedia?.()
   return { ...data, boards: sanitized }
 }
-function validateIntel(data: Data, hosts: string[]) {
-  const vendor = data.platform === 'lga1851'
+function validateBoards(data: Data, hosts: string[]) {
+  const { workbook, processors, http } = info[data.platform]
+  const vendor = !workbook
   const id = new RegExp('^' + data.platform + '-[0-9]{6}$')
-  const reviewed = [...hosts, ...(vendor ? evidenceHosts.lga1851 : evidenceHosts.lga1700)]
+  const reviewed = [...hosts, ...(evidenceHosts[data.platform] ?? [])]
   const url = (s: string, allowed = hosts) => {
     const u = new URL(s)
-    const legacy = !vendor && hosts.includes(u.hostname)
+    const legacy = (!vendor && hosts.includes(u.hostname)) || http?.includes(u.hostname)
     if (
       !(u.protocol === 'https:' || (legacy && u.protocol === 'http:')) ||
       !allowed.includes(u.hostname) ||
@@ -314,7 +332,9 @@ function validateIntel(data: Data, hosts: string[]) {
   for (const b of data.boards) {
     if (
       !id.test(b.id) ||
-      (vendor && (!b.links?.product_page || data.source.kind !== 'vendor')) ||
+      (processors && (!b.cpu || Object.keys(b.cpu).length !== Object.keys(processors).length ||
+        Object.keys(processors).some(k => !Object.hasOwn(cpuStatus,b.cpu![k])))) ||
+      (vendor && (!(b.links?.product_page || (processors && (b.links.manual_en || b.links.manual_zh_cn))) || data.source.kind !== 'vendor')) ||
       !b.normalized ||
       !b.raw.model ||
       data.fields.some((f) => !Object.hasOwn(b.raw, f.key)) ||
@@ -335,12 +355,19 @@ export function engine(data: Data) {
   const filterLabels: Record<string, string> = data.profile ? { ...labels, m2Min: '原表 M.2 基础数' } : labels
   const byId = new Map(data.boards.map((b) => [b.id, b]))
   const hasMedia = data.boards.some((b) => pictureRoles.some(({ key }) => b.media?.[key]))
+  const processors = info[data.platform]?.processors
   const dimensions = data.profile ? am5Facets
+    : processors ? ['processor', ...facets, ...(hasMedia ? ['images'] : [])]
     : hasMedia && data.source.kind === 'vendor' ? [...facets, 'images'] : facets
   const imageLabels: Record<string, string> = {
     both: '主板和接口图', board: '仅主板图', rear_io: '仅接口图', none: '暂无图片',
   }
-  const fields = new Map(data.fields.map((f) => [f.key, f]))
+  const omitted = processors ? data.fields.filter(({ key }) => !data.boards.some(b =>
+    (b.raw[key] != null && b.raw[key] !== '') || b.links[key] || b.notes[key]?.length
+  )) : []
+  const displayFields = omitted.length ? data.fields.filter(f => !omitted.includes(f)) : data.fields
+  const fields = new Map(displayFields.map(f => [f.key, f]))
+  const minimums = Object.entries(mins).filter(([, key]) => !processors || fields.has(key))
   const brands = new Map(
     Object.entries(data.aliases.brands).flatMap(
       ([key, name]) =>
@@ -355,6 +382,7 @@ export function engine(data: Data) {
       const terms = data.fields
         .filter((f) => f.role !== 'reference' && !(data.profile && ['pair_7950x', 'tier', 'review_listed'].includes(f.key)))
         .map((f) => compact(String(val(b, f.key) ?? '')))
+      if (b.notes.model && processors) terms.push(...b.notes.model.map(n=>compact(n.text)))
       if (data.profile) terms.push(String(b.normalized.form))
       const model = compact(String(val(b, 'model')))
       for (const [key, name] of Object.entries(data.aliases.series))
@@ -372,13 +400,16 @@ export function engine(data: Data) {
   }
   const options: Record<string, string[]> = {}
   for (const k of dimensions) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
+  if (processors) options.processor = Object.keys(processors)
   options.review = options.review.includes('pending') ? ['pending'] : []
-  for (const [k, key] of Object.entries(mins)) {
+  for (const [k, key] of minimums) {
     const max = Math.max(...data.boards.map((b) => numeric(b, key) ?? 0))
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
   }
   function label(k: string, x: string, compact = false) {
+    if (processors && x === 'unknown') return '未确认'
     switch (k) {
+      case 'processor': return processors![x]
       case 'brand':
         return data.aliases.brands[x]
       case 'wifi':
@@ -411,6 +442,9 @@ export function engine(data: Data) {
     const counts: Record<string, Record<string, number>> = {}
     for (const k of Object.keys(options)) counts[k] = {}
     const result: Board[] = []
+    let unknown = 0
+    const selected = s.filters.processor ?? []
+    const supports = (b: Board,x: string) => ['yes','partial'].includes(b.cpu![x])
     for (const b of data.boards) {
       if (favorites && !favorites.has(b.id)) continue
       if (
@@ -419,17 +453,25 @@ export function engine(data: Data) {
         )
       )
         continue
+      const uncertain = selected.some(x=>b.cpu?.[x] === 'unknown') && !selected.some(x=>supports(b,x))
       const failed = active.filter(([k, a]) =>
+        k === 'processor' ? !a.some(x=>supports(b,x)) && !(uncertain && s.unknown) :
         Object.hasOwn(mins, k) ? (numeric(b, mins[k]) ?? -1) < +a[0] : !a.includes(choice(b, k)),
       )
       if (failed.length > 1) continue
+      if (uncertain && (!failed.length || failed[0][0] === 'processor')) unknown++
       if (!failed.length) result.push(b)
       for (const k of dimensions)
         if (!failed.length || failed[0][0] === k) {
+          if (k === 'processor') {
+            for (const x of options.processor)
+              if (supports(b,x)) counts[k][x] = (counts[k][x] || 0) + 1
+            continue
+          }
           const key = choice(b, k)
           counts[k][key] = (counts[k][key] || 0) + 1
         }
-      for (const [k, key] of Object.entries(mins))
+      for (const [k, key] of minimums)
         if (!failed.length || failed[0][0] === k)
           for (let i = 0; i <= (numeric(b, key) ?? -1); i++) counts[k][i] = (counts[k][i] || 0) + 1
     }
@@ -448,11 +490,15 @@ export function engine(data: Data) {
         return cmp || a.id.localeCompare(b.id)
       })
     }
-    return { result, counts }
+    return { result, counts, unknown }
   }
   function decode(params: URLSearchParams, rev: string, warn: (msg: string) => void) {
     const s = initial(data.profile),
       get = (key: string) => params.get(key) || ''
+    if (processors) {
+      s.cols.splice(3, 0, 'cpu_support')
+      s.cols = s.cols.filter(k => fields.has(k))
+    }
     if (get('v') && get('v') !== '1') {
       warn('分享链接版本不支持，已恢复默认视图')
       return s
@@ -464,6 +510,7 @@ export function engine(data: Data) {
       const choices = [...new Set(params.getAll(k).filter((x) => list.includes(x)))]
       if (choices.length) s.filters[k] = Object.hasOwn(mins, k) ? choices.slice(0, 1) : choices
     }
+    if (s.filters.processor && get('unknown') === '1') s.unknown = true
     if (fields.get(get('sort'))?.sortable) {
       s.sort = get('sort')
       s.desc = get('dir') === 'desc'
@@ -498,11 +545,12 @@ export function engine(data: Data) {
     }
     return s
   }
-  return { byId, fields, options, label, filterLabels, query, decode, hasMedia, dimensions }
+  return { byId, fields, displayFields, omitted, options, label, filterLabels, query, decode, hasMedia, dimensions }
 }
 export function encode(s: State, rev: string) {
   const p = new URLSearchParams({ v: '1', rev })
   if (s.cpu) p.set('cpu', s.cpu)
+  if (s.unknown && s.filters.processor?.length) p.set('unknown','1')
   if (s.gallery) p.set('gallery', '1')
   if (s.q) p.set('q', s.q)
   for (const k of Object.keys(labels)) for (const v of [...(s.filters[k] || [])].sort()) p.append(k, v)
@@ -547,7 +595,7 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
       }
     }
     const note = details.filter(Boolean).join('。')
-    return note ? (val(b, k) ?? '未提供') + '（' + note + '）' : val(b, k)
+    return note ? (val(b, k) ?? (b.cpu ? '未确认' : '未提供')) + '（' + note + '）' : val(b, k)
   }
   const header = (f: Field) => {
     if (!source?.headers) return f.label

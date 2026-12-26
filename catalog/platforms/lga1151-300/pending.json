@@ -1,0 +1,452 @@
+[
+  {
+    "key": "asus/csmproe3",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/exb360mv3",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/exb360mv5",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/csmproe3r20/r20",
+    "missing": [
+      "form",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/csmproe1",
+    "missing": [
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/csmproe1r20/r20",
+    "missing": [
+      "form",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/primeh310t2",
+    "missing": [
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "asus/primeh310t2r20d3/r20",
+    "missing": [
+      "memory",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "asus/primeh310t2r20/r20",
+    "missing": [
+      "form",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "colorful/H310M-M.2 V20",
+    "missing": [
+      "form",
+      "x16",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "ecs/H310CH5-TI4",
+    "missing": [
+      "form",
+      "memory",
+      "wifi",
+      "lan"
+    ]
+  },
+  {
+    "key": "jingyue/B360M-VH",
+    "missing": [
+      "memory",
+      "m2",
+      "wifi"
+    ]
+  },
+  {
+    "key": "maxsun/MS-终结者 B360W Gaming",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 B365M-V3H M.2",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-撼地者 H310M-666",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H310CM-VH M.2 V2",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H310CM-VH R2.0 V5",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H311M-VH M.2 V5",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H311M-VH M.2 V6",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H311M-VH M.2 V7",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H311M-VH M.2 V8",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-挑战者 H311M-VH M.2 V9",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-撼地者 H311N-D3V",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "maxsun/MS-终结者 Z390",
+    "missing": [
+      "m2",
+      "wifi",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/H310M D4-GS",
+    "missing": [
+      "cpu",
+      "memory",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-战龙 H310CM-VH V2.0",
+    "missing": [
+      "cpu",
+      "form",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙 H310CM-VH V2.0",
+    "missing": [
+      "cpu",
+      "form",
+      "usb_a",
+      "usb_c"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙H310M V3H M.2",
+    "missing": [
+      "m2",
+      "sata",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙 H311M-VH M.2 V5",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙 H311M-VH M.2 V7",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙 H311M-VH M.2 V8",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙 H311M-VH M.2 V9",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  },
+  {
+    "key": "soyo/SY-狂龙H311M- M.2",
+    "missing": [
+      "cpu",
+      "form",
+      "memory",
+      "dimm",
+      "m2",
+      "sata",
+      "x16",
+      "wifi",
+      "usb_a",
+      "usb_c",
+      "lan"
+    ]
+  }
+]
