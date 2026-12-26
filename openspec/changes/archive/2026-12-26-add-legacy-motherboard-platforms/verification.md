@@ -66,3 +66,9 @@
 - 图注改为面向读者的说明。首页“看图片”直接筛出有图型号。
 - AM4 数据文件加图后为 2,509,313 字节，超出原 2,500,000 字节预算，上限调到 2,600,000 字节，其余上限不变。
 - 每个平台单独提交。检查全部通过，浏览器测试依次为 64、65、66 项。
+
+### 上线与归档
+
+- LGA1151（300 系）文字由 `2b0ebce` 上线，其余三个平台由 `113111e` 上线。图片由 `70b751b`、`e10134e`、`bbbdee8` 依次上线，部署均成功，线上相关文件与提交逐一相符。六个有图平台从首页进入图集，数量正确，大图可打开，没有控制台错误。
+- 发布年月复核：LGA1151 为 2015 年 8 月（[AnandTech](https://www.anandtech.com/show/9483)），AM4 为 2017 年 3 月（[AMD](https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring)），300 系为 2017 年 10 月（[Intel](https://www.intc.com/news-events/press-releases/detail/203/intel-unveils-the-8th-gen-intel-core-processor-family)），LGA1200 为 2020 年 5 月开售（[PC Perspective](https://pcper.com/2020/04/intel-announces-10th-gen-core-processor-lineup/)）。依据为 2026-12-26 的检索结果。
+- 未留存 Intel 关于 8、9 代和 11 代兼容性的原文。逐板结论只引用厂商资料，不受影响。
