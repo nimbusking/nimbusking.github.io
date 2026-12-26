@@ -6,6 +6,13 @@ import path from 'node:path'
 const home = '/motherboard/'
 const modes = JSON.parse(fs.readFileSync('release.json', 'utf8')).modes
 const gallery = (slug: string, q: string) => modes[slug] === 'approved' ? [slug + '/?v=1' + q + '&gallery=1'] : []
+const pictured = (slug: string) => {
+  if (modes[slug] !== 'approved') return []
+  const roles: Record<string,string[]> = {}
+  for (const p of JSON.parse(fs.readFileSync('platforms/' + slug + '/media.json', 'utf8')).items) (roles[p.target] ??= []).push(p.role)
+  const kinds = new Set(Object.values(roles).map(r => r.length === 2 ? 'both' : r[0]))
+  return gallery(slug,'').map(h => h + [...kinds].sort().map(k => '&images=' + k).join(''))
+}
 const cpus = ['raphael','phoenix1','phoenix2'].map(cpu => 'am5/?v=1&cpu=' + cpu)
 const chips = (slug: string, q: string, list: string[]) => list.map(c => slug + '/?v=1' + q + '&chipset=' + encodeURIComponent(c))
 const intel1700 = chips('lga1700','',['Z790','Z690','B760','B660','H770','H670','H610'])
@@ -13,7 +20,7 @@ const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B650E','B
 const intel1851 = chips('lga1851','',['Z890','B860','H810','Q870','W880'])
 const pics = { lga1700:gallery('lga1700',''), am5:gallery('am5','&cpu=raphael'), lga1851:gallery('lga1851','') }
 const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
-  info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...chips(k,'',info[k].tiers.flat())])
+  info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...pictured(k), ...chips(k,'',info[k].tiers.flat())])
 const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851]
 const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851]
 async function directory(page: Page) {
@@ -123,6 +130,7 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
     await page.goto(href!)
     if (count) await expect(page.locator('[data-count]')).toContainText('共 '+count+' ')
     if (href!.includes('gallery=1')) await expect(page.locator('.mb-gallery')).toBeVisible()
+    if (href!.includes('images=')) await expect(page.locator('.mb-gallery .mb-card').first().locator('img').first()).toBeVisible()
   }
   await page.goto(home)
   await area.getByText('按时间轴', {exact:true}).click()

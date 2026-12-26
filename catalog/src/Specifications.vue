@@ -249,7 +249,7 @@ function shortcuts(e: KeyboardEvent) {
               </button>
               <div v-if="image.caption" class="mb-muted">{{ image.caption }}</div>
             </template>
-            <span v-else class="mb-muted">暂无核准图片</span>
+            <span v-else class="mb-muted">暂未收录图片</span>
             <div v-for="n in notes" :key="n.cell">{{ n.cell }} 原表批注 · {{ n.text }}</div>
           </td>
         </tr>

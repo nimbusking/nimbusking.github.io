@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test'
+import { test, expect, type Locator, type Page } from '@playwright/test'
 import type { Data, Picture, RemoteImage } from '../src/catalog.ts'
 import { buildData } from '../tools/data.mjs'
 import { bindings, checkPlatform } from '../tools/media-bindings.mjs'
@@ -450,7 +450,7 @@ test('只有一张参考图时不借用其他版本，保留替代说明', async
   await expect(page.locator('.mb-photo')).toHaveCount(2)
   await expect(page.locator('.mb-photo.mb-ports img')).toHaveAttribute('alt', /Z690 Edge Ti WiFi 后置接口/)
   await expect(page.locator('.mb-photo:not(.mb-ports) img')).toHaveAttribute('alt', /Z790 Carbon Max WiFi II 主板外观/)
-  await expect(page.getByText('暂无核准图片', { exact: true })).toHaveCount(2)
+  await expect(page.getByText('暂未收录图片', { exact: true })).toHaveCount(2)
   await expect(page.getByText(/E65 原表批注/)).toBeVisible()
   await page.locator('.mb-photo.mb-ports').click()
   const dialog = page.locator('#mb-catalog dialog')
@@ -723,7 +723,7 @@ test('LGA1851 画廊按需加载，放大、切换图种和缺图降级', async 
   await page.setViewportSize({width:360,height:820})
   await page.goto(url + '&brand=ecs')
   await expect(app.locator('[data-count]')).toHaveText('共 8 条')
-  await expect(app.getByText(/暂无核准图片/)).toHaveCount(8)
+  await expect(app.getByText(/暂未收录图片/)).toHaveCount(8)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
 })
 
@@ -749,11 +749,37 @@ test('手册校订合并标签与跳转，厂商资料补充无表格行号', as
 })
 
 const legacy = '/motherboard/lga1151-300/'
-test('300 系无图，处理器多选、未确认、分享、对比和导出', async ({page}) => {
+const modes = JSON.parse(fs.readFileSync('release.json','utf8')).modes
+// 有图的平台显示图片入口并回到列表继续后面的检查，无图的平台不出现入口。
+async function entry(app: Locator, slug: string) {
+  if (modes[slug] === 'approved') {
+    await expect(app.locator('.mb-gallery')).toBeVisible()
+    await app.locator('#mb-list-mode').click()
+  }
+  await expect(app.locator('.mb-gallery')).toHaveCount(0)
+  await expect(app.locator('#mb-gallery-mode')).toHaveCount(modes[slug] === 'approved' ? 1 : 0)
+}
+for (const slug of ['lga1151-300','lga1200','am4'].filter(k => modes[k] === 'approved'))
+  test('老平台图集 ' + slug, async ({page}) => {
+    const media = JSON.parse(fs.readFileSync('platforms/'+slug+'/media.json','utf8'))
+    const roles: Record<string,Set<string>> = {}
+    for (const p of media.items) (roles[p.target] ??= new Set()).add(p.role)
+    const both = Object.values(roles).filter(r => r.size === 2).length
+    const app = page.locator('#mb-catalog')
+    await page.goto('/motherboard/'+slug+'/?v=1&gallery=1&images=both')
+    await expect(app.locator('[data-count]')).toHaveText('共 '+both+' 款')
+    const photo = app.locator('.mb-gallery img').first()
+    await expect(photo).toBeVisible()
+    await expect.poll(() => photo.evaluate((el:HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0)
+    await page.goto('/motherboard/'+slug+'/?v=1&gallery=1&images=none')
+    await expect(app.getByText('暂未收录图片，可点击型号查看参数').first()).toBeVisible()
+    await expect(app.locator('.mb-gallery img')).toHaveCount(0)
+  })
+test('300 系处理器多选、未确认、分享、对比和导出', async ({page}) => {
   await page.goto(legacy+'?v=1&gallery=1')
   const app = page.locator('#mb-catalog')
   await expect(app).toContainText('与 100/200 系主板的处理器通常不通用')
-  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  await entry(app,'lga1151-300')
   const processor = (n:number) => app.locator('[data-filter="processor-'+n+'"]')
   await processor(9).click()
   await expect(app.locator('[data-count]')).toHaveText('共 600 款')
@@ -796,7 +822,7 @@ for (const width of [360,768,1440]) test('LGA1200 列表与详情 '+width, async
   await page.goto('/motherboard/lga1200/?v=1&gallery=1')
   await expect(app).toContainText('收录 658 款')
   await expect(app).toContainText('11 代请以单板处理器一栏为准')
-  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  await entry(app,'lga1200')
   const expand = app.locator('.mb-collapse')
   if (await expand.isVisible()) await expand.click()
   const chip = app.locator('[data-filter="chipset-unknown"]')
@@ -827,7 +853,7 @@ for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({p
   await page.goto('/motherboard/am4/?v=1&gallery=1')
   await expect(app).toContainText('收录 795 款')
   await expect(app).toContainText('新处理器常需更新 BIOS')
-  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  await entry(app,'am4')
   const expand = app.locator('.mb-collapse')
   if (await expand.isVisible()) await expand.click()
   await expect(app.locator('[data-filter="processor-R5000"]')).toContainText('锐龙 5000')
@@ -862,7 +888,7 @@ for (const width of [360,768,1440]) test('100 / 200 系列表与详情 '+width, 
   await page.goto('/motherboard/lga1151/?v=1&gallery=1')
   await expect(app).toContainText('收录 833 款')
   await expect(app).toContainText('少数厂商标明本板扩展支持 8、9 代')
-  await expect(app.locator('#mb-gallery-mode,.mb-gallery')).toHaveCount(0)
+  await entry(app,'lga1151')
   const expand = app.locator('.mb-collapse')
   if (await expand.isVisible()) await expand.click()
   await expect(app.locator('[data-filter="processor-7"]')).toContainText('7 代')

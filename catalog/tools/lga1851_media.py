@@ -10,6 +10,8 @@ from pathlib import Path
 from codec import encode, sha
 
 ROOT = Path(__file__).resolve().parents[1]
+SLUG = 'lga1851'
+OMITTED = '尚未核实符合型号和图种的独立厂商图片。'
 WORK = ROOT / '.work/lga1851'
 IMAGES = WORK / 'images'
 DATA = ROOT / 'platforms/lga1851'
@@ -92,7 +94,7 @@ def main():
     args = ap.parse_args()
     entries = sorted((v for f in args.review for v in json.loads(f.read_bytes())),
                      key=lambda v:(v['id'],v['role']))
-    ids = {('lga1851-%06d' % n):k for k,n in json.loads((DATA/'identities.json').read_bytes()).items()}
+    ids = {('%s-%06d' % (SLUG,n)):k for k,n in json.loads((DATA/'identities.json').read_bytes()).items()}
     if not entries or len({(e['id'],e['role']) for e in entries}) != len(entries):
         raise ValueError('未选图或同一记录同一图种重复')
     if not all(e['id'] in ids and e['role'] in ('board','rear_io') and e['reason'] for e in entries):
@@ -108,9 +110,9 @@ def main():
         if shared[p['large']['sha256']] > 1:
             p.setdefault('caption', '厂商为多个型号使用相同的图片，请核对实物版本。')
     version = subprocess.check_output(['node','--input-type=module','-e',
-        "import { buildData } from './tools/data.mjs'; console.log(JSON.parse(buildData('lga1851')).source.sha256)"],
+        "import { buildData } from './tools/data.mjs'; console.log(JSON.parse(buildData('"+SLUG+"')).source.sha256)"],
         cwd=ROOT,text=True).strip()
-    backup = args.backup or Path('/mnt/soft/doc/lga1851-media-'+version[:16])
+    backup = args.backup or Path('/mnt/soft/doc/'+SLUG+'-media-'+version[:16])
     if not backup.is_absolute() or backup.resolve().is_relative_to(ROOT.parent):
         raise ValueError('备份应在仓库外')
     backup.mkdir(mode=0o700,exist_ok=True)
@@ -132,7 +134,7 @@ def main():
     for target in sorted(ids):
         for role in ['board','rear_io']:
             if (target,role) not in covered:
-                omitted.append(dict(target=target,role=role,reason='尚未核实符合型号和图种的独立厂商图片。'))
+                omitted.append(dict(target=target,role=role,reason=OMITTED))
     manifest = dump(dict(sha256=version,items=items,omitted=omitted))
     store(backup/('media-'+sha(manifest)[:16]+'.json'),manifest)
     (DATA/'media.json').write_bytes(manifest)

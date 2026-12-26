@@ -21,17 +21,25 @@ const tierNames = ['高端', '主流', '入门', '商用 / 工作站']
 
 // 用查询页的同一套代码核对每个直达链接，条件失效或结果为空就中止发布。
 export function shortcut(data, filter, label) {
-  const params = new URLSearchParams({ v:'1', ...filter })
+  const params = new URLSearchParams(Object.entries({ v:'1', ...filter }).flatMap(([k, x]) => [x].flat().map(v => [k, v])))
   const view = project(data, filter.cpu)
   const api = engine(view)
   const state = api.decode(params, '', assert.fail)
   if (filter.cpu) assert.equal(view.profile, filter.cpu)
   if (filter.chipset) assert.deepEqual(state.filters.chipset, [filter.chipset], '快捷筛选未生效')
   const { result } = api.query(state)
+  if (filter.images) assert.equal(result.length, data.boards.filter(b => b.media?.board || b.media?.rear_io).length, '图片入口数量不符')
   assert(result.length && result.every(b => (!filter.cpu || b.profile === filter.cpu) &&
     (!filter.chipset || b.normalized.chipset === filter.chipset)), '快捷入口无有效结果')
   return '<a' + (filter.gallery ? ' class="mb-pics"' : '') + ' href="/motherboard/' + data.platform + '/?' + escapeHTML(params) + '">' + escapeHTML(label) +
     (filter.gallery ? '' : ' <i>' + result.length + '</i>') + '</a>'
+}
+
+// 只收录了部分图片的平台，入口直接筛出有图的型号，避免打开先看到一片空位。
+function pictured(data) {
+  if (!info[data.platform].processors) return {}
+  const { options } = engine(data)
+  return { images:options.images.filter(k => k !== 'none').sort() }
 }
 
 function parts(data) {
@@ -48,7 +56,7 @@ function parts(data) {
     title:'<div class="mb-name" role="heading" aria-level="2"><a href="/motherboard/' + slug + '/">' + p.vendor + ' ' + p.socket + '</a></div>',
     tiers:p.tiers.map(list => list.map(chipset => shortcut(data, { ...cpu, chipset }, chipset))),
     count:'<b>' + boards.length + '</b> ' + p.unit,
-    gallery:data.boards.some(b => b.media) ? shortcut(data, { ...cpu, gallery:'1' }, '看图片') : '',
+    gallery:data.boards.some(b => b.media) ? shortcut(data, { ...cpu, gallery:'1', ...pictured(data) }, '看图片') : '',
     cpus:extra.length ? '<div class="mb-cpus"><span>接线因处理器而异，按型号看</span>' + extra.join('') + '</div>' : '',
   }
 }

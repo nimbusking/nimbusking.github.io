@@ -151,11 +151,14 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
   const inputs = []
   for (const [key,hash] of Object.entries(pinned)) {
     const file = 'static/data/'+key+'.'+hash.slice(0,16)+'.json'
-    assert.equal(read('release').current[file].sha256,hash)
     if ([slug,'lga1200','am4','lga1151'].includes(key)) {
+      // 参数摘要固定。加图后公开文件改名，内容仍须由同一份参数生成。
       assert.equal(sha(buildData(key)),hash)
+      const full = read('release').modes[key] === 'approved' ? sha(buildData(key,true,new Map(),'remote')) : hash
+      assert.equal(read('release').current['static/data/'+key+'.'+full.slice(0,16)+'.json'].sha256,full)
       continue
     }
+    assert.equal(read('release').current[file].sha256,hash)
     assert.equal(sha(buildData(key,true,new Map(),'remote')),hash)
     const binding = read('release').bindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)

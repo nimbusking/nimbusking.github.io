@@ -500,7 +500,7 @@ function download() {
             </svg>
           </button>
         </div>
-        <small v-else>暂无核准图片，可点击型号查看参数</small>
+        <small v-else>暂未收录图片，可点击型号查看参数</small>
         <small v-if="sharedCaption">{{ sharedCaption }}</small>
         <template v-else>
           <template v-for="{ key, label, image } in images" :key="key">
