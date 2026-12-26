@@ -1,3 +1,5 @@
+import { applyReviewed } from './reviewed.mjs'
+import { am5ManualHosts, evidenceHosts } from '../src/review-hosts.ts'
 import assert from 'node:assert/strict'
 import { validateAM5, cpus, effectiveText } from '../src/am5.ts'
 
@@ -63,11 +65,23 @@ function approved(url, hosts, kind) {
 }
 
 export function applyEdits(edits, boards, fields, profiles, hosts, held) {
+  const reviewedHosts = { ...hosts, manual: [...hosts.manual, ...am5ManualHosts],
+    evidence: [...hosts.evidence, ...evidenceHosts.am5] }
   for (const e of edits) {
     const b = boards.get(e.id)
     assert(b && b.profile === e.profile, '校订身份不符')
     const f = fields[profiles[b.profile].layout].find(f => f.key === e.key)
     assert(f && f.col + b.row === e.cell && e.reason && ['confirmed','inferred'].includes(e.confidence))
+    if (Object.hasOwn(e, 'reviewed')) {
+      approved(e.evidence, reviewedHosts, 'evidence')
+      const locked = held[b.profile + '!' + e.cell]
+      if (locked) {
+        assert.equal(e.beforeSha256, locked.sha256, '原地址变化')
+        assert(e.after.startsWith('https://'), '缺少替代链接')
+      }
+      applyReviewed(b, f, e, url => approved(url, reviewedHosts, purpose(e.key)))
+      continue
+    }
     approved(e.evidence, hosts, 'evidence')
     const ref = f.role === 'reference'
     b.edits ??= {}

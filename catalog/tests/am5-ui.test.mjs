@@ -73,7 +73,7 @@ for (const data of [raphael, phoenix1, phoenix2]) {
       counts.push(rows(selected).length)
       assert.equal(counts.at(-1), count)
     }
-    assert.deepEqual(counts, first ? [149, 61, 40, 22, 3] : [95, 44, 27, 19, 3])
+    assert.deepEqual(counts, first ? [149, 61, 41, 22, 3] : [95, 44, 27, 19, 3])
     assert.deepEqual(rows(selected), first ? [75, 76, 117] : [44, 45, 79])
     assert.deepEqual(rows({}, '华硕 B650'), rows({}, 'ＡＳＵＳ b650'))
     assert(rows({}, '华硕 B650').length > 0)
@@ -126,11 +126,12 @@ test('AM5 原表基础数保留 Gen-Z.2 提示，扩展卡 SATA 不当作板载�
       if (plain.runs) delete plain.runs.m2_layout
       assert(!equal([b, plain], 'm2_count'))
     }
-    const sata = d.boards.filter(b => show(b, 'sata_count') === '扩展卡 2，板载未确认')
+    const sata = d.boards.filter(b => show(b, 'sata_count') === '0*（附卡可提供 2 口）')
     assert.deepEqual(sata.map(b => b.row), d === raphael ? [52, 53] : [38])
     for (const b of sata) {
-      assert.match(exportField(b, 'sata_count'), /扩展卡 2，板载未确认/)
-      assert(!filtered({sataMin:['0']}).includes(b))
+      assert.match(exportField(b, 'sata_count'), /0x\*.*附卡可提供 2 口/)
+      assert(filtered({sataMin:['0']}).includes(b))
+      assert(!filtered({sataMin:['1']}).includes(b))
     }
   }
 })

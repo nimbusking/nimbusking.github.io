@@ -122,7 +122,7 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
     await expect(page.getByText('导出 CSV')).toBeDisabled()
     await page.locator('.mb-empty button').click()
     for (const [key, n] of [
-      ['chipset-B650', first ? 61 : 44], ['form-matx', first ? 40 : 27],
+      ['chipset-B650', first ? 61 : 44], ['form-matx', first ? 41 : 27],
       ['slots-4', first ? 22 : 19], ['brand-asus', 3],
     ] as const) {
       await expect(filter(page,key).locator('small')).toHaveText(String(n))
@@ -209,12 +209,14 @@ test('AM5 基础数与扩展卡条件保留至详情', async ({ page }) => {
   await expect(page.getByLabel('原表 M.2 基础数')).toBeVisible()
   await expect(page.locator('#mb-catalog footer')).toContainText('by card 扩展上限不计')
   await expect(row(page,25)).toContainText('4*（基础数含配套 Gen-Z.2 卡）')
-  await expect(row(page,52)).toContainText('扩展卡 2，板载未确认')
+  await expect(row(page,52)).toContainText('0*（附卡可提供 2 口）')
   await row(page,25).locator('.mb-model').click()
   await expect(page.locator('[data-field=m2_count]')).toContainText('基础数含配套 Gen-Z.2 卡')
   await page.getByText('← 返回').click()
   await row(page,52).locator('.mb-model').click()
-  await expect(page.locator('[data-field=sata_count]')).toContainText('扩展卡 2，板载未确认')
+  const sata = page.locator('[data-field=sata_count]')
+  await expect(sata.locator('td > .mb-value')).toHaveText('0x*')
+  await expect(sata.locator('.mb-alert')).toHaveText('附卡可提供 2 口')
 })
 
 for (const blocked of [false,true]) {

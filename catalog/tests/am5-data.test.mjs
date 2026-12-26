@@ -12,7 +12,7 @@ const r = row => at('raphael', row)
 
 test('工作簿审批和永久身份复核不依赖原件', () => {
   assert.equal(sha(buildData('lga1700',true,new Map(),'remote')),
-    '9b7fae36a2ebb7c781d9bf5fafe40f22ce04f20a444e988ed936accab926c78a')
+    '156c9bbf9e3fdb7f4286b24184dd522124492fb958b339318e0cdb426195bc61')
   const fingerprint = key => sha(readFileSync(root + folder + key + '.json'))
   for (const [file, patch] of [
     ['source', s => s.rows[0].raw.model = '更名'],
@@ -38,7 +38,8 @@ test('工作簿审批和永久身份复核不依赖原件', () => {
 test('数量和阈值严格区分板载、背面、扩展卡和未知', () => {
   assert.deepEqual(r(12).normalized.m2_count, { value: 5, status: 'conditional', withCard: 7 })
   assert.deepEqual(r(14).normalized.m2_count, { value: 5, status: 'conditional', slimSas: 1 })
-  assert.deepEqual(r(52).normalized.sata_count, { value: null, status: 'unknown', onCard: 2 })
+  assert.deepEqual(normalizeAM5(r(52).raw, data.aliases).sata_count, { value: null, status: 'unknown', onCard: 2 })
+  assert.deepEqual(r(52).normalized.sata_count, { value: 0, status: 'conditional' })
   assert.deepEqual(r(12).normalized.rear_usb_total, { a:8, c:7 })
   for (const n of [137,143]) assert.equal(r(n).normalized.pcb_layers.value, null)
   const sample = patch => normalizeAM5({ ...r(12).raw, ...patch }, data.aliases)
@@ -65,15 +66,28 @@ test('数量和阈值严格区分板载、背面、扩展卡和未知', () => {
 test('审核决定可追溯到表、单元格、ID 和用途，外链校订检查旧目标摘要', () => {
   const held = get('held-links')
   assert.equal(Object.keys(held).length, 42)
-  assert.equal(data.boards.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 979)
+  assert.equal(data.boards.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 994)
+  const source = get('source').rows
+  assert.equal(source.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 979)
+  const replaced = []
   assert(!/spm_id_from|vd_source|http:\/\/|file:\/\//.test(JSON.stringify(data)))
   for (const [addr, item] of Object.entries(held)) {
     const [p, cell] = addr.split('!')
     const [, col, row] = cell.match(/^([A-Z]+)(\d+)$/)
     const f = data.layouts[data.profiles[p].layout].find(f => f.col === col)
-    assert.equal(at(p,+row).issues[f.key], item.reason)
-    assert(!at(p,+row).links[f.key])
+    const board = at(p,+row)
+    const original = source.find(b => b.id === board.id)
+    assert.equal(original.issues[f.key], item.reason)
+    assert(!original.links[f.key])
+    if (board.links[f.key]) {
+      replaced.push(board.id)
+      assert.equal(f.key, 'manual_zh_cn')
+      assert.equal(board.issues[f.key], undefined)
+      assert.equal(board.links[f.key].url, 'https://download.asrock.com/Manual/B650E%20PG%20Riptide%20WiFi_CN.pdf')
+      assert.equal(board.edits[f.key].value, board.links[f.key].url)
+    } else assert.equal(board.issues[f.key], item.reason)
   }
+  assert.deepEqual(replaced.sort(), ['am5-000090','am5-000205','am5-000300'])
   const one = r(20)
   const edit = {
     profile:one.profile, id:one.id, cell:'BW20', key:'product_page', beforeSha256:held['raphael!BW20'].sha256,

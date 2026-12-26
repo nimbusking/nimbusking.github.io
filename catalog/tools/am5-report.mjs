@@ -15,7 +15,7 @@ export function report() {
     '[维护步骤](AM5_DATA.md) · [审核决定](platforms/am5/review.json) · [隔离索引](platforms/am5/held-links.json) · [校订](platforms/am5/overrides.json)', '',
     '由 `node catalog/tools/corrections.mjs --platform am5` 生成。来源为 ' + data.source.attribution +
       ' 的三张工作表。工作簿 SHA-256 为 `' + data.source.sha256 + '`。', '',
-    '每条记录属于一个 CPU 视图。“待确认”按行去重，包含地址、辅助列和不同表之间的疑点。资料列按引用次数计数，未进行联网可达性检查。', '',
+    '每条记录属于一个 CPU 视图。“待确认”按行去重，包含地址、辅助列和不同表之间的疑点。资料列按引用次数计数，生成报告时不联网。', '',
     '| 工作表 | 原表版本 | 记录 | 待确认 | 公开资料 | 隔离地址 | 校订 |',
     '| --- | --- | ---: | ---: | ---: | ---: | ---: |',
   ]
@@ -37,12 +37,19 @@ export function report() {
     '| --- | --- | --- | --- | ---: | ---: |', ...filters, '',
     '## 有证校订', '')
   if (!edits.length) lines.push('本版未覆盖原表参数。以下审核决定保留原文、说明疑点或隔离不适用的跳转。')
+  if (edits.length) lines.push('隔离地址仍按原表统计。校订采用已核实的替代手册，保留原始审核决定供追溯。', '',
+    '| 工作表与单元格 | 稳定编号 | 字段 | 原值 | 复核结果 | 说明 |', '| --- | --- | --- | --- | --- | --- |')
   for (const e of edits) {
-    lines.push('- ' + data.profiles[e.profile].sheet + '!' + e.cell + ' ' + e.id + '，' + e.reason +
-      '。核对状态 ' + e.confidence + '。[依据](' + e.evidence + ')')
+    const p = data.profiles[e.profile]
+    const f = fields[p.layout].find(f => f.key === e.key)
+    const label = e.before === e.after ? '更新链接' : e.after
+    lines.push(tableRow([p.sheet + '!' + e.cell, e.id, f.label,
+      e.beforeSha256 && !Object.hasOwn(e, 'before') ? '已隔离' : e.before ?? '空白',
+      e.link ? '[' + label + '](' + e.link + ')' : e.after,
+      e.link ? e.reason : e.reason + '[依据](' + e.evidence + ')']))
   }
   for (const [cpu, p] of Object.entries(data.profiles)) {
-    lines.push('', '## ' + p.sheet + ' 逐项核对', '',
+    lines.push('', '## ' + p.sheet + ' 原表审核决定', '',
       '| 原位置 | 稳定编号 | 型号 | 处理 | 说明 |', '| --- | --- | --- | --- | --- |')
     const rows = new Map(data.boards.filter(b => b.profile === cpu).map(b => [b.row, b]))
     const events = Object.entries(decisions[cpu].decisions).map(([name, detail]) => {

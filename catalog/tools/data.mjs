@@ -1,3 +1,5 @@
+import { applyReviewed } from './reviewed.mjs'
+import { evidenceHosts, lga1700LinkHosts } from '../src/review-hosts.ts'
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
 import { build1851, check1851Images } from './lga1851-data.mjs'
 import { createHash } from 'node:crypto'
@@ -131,6 +133,8 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
     )
     assert.deepEqual(Object.keys(b.raw), [...keys.keys()])
     assert(Object.values(b.raw).every((x) => x === null || typeof x === 'string' || Number.isFinite(x)))
+    // Check workbook links before a dated correction can replace them.
+    for (const l of Object.values(b.links)) safe(l.url, base.hosts)
     for (const [k, ns] of Object.entries(b.notes)) {
       const f = all.find((f) => f.key === k)
       assert(f && ns.every((n) => n.cell === f.col + b.row && typeof n.text === 'string'))
@@ -138,24 +142,35 @@ export function buildData(slug, media = false, imageHashes = new Map(), delivery
     boards.set(b.id, b)
     rows.add(b.row)
   }
+  const dated = new Set()
   for (const e of over.edits) {
     const b = boards.get(e.id),
       f = keys.get(e.key)
     assert(b && f && f.col + b.row === e.cell && e.reason && ['confirmed', 'inferred'].includes(e.confidence))
+    if (Object.hasOwn(e, 'reviewed')) {
+      assert(!dated.has(e.cell), '重复校订 ' + e.cell)
+      dated.add(e.cell)
+      safe(e.evidence, [...base.hosts, ...evidenceHosts.lga1700])
+      // An earlier undated correction remains in the receipt and the report.
+      applyReviewed(b, f, e, url => safe(url, lga1700LinkHosts(base.hosts, e.key)), true)
+      continue
+    }
     safe(e.evidence, base.hosts)
     const ref = f.role === 'reference'
     requireOriginal(e, ref ? held[e.cell] : b.raw[e.key])
     b.edits ??= {}
     assert(!Object.hasOwn(b.edits, e.key))
     b.edits[e.key] = { value: e.after, reason: e.reason, evidence: e.evidence, changed: e.before !== e.after }
-    if (ref) b.links[e.key] = { url: e.after, source: 'review' }
+    if (ref) {
+      safe(e.after, base.hosts)
+      b.links[e.key] = { url: e.after, source: 'review' }
+    }
     if (e.confidence === 'confirmed') delete b.issues[e.key]
     else b.issues[e.key] = '推定值，待确认'
   }
   for (const b of boards.values()) {
-    for (const [k, l] of Object.entries(b.links)) {
+    for (const k of Object.keys(b.links)) {
       assert(keys.get(k)?.role === 'reference' && !b.issues[k])
-      safe(l.url, base.hosts)
     }
     const r = { ...b.raw }
     for (const [k, e] of Object.entries(b.edits || {})) if (!b.links[k]) r[k] = e.value

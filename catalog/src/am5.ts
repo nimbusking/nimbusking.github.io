@@ -1,3 +1,4 @@
+import { am5ManualHosts, evidenceHosts } from './review-hosts.ts'
 import baseline from '../platforms/am5/baseline.json' with { type: 'json' }
 import definitions from '../platforms/am5/fields.json' with { type: 'json' }
 import aliases from '../platforms/am5/aliases.json' with { type: 'json' }
@@ -46,11 +47,12 @@ const fields = (layout: ProfileInfo['layout']) =>
   definitions[layout].filter(f => f.role === 'value' || f.role === 'reference')
 
 // The workbook cannot grant a host access by including it in the downloaded payload.
-function link(url: string, purpose: keyof typeof baseline.hosts) {
+function link(url: string, purpose: keyof typeof baseline.hosts, reviewed = false) {
+  const extra = purpose === 'evidence' ? evidenceHosts.am5 : purpose === 'manual' && reviewed ? am5ManualHosts : []
   const u = new URL(url)
   check(/^https:\/\//.test(url) && !/[\s\\<>"\x00-\x1f\x7f]/.test(url) &&
     !/%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url) &&
-    !u.username && !u.password && baseline.hosts[purpose].includes(u.host), '资料链接')
+    !u.username && !u.password && (baseline.hosts[purpose].includes(u.host) || extra.includes(u.host)), '资料链接')
   if (purpose === 'review') check(/^\/(video\/BV\w+|read\/cv\d+)\/?$/.test(u.pathname) &&
     !u.search && !u.hash, '评测链接')
 }
@@ -76,7 +78,7 @@ function validateRow(b: Board, p: ProfileInfo, columns: Map<string, Field>, keys
   }
   for (const [k, ref] of Object.entries(b.links)) {
     check(columns.get(k)?.role === 'reference' && !b.issues[k] && string(ref.source), '引用 ' + b.id)
-    link(ref.url, k.startsWith('review_') ? 'review' : k === 'product_page' ? 'product' : 'manual')
+    link(ref.url, k.startsWith('review_') ? 'review' : k === 'product_page' ? 'product' : 'manual', ref.source === 'review' && !!b.edits?.[k])
   }
   for (const [k, e] of Object.entries(b.edits ?? {})) {
     check(keys.includes(k) && string(e.reason) && typeof e.changed === 'boolean' && value(e.value), '校订 ' + b.id)

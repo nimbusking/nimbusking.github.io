@@ -192,7 +192,21 @@ export function evidence(kind, hash) {
 
 export function originalOverrides(bytes) {
   const over = JSON.parse(bytes)
-  return JSON.stringify({...over, edits:over.edits.filter(e => !Object.hasOwn(e,'reviewed'))}, null, 2)
+  const edits = over.edits.filter(e => {
+    if (!Object.hasOwn(e,'reviewed')) return true
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed), '校订缺少有效的复核日期')
+    return false
+  })
+  return JSON.stringify({...over, edits}, null, 2)
+}
+
+export function originalOverrideInput(item) {
+  const {path} = item
+  const bytes = regular(path)
+  assert.deepEqual(item, {path, bytes:bytes.length, sha256:sha(bytes)}, '校订文件已变化')
+  assert(bytes.equals(Buffer.from(JSON.stringify(JSON.parse(bytes), null, 2) + '\n')), '校订文件格式与原版不符')
+  const original = Buffer.from(originalOverrides(bytes) + '\n')
+  return {path, bytes:original.length, sha256:sha(original)}
 }
 
 export function verifyBinding(reg, binding, delivery, fresh) {
@@ -213,7 +227,7 @@ export function verifyBinding(reg, binding, delivery, fresh) {
     }, null, 2)
     // Text corrections added after the receipt carry their own review date.
     // Images and their targets live in media.json and stay bound as before.
-    else if (item.path === 'platforms/lga1700/overrides.json') text = originalOverrides(regular(item.path))
+    else if (item.path === 'platforms/lga1700/overrides.json') return originalOverrideInput(item)
     else return item
     const bytes = Buffer.from(text + '\n')
     return {path:item.path, bytes:bytes.length, sha256:sha(bytes)}

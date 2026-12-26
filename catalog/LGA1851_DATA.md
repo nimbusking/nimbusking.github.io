@@ -4,13 +4,13 @@
 
 ## 收录范围
 
-表中品牌链接指向各自的原始记录。每条记录的 `product_page` 指向厂商资料，`manual_en` 和 `manual_zh_cn` 对应手册，`sources` 补充下载页、其他地区规格或拆解。单击查询页的型号即可查看该板的链接。
+表中品牌链接指向各自的原始记录。手册数量包含 [2026-12-25 校订与补充](LGA1851_CORRECTIONS.md)。每条记录的 `product_page` 指向厂商资料，`manual_en` 和 `manual_zh_cn` 对应手册，`sources` 补充下载页、其他地区规格或拆解。单击查询页的型号即可查看该板的链接。
 
 | 品牌 | Z890 | B860 | H810 | Q870 | W880 | 记录数 | 有手册链接 | 主板图 | 后置接口图 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [华硕](platforms/lga1851/asus.json) | 23 | 31 | 16 | 3 | 1 | 74 | 74 | 74 | 71 |
-| [微星](platforms/lga1851/msi.json) | 23 | 23 | 7 | 0 | 2 | 55 | 45 | 55 | 54 |
-| [技嘉](platforms/lga1851/gigabyte.json) | 29 | 39 | 11 | 1 | 1 | 81 | 78 | 30 | 30 |
+| [微星](platforms/lga1851/msi.json) | 23 | 23 | 7 | 0 | 2 | 55 | 50 | 55 | 54 |
+| [技嘉](platforms/lga1851/gigabyte.json) | 29 | 39 | 11 | 1 | 1 | 81 | 80 | 30 | 30 |
 | [华擎](platforms/lga1851/asrock.json) | 18 | 33 | 8 | 1 | 0 | 60 | 60 | 59 | 59 |
 | [七彩虹](platforms/lga1851/colorful.json) | 11 | 12 | 3 | 0 | 0 | 26 | 26 | 26 | 26 |
 | [铭瑄](platforms/lga1851/maxsun.json) | 10 | 12 | 7 | 0 | 0 | 29 | 13 | 29 | 26 |
@@ -19,7 +19,7 @@
 | [恩杰](platforms/lga1851/nzxt.json) | 2 | 0 | 0 | 0 | 0 | 2 | 2 | 2 | 2 |
 | [ASRock Rack](platforms/lga1851/asrockrack.json) | 1 | 0 | 0 | 0 | 5 | 6 | 6 | 0 | 0 |
 | [精英](platforms/lga1851/ecs.json) | 1 | 2 | 4 | 1 | 0 | 8 | 0 | 0 | 0 |
-| 合计 | 123 | 156 | 59 | 6 | 9 | 353 | 304 | 287 | 280 |
+| 合计 | 123 | 156 | 59 | 6 | 9 | 353 | 311 | 287 | 280 |
 
 ## 图片浏览
 
@@ -37,11 +37,13 @@
 3. 对有冲突的参数保留依据。例如铭瑄 [MS-B860M I-CAFE 5G](https://www.maxsun.com.cn/2025/0410/6455.html) 双语手册中英文总数有出入，中文规格、英文接口明细与内部接头表均指向 2 个 SATA，记录为 2 并附注。
 4. 厂商未写明的 PWM 型号只在有对应拆解证据时补入，如 [ROG MAXIMUS Z890 HERO](https://unikoshardware.com/2024/10/rog-maximus-z890-hero-review.html) 和 [MAG Z890 TOMAHAWK WIFI](https://tech4gamers.com/msi-mag-z890-tomahawk-wifi-review/)。样板可能与其他批次不同。供电组合不能直接推算实际相数或倍相方式。
 
-353 条都有厂商资料、内存槽数、全长 PCIe 槽数、M.2 数量与布局、SATA 数及有线网络信息。253 条列有英文手册，269 条列有简中手册，两种语言有重叠。部分七彩虹、铭瑄的手册直链未能直接下载，可从对应产品支持页进入。部分控制器型号、相数和接头朝向等缺少足够依据。字段缺值在详情中显示“未提供”，不能由此认定没有该功能。
+353 条都有厂商资料、内存槽数、全长 PCIe 槽数、M.2 数量与布局、SATA 数及有线网络信息。265 条列有英文手册，277 条列有简中手册，两种语言有重叠。部分七彩虹、铭瑄的手册直链未能直接下载，可从对应产品支持页进入。部分控制器型号、相数和接头朝向等缺少足够依据。字段缺值在详情中显示“未提供”，不能由此认定没有该功能。
 
 ## 后续更新
 
-修改 [平台数据目录](platforms/lga1851/) 的品牌 JSON，无需工作簿。只填有资料支撑的字段，沿用 [LGA1700 字段定义](platforms/lga1700/fields.json) 中的 64 个公开字段。更新 [catalog.json](platforms/lga1851/catalog.json) 中的日期、品牌数量和来源域名。新增型号在 [identities.json](platforms/lga1851/identities.json) 分配新编号，键由品牌和规范化型号组成，更正名称时沿用原编号，停用编号不再分配。同步核对[平台测试](tests/lga1851.test.mjs)与[浏览器测试](tests/site.spec.ts)中的数量和样例。
+同版校订追加到 [overrides.json](platforms/lga1851/overrides.json)，由构建工具按编号叠加。原始品牌资料与身份表保持不变。运行 `node catalog/tools/corrections.mjs --platform lga1851` 更新校订记录。
+
+换版时修改 [平台数据目录](platforms/lga1851/) 的品牌 JSON，无需工作簿。只填有资料支撑的字段，沿用 [LGA1700 字段定义](platforms/lga1700/fields.json) 中的 64 个公开字段。更新 [catalog.json](platforms/lga1851/catalog.json) 中的日期、品牌数量和来源域名。新增型号在 [identities.json](platforms/lga1851/identities.json) 分配新编号，键由品牌和规范化型号组成，更正名称时沿用原编号，停用编号不再分配。同步核对[平台测试](tests/lga1851.test.mjs)与[浏览器测试](tests/site.spec.ts)中的数量和样例。
 
 ## 图片整理和发布
 

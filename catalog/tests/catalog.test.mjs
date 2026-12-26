@@ -13,9 +13,10 @@ test('黄金数据与板载数量', () => {
   assert.equal(data.boards.length, 479)
   assert.equal(Object.keys(counts.brand).length, 12)
   assert.equal(Object.keys(counts.chipset).length, 7)
-  assert.deepEqual(counts.memory, { DDR5: 256, DDR4: 223 })
+  assert.deepEqual(counts.memory, { DDR5: 259, DDR4: 220 })
+  for (const n of [129, 353, 367]) assert.equal(val(at(n), 'memory_type'), 'DDR5')
   for (const n of [147, 152, 159, 331]) assert.equal(val(at(n), 'memory_type'), 'DDR4')
-  assert.deepEqual(counts.wifi, { onboard: 211, optional: 101, none: 7, unknown: 108, versions: 52 })
+  assert.deepEqual(counts.wifi, { onboard: 211, optional: 101, none: 103, unknown: 12, versions: 52 })
   assert.equal(at(272).normalized.wifi, 'optional')
   assert.equal(at(304).normalized.wifi, 'unknown')
   assert.match(val(at(259), 'model'), /TX Gaming/)
@@ -23,7 +24,7 @@ test('黄金数据与板载数量', () => {
   assert.deepEqual(at(42).normalized.rear_usb_total, { a: 9, c: 3 })
   assert.deepEqual(at(116).normalized.rear_usb_total, { a: 4, c: 0 })
   for (const n of [119, 276]) assert.equal(val(at(n), 'rear_usb_c'), 'X')
-  assert.equal(counts.pcbMin[0], 429)
+  assert.equal(counts.pcbMin[0], 430)
   assert.deepEqual(
     [2, 3, 4, 5].map((x) => counts.m2Min[x]),
     [403, 232, 120, 37],
@@ -56,7 +57,8 @@ test('搜索别名、组合与列范围', () => {
   )
   for (const desc of [true, false]) {
     const result = query({ ...initial(), sort: 'pcb_layers', desc }).result
-    assert(result.slice(429).every((b) => b.normalized.pcb_layers.value === null))
+    assert(result.slice(0, 430).every((b) => Number.isInteger(b.normalized.pcb_layers.value)))
+    assert(result.slice(430).every((b) => b.normalized.pcb_layers.value === null))
     assert.equal(result[0].raw.pcb_layers, desc ? 14 : 4)
   }
 })

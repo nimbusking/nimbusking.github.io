@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { platforms, sha } from './data.mjs'
-import { base, cacheControl, digest, evidence, registry, verifyBinding, regular } from './media-plan.mjs'
+import { base, cacheControl, digest, evidence, originalOverrideInput, registry, verifyBinding, regular } from './media-plan.mjs'
 
 const hex = /^[a-f0-9]{64}$/
 const utc = value => {
@@ -46,8 +46,21 @@ export function localReceipt(plan, objects, times, verifiedAtUtc = new Date().to
       cacheControl, publicVerified:true, storeVerified:true}))}
 }
 
+// Only the two pre-audit plans need their original text inputs reconstructed.
+// New activations and subsequent plans still bind every JSON file verbatim.
+const preAudit = {
+  am5: 'c38cb722f66cc7eb773ea890f0be414cdc6dfaf228215f375850cc02b768355d',
+  lga1851: 'ed62cf5cecdef853d5f3eda4f801424497451306074c8ae0479af2f14f327cab'
+}
+
 export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
-  assert.deepEqual(plan, localPlan(reg, slug, parent, fresh ? toolDigest() : plan.toolSha256), '本机图集计划与输入不符')
+  const current = localPlan(reg, slug, parent, fresh ? toolDigest() : plan.toolSha256)
+  if (!fresh && digest(plan) === preAudit[slug]) {
+    const path = 'platforms/' + slug + '/overrides.json'
+    if (slug === 'lga1851') current.inputs = current.inputs.filter(i => i.path !== path)
+    else current.inputs = current.inputs.map(i => i.path === path ? originalOverrideInput(i) : i)
+  }
+  assert.deepEqual(plan, current, '本机图集计划与输入不符')
   const { times, verifiedAtUtc } = receipt
   const finish = utc(verifiedAtUtc)
   assert(Array.isArray(times) && times.length === reg.objects.length && times.length > 0)

@@ -1,3 +1,4 @@
+import { evidenceHosts, lga1700LinkHosts } from './review-hosts.ts'
 import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
 
 export type Value = number | string | null
@@ -61,7 +62,7 @@ export type Board = {
   links: Record<string, { url: string; source: string }>
   sources?: string[]
   issues: Record<string, string>
-  edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean }>
+  edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean; note?: string }>
   media?: Record<string, Picture>
   normalized: Record<string, string | { value: number | null; status: string; onCard?: number }>
 }
@@ -196,8 +197,9 @@ export function initial(cpu?: CpuProfile): State {
   }
 }
 export function val(b: Board, k: string) {
-  if (b.links[k]) return b.raw[k]
   const edit = b.edits?.[k]
+  if (b.links[k] && (!edit || edit.value === b.links[k].url))
+    return b.raw[k] ?? (k === 'manual_en' ? '英文手册' : k === 'manual_zh_cn' ? '简体中文手册' : '查看资料')
   if (edit) return edit.value
   const parts = b.runs?.[k]
   return parts ? effectiveText(parts) : b.raw[k]
@@ -215,6 +217,7 @@ export const fieldNotes = (source: Data['source'], key: string) =>
 // The AM5 sheet counts some bundled DIMM modules in the base M.2 total.
 // Its separately listed "by card" maximum never enters numeric filtering.
 export function quantityNote(b: Board, k: string) {
+  if (b.edits?.[k]?.note) return b.edits[k].note
   if (!b.profile) return ''
   if (k === 'm2_count' && String(val(b, 'm2_layout')).includes('DIMM_1&2位于附赠Gen-Z.2 Card上'))
     return '基础数含配套 Gen-Z.2 卡'
@@ -227,7 +230,7 @@ export function show(b: Board, k: string) {
   if (k === 'wifi') return wireless[String(b.normalized.wifi)]
   const n = b.normalized[k]
   const note = quantityNote(b, k)
-  if (note && k === 'sata_count') return note
+  if (note && k === 'sata_count' && typeof n === 'object' && n.value === null) return note
   if (typeof n === 'object' && n && 'value' in n && n.value !== null)
     return String(n.value) + (n.status === 'conditional' || b.notes[k] ? '*' : '') + (note ? '（' + note + '）' : '')
   const text = val(b, k) ?? '未提供'
@@ -294,11 +297,13 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
 function validateIntel(data: Data, hosts: string[]) {
   const vendor = data.platform === 'lga1851'
   const id = new RegExp('^' + data.platform + '-[0-9]{6}$')
-  const url = (s: string) => {
+  const reviewed = [...hosts, ...(vendor ? evidenceHosts.lga1851 : evidenceHosts.lga1700)]
+  const url = (s: string, allowed = hosts) => {
     const u = new URL(s)
+    const legacy = !vendor && hosts.includes(u.hostname)
     if (
-      !(vendor ? ['https:'] : ['https:', 'http:']).includes(u.protocol) ||
-      !hosts.includes(u.hostname) ||
+      !(u.protocol === 'https:' || (legacy && u.protocol === 'http:')) ||
+      !allowed.includes(u.hostname) ||
       u.username ||
       u.password ||
       (u.port && u.host !== 'download.maxsun.com.cn:8443') ||
@@ -316,9 +321,12 @@ function validateIntel(data: Data, hosts: string[]) {
       !data.aliases.brands[String(b.normalized.brand)]
     )
       throw Error('记录不完整')
-    Object.values(b.links).forEach((l) => url(l.url))
-    b.sources?.forEach(url)
-    Object.values(b.edits || {}).forEach((e) => url(e.evidence))
+    for (const [key, ref] of Object.entries(b.links)) {
+      const corrected = !vendor && ref.source === 'review' && b.edits?.[key]
+      url(ref.url, corrected ? lga1700LinkHosts(hosts, key) : hosts)
+    }
+    b.sources?.forEach(s => url(s))
+    Object.values(b.edits || {}).forEach((e) => url(e.evidence, reviewed))
   }
 }
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
@@ -526,12 +534,17 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     const k = f.key
     if (f.role === 'reference') {
       const links = [b.links[k]?.url, ...(k === 'product_page' ? b.sources ?? [] : [])].filter(Boolean)
+      if (b.edits?.[k] && b.edits[k].value !== b.links[k]?.url) links.unshift(String(val(b, k)))
       return links.join('\n') || b.issues[k] || '未提供'
     }
     const details = [b.issues[k], quantityNote(b, k)]
     if (source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
-      if (b.edits?.[k]) details.push(b.edits[k].reason)
+      const edit = b.edits?.[k]
+      if (edit) {
+        if (edit.note && edit.reason.includes(edit.note)) details[1] = ''
+        details.push(edit.reason)
+      }
     }
     const note = details.filter(Boolean).join('。')
     return note ? (val(b, k) ?? '未提供') + '（' + note + '）' : val(b, k)

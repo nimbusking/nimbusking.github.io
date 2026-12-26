@@ -1,3 +1,5 @@
+import { applyReviewed } from './reviewed.mjs'
+import { evidenceHosts } from '../src/review-hosts.ts'
 import assert from 'node:assert/strict'
 
 // Only the column definitions are shared with the spreadsheet. Each fact
@@ -9,7 +11,9 @@ export function build1851({ get, fields, name, safe, sha, count, quantity }) {
   const aliases = { brands: {}, forms, series }
   const boards = [], seen = new Set(), inputs = {}
   const references = { product_page: '厂商资料', manual_en: '英文手册', manual_zh_cn: '简体中文手册' }
-  const keys = new Set(fields.map(f => f.key))
+  const overrides = get('overrides')
+  const edits = Map.groupBy(overrides.edits, e => e.id)
+  const keys = new Map(fields.map(f => [f.key, f]))
   assert.equal(keys.size, 64)
   assert.equal(new Set(fields.map(f => f.group)).size, 13)
   for (const [brand, vendor] of Object.entries(vendors)) {
@@ -51,35 +55,45 @@ export function build1851({ get, fields, name, safe, sha, count, quantity }) {
         assert(keys.has(k) && typeof text === 'string' && text.trim(), key)
         annotations[k] = [{ cell: '规格', text }]
       }
+      const id = 'lga1851-' + String(serial).padStart(6, '0')
+      const board = { id, row: serial, raw, notes: annotations, links, issues: {}, ...(sources.length && { sources }) }
+      const effective = { ...raw }
+      for (const e of edits.get(id) ?? []) {
+        safe(e.evidence, [...vendor.hosts, ...evidenceHosts.lga1851])
+        applyReviewed(board, keys.get(e.key), e, verify)
+        if (!links[e.key]) effective[e.key] = e.after
+      }
+      edits.delete(id)
+      const wireless = effective.wifi
+      assert(!wireless || /^(?:OPT|NONE$|\d+ versions)|Wi-Fi/.test(wireless), key)
       const normalized = {
         brand, chipset, form: forms[form_factor], memory: memory_type,
         slots: String(dimm_slots),
-        wifi: !wifi ? 'unknown' : wifi.startsWith('OPT') ? 'optional' : wifi === 'NONE' ? 'none'
-          : /^\d+ versions/.test(wifi) ? 'versions' : 'onboard',
-        pcb_layers: raw.pcb_layers === null ? quantity(null, 'missing') : quantity(raw.pcb_layers),
+        wifi: !wireless ? 'unknown' : wireless.startsWith('OPT') ? 'optional' : wireless === 'NONE' ? 'none'
+          : /^\d+ versions/.test(wireless) ? 'versions' : 'onboard',
+        pcb_layers: effective.pcb_layers === null ? quantity(null, 'missing') : quantity(effective.pcb_layers),
       }
-      const usb = /^(\d+)A(?:(\d+)C)?$/.exec(raw.rear_usb_total)
+      const usb = /^(\d+)A(?:(\d+)C)?$/.exec(effective.rear_usb_total)
       if (usb) {
-        const ports = [raw.rear_usb_a_10g, raw.rear_usb_a_5g, raw.rear_usb_a_480m]
+        const ports = [effective.rear_usb_a_10g, effective.rear_usb_a_5g, effective.rear_usb_a_480m]
         if (ports.every(n => Number.isInteger(n) || n === 'X')) {
           assert.equal(ports.reduce((sum, n) => sum + (n === 'X' ? 0 : n), 0), +usb[1], key)
         }
         normalized.rear_usb_total = { a: +usb[1], c: +(usb[2] || 0) }
       }
       for (const k of ['m2_count', 'sata_count', 'pcie_x16_count']) {
-        normalized[k] = raw[k] === null ? quantity(null, 'missing') : count(raw[k], k === 'm2_count')
+        normalized[k] = effective[k] === null ? quantity(null, 'missing') : count(effective[k], k === 'm2_count')
         if (notes[k] && normalized[k].value !== null) normalized[k].status = 'conditional'
       }
-      boards.push({
-        id: 'lga1851-' + String(serial).padStart(6, '0'), row: serial, raw, normalized,
-        notes: annotations, links, issues: {}, ...(sources.length && { sources }),
-      })
+      boards.push({ ...board, normalized })
     }
   }
   assert.equal(new Set(Object.values(identities)).size, Object.keys(identities).length, '编号重复')
   const hosts = [...new Set(Object.values(vendors).flatMap(v => v.hosts))]
   const source = { attribution: '厂商公开规格与手册', asOf, kind: 'vendor',
     sha256: sha(JSON.stringify({ inputs, identities, catalog, fields })) }
+  assert.equal(edits.size, 0, '校订身份不符')
+  assert.equal(overrides.sha256, source.sha256, '校订与品牌资料版本不匹配')
   return { schemaVersion: 1, platform: 'lga1851', name, source, aliases, fields, hosts, boards }
 }
 

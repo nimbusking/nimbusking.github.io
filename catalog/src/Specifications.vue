@@ -5,6 +5,11 @@ import { equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRol
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
+function reviewLabel(b: Board, f: Field) {
+  const edit = b.edits![f.key]
+  const label = !edit.changed ? '已核对' : b.raw[f.key] === null || edit.fill ? '补充' : '校订'
+  return props.source.kind === 'vendor' ? label : f.col + b.row + ' ' + label
+}
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
   for (const f of props.fields) {
@@ -298,8 +303,8 @@ function shortcuts(e: KeyboardEvent) {
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>
             </details>
             <details v-if="b.edits?.[f.key]">
-              <summary>{{ f.col }}{{ b.row }} {{ b.edits[f.key].changed ? '校订' : '已核对' }}</summary>
-              <div v-if="f.role !== 'reference'">原值 · {{ b.raw[f.key] ?? '空白' }}</div>
+              <summary>{{ reviewLabel(b, f) }}</summary>
+              <div class="mb-value">原值 · {{ b.raw[f.key] ?? '空白' }}</div>
               {{ b.edits[f.key].reason }}
               <a :href="b.edits[f.key].evidence" target="_blank" rel="noopener noreferrer">核对依据 ↗</a>
             </details>

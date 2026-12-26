@@ -48,6 +48,61 @@ test('增补的文字校订不影响图片收据，改动原有条目仍被拦�
   }
 })
 
+test('AM5 历史校订表只有空数组，保留摘要和所有未带日期的内容', () => {
+  const plan = evidence('plans','c38cb722f66cc7eb773ea890f0be414cdc6dfaf228215f375850cc02b768355d')
+  const path = 'platforms/am5/overrides.json'
+  const locked = plan.inputs.find(i=>i.path===path)
+  const over = JSON.parse(regular(path))
+  const hash = value => sha(originalOverrides(JSON.stringify(value)) + '\n')
+  const edit = {id:'am5-000001', key:'manual_en', after:'X'}
+  assert.equal(hash({...over,edits:[...over.edits,{...edit,reviewed:'2026-12-25'}]}),locked.sha256)
+  assert.notEqual(hash({...over,sha256:sha('other')}),locked.sha256)
+  assert.notEqual(hash({...over,edits:[edit]}),locked.sha256)
+  assert.throws(()=>hash({...over,edits:[{...edit,reviewed:''}]}),/复核日期/)
+  // Exercise a non-empty original too. Re-dating an old edit deletes it from
+  // the reconstructed input, so neither the date nor a value change can pass.
+  const baseline = hash({...over,edits:[edit]})
+  for (const edits of [[],[{...edit,after:'Y'}],[{...edit,reviewed:'2026-12-25'}]])
+    assert.notEqual(hash({...over,edits}),baseline)
+})
+
+for (const slug of ['lga1700','am5','lga1851']) test(slug + ' 原始记录、身份表和图集输入仍逐字节绑定', () => {
+  const binding = bindings(JSON.parse(regular('release.json')))[slug]
+  const plan = evidence('plans',binding.planSha256)
+  const receipt = evidence('receipts',binding.receiptSha256)
+  const reg = registry([slug],binding.receiptSha256)
+  const check = inputs => slug === 'lga1700'
+    ? verifyBinding({...reg,inputs},binding,'remote',false)
+    : checkLocal(receipt,plan,{...reg,inputs},slug,binding.parentReleaseSha256,false)
+  check(reg.inputs)
+  const dir = 'platforms/' + slug + '/'
+  const file = dir + (slug === 'lga1851' ? 'asus.json' : 'source.json')
+  const input = (path,bytes) => ({path, bytes:Buffer.byteLength(bytes), sha256:sha(bytes)})
+  const replace = (path,bytes) => reg.inputs.map(i=>i.path===path ? input(path,bytes) : i)
+  for (const change of [
+    rows => (rows[0].raw ?? rows[0]).brand = 'X',
+    rows => rows[0].reviewed = '2026-12-25',
+    rows => rows.shift()
+  ]) {
+    const data = JSON.parse(regular(file))
+    change(data.rows ?? data)
+    assert.throws(()=>check(replace(file,JSON.stringify(data))))
+  }
+  for (const path of [file,dir+'identities.json',dir+'media.json']) {
+    assert.throws(()=>check(replace(path,regular(path) + ' ')))
+    assert.throws(()=>check(reg.inputs.filter(i=>i.path!==path)))
+  }
+  assert.throws(()=>check([...reg.inputs,input(dir+'other.json','{}')]))
+  const overrides = dir+'overrides.json'
+  if (slug === 'lga1851') {
+    assert(!plan.inputs.some(i=>i.path===overrides))
+    check([...reg.inputs.filter(i=>i.path!==overrides),input(overrides,'{"edits":[]}')])
+  } else {
+    assert.throws(()=>check(replace(overrides,'{}')))
+    assert.throws(()=>check(reg.inputs.filter(i=>i.path!==overrides)))
+  }
+})
+
 test('新收据绑定完整对象、关系、平台、核验时窗、父清单和两端结果', () => {
   const parent = sha('reviewed parent')
   const reg = {refs:[{slug:'am5',profile:'phoenix2',target:'am5-000261'}],

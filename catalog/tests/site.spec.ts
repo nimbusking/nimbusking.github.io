@@ -116,9 +116,9 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
   expect(content.charCodeAt(0)).toBe(65279)
   expect(content.split('\r\n').length).toBe(127)
   for (const [key, n] of [
-    ['memory-DDR5', 69],
-    ['form-matx', 54],
-    ['slots-4', 31],
+    ['memory-DDR5', 72],
+    ['form-matx', 56],
+    ['slots-4', 32],
     ['brand-asus', 8],
   ] as const) {
     await click(page, key)
@@ -725,4 +725,25 @@ test('LGA1851 画廊按需加载，放大、切换图种和缺图降级', async 
   await expect(app.locator('[data-count]')).toHaveText('共 8 条')
   await expect(app.getByText(/暂无核准图片/)).toHaveCount(8)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+})
+
+test('手册校订合并标签与跳转，厂商资料补充无表格行号', async ({ page }) => {
+  const manual = page.locator('[data-field=manual_zh_cn] td')
+  await page.goto(home + '?v=1&view=detail&id=lga1700-000070')
+  await expect(manual.locator(':scope > a')).toHaveText('第一版 2022年7月 C20536 ↗')
+  await expect(manual.locator(':scope > a')).toHaveAttribute('href', /C20536_.*\.pdf$/)
+  await manual.locator('summary').click()
+  await expect(manual.getByText('原值 · 第一版 2022年7月 C20785')).toBeVisible()
+  await expect(manual.getByText('核对依据 ↗')).toHaveAttribute('href', /C20536_.*\.pdf$/)
+  await page.goto(home + '?v=1&view=detail&id=lga1700-000033')
+  await expect(manual.locator(':scope > a')).toHaveText('第一版 2023年10月 C22500 ↗')
+  await expect(manual.locator(':scope > a')).toHaveAttribute('href', /^https:\/\/dlcdnets\.asus\.com\.cn\/.*\/C22500_.*\.pdf$/)
+  await manual.getByText('BW44 校订').click()
+  await expect(manual.getByText('原值 · 第一版 2023年9月 C22500')).toBeVisible()
+  await page.goto('/motherboard/lga1851/?v=1&view=detail&id=lga1851-000097')
+  await expect(manual.locator(':scope > a')).toHaveText('简体中文手册 ↗')
+  await expect(manual.locator(':scope > a')).toHaveAttribute('href', /PROZ890-SWIFI6EWHITE_SChinese\.pdf$/)
+  await manual.getByText('补充', { exact: true }).click()
+  await expect(manual.getByText('原值 · 空白')).toBeVisible()
+  await expect(manual.getByText('核对依据 ↗')).toHaveAttribute('href', /PROZ890-SWIFI6EWHITE_SChinese\.pdf$/)
 })

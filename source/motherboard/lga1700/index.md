@@ -9,9 +9,9 @@ description: 筛选主板型号，查看接口、供电、扩展槽和规格说�
 
 {% raw %}
 <link rel="stylesheet" href="/motherboard/static/assets/main-1xMCxjdR.css">
-<div id="mb-catalog" data-platform="lga1700" data-src="/motherboard/static/data/lga1700.9b7fae36a2ebb7c7.json">
+<div id="mb-catalog" data-platform="lga1700" data-src="/motherboard/static/data/lga1700.156c9bbf9e3fdb7f.json">
   Intel LGA1700 主板参数查询 · Andyskiwis 整理。<br>原表于 2024-10-09 停更。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/motherboard/static/assets/main-Buiv9CL8.js"></script>
+<script type="module" src="/motherboard/static/assets/main-g0lRDtGd.js"></script>
 {% endraw %}
