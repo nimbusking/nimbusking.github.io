@@ -31,3 +31,9 @@ npm run release -- --platform lga1200 --media off
 npm run check:release
 python3 tools/verify-legacy.py lga1200
 ```
+
+## 图片
+
+[查看图集](https://nimbusk.cc/motherboard/lga1200/?v=1&gallery=1)。359 款有图，其中 332 款主板图和后置接口图齐全。691 处引用对应 683 张无损大图。
+
+收录范围、来源要求和生成方法与 [LGA1151 300 系](LGA1151_300_DATA.md#图片)相同，清单在[图集清单](platforms/lga1200/media.json)。
