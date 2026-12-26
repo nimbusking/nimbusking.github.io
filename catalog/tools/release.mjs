@@ -115,7 +115,7 @@ function validate(dir, r) {
   const size = (re) => Object.entries(files).reduce((n, [k, v]) => n + (re.test(k) ? v.bytes : 0), 0)
   assert(size(/\.webp$/) <= 600000000, '图集超限')
   for (const [k, v] of Object.entries(files)) {
-    if (k.endsWith('.json')) assert(v.bytes <= 2500000 && k.endsWith(v.sha256.slice(0, 16) + '.json'))
+    if (k.endsWith('.json')) assert(v.bytes <= 2600000 && k.endsWith(v.sha256.slice(0, 16) + '.json'))
     if (k.endsWith('.webp')) assert(k.endsWith(v.sha256.slice(0, 24) + '.webp'))
     if (k.endsWith('.md')) {
       const page = fs.readFileSync(path.join(dir, k), 'utf8')

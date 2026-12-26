@@ -35,7 +35,7 @@
 
 ## 维护
 
-品牌文件保留验收参数、批注、出处和机器值。沿用 64 项字段和[五项补充定义](platforms/legacy-fields.json)，全平台均无值、链接或批注的 9 项隐藏，展示 60 项。本站不发布 AM4 图片。华硕 PRIME A520M2 FPT-CSM 板上有 6 个 DDR4 插槽，最多同时使用 4 条，安装时须按手册选择组合。
+品牌文件保留验收参数、批注、出处和机器值。沿用 64 项字段和[五项补充定义](platforms/legacy-fields.json)，全平台均无值、链接或批注的 9 项隐藏，展示 60 项。华硕 PRIME A520M2 FPT-CSM 板上有 6 个 DDR4 插槽，最多同时使用 4 条，安装时须按手册选择组合。
 
 [身份表](platforms/am4/identities.json)保留已分配编号。[证据表](platforms/am4/evidence.json)按公开编号查 members，再按各版清单键查 proofs。数字下标对应 quotes 中的厂商地址及引文，image 指向图片依据。20,991 条去重引文及图证留在仓库。
 
@@ -47,3 +47,9 @@ npm run release -- --platform am4 --media off
 npm run check:release
 python3 tools/verify-legacy.py am4
 ```
+
+## 图片
+
+[查看图集](https://nimbusk.cc/motherboard/am4/?v=1&gallery=1)。457 款有图，其中 430 款主板图和后置接口图齐全。887 处引用对应 861 张无损大图。
+
+收录范围、来源要求和生成方法与 [LGA1151 300 系](LGA1151_300_DATA.md#图片)相同，清单在[图集清单](platforms/am4/media.json)。

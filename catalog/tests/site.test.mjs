@@ -90,23 +90,23 @@ test('旧快照无 legacy 仍有效，新的物理归属不得重复', () => {
 test('容量恰好达标通过，站点、主板图、单份 JSON、当前 JS + CSS 各超一字节拒绝', () => {
   const files = {
     'motherboard/static/images/large.webp': { bytes: 600000000 },
-    'motherboard/static/data/one.json': { bytes: 2500000 },
+    'motherboard/static/data/one.json': { bytes: 2600000 },
     'motherboard/static/assets/app.js': { bytes: 450000 },
     'motherboard/static/assets/style.css': { bytes: 50000 },
     'motherboard/static/assets/legacy.js': { bytes: 100000 },
-    'post/abc/image.webp': { bytes: 296900000 },
+    'post/abc/image.webp': { bytes: 296800000 },
   }
   const release = { current: { 'static/assets/app.js': {}, 'static/assets/style.css': {} } }
   const measured = sizes(files, release)
   assert.equal(measured.bytes, 900000000)
-  assert.equal(measured.siteWebp, 896900000)
+  assert.equal(measured.siteWebp, 896800000)
   assert.equal(measured.catalogWebp, 600000000)
   assert.equal(measured.scriptStyle, 500000)
   const over = (key, limit, message) => assert.throws(() =>
     sizes({ [key]: { bytes: limit + 1 } }, release), message)
   over('index.html', 900000000, /站点超限/)
   over('motherboard/static/images/large.webp', 600000000, /图集超限/)
-  over('motherboard/static/data/one.json', 2500000, /JSON 超限/)
+  over('motherboard/static/data/one.json', 2600000, /JSON 超限/)
   over('motherboard/static/assets/app.js', 500000, /脚本与样式超限/)
 })
 
