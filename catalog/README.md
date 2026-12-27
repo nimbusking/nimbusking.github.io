@@ -2,6 +2,8 @@
 
 [LGA1151（100 / 200 系）收录、处理器筛选与核对](LGA1151_DATA.md) · [LGA1151（300 系）收录、处理器筛选与核对](LGA1151_300_DATA.md) · [LGA1200 收录、处理器筛选与核对](LGA1200_DATA.md) · [AM4 收录、处理器筛选与核对](AM4_DATA.md)
 
+[LGA1700 收录范围与未收清单](LGA1700_DATA.md)
+
 [LGA1851 收录范围、公开资料与更新流程](LGA1851_DATA.md) · [LGA1851 校订记录](LGA1851_CORRECTIONS.md)
 
 [校订与图片纠偏记录](CORRECTIONS.md) · [逐图核对](IMAGE_REVIEW.md) · [本地验收结果](VERIFICATION.md) · [OpenSpec](../openspec/changes/add-motherboard-catalog/proposal.md)
@@ -61,6 +63,34 @@ CATALOG_BASE=0c6e8bf54a72e7eea382aabc8ab07181218f7a5d node catalog/tools/audit_d
 ```
 
 核对本次修正前的图片计划时，LGA1700 和 AM5 先剔除带复核日期的校订，再核对原始摘要。LGA1851 只排除计划中尚不存在的校订文件。新图集计划仍锁定全部平台 JSON。
+
+## 2026-12-26 厂商资料补录
+
+本地候选包含 LGA1700 1,172 款、LGA1851 374 条。AM5 按 Raphael、Phoenix 1、Phoenix 2 分别显示 734、676、676 条。补录数据和续排编号在各平台的 `added/` 下。重新导入时保留该目录的 identities.json，停用的编号不会重新分配。原表、原厂商文件和已上线的媒体收据独立校验。
+
+三个平台共补录 1,299 款，按处理器视图展开为 2,461 条。依据厂商官网规格、手册、产品指南和实物图片交叉核对。技嘉和七彩虹本轮新增 306 条图片绑定。补录层共 2,473 条绑定，48 款暂无图片，29 款有一张图片，1,222 款同时有主板图和背板图。
+
+在 catalog 目录运行以下命令，D 指向只读采集目录。只导入 LGA1700 的 B、C 两组时给导入命令加 `--lines bc`，之后去掉参数即可补齐。原表单独校验，原有行与补录行保存在同一个普通 JSON 数组中，页面校验摘要后直接读取。
+
+```sh
+python3 tools/gap_media.py "$D"
+python3 tools/import_gap.py "$D" --media
+python3 tools/import_gap.py "$D" --media --check
+node tools/gap-plan.mjs
+node tools/preview.mjs
+npm run check:site -- --preview
+CHROME_BIN=/usr/bin/google-chrome npm run test:e2e
+```
+
+缩略图放在各平台 images 目录。无损大图不入库，转码后在本地 .work/gap/images，备份在仓库外 `gap-media-<平台>` 的 originals 与 images。预览在 .work 下独立构建。
+
+补录图片与原有图片共用一份平台收据，上传命令会同时核对两部分。LGA1700、AM5、LGA1851 须先基于同一份父清单分别取得收据并公开复验，再一次激活。
+
+```bash
+npm --prefix catalog run release -- --platform am5,lga1700,lga1851 --media approved --delivery remote --receipt "$K1,$K2,$K3"
+```
+
+补录前的凭证保留在 `media/`，测试继续用它们核对原有数据和图片。
 
 ## Intel LGA1700 校订与更新原表
 

@@ -5,9 +5,10 @@ import { root, read, sha } from '../tools/data.mjs'
 import { digest, registry, register, makePlan, checkReceipt, receiptHeader, cacheControl,
   regular, legacyIndex, sourceFile, verifyBinding } from '../tools/media-plan.mjs'
 
-import { bindings } from '../tools/media-bindings.mjs'
+import { originalBindings } from './original-bindings.mjs'
 const release = read('release')
-const active = bindings(release).lga1700
+// 归档凭证只对应原有图片，补录图片由现行收据另行核对。
+const active = originalBindings.lga1700
 // With images switched off, exercise the frozen registry without accessing
 // the retired full-size files. This never activates the archived receipt.
 const historical = 'a918ebc2ea4d5ccb301b37a1371b85975fed6d98f62f7472477c0617197cc18b'

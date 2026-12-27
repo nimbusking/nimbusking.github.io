@@ -209,7 +209,7 @@ function shortcuts(e: KeyboardEvent) {
             </button>
             <strong v-else>{{ val(b, 'model') }}</strong>
             <div class="mb-muted">
-              {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
+              {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="b.added">厂商资料补录 · 2026-12-26 核对 · </template><template v-else-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
             </div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
@@ -304,7 +304,7 @@ function shortcuts(e: KeyboardEvent) {
               {{ s.cell }} 原表附注，待核对 · {{ s.text }}
             </div>
             <div v-if="b.issues[f.key]" class="mb-alert">{{ f.col }}{{ b.row }} · {{ b.issues[f.key] }}</div>
-            <details v-for="n in b.notes[f.key]" :key="n.cell" :open="source.kind === 'vendor'">
+            <details v-for="n in b.notes[f.key]" :key="n.cell" :open="b.added || source.kind === 'vendor'">
               <summary>{{ n.cell }} 批注</summary>
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>
             </details>

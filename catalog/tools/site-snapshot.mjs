@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-import { platforms, sha } from './data.mjs'
+import { platforms, sha, platformJsonLimit } from './data.mjs'
 import { candidates, isPostAssetURL } from './site-posts.mjs'
 
 // Only these files share a review range with the catalog. The article
@@ -57,7 +57,7 @@ export function sizes(files, release) {
     if (/\.webp$/i.test(key)) siteWebp += file.bytes
     if (!key.startsWith(prefix)) continue
     if (key.endsWith('.webp')) catalogWebp += file.bytes
-    if (key.endsWith('.json')) assert(file.bytes <= 2600000, '平台 JSON 超限 ' + key)
+    if (key.endsWith('.json')) assert(file.bytes <= platformJsonLimit(key), '平台 JSON 超限 ' + key)
     if (/\.(?:css|js)$/.test(key) && release.current[key.slice(prefix.length)]) scriptStyle += file.bytes
   }
   assert(bytes <= 900000000, '站点超限')

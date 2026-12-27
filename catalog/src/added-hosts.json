@@ -1,0 +1,151 @@
+{
+  "am5": {
+    "asrock": [
+      "asrock.com",
+      "download.asrock.com",
+      "www.asrock.com",
+      "www.asrockchina.com.cn"
+    ],
+    "asus": [
+      "dlcdnets.asus.com",
+      "rog.asus.com",
+      "rog.asus.com.cn",
+      "www.asus.com"
+    ],
+    "biostar": [
+      "www.biostar-europe.com"
+    ],
+    "colorful": [
+      "www.colorful.cn"
+    ],
+    "ecs": [
+      "campaign.ecs.com.tw"
+    ],
+    "galaxy": [
+      "www.szgalaxy.com"
+    ],
+    "gigabyte": [
+      "download.gigabyte.com",
+      "www.gigabyte.com"
+    ],
+    "jingyue": [
+      "www.jginyue.com.cn"
+    ],
+    "maxsun": [
+      "www.maxsun.com",
+      "www.maxsun.com.cn"
+    ],
+    "msi": [
+      "download-2.msi.com",
+      "download.msi.cn",
+      "us.msi.com",
+      "www.msi.cn",
+      "www.msi.com"
+    ],
+    "nzxt": [
+      "cdn-g.nzxt.com",
+      "support.nzxt.com"
+    ],
+    "onda": [
+      "www.onda.cn"
+    ],
+    "sapphire": [
+      "cdn.sapphiretech.global",
+      "www.sapphiretech.com"
+    ],
+    "soyo": [
+      "www.soyocn.net"
+    ]
+  },
+  "lga1700": {
+    "asrock": [
+      "asrock.com",
+      "download.asrock.com",
+      "pg.asrock.com",
+      "www.asrock.com",
+      "www.asrockchina.com.cn"
+    ],
+    "asrockrack": [
+      "download.asrockrack.com",
+      "www.asrockrack.com"
+    ],
+    "asus": [
+      "dlcdnets.asus.com",
+      "rog.asus.com",
+      "www.asus.com"
+    ],
+    "biostar": [
+      "www.biostar-europe.com"
+    ],
+    "colorful": [
+      "www.colorful.cn",
+      "www.colorfulgroup.com"
+    ],
+    "ecs": [
+      "campaign.ecs.com.tw"
+    ],
+    "erying": [
+      "33095899.s21i.faiusr.com",
+      "www.erying.cc"
+    ],
+    "galaxy": [
+      "www.szgalaxy.com"
+    ],
+    "gigabyte": [
+      "download.gigabyte.com",
+      "www.gigabyte.com"
+    ],
+    "jingyue": [
+      "jginyue.com",
+      "jginyue.com.cn",
+      "www.jginyue.com"
+    ],
+    "maxsun": [
+      "www.maxsun.com.cn"
+    ],
+    "msi": [
+      "download.msi.cn",
+      "download.msi.com",
+      "ru.msi.com",
+      "storage-asset.msi.com",
+      "tr.msi.com",
+      "us.msi.com",
+      "www.msi.cn",
+      "www.msi.com"
+    ],
+    "onda": [
+      "www.onda.cn"
+    ],
+    "soyo": [
+      "www.soyocn.net"
+    ],
+    "supermicro": [
+      "www.supermicro.com"
+    ]
+  },
+  "lga1851": {
+    "erying": [
+      "erying.cc"
+    ],
+    "galaxy": [
+      "www.szgalaxy.com"
+    ],
+    "gigabyte": [
+      "download.gigabyte.com",
+      "www.gigabyte.com"
+    ],
+    "maxsun": [
+      "download.maxsun.com.cn:8443",
+      "www.maxsun.com.cn"
+    ],
+    "msi": [
+      "us.msi.com"
+    ],
+    "onda": [
+      "www.onda.cn"
+    ],
+    "supermicro": [
+      "www.supermicro.com"
+    ]
+  }
+}

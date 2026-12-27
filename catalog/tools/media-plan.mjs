@@ -2,7 +2,7 @@ import { info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
-import { root, sha, read, buildData, platforms } from './data.mjs'
+import { root, sha, read, buildData, buildOriginal, platforms } from './data.mjs'
 
 export const base = 'https://img.nimbusk.cc/mb/full/'
 export const cacheControl = 'public, max-age=14400, s-maxage=86400, no-transform'
@@ -79,7 +79,7 @@ export function inspectVariant(bytes, pic, large) {
 }
 
 // Build from reviewed target IDs, never from loose files or workbook anchor order.
-export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
+export function registry(slugs, remoteReceiptSha256, { staged = false, added = false } = {}) {
   const rules = policy(), hashes = new Map(), pictures = new Map(), refs = [], routes = new Map()
   const files = new Set(['platforms/index.json','media/policy.json','media/legacy.json','package.json','package-lock.json'])
   legacyIndex(hashes)
@@ -93,16 +93,25 @@ export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
     for (const obj of record.objects) archived.set(obj.sha256, obj)
   }
   for (const slug of [...slugs].sort()) {
-    buildData(slug, true, hashes)
+    ;(added ? buildData : buildOriginal)(slug, true, hashes)
     const folder = 'platforms/' + slug + '/'
     for (const name of fs.readdirSync(root + folder).filter(n => n.endsWith('.json'))) files.add(folder + name)
-    for (const item of read(folder + 'media').items) {
+    const items = read(folder+'media').items
+    if (added && ['am5','lga1700','lga1851'].includes(slug)) {
+      for(const name of fs.readdirSync(root+folder+'added').filter(n=>n.endsWith('.json')))
+        files.add(folder+'added/'+name)
+      const records=read(folder+'added/records')
+      for(const p of read(folder+'added/media'))
+        for(const [profile,n] of Object.entries(records[p.target].ids))
+          items.push({...p,profile,target:slug+'-'+String(n).padStart(6,'0'),added:true})
+    }
+    for (const item of items) {
       const id = item.target + ':' + item.role
       assert(!rules.revokedRelations.includes(id), '已撤关系 ' + id)
       for (const [variant, pic] of [['thumb',item.thumb],['large',item.large]]) {
         register(hashes, pic.sha256)
         assert(!rules.revokedHashes.includes(pic.sha256), '已撤内容 ' + pic.file)
-        const name = staged && variant === 'large'
+        const name = item.added && variant === 'large' && staged ? '.work/gap/images/'+pic.file : staged && variant === 'large'
           ? '.work/' + slug + '/images/' + pic.file : sourceFile(slug, pic.file)
         if (variant === 'thumb') {
           inspectVariant(regular(name), pic, false)
@@ -110,7 +119,7 @@ export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
         }
         const obj = { ...pic, format:'webp', mime:'image/webp',
           key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:true }
-        if (remoteReceiptSha256 && !fs.lstatSync(root + name, { throwIfNoEntry:false })) {
+        if (remoteReceiptSha256 && !(item.added && staged) && !fs.lstatSync(root + name, { throwIfNoEntry:false })) {
           const known = archived.get(pic.sha256)
           assert(known && Number.isSafeInteger(known.bytes) && known.bytes >= 26 && known.bytes <= 16_777_216 &&
             typeof known.alpha === 'boolean', '缺少已核准大图 ' + pic.file)
@@ -139,7 +148,7 @@ export function registry(slugs, remoteReceiptSha256, { staged = false } = {}) {
   })
   const original = [...slugs].find(slug => info[slug].local)
   const initial = inputs.find(i => i.path === 'platforms/' + original + '/media.json')
-  if (slugs.length === 1 && initial?.sha256 === '9ba4cc044efcde0786d0f5481fff8b3f7c987019d7c1d4a4180bfe00b9ff4b5d') {
+  if (!added && slugs.length === 1 && initial?.sha256 === '9ba4cc044efcde0786d0f5481fff8b3f7c987019d7c1d4a4180bfe00b9ff4b5d') {
     assert.equal(objects.length,857)
     assert.equal(refs.length,954)
     assert.equal(objects.reduce((n,v) => n+v.bytes,0),531771098)

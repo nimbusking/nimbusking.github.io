@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildData } from '../tools/data.mjs'
+import { buildOriginal as buildData } from '../tools/data.mjs'
 import { valid, project, initial, engine, csv, encode, val, show, equal, supplements } from '../src/catalog.ts'
 import { cpus } from '../src/am5.ts'
 

@@ -79,7 +79,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', pop))
       <div>
         <div class="mb-kicker"><a href="/motherboard/">主板数据库</a> / {{ data.name }}</div>
         <h2>选择你的 CPU</h2>
-        <div class="mb-muted">同一款主板的 PCIe 带宽和 M.2 接线可能随处理器改变。请按型号选择原表。</div>
+        <div class="mb-muted">同一款主板的 PCIe 带宽和 M.2 接线可能随处理器改变。请按处理器选择视图。</div>
       </div>
     </header>
     <div v-if="notice" role="status" class="mb-hint">{{ notice }}</div>
@@ -91,7 +91,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', pop))
       </button>
     </nav>
     <footer>
-      {{ data.source.attribution }} 整理。两张 Phoenix 原表仅收录当时在中国大陆有售的型号。
+      {{ data.source.attribution }} 整理。两张 Phoenix 原表仅收录当时在中国大陆有售的型号。补录型号来自各厂商官网，核对于 2026-12-26。
       收录范围无法保证兼容性，选购前请核对主板修订版和厂商的 CPU 支持列表。
     </footer>
   </template>

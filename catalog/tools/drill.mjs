@@ -60,7 +60,8 @@ try {
 
   // Simulate only in the disposable copy, with no credentials, network or Excel.
   function simulate(slug, priorKey) {
-    const reg = registry([slug],priorKey)
+    const added = fs.existsSync(local+'platforms/'+slug+'/added/media.json')
+    const reg = registry([slug],priorKey,{added})
     const parent = sha(fs.readFileSync(local+'release.json'))
     const plan = localPlan(reg,slug,parent)
     const receipt = localReceipt(plan,reg.objects,reg.objects.map(()=>new Date().toISOString()))

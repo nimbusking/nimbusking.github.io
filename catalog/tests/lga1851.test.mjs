@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildData, read, safe } from '../tools/data.mjs'
+import { buildOriginal as buildData, read, safe } from '../tools/data.mjs'
 import { check1851Images } from '../tools/lga1851-data.mjs'
 import { tableRow, timelineStop } from '../tools/directory.mjs'
 import { csv, engine, initial, valid } from '../src/catalog.ts'

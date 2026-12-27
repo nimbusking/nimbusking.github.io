@@ -24,6 +24,7 @@ const { data, rev, mediaIssue, store, notice } = defineProps<{
 }>()
 const { fields, displayFields, omitted, byId, options, label, filterLabels: labels, query, decode, hasMedia, dimensions } = engine(data)
 const config = info[data.platform]
+const addedCount = data.boards.filter(b=>b.added).length
 const vendor = data.source.kind === 'vendor'
 const unit = config.processors ? config.unit : data.profile || vendor ? '条' : '款'
 const prefix = data.profile ? data.profile + ':' : ''
@@ -288,6 +289,7 @@ function download() {
         收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}
         <span style="white-space: nowrap">{{ data.source.asOf }} 停更</span>
       </div>
+      <div v-if="addedCount" class="mb-muted">其中 {{ addedCount }} {{ unit }}为厂商资料补录，依据各厂商官网和手册，核对于 2026-12-26。</div>
     </div>
     <button @click="share">
       <svg viewBox="0 0 24 24">
@@ -474,6 +476,7 @@ function download() {
           <template v-else>{{ show(b, 'memory_type') }}</template>
         </div>
         <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">{{ show(b, 'model') }}</button>
+        <small v-if="b.added" class="mb-muted">厂商资料补录</small>
         <div v-if="images.length" class="mb-card-images">
           <button
             v-for="{ key, label, image } in images"
@@ -550,8 +553,9 @@ function download() {
                 <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">
                   {{ show(b, f.key) }}
                 </button>
-                <small v-if="Object.keys(b.issues).length" class="mb-alert"> 待确认</small>
-                <small v-if="singleImage(b)" class="mb-muted"> {{ singleImage(b) }}</small>
+                <small v-if="b.added" class="mb-muted">厂商资料补录</small>
+                <small v-if="Object.keys(b.issues).length" class="mb-alert">{{ b.added ? " · " : " " }}待确认</small>
+                <small v-if="singleImage(b)" class="mb-muted">{{ b.added ? " · " : " " }}{{ singleImage(b) }}</small>
               </template>
               <template v-else-if="f.key === 'brand'">{{
                 label('brand', String(b.normalized.brand))
@@ -643,7 +647,7 @@ function download() {
   </div>
   <footer class="mb-muted">
     星号表示附带条件或批注，点击型号查看原文。
-    <template v-if="data.profile">M.2 按原表基础数筛选，部分含配套 Gen-Z.2 卡，另列的 by card 扩展上限不计。</template>
+    <template v-if="data.profile">M.2 按基础数筛选，部分含配套 Gen-Z.2 卡，另列的 by card 扩展上限不计。</template>
     <template v-else>M.2 按板载插槽统计。</template>
     选购前请核对厂商规格与修订版。
     <details>

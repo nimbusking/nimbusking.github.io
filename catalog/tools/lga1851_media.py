@@ -31,7 +31,7 @@ def dump(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode()
 
 
-def prepare(entry):
+def prepare(entry, *, panel_only=False):
     raw = Path(entry['file']).read_bytes()
     original = sha(raw)
     if raw.startswith(b'\xff\xd8\xff'):
@@ -48,7 +48,7 @@ def prepare(entry):
     def convert(*args):
         return subprocess.check_output(cmd + list(args), input=raw, timeout=90)
 
-    cache = WORK / (original + '-' + entry['role'] + '.json')
+    cache = WORK / (original + '-' + entry['role'] + ('-panel' if panel_only and entry['role']=='rear_io' else '') + '.json')
     if cache.exists():
         meta = json.loads(cache.read_bytes())
         for variant in ('thumb', 'large'):
@@ -63,11 +63,14 @@ def prepare(entry):
         if not bounds or w*h > 80_000_000:
             raise ValueError('原图尺寸异常 ' + entry['file'])
         cw, ch, x, y = map(int, bounds.groups())
+        # A one-pixel JPEG edge falls entirely inside the retained padding.
+        if panel_only and w-cw <= 4 and h-ch <= 4:
+            cw, ch, x, y = w, h, 0, 0
         if cw * ch < 10000 or max(cw, ch) < 300:
             raise ValueError('图片有效区域太小 ' + entry['file'])
         x1, y1, x2, y2 = max(0,x-4), max(0,y-4), min(w,x+cw+4), min(h,y+ch+4)
         crop = f'{x2-x1}x{y2-y1}+{x1}+{y1}'
-        rotate = -90 if entry['role'] == 'rear_io' and ch > cw else 0
+        rotate = -90 if entry['role'] == 'rear_io' and ch > cw * (2 if panel_only else 1) else 0
         args = ['-crop',crop,'+repage']
         if rotate:
             args += ['-rotate', str(rotate)]
@@ -76,7 +79,7 @@ def prepare(entry):
         meta.pop('original')
         meta.update(width=w, height=h, crop=crop, rotate=rotate)
         store(cache,dump(meta))
-    if meta['large']['w'] < meta['large']['h'] and entry['role'] == 'rear_io':
+    if not panel_only and meta['large']['w'] < meta['large']['h'] and entry['role'] == 'rear_io':
         raise ValueError('后置接口图方向待核对 ' + entry['file'])
     caption = {'caption': entry['caption']} if entry.get('caption') else {}
     return dict(target=entry['id'], role=entry['role'], ref=entry['page'],

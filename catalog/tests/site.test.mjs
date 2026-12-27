@@ -107,6 +107,8 @@ test('容量恰好达标通过，站点、主板图、单份 JSON、当前 JS + 
   over('index.html', 900000000, /站点超限/)
   over('motherboard/static/images/large.webp', 600000000, /图集超限/)
   over('motherboard/static/data/one.json', 2600000, /JSON 超限/)
+  over('motherboard/static/data/am5.123.json', 8300000, /JSON 超限/)
+  over('motherboard/static/data/lga1700.123.json', 4250000, /JSON 超限/)
   over('motherboard/static/assets/app.js', 500000, /脚本与样式超限/)
 })
 

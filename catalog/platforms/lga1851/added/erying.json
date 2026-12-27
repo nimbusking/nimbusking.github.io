@@ -1,0 +1,40 @@
+[
+  {
+    "product_page": "https://erying.cc/sys-nd/111.html",
+    "chipset": "H810",
+    "cpu_support": "酷睿 Ultra 200S",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR5",
+    "m2_count": "2x",
+    "m2_layout": "M.2 PCIe 4.0 x4 · 2242/2280\nM.2 PCIe 4.0 x1 · 2242/2280",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1x PCIe 5.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie3_x1": "1x",
+    "wifi": "OPT · CNVi/PCIe 无线插槽",
+    "ethernet": "1x 1GbE",
+    "audio_codec_dac": "Realtek ALC897",
+    "board_size": "185 × 240 mm",
+    "rgb_5v": "2x",
+    "fan_headers": "4x",
+    "actual_phases": "6+1+1",
+    "pwm_controller": "RT3638AE",
+    "vcore_mosfet": "富鼎 4602C / 4604C",
+    "dimm_slots": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": "2x HDMI",
+    "displayport": "1x DP",
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "brand": "Erying",
+    "model": "H810 Gaming",
+    "notes": {
+      "actual_phases": "厂商评测默认 PL1 100W、PL2 150W。"
+    }
+  }
+]

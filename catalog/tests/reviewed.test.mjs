@@ -108,7 +108,7 @@ test('保留标签的校订必须明确提供替代地址，依据须与手册�
 test('LGA1851 厂商记录的补充进入检索、筛选、计数与导出，原始记录保留空值', () => {
   const d = JSON.parse(buildData('lga1851'))
   const { query, fields, byId } = engine(d)
-  assert.deepEqual(query(initial()).counts.wifi, { none: 76, optional: 56, onboard: 187, unknown: 13, versions: 21 })
+  assert.deepEqual(query(initial()).counts.wifi, { none: 78, optional: 63, onboard: 199, unknown: 13, versions: 21 })
   const b = byId.get('lga1851-000070')
   assert.equal(b.raw.spdif, null)
   assert(query({ ...initial(), q: '板载输出接针' }).result.includes(b))

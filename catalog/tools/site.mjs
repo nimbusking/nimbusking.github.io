@@ -59,7 +59,9 @@ const work = path.resolve(process.env.CATALOG_SITE_WORK || root + '.work') + '/'
 const deps = fs.existsSync(repo + 'node_modules/hexo') ? repo + 'node_modules' : root + '.work/root/node_modules'
 const cp = (src, dest, filter) => fs.cpSync(src, dest, { recursive: true, preserveTimestamps: true, verbatimSymlinks: true, filter })
 const withPost = process.argv.includes('--with-post')
-const releaseBytes = fs.readFileSync(root + 'release.json')
+const preview = process.argv.includes('--preview')
+const manifest = root + (preview ? '.work/gap/preview.json' : 'release.json')
+const releaseBytes = fs.readFileSync(manifest)
 const release = JSON.parse(releaseBytes)
 
 // Each build starts with just the production blog inputs. In particular it
@@ -144,7 +146,7 @@ export function checkSite(media) {
   const a = generate(temp + (media ? 'C/' : 'A/'), before?.snapshot, stage)
   if (media) checkSnapshot(a.output, a.files, before.release)
   else assert(!Object.keys(a.files).some(k => k.startsWith('motherboard/')))
-  const b = generate(temp + (media ? 'D/' : 'B/'), repo + 'source/motherboard', stage)
+  const b = generate(temp + (media ? 'D/' : 'B/'), preview ? release.dir : repo + 'source/motherboard', stage)
   const capacity = checkSnapshot(b.output, b.files, release)
   const comparison = compareBlog(a, b, Boolean(media))
   assert.deepEqual(a.articles, b.articles)
@@ -161,7 +163,7 @@ export function checkSite(media) {
     ...(media ? media.compare({ before, a, b, release, changed }) : { negativeChecks: 4 }),
   }
   if (withPost && !media) report.fixture = exercisePost(temp, b)
-  assert.equal(sha(fs.readFileSync(root + 'release.json')), report.release, '构建期间发布清单已变更，请复验')
+  assert.equal(sha(fs.readFileSync(manifest)), report.release, '构建期间发布清单已变更，请复验')
   console.log({ ...report, unmatched: report.unmatched.length, ...(media ? { changes: report.changes.length } : {}) })
   fs.writeFileSync(work + 'site' + suffix, JSON.stringify(report, null, 2))
   fs.writeFileSync(work + 'hashes' + suffix, JSON.stringify(media ? { c: a.files, d: b.files } : { a: a.files, b: b.files }))

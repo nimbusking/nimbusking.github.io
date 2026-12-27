@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readFileSync } from 'node:fs'
-import { buildData, read, root, sha } from '../tools/data.mjs'
+import { buildOriginal as buildData, read, root, sha } from '../tools/data.mjs'
 import { applyEdits, buildAM5, normalizeAM5 } from '../tools/am5-data.mjs'
 
 const folder = 'platforms/am5/'

@@ -83,7 +83,8 @@ export function checkPlatform(slug, delivery, binding, fresh = false) {
   const remote = ['remote','dual'].includes(delivery)
   assert(remote === Boolean(binding), '平台交付方式与验真证据不匹配 ' + slug)
   assert(remote || delivery === 'local')
-  const reg = registry([slug], delivery === 'remote' ? binding.receiptSha256 : undefined)
+  const added = remote && evidence('plans',binding.planSha256).inputs.some(i=>i.path.endsWith('/added/media.json'))
+  const reg = registry([slug], delivery === 'remote' ? binding.receiptSha256 : undefined,{added})
   if (!remote) return reg
   assert.equal(binding.delivery,delivery)
   if (binding.issuer === 'actions-v1') {

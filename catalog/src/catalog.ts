@@ -1,3 +1,4 @@
+import {validateAdded} from "./added.ts"
 import { info } from './platforms.ts'
 import { evidenceHosts, lga1700LinkHosts } from './review-hosts.ts'
 import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
@@ -53,6 +54,7 @@ export function largeImageUrl(image: Picture['large']) {
 }
 export type Notes = Record<string, { text: string; cell: string }[]>
 export type Board = {
+  added?: boolean
   id: string
   cpu?: Record<string, string>
   row: number
@@ -353,6 +355,7 @@ function validateBoards(data: Data, hosts: string[]) {
       throw Error('链接异常')
   }
   for (const b of data.boards) {
+    if(b.added){ validateAdded(b,data.platform,data.fields); continue }
     if (
       !id.test(b.id) ||
       (processors && (!b.cpu || Object.keys(b.cpu).length !== Object.keys(processors).length ||
@@ -423,6 +426,11 @@ export function engine(data: Data) {
   }
   const options: Record<string, string[]> = {}
   for (const k of dimensions) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
+  if (data.boards.some(b=>b.added)) {
+    const brands = Object.keys(data.aliases.brands), chips = info[data.platform].tiers.flat()
+    options.brand.sort((a,b)=>brands.indexOf(a)-brands.indexOf(b))
+    options.chipset.sort((a,b)=>chips.indexOf(a)-chips.indexOf(b))
+  }
   if (processors) options.processor = Object.keys(processors)
   options.review = options.review.includes('pending') ? ['pending'] : []
   for (const [k, key] of minimums) {
@@ -430,7 +438,7 @@ export function engine(data: Data) {
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
   }
   function label(k: string, x: string, compact = false) {
-    if (processors && x === 'unknown') return '未确认'
+    if ((processors || ['form','memory','slots'].includes(k)) && x === 'unknown') return '未确认'
     switch (k) {
       case 'processor': return processors![x]
       case 'brand':
@@ -609,7 +617,7 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
       return links.join('\n') || b.issues[k] || '未提供'
     }
     const details = [b.issues[k], quantityNote(b, k)]
-    if (source?.sheet || source?.kind === 'vendor') {
+    if (b.added || source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
       const edit = b.edits?.[k]
       if (edit) {
@@ -630,7 +638,7 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     [
       [...(source?.sheet ? ['CPU 视图', '原表版本', '原行号'] : []), ...columns.map(header)],
       ...boards.map(b => [
-        ...(source?.sheet ? [source.sheet, source.asOf, b.row] : []),
+        ...(source?.sheet ? [source.sheet, b.added?'厂商资料补录 2026-12-26':source.asOf, b.added?'':b.row] : []),
         ...columns.map(f => field(b, f)),
       ]),
     ]

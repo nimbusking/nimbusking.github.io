@@ -7,6 +7,9 @@ const entities = { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;
 export const escapeHTML = text => String(text).replace(/[&<>"'{}]/g, c => entities[c])
 
 export function sourceNote(data) {
+  return originalNote(data)+(data.boards.some(b=>b.added)?' 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。':'')
+}
+function originalNote(data) {
   const author = escapeHTML(data.source.attribution)
   if (data.source.kind === 'vendor') return author + '<br>整理于 ' + escapeHTML(data.source.asOf) + '。'
   if (info[data.platform].workbook) return author + ' 整理。<br>原表于 ' + escapeHTML(data.source.asOf) + ' 停更。'

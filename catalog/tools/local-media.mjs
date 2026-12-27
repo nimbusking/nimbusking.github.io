@@ -20,7 +20,7 @@ const { positionals, values } = parseArgs({allowPositionals:true, options:{
 const [operation] = positionals
 const slug = values.platform
 const offline = operation === 'plan'
-assert(Object.hasOwn(info,slug) && !info[slug].local && positionals.length === 1 && ['plan','complete','recheck'].includes(operation))
+assert(Object.hasOwn(info,slug) && positionals.length === 1 && ['plan','complete','recheck'].includes(operation))
 assert(offline ? !values.plan : /^[a-f0-9]{64}$/.test(values.plan), '请先核准完整计划摘要')
 const config = validate(readSite(repo,true))
 if (!offline) {
@@ -31,8 +31,13 @@ const media = read('platforms/' + slug + '/media')
 const backup = values.backup ?? '/mnt/soft/doc/' + slug + '-media-' + media.sha256.slice(0,16)
 assert(path.resolve(backup) === backup && path.relative(repo,backup).startsWith('../'), '备份应在仓库外')
 privateDir(backup,false)
-const fromBackup = obj => regular(path.join(backup, 'images', obj.file))
-const collect = () => registry([slug],undefined,{staged:true})
+// Vendor additions keep their originals and lossless files in a second private folder.
+const added = fs.existsSync(root + 'platforms/' + slug + '/added/media.json') ? read('platforms/' + slug + '/added/media') : []
+const addedBackup = '/mnt/soft/doc/gap-media-' + slug
+if (added.length) privateDir(addedBackup,false)
+const addedFiles = new Set(added.map(p => p.large.file))
+const fromBackup = obj => regular(path.join(addedFiles.has(obj.file) ? addedBackup : backup, 'images', obj.file))
+const collect = () => registry([slug],undefined,{staged:true,added:added.length > 0})
 const parent = () => sha(regular('release.json'))
 const reg = collect()
 const plan = localPlan(reg,slug,parent())
@@ -41,10 +46,15 @@ assert(offline || values.plan === key, '计划变动，请重新复核')
 const groups = batches(config,reg.objects)
 const originals = new Map()
 for (const {file,original} of media.items) {
-  if (!info[slug].profile) assert(/^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(file))
+  if (!info[slug].profile && !info[slug].local) assert(/^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(file))
   else assert(/^xl\/media\/image[1-9]\d*\.(png|jpeg)$/.test(file))
   if (!originals.has(file)) originals.set(file,sha(regular(path.join(backup,path.basename(file)))))
   assert.equal(originals.get(file),original,'原图备份损坏')
+}
+const addedOriginals = new Map((added.length ? fs.readdirSync(addedBackup + '/originals') : []).map(n => [n.split('.')[0],n]))
+for (const hash of new Set(added.map(p => p.original))) {
+  assert(addedOriginals.has(hash), '缺少补录原图 ' + hash)
+  assert.equal(sha(regular(addedBackup + '/originals/' + addedOriginals.get(hash))),hash,'补录原图备份损坏')
 }
 for (const obj of reg.objects) {
   const bytes = reg.readSource(obj)

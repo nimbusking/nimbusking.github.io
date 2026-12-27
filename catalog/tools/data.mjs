@@ -1,3 +1,4 @@
+import {appendAdded} from "./added.mjs"
 import { applyReviewed } from './reviewed.mjs'
 import { evidenceHosts, lga1700LinkHosts } from '../src/review-hosts.ts'
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
@@ -80,7 +81,7 @@ export function normalize(r, aliases) {
 export function requireOriginal(edit, original) {
   assert.equal(original, edit.before, '校订的原值已变化 ' + edit.cell)
 }
-export function buildData(slug, media = false, imageHashes = new Map(), delivery = media ? 'local' : 'none') {
+export function buildOriginal(slug, media = false, imageHashes = new Map(), delivery = media ? 'local' : 'none') {
   assert(media ? ['local', 'dual', 'remote'].includes(delivery) : delivery === 'none', '图集与交付模式不匹配')
   const external = ['dual', 'remote'].includes(delivery)
   assert(Object.hasOwn(platforms, slug) && /^[a-z0-9-]+$/.test(slug))
@@ -274,4 +275,30 @@ function addPictures(items, boards, imageHashes, external) {
       caption: p.caption,
     }
   }
+}
+
+export function buildData(slug,media=false,hashes=new Map(),delivery=media?'local':'none'){
+  const content=buildOriginal(slug,media,hashes,delivery)
+  if(!['lga1700','am5','lga1851'].includes(slug))return content
+  const data=JSON.parse(content)
+  const get=name=>read('platforms/'+slug+'/'+name)
+  const {boards,targets}=appendAdded(data,get)
+  if(media){
+    const items=get('added/media').flatMap(p=>{
+      assert(targets.has(p.target) && /^[0-9a-f]{64}$/.test(p.original) && /^[0-9a-f]{64}$/.test(p.rgba))
+      assert(p.large.w<=2048 && p.large.h<=2048 && [0,-90].includes(p.rotate))
+      if(p.rotate)assert(p.role==='rear_io' && p.large.w>p.large.h)
+      return targets.get(p.target).map(b=>({...p,target:b.id}))
+    })
+    addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
+  }
+  return serialize(data)
+}
+
+// Raw JSON budgets include the vendor additions, before HTTP compression.
+export function platformJsonLimit(file) {
+  const slug = file.split('/').pop().split('.')[0]
+  if (slug === 'am5') return 8300000
+  if (slug === 'lga1700') return 4250000
+  return 2600000
 }

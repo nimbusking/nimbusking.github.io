@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { buildData, read } from './data.mjs'
+import { buildOriginal as buildData, read } from './data.mjs'
 
 const get = name => read('platforms/am5/' + name)
 const tableRow = values => '| ' + values.map(v => String(v).replaceAll('|', '\\|')

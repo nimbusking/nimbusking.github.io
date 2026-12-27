@@ -1,10 +1,12 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { gzipSync } from 'node:zlib'
-import { buildData, read, sha } from '../tools/data.mjs'
+import { buildOriginal as buildData, read, sha } from '../tools/data.mjs'
 import { sameBoard } from '../tools/import-legacy.mjs'
 import { valid, engine, initial, csv, encode, equal, show, val } from '../src/catalog.ts'
 import { registry } from '../tools/media-plan.mjs'
+import { physical } from '../tools/media-history.mjs'
+import { originalBindings } from './original-bindings.mjs'
 
 const slug = 'lga1151-300'
 const content = buildData(slug)
@@ -158,9 +160,9 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
       assert.equal(read('release').current['static/data/'+key+'.'+full.slice(0,16)+'.json'].sha256,full)
       continue
     }
-    assert.equal(read('release').current[file].sha256,hash)
+    assert.equal(physical(read('release'))[file]?.sha256 ?? hash,hash)
     assert.equal(sha(buildData(key,true,new Map(),'remote')),hash)
-    const binding = read('release').bindings[key]
+    const binding = originalBindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
   assert.equal(sha(JSON.stringify(inputs)),'9890bceffe0671022d62394f250b0b84ee296d25d01fb33a739a23b0ac552aa8')

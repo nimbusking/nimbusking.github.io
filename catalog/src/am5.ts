@@ -1,3 +1,4 @@
+import {validateAdded,extraBrands} from "./added.ts"
 import { am5ManualHosts, evidenceHosts } from './review-hosts.ts'
 import baseline from '../platforms/am5/baseline.json' with { type: 'json' }
 import definitions from '../platforms/am5/fields.json' with { type: 'json' }
@@ -105,7 +106,7 @@ export function validateAM5(data: Am5Catalog) {
     data.source.attribution === baseline.attribution && data.source.sha256 === baseline.sha256 &&
     exactKeys(data.profiles, cpus) && exactKeys(data.layouts, ['raphael', 'phoenix']) &&
     JSON.stringify(data.hosts) === JSON.stringify(baseline.hosts) &&
-    JSON.stringify(data.aliases) === JSON.stringify(aliases), '版本及来源')
+    JSON.stringify(data.aliases) === JSON.stringify(data.boards.some(b=>b.added)?{...aliases,brands:{...aliases.brands,...extraBrands.am5}}:aliases), '版本及来源')
   for (const layout of ['raphael', 'phoenix'] as const) {
     const actual = data.layouts[layout]
     const expected = fields(layout)
@@ -120,7 +121,7 @@ export function validateAM5(data: Am5Catalog) {
     check(isCpu(b.profile) && /^am5-\d{6}$/.test(b.id) && Number.isSafeInteger(b.row), '身份')
   for (const cpu of cpus) {
     const p = data.profiles[cpu], base = baseline.profiles[cpu]
-    check(p.sheet === base.sheet && p.range === base.range && p.count === base.count &&
+    check(p.sheet === base.sheet && p.range === base.range && p.count === base.count + data.boards.filter(b=>b.added && b.profile===cpu).length &&
       p.hint === base.hint && p.layout === base.layout && p.asOf === base.asOf, '视图 ' + cpu)
     const keys = data.layouts[p.layout].map(f => f.key)
     const columns = new Map(definitions[p.layout].map(f => [f.key, f]))
@@ -134,7 +135,8 @@ export function validateAM5(data: Am5Catalog) {
       check(columns.has(key) && Object.hasOwn(base.anchors, cell) && Array.isArray(group) &&
         group.length === 1 && group[0].cell === cell && string(group[0].text), '表头 ' + key)
     }
-    const rows = data.boards.filter(b => b.profile === cpu)
+    for(const b of data.boards.filter(b=>b.added && b.profile===cpu)) validateAdded(b,"am5",data.layouts[p.layout])
+    const rows = data.boards.filter(b => !b.added && b.profile === cpu)
     check(rows.length === base.count && rows.every((b, i) => b.row === i + 12), '来源行 ' + cpu)
     let struck = 0, notes = 0
     for (const b of rows) {

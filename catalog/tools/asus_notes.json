@@ -1,0 +1,2526 @@
+[
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifi",
+    "model": "B650E MAX GAMING WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifi",
+    "model": "B650E MAX GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifi",
+    "model": "B650E MAX GAMING WIFI",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，共享带宽的 SATA6G_1 和 SATA6G_2 均停用。",
+    "quotes": [
+      "The PCIEX16(G3)_1/2 share bandwidth with SATA6G_1/2. The SATA6G_1/2 will be disabled when The PCIEX16(G3)_1 or PCIEX16(G3)_2 runs."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifiw",
+    "model": "B650E MAX GAMING WIFI W",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifiw",
+    "model": "B650E MAX GAMING WIFI W",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emaxgamingwifiw",
+    "model": "B650E MAX GAMING WIFI W",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，共享带宽的 SATA6G_1 和 SATA6G_2 均停用。",
+    "quotes": [
+      "The PCIEX16(G3)_1/2 share bandwidth with SATA6G_1/2. The SATA6G_1/2 will be disabled when The PCIEX16(G3)_1 or PCIEX16(G3)_2 runs."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b650emmaxgamingwifi",
+    "model": "B650EM MAX GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "使用部分 8000 系列处理器时，PCIEX16 (G4)_3 插槽停用。",
+    "after": "使用部分 8000 系列处理器时，PCIEX16 (G4)_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b650em-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b840maywgamingwifi",
+    "model": "B840M AYW GAMING WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b840m-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b840maywgamingwifi",
+    "model": "B840M AYW GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b840m-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b840mmaxgamingax",
+    "model": "B840M MAX GAMING AX",
+    "field": "m2_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b840m-max-gaming-ax/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b840mmaxgamingax",
+    "model": "B840M MAX GAMING AX",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b840m-max-gaming-ax/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifi",
+    "model": "B850 MAX GAMING WIFI",
+    "field": "m2_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifi",
+    "model": "B850 MAX GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifi",
+    "model": "B850 MAX GAMING WIFI",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，共享带宽的 SATA6G_1 和 SATA6G_2 均停用。",
+    "quotes": [
+      "PCIEX16(G3)_1/2 share bandwidth with SATA6G_1/2. SATA6G_1/2 will be disabled when either PCIEX16(G3)_1 or PCIEX16(G3)_2 runs."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifiw",
+    "model": "B850 MAX GAMING WIFI W",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifiw",
+    "model": "B850 MAX GAMING WIFI W",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maxgamingwifiw",
+    "model": "B850 MAX GAMING WIFI W",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，共享带宽的 SATA6G_1 和 SATA6G_2 均停用。",
+    "quotes": [
+      "The PCIEX16(G3)_1/2 share bandwidth with SATA6G_1/2. The SATA6G_1/2 will be disabled when The PCIEX16(G3)_1 or PCIEX16(G3)_2 runs."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maywgamingocwifi7w",
+    "model": "B850M AYW GAMING OC WIFI7 W",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-oc-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maywgamingocwifi7w",
+    "model": "B850M AYW GAMING OC WIFI7 W",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-oc-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maywgamingwifi",
+    "model": "B850M AYW GAMING WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850maywgamingwifi",
+    "model": "B850M AYW GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850meaywgamingwifi",
+    "model": "B850M-E AYW GAMING WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-e-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850meaywgamingwifi",
+    "model": "B850M-E AYW GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-e-ayw-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/b850mmaxgamingwifi",
+    "model": "B850M MAX GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650emv7plus",
+    "model": "EX-B650EM-V7 PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650em-v7-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650emv7plus",
+    "model": "EX-B650EM-V7 PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650em-v7-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650mv7",
+    "model": "EX-B650M-V7",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650m-v7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650mv7",
+    "model": "EX-B650M-V7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650m-v7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650mv7plus",
+    "model": "EX-B650M-V7 PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650m-v7-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb650mv7plus",
+    "model": "EX-B650M-V7 PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650m-v7-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb850mv7",
+    "model": "EX-B850M-V7",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb850mv7",
+    "model": "EX-B850M-V7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb850mv9",
+    "model": "EX-B850M-V9",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v9/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/exb850mv9",
+    "model": "EX-B850M-V9",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v9/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620ama",
+    "model": "PRIME A620AM-A",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620am-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620ama",
+    "model": "PRIME A620AM-A",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620am-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620amk",
+    "model": "PRIME A620AM-K",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620am-k/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620apluswifi",
+    "model": "PRIME A620A-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_2 与 PCIEX16(G3)_1 共享带宽。PCIEX16(G3)_1 被占用时，M2_2 最高为 x2，部分配置下可能停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G3)_1. When PCIEX16(G3)_1 is occupied, M.2_2 operates at up to x2 speed; in some configurations, M.2_2 may be disabled.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 3.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620a-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620apluswifi",
+    "model": "PRIME A620A-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_2 与 PCIEX16(G3)_1 共享带宽。PCIEX16(G3)_1 被占用时，M2_2 最高为 x2，部分配置下可能停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G3)_1. When PCIEX16(G3)_1 is occupied, M.2_2 operates at up to x2 speed; in some configurations, M.2_2 may be disabled.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620a-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620pluswifi",
+    "model": "PRIME A620-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIe x16_2 and PCIe x16_3. M.2_2 will run x2 mode when either of the PCIE x16_2/3 slots is occupied.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 3.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620pluswifi",
+    "model": "PRIME A620-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "PCIe x16_2 和 PCIe x16_3 与 M2_2 共享带宽。",
+    "after": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIe x16_2 and PCIe x16_3. M.2_2 will run x2 mode when either of the PCIE x16_2/3 slots is occupied.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620pluswifi6",
+    "model": "PRIME A620-PLUS WIFI6",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIe x16_2 and PCIe x16_3. M.2_2 will run x2 mode when either of the PCIE x16_2/3 slots is occupied.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 3.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620-plus-wifi6/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primea620pluswifi6",
+    "model": "PRIME A620-PLUS WIFI6",
+    "field": "pcie_layout",
+    "before": "PCIe x16_2 和 PCIe x16_3 与 M2_2 共享带宽。",
+    "after": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIe x16_2 and PCIe x16_3. M.2_2 will run x2 mode when either of the PCIE x16_2/3 slots is occupied.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620-plus-wifi6/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650ema",
+    "model": "PRIME B650EM-A",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)* M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650ema",
+    "model": "PRIME B650EM-A",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650emawifi",
+    "model": "PRIME B650EM-A WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)* M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650emawifi",
+    "model": "PRIME B650EM-A WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650ma",
+    "model": "PRIME B650M-A",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maax",
+    "model": "PRIME B650M-A AX",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maax",
+    "model": "PRIME B650M-A AX",
+    "field": "sata_count",
+    "before": "",
+    "after": "使用部分 8000 系列处理器时，SATA6G_E34 端口停用。",
+    "quotes": [
+      "SATA6G_E34 ports will be disabled with some 8000 Series processors."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maax6",
+    "model": "PRIME B650M-A AX6",
+    "field": "pcie_layout",
+    "before": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。",
+    "after": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax6/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maax6ii",
+    "model": "PRIME B650M-A AX6 II",
+    "field": "pcie_layout",
+    "before": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。",
+    "after": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax6-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maaxii",
+    "model": "PRIME B650M-A AX II",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maaxii",
+    "model": "PRIME B650M-A AX II",
+    "field": "sata_count",
+    "before": "",
+    "after": "使用部分 8000 系列处理器时，SATA6G_E34 端口停用。",
+    "quotes": [
+      "SATA6G_E34 ports will be disabled with some 8000 Series processors."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ax-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650maii",
+    "model": "PRIME B650M-A II",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650mawifiii",
+    "model": "PRIME B650M-A WIFI II",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650m-a-wifi-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650pluswifi",
+    "model": "PRIME B650-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb650pluswifi",
+    "model": "PRIME B650-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840ma",
+    "model": "PRIME B840M-A",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840ma",
+    "model": "PRIME B840M-A",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840mawifi",
+    "model": "PRIME B840M-A WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840mawifi",
+    "model": "PRIME B840M-A WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840mk",
+    "model": "PRIME B840M-K",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-k/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840mk",
+    "model": "PRIME B840M-K",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-k/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840mr",
+    "model": "PRIME B840M-R",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-r/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840pluswifi",
+    "model": "PRIME B840-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb840pluswifi",
+    "model": "PRIME B840-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "PCIe 与 M.2 插槽共享带宽，具体组合见规格页。",
+    "after": "PCIEX16(G3)_1、PCIEX16(G3)_3 和 PCIEX1(G3) 与 PCIEX16(G3)_2 共享带宽，前三者任一被占用时 PCIEX16(G3)_2 以 x1 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "The PCIEX16(G3)_1/3 and PCIEX1(G3) share bandwidth with PCIEX16(G3)_2. The PCIEX16(G3)_2 will run x1 mode when any of the PCIEX16(G3)_1/3 and PCIEX1(G3) slots is occupied.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850ma",
+    "model": "PRIME B850M-A",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850ma",
+    "model": "PRIME B850M-A",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850mawifi",
+    "model": "PRIME B850M-A WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850mawifi",
+    "model": "PRIME B850M-A WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850mk",
+    "model": "PRIME B850M-K",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850mk",
+    "model": "PRIME B850M-K",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850plus",
+    "model": "PRIME B850-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850plus",
+    "model": "PRIME B850-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850pluswifi",
+    "model": "PRIME B850-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850pluswifi",
+    "model": "PRIME B850-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。",
+    "after": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primeb850pluswifi",
+    "model": "PRIME B850-PLUS WIFI",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，共享带宽的 SATA6G_1 和 SATA6G_2 均停用。",
+    "quotes": [
+      "The PCIEX16(G3)_1/2 share bandwidth with SATA6G_1/2. The SATA6G_1/2 will be disabled when The PCIEX16(G3)_1 or PCIEX16(G3)_2 runs."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primex670p",
+    "model": "PRIME X670-P",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-x670-p/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primex670p",
+    "model": "PRIME X670-P",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIe 3.0 x1 插槽与 SATA6G_3/4 共享带宽。该插槽安装设备后，SATA6G_3/4 均不可用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "The PCIe 3.0 x1 slot shares bandwidth with the SATA6G_3/4 ports. When a device is installed on the PCIe 3.0 x1 slot, the SATA6G_3/4 ports cannot be used.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-x670-p/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/primex670p",
+    "model": "PRIME X670-P",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIe 3.0 x1 插槽与 SATA6G_3/4 共享带宽。该插槽安装设备后，SATA6G_3/4 均不可用。",
+    "quotes": [
+      "The PCIe 3.0 x1 slot shares bandwidth with the SATA6G_3/4 ports. When a device is installed on the PCIe 3.0 x1 slot, the SATA6G_3/4 ports cannot be used."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-x670-p/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proa620mccsm",
+    "model": "Pro A620M-C-CSM",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/business/pro-a620m-c-csm/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proa620mccsm",
+    "model": "Pro A620M-C-CSM",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/business/pro-a620m-c-csm/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proa620mdashcsm",
+    "model": "Pro A620M-DASH-CSM",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors* -1 x PCIe 4.0 x16 slot (support x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/business/pro-a620m-dash-csm/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proartb650creator",
+    "model": "ProArt B650-CREATOR",
+    "field": "m2_layout",
+    "before": "M2_3 插槽与 PCIEX16_3 共享带宽。PCIEX16_3 以 PCIe x4 模式运行时，M2_3 停用。",
+    "after": "M2_3 插槽与 PCIEX16_3 共享带宽。PCIEX16_3 以 PCIe x4 模式运行时，M2_3 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/proart/proart-b650-creator/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proartb850creatorwifineo",
+    "model": "ProArt B850-CREATOR WIFI NEO",
+    "field": "m2_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/proart/proart-b850-creator-wifi-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/proartb850creatorwifineo",
+    "model": "ProArt B850-CREATOR WIFI NEO",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n同时使用 PCIEX16(G5)_1 和 PCIE16(G5)_2 时，两槽各以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "When you use both PCIEX16(G5)_1 and PCIE16(G5)_2, they will run at x8 each.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/proart/proart-b850-creator-wifi-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/prob650mctcsm",
+    "model": "Pro B650M-CT-CSM",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，第二个支持 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)** 1 x PCIe 4.0 x16 slot (supports x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/business/pro-b650m-ct-csm/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/prowsb850macese",
+    "model": "Pro WS B850M-ACE SE",
+    "field": "m2_layout",
+    "before": "U.2 与 SATA 端口共享带宽。在 BIOS 菜单中启用 U.2 以支持 NVMe 存储设备，SATA 端口将停用。",
+    "after": "U.2 与 SATA 端口共享带宽。在 BIOS 菜单中启用 U.2 以支持 NVMe 存储设备，SATA 端口将停用。\nMCIO 与 M2_2 共享带宽，MCIO 运行时 M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "MCIO connector shares bandwidth with M.2_2 slot. When MCIO connector is operating, M.2_2 slot will be disabled.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-b850m-ace-se/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/prowsb850macese",
+    "model": "Pro WS B850M-ACE SE",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-b850m-ace-se/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/prowsb850macese",
+    "model": "Pro WS B850M-ACE SE",
+    "field": "sata_count",
+    "before": "",
+    "after": "U.2 与 SATA 端口共享带宽。在 BIOS 中启用 U.2 以支持 NVMe 存储设备时，SATA 端口停用。",
+    "quotes": [
+      "U.2 shares bandwidth with SATA ports; Enable U.2 in BIOS menu to support a NVMe storage device, and SATA ports will be disabled."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-b850m-ace-se/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshair2006",
+    "model": "ROG CROSSHAIR 2006",
+    "field": "m2_layout",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-2006/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshair2006",
+    "model": "ROG CROSSHAIR 2006",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。",
+    "quotes": [
+      "When PCIEX16_1 runs at PCIe 5.0 x16, PCIEX16_2 will run at PCIe 3.0 x4. The bandwidth can be altered in the BIOS.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots (only supports PCIEx16(G5)_1 & total bandwidth for x8, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots (only supports PCIEx16(G5)_1 & total bandwidth for x4, PCIEx16(G5)_2 will run at PCIe 3.0 x4)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-2006/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshair2006",
+    "model": "ROG CROSSHAIR 2006",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports."
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-2006/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eapex",
+    "model": "ROG CROSSHAIR X870E APEX",
+    "field": "m2_layout",
+    "before": "同时启用 M2_2 和 M2_3 时，PCIEX16_1 以 x8 模式运行，PCIEX16_2 停用。",
+    "after": "仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
+    "quotes": [
+      "When M.2_2 is enabled, but M.2_3 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "When M.2_3 is enabled, but M.2_2 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will run in x4 mode.",
+      "When both M.2_2 and M.2_3 are enabled, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports) M.2_3 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-apex/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eapex",
+    "model": "ROG CROSSHAIR X870E APEX",
+    "field": "pcie_layout",
+    "before": "同时启用 M2_2 和 M2_3 时，PCIEX16_1 以 x8 模式运行，PCIEX16_2 停用。",
+    "after": "同时使用 PCIEX16_1 和 PCIEX16_2 时，两槽各以 x8 运行。\n仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均停用。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4 模式。",
+    "quotes": [
+      "When both PCIEX16_1 and PCIEX16_2 are in use, they will each run in x8 mode.",
+      "When M.2_2 is enabled, but M.2_3 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "When M.2_3 is enabled, but M.2_2 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will run in x4 mode.",
+      "When both M.2_2 and M.2_3 are enabled, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with Q-Release Slim (only supports PCIEx16_1 & total bandwidth for x8, PCIEx16_2 will be disabled)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with Q-Release Slim (only supports PCIEx16_1 & total bandwidth for x4, PCIEx16_2 will be disabled)",
+      "AMD Ryzen™ 9000 & 7000 Series Desktop Processors* 2 x PCIe 5.0 x16 slots with Q-Release Slim (supports x16 or x8/x8** or x8/x4/x4 modes***)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-apex/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870edarkhero",
+    "model": "ROG CROSSHAIR X870E DARK HERO",
+    "field": "m2_layout",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870edarkhero",
+    "model": "ROG CROSSHAIR X870E DARK HERO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。",
+    "quotes": [
+      "When PCIEX16_1 runs at PCIe 5.0 x16, PCIEX16_2 will run at PCIe 3.0 x4. The bandwidth can be altered in the BIOS.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots (only supports PCIEx16(G5)_1 & total bandwidth for x8, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots (only supports PCIEx16(G5)_1 & total bandwidth for x4, PCIEx16(G5)_2 will run at PCIe 3.0 x4)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870edarkhero",
+    "model": "ROG CROSSHAIR X870E DARK HERO",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports."
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eedition20",
+    "model": "ROG CROSSHAIR X870E EDITION 20",
+    "field": "m2_layout",
+    "before": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。",
+    "after": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。\nUSB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eedition20",
+    "model": "ROG CROSSHAIR X870E EDITION 20",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4、x4/x4/x4/x4 模式。",
+    "quotes": [
+      "When PCIEX16_1 runs at PCIe 5.0 x16, PCIEX16_2 will run at PCIe 3.0 x4. The bandwidth can be altered in the BIOS.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with PCIe Q-Release Switch (only supports PCIEx16(G5)_1 & total bandwidth for x8, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with PCIe Q-Release Switch (only supports PCIEx16(G5)_1 & total bandwidth for x4, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 9000 & 7000 Series Desktop Processors* 2 x PCIe 5.0 x16 slots with PCIe Q-Release Switch (supports x16 or x8/x8 or x8/x4/x4 or x4/x4/x4/x4 modes)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eedition20",
+    "model": "ROG CROSSHAIR X870E EDITION 20",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eextreme",
+    "model": "ROG CROSSHAIR X870E EXTREME",
+    "field": "m2_layout",
+    "before": "同时启用 M2_2 和 M2_3 时，PCIEX16_1 以 x8 模式运行，PCIEX16_2 停用。",
+    "after": "仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
+    "quotes": [
+      "When M.2_2 is enabled, but M.2_3 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "When M.2_3 is enabled, but M.2_2 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will run in x4 mode.",
+      "When both M.2_2 and M.2_3 are enabled, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports) M.2_3 slot (Key M), type 2242/2260/2280/22110 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-extreme/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eextreme",
+    "model": "ROG CROSSHAIR X870E EXTREME",
+    "field": "pcie_layout",
+    "before": "同时启用 M2_2 和 M2_3 时，PCIEX16_1 以 x8 模式运行，PCIEX16_2 停用。",
+    "after": "同时使用 PCIEX16_1 和 PCIEX16_2 时，两槽各以 x8 运行。\n仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均停用。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4 模式。",
+    "quotes": [
+      "When both PCIEX16_1 and PCIEX16_2 are in use, they will each run in x8 mode.",
+      "When M.2_2 is enabled, but M.2_3 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "When M.2_3 is enabled, but M.2_2 is not in use, PCIEX16_1 will run in x8 mode and PCIEX16_2 will run in x4 mode.",
+      "When both M.2_2 and M.2_3 are enabled, PCIEX16_1 will run in x8 mode and PCIEX16_2 will be disabled.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with Q-Release Slim (only supports PCIEx16(G5)_1 & total bandwidth for x8, PCIEx16(G5)_2 will be disabled)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with Q-Release Slim (only supports PCIEx16(G5)_1 & total bandwidth for x4, PCIEx16(G5)_2 will be disabled)",
+      "AMD Ryzen™ 9000 & 7000 Series Desktop Processors* 2 x PCIe 5.0 x16 slots with Q-Release Slim (supports x16 or x8/x8** or x8/x4/x4 modes***)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-extreme/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eglacial",
+    "model": "ROG CROSSHAIR X870E GLACIAL",
+    "field": "m2_layout",
+    "before": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。",
+    "after": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。\nUSB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/ROG-CROSSHAIR-X870E-GLACIAL/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eglacial",
+    "model": "ROG CROSSHAIR X870E GLACIAL",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4、x4/x4/x4/x4 模式。",
+    "quotes": [
+      "When PCIEX16_1 runs at PCIe 5.0 x16, PCIEX16_2 will run at PCIe 3.0 x4. The bandwidth can be altered in the BIOS.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with PCIe Q-Release Switch (only supports PCIEx16(G5)_1 & total bandwidth for x8, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 2 x PCIe 4.0 x16 slots with PCIe Q-Release Switch (only supports PCIEx16(G5)_1 & total bandwidth for x4, PCIEx16(G5)_2 will run at PCIe 3.0 x4)",
+      "AMD Ryzen™ 9000 & 7000 Series Desktop Processors* 2 x PCIe 5.0 x16 slots with PCIe Q-Release Switch (supports x16 or x8/x8 or x8/x4/x4 or x4/x4/x4/x4 modes)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/ROG-CROSSHAIR-X870E-GLACIAL/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eglacial",
+    "model": "ROG CROSSHAIR X870E GLACIAL",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/ROG-CROSSHAIR-X870E-GLACIAL/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eherobtf",
+    "model": "ROG CROSSHAIR X870E HERO BTF",
+    "field": "m2_layout",
+    "before": "",
+    "after": "启用 M2_2 时，PCIEX16_1 以 x8 运行，M2_3 以 x4 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
+    "quotes": [
+      "When M.2_2 is enabled, PCIEX16_1 will run x8 mode, and M.2_3 will run x4.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports) M.2_3 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero-btf/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogcrosshairx870eherobtf",
+    "model": "ROG CROSSHAIR X870E HERO BTF",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "启用 M2_2 时，PCIEX16_1 以 x8 运行，M2_3 以 x4 运行。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x4/x4 模式。",
+    "quotes": [
+      "When M.2_2 is enabled, PCIEX16_1 will run x8 mode, and M.2_3 will run x4.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 1 x PCIe 4.0 x16 slots with Q-Release Slim (Total bandwidth for x8)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 1 x PCIe 4.0 x16 slot with Q-Release Slim (Total bandwidth for x4)",
+      "AMD Ryzen™ 9000 & 7000 Series Desktop Processors* 1 x PCIe 5.0 x16 slots with Q-Release Slim (supports x16 or x8/x4/x4 modes**)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero-btf/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850agamingwifi",
+    "model": "ROG STRIX B850-A GAMING WIFI",
+    "field": "m2_layout",
+    "before": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。",
+    "after": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 (Key M), type 2242/2260/2280 (supports PCIe 4.0x4 mode) M.2_2 (Key M), type 2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850agamingwifi7neo",
+    "model": "ROG STRIX B850-A GAMING WIFI7 NEO",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时仅支持 PCIe 4.0 x2。",
+    "quotes": [
+      "The M.2_3 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_3 slot is occupied, the slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850agamingwifi7neo",
+    "model": "ROG STRIX B850-A GAMING WIFI7 NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
+    "quotes": [
+      "The M.2_3 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_3 slot is occupied, the slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 1 x PCIe 5.0 x16 slot (supports PCIe 4.0 x8 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 1 x PCIe 5.0 x16 slot (supports PCIe 4.0 x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850egamingwifi",
+    "model": "ROG STRIX B850-E GAMING WIFI",
+    "field": "m2_layout",
+    "before": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。",
+    "after": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。\n启用 M2_2 或 M2_3 时，PCIEX16(G5) 以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
+    "quotes": [
+      "When either M.2_2 or M.2_3 is enabled, PCIEX16(G5) will run x8.",
+      "M.2_2 and M.2_3 slot will be disabled while using the AMD Ryzen™ 8000 Series Desktop Processors."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-e-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850egamingwifi",
+    "model": "ROG STRIX B850-E GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。",
+    "after": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。\n启用 M2_2 或 M2_3 时，PCIEX16(G5) 以 x8 运行。",
+    "quotes": [
+      "When either M.2_2 or M.2_3 is enabled, PCIEX16(G5) will run x8."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-e-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850fgamingwifi",
+    "model": "ROG STRIX B850-F GAMING WIFI",
+    "field": "m2_layout",
+    "before": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。",
+    "after": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 (Key M), type 2242/2260/2280 (supports PCIe 4.0x4 mode) M.2_2 (Key M), type 2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850fgamingwifi7neo",
+    "model": "ROG STRIX B850-F GAMING WIFI7 NEO",
+    "field": "m2_layout",
+    "before": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。",
+    "after": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时仅支持 PCIe 4.0 x2。",
+    "quotes": [
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850fgamingwifi7neo",
+    "model": "ROG STRIX B850-F GAMING WIFI7 NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
+    "quotes": [
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x8 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850ggamingwifi",
+    "model": "ROG STRIX B850-G GAMING WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-g-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850ggamingwifi",
+    "model": "ROG STRIX B850-G GAMING WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors* 1 x PCIe 5.0 x16 slot (supports PCIe 4.0 x8/x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-g-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850igamingwifi",
+    "model": "ROG STRIX B850-I GAMING WIFI",
+    "field": "m2_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_1 与 M2_2 均列为 PCIe 4.0 x4，M2_2 规格因处理器而异。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 (Key M), type 2242/2260/2280 (supports PCIe 4.0x4 mode) M.2_2 (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)* * Specifications vary by CPU types."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixb850igamingwifi7w",
+    "model": "ROG Strix B850-I Gaming WiFi7 W",
+    "field": "m2_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_1 与 M2_2 均列为 PCIe 4.0 x4，M2_2 规格因处理器而异。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 (Key M), type 2242/2260/2280 (supports PCIe 4.0x4 mode) M.2_2 (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)* * Specifications vary by CPU types."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi7-w/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eagamingwifi7neo",
+    "model": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+    "field": "m2_layout",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280/22110 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280/22110 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eagamingwifi7neo",
+    "model": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
+    "quotes": [
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x8 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x4 mode)"
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eagamingwifi7neo",
+    "model": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。",
+    "quotes": [
+      "The USB4® 40Gbps ports and the M.2 Socket 3 slot (M.2_2) share the available bandwidth. When a device is installed in the M.2_2 slot, both the USB4® controller and the M.2_2 slot operate at up to x2 mode. By configuring the M.2_2 slot in the BIOS, the M.2_2 slot can operate at up to x4 mode. However, enabling this setting will disable the USB4® 40Gbps ports."
+    ],
+    "url": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eegamingwifi7neo",
+    "model": "ROG STRIX X870E-E GAMING WIFI7 NEO",
+    "field": "m2_layout",
+    "before": "M2_3 与 PCIEX16(G4) 共享带宽。在 M2_3 上安装 M.2 硬盘时，PCIEX16(G4) 停用。",
+    "after": "M2_3 与 PCIEX16(G4) 共享带宽。在 M2_3 上安装 M.2 硬盘时，PCIEX16(G4) 停用。\n后置 USB 40Gbps Type-C 端口与 M2_2 共享带宽。M2_2 安装设备时，两者均以 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，这些端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
+    "quotes": [
+      "USB 40Gbps Type-C ports on the back panel and M.2_2 slot share the bandwidth. Both run at x2 when a device is installed in the M2_2 slot. You can switch M2_2 to x4 in the BIOS, but this will disable the USB 40Gbps Type-C ports.",
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (Not supports)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eegamingwifi7neo",
+    "model": "ROG STRIX X870E-E GAMING WIFI7 NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
+    "quotes": [
+      "AMD Ryzen™ 8700 & 8600 & 8400 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x8 mode)",
+      "AMD Ryzen™ 8500 & 8300 Series Desktop Processors* 1 x PCIe 4.0 x16 slots (supports x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eegamingwifi7neo",
+    "model": "ROG STRIX X870E-E GAMING WIFI7 NEO",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "后置 USB 40Gbps Type-C 端口与 M2_2 共享带宽。M2_2 安装设备时，两者均以 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，这些端口停用。",
+    "quotes": [
+      "USB 40Gbps Type-C ports on the back panel and M.2_2 slot share the bandwidth. Both run at x2 when a device is installed in the M2_2 slot. You can switch M2_2 to x4 in the BIOS, but this will disable the USB 40Gbps Type-C ports."
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870ehgamingwifi7",
+    "model": "ROG STRIX X870E-H GAMING WIFI7",
+    "field": "m2_layout",
+    "before": "使用 AMD… 时，M2_2 停用（原文条件不完整）。",
+    "after": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_1 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G5). When M.2_2 is occupied with SSD device, PCIEX16(G5) will run x8 only.",
+      "M.2_2 will be disabled when using AMD Ryzen™ 8000 Series Desktop Processors.",
+      "AMD Ryzen™ 8000 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870ehgamingwifi7",
+    "model": "ROG STRIX X870E-H GAMING WIFI7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G5). When M.2_2 is occupied with SSD device, PCIEX16(G5) will run x8 only.",
+      "AMD Ryzen™ 8000 Series Desktop Processors* 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870ehgamingwifi7hatsunemikuedition",
+    "model": "ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION",
+    "field": "m2_layout",
+    "before": "使用 AMD… 时，M2_2 停用（原文条件不完整）。",
+    "after": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_1 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G5). When M.2_2 is occupied with SSD device, PCIEX16(G5) will run x8 only.",
+      "M.2_2 will be disabled when using AMD Ryzen™ 8000 Series Desktop Processors.",
+      "AMD Ryzen™ 8000 Series Desktop Processors* M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7-hatsune-miku-edition/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870ehgamingwifi7hatsunemikuedition",
+    "model": "ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 shares bandwidth with PCIEX16(G5). When M.2_2 is occupied with SSD device, PCIEX16(G5) will run x8 only.",
+      "AMD Ryzen™ 8000 Series Desktop Processors* 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7-hatsune-miku-edition/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620amplus",
+    "model": "TUF GAMING A620AM-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620amplus",
+    "model": "TUF GAMING A620AM-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620ampluswifi",
+    "model": "TUF GAMING A620AM-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620ampluswifi",
+    "model": "TUF GAMING A620AM-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620mplus",
+    "model": "TUF GAMING A620M-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620mplus",
+    "model": "TUF GAMING A620M-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620prowifi",
+    "model": "TUF GAMING A620-PRO WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620-pro-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgaminga620prowifi",
+    "model": "TUF GAMING A620-PRO WIFI",
+    "field": "pcie_layout",
+    "before": "任一 PCIEX1 插槽安装设备时，PCIEX16_2 插槽停用。",
+    "after": "任一 PCIEX1 插槽安装设备时，PCIEX16_2 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620-pro-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650eewifi",
+    "model": "TUF GAMING B650E-E WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650e-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650eewifi",
+    "model": "TUF GAMING B650E-E WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650e-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650emewifi",
+    "model": "TUF GAMING B650EM-E WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650em-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650emewifi",
+    "model": "TUF GAMING B650EM-E WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650em-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650empluswifi",
+    "model": "TUF GAMING B650EM-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650em-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650empluswifi",
+    "model": "TUF GAMING B650EM-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650em-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650epluswifi",
+    "model": "TUF GAMING B650E-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650e-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650epluswifi",
+    "model": "TUF GAMING B650E-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650e-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650ewifi",
+    "model": "TUF GAMING B650-E WIFI",
+    "field": "m2_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650ewifi",
+    "model": "TUF GAMING B650-E WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors* 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650me",
+    "model": "TUF GAMING B650M-E",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650m-e/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650me",
+    "model": "TUF GAMING B650M-E",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650m-e/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650mplus",
+    "model": "TUF GAMING B650M-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650mplus",
+    "model": "TUF GAMING B650M-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650plus",
+    "model": "TUF GAMING B650-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_3 与 PCIEX16_2 共享带宽，M2_3 被占用时 PCIEX16_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "M.2_3 shares bandwidth with PCIEX16_2. PCIEX16_2 will be suspended once M.2_3 is populated.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb650plus",
+    "model": "TUF GAMING B650-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_3 与 PCIEX16_2 共享带宽，M2_3 被占用时 PCIEX16_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_3 shares bandwidth with PCIEX16_2. PCIEX16_2 will be suspended once M.2_3 is populated.",
+      "AMD Ryzen™ 8000 Series Desktop Processors* 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850btfwifiw",
+    "model": "TUF GAMING B850-BTF WIFI W",
+    "field": "m2_layout",
+    "before": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。",
+    "after": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-btf-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850btfwifiw",
+    "model": "TUF GAMING B850-BTF WIFI W",
+    "field": "pcie_layout",
+    "before": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。",
+    "after": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-btf-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850ewifi",
+    "model": "TUF GAMING B850-E WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850ewifi",
+    "model": "TUF GAMING B850-E WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mewifi",
+    "model": "TUF GAMING B850M-E WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mewifi",
+    "model": "TUF GAMING B850M-E WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-e-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mplus",
+    "model": "TUF GAMING B850M-PLUS",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mplus",
+    "model": "TUF GAMING B850M-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mplusii",
+    "model": "TUF GAMING B850M-PLUS II",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mplusii",
+    "model": "TUF GAMING B850M-PLUS II",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi",
+    "model": "TUF GAMING B850M-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi",
+    "model": "TUF GAMING B850M-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi7",
+    "model": "TUF GAMING B850M-PLUS WIFI7",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi7",
+    "model": "TUF GAMING B850M-PLUS WIFI7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi7w",
+    "model": "TUF GAMING B850M-PLUS WIFI7 W",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mpluswifi7w",
+    "model": "TUF GAMING B850M-PLUS WIFI7 W",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mwifi",
+    "model": "TUF GAMING B850M WIFI",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850mwifi",
+    "model": "TUF GAMING B850M WIFI",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850pluswifi",
+    "model": "TUF GAMING B850-PLUS WIFI",
+    "field": "m2_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850pluswifi",
+    "model": "TUF GAMING B850-PLUS WIFI",
+    "field": "pcie_layout",
+    "before": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。",
+    "after": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850prowifi7wneo",
+    "model": "TUF GAMING B850-PRO WIFI7 W NEO",
+    "field": "m2_layout",
+    "before": "锐龙 8000 的 M.2 带宽依处理器而异。",
+    "after": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "The M.2_3 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_3 slot is occupied, that slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0 x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingb850prowifi7wneo",
+    "model": "TUF GAMING B850-PRO WIFI7 W NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "The M.2_3 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_3 slot is occupied, that slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0 x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx670eplus",
+    "model": "TUF GAMING X670E-PLUS",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "AMD Ryzen™ 8000 Series Desktop Processors* -1 x PCIe 5.0 x16 slot (support x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x670e-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx670eplus",
+    "model": "TUF GAMING X670E-PLUS",
+    "field": "sata_count",
+    "before": "",
+    "after": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。",
+    "quotes": [
+      "M.2_2 slot shares bandwidth with SATA6G_1&2. When M.2_2 runs at PCIe x4 mode, SATA6G_1&2 will be disabled."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x670e-plus/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx870epluswifi7",
+    "model": "TUF GAMING X870E-PLUS WIFI7",
+    "field": "m2_layout",
+    "before": "",
+    "after": "M2_2 与 PCIex16(G5)_1 共享带宽，M2_2 以 PCIe x4 运行时，PCIex16(G5)_1 以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。",
+    "quotes": [
+      "M.2_2 slot shares bandwidth with PCIex16(G5)_1 When M.2_2 runs at PCIe x4 mode, PCIex16(G5)_1 will run x8.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot is not supported"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx870epluswifi7",
+    "model": "TUF GAMING X870E-PLUS WIFI7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_2 与 PCIex16(G5)_1 共享带宽，M2_2 以 PCIe x4 运行时，PCIex16(G5)_1 以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "M.2_2 slot shares bandwidth with PCIex16(G5)_1 When M.2_2 runs at PCIe x4 mode, PCIex16(G5)_1 will run x8.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx870prowifi7wneo",
+    "model": "TUF GAMING X870-PRO WIFI7 W NEO",
+    "field": "m2_layout",
+    "before": "PCIe 与 M.2 插槽共享带宽，具体组合见规格页。",
+    "after": "M2_4 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n两个 USB4（40Gbps）端口与 M2_2 共享带宽。M2_2 默认以 PCIe x2 运行，安装设备时 USB4 控制器以 PCIe 4.0 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，两个 USB4 端口停用。",
+    "quotes": [
+      "The M.2_4 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_4 slot is occupied, that slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0 x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "The 2 x USB4® (40Gbps) ports share bandwidth with the M.2_2 slot. The USB4 Controller runs at PCIe 4.0 x2 mode when a device is installed in the M.2_2 slot. The M.2_2 slot runs at PCIe x2 mode by default. You can switch M.2_2 to M.2_2 X4 mode in the BIOS, but this will disable the USB4® (40Gbps) ports."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-pro-wifi7-w-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx870prowifi7wneo",
+    "model": "TUF GAMING X870-PRO WIFI7 W NEO",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "M2_4 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "The M.2_4 slot shares bandwidth with the PCIEX16(G4) slot. When either the PCIEX16(G4) or M.2_4 slot is occupied, that slot runs at PCIe 4.0 x4 mode. When both slots are occupied, each runs at PCIe 4.0 x2 mode. You can enter the BIOS to adjust the default settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-pro-wifi7-w-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/tufgamingx870prowifi7wneo",
+    "model": "TUF GAMING X870-PRO WIFI7 W NEO",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。M2_2 默认以 PCIe x2 运行，安装设备时 USB4 控制器以 PCIe 4.0 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，两个 USB4 端口停用。",
+    "quotes": [
+      "The 2 x USB4® (40Gbps) ports share bandwidth with the M.2_2 slot. The USB4 Controller runs at PCIe 4.0 x2 mode when a device is installed in the M.2_2 slot. The M.2_2 slot runs at PCIe x2 mode by default. You can switch M.2_2 to M.2_2 X4 mode in the BIOS, but this will disable the USB4® (40Gbps) ports."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-pro-wifi7-w-neo/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870aywgamingwifiw",
+    "model": "X870 AYW GAMING WIFI W",
+    "field": "m2_layout",
+    "before": "（40Gbps）端口与 M2_2 插槽共享带宽。当两个 USB4 中任一…时，M2_2 插槽停用（原文条件不完整）。",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-ayw-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870aywgamingwifiw",
+    "model": "X870 AYW GAMING WIFI W",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-ayw-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870aywgamingwifiw",
+    "model": "X870 AYW GAMING WIFI W",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-ayw-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870aywgamingwifiw",
+    "model": "X870 AYW GAMING WIFI W",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-ayw-gaming-wifi-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7",
+    "model": "X870 MAX GAMING WIFI7",
+    "field": "m2_layout",
+    "before": "（40Gbps）端口与 M2_2 插槽共享带宽。当两个 USB4 中任一…时，M2_2 插槽停用（原文条件不完整）。",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. The M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7",
+    "model": "X870 MAX GAMING WIFI7",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7",
+    "model": "X870 MAX GAMING WIFI7",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7",
+    "model": "X870 MAX GAMING WIFI7",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. The M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7w",
+    "model": "X870 MAX GAMING WIFI7 W",
+    "field": "m2_layout",
+    "before": "（40Gbps）端口与 M2_2 插槽共享带宽。当两个 USB4 中任一…时，M2_2 插槽停用（原文条件不完整）。",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. The M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors M.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode) M.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4/x2 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7w",
+    "model": "X870 MAX GAMING WIFI7 W",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required.",
+      "AMD Ryzen™ 8000 Series Desktop Processors 1 x PCIe 4.0 x16 slot (supports x8/x4 mode)"
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7w",
+    "model": "X870 MAX GAMING WIFI7 W",
+    "field": "sata_count",
+    "before": "",
+    "after": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "PCIEX16(G3) slot shares bandwidth with SATA6G_3 and SATA6G_4 ports. Both SATA ports will be disabled when PCIEX16(G3) slot is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/techspec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/x870maxgamingwifi7w",
+    "model": "X870 MAX GAMING WIFI7 W",
+    "field": "rear_usb_c",
+    "before": "",
+    "after": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。",
+    "quotes": [
+      "2 x USB4® (40Gbps) ports share bandwidth with M.2_2 slot. The M.2_2 slot will be disabled when either of the two USB4® (40Gbps) ports is running. You can enter the BIOS to adjust the default Settings as required."
+    ],
+    "url": "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/techspec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz690heroevaedition",
+    "model": "ROG MAXIMUS Z690 HERO EVA EDITION",
+    "field": "m2_layout",
+    "before": "",
+    "after": "ROG Hyper M.2 扩展卡装在 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，Hyper M2_1 分别支持 PCIe 4.0 x4 或 PCIe 5.0 x4，Hyper M2_2 均停用。装在 PCIEX16(G4) 时，Hyper M2_1 和 Hyper M2_2 均支持 PCIe 4.0 x4。",
+    "quotes": [
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1, Hyper M.2_1 slot can support PCIe 4.0 x4 mode. When ROG Hyper M.2 card is installed on PCIEX16(G5)_2, Hyper M.2_1 slot can support PCIe 5.0 x4 mode. When ROG Hyper M.2 card is installed on PCIEX16(G4), Hyper M.2_1 and Hyper M.2_2 slots can support PCIe 4.0 x4 mode.",
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1 or PCIEX16(G5)_2, Hyper M.2_2 slot will be disabled. When ROG Hyper M.2 card is installed on PCIEX16(G4), Hyper M.2_1 and Hyper M.2_2 slots can support PCIe 4.0 x4 mode."
+    ],
+    "url": "https://rog.asus.com/cz/motherboards/rog-maximus/rog-maximus-z690-hero-eva-edition-model/spec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz690heroevaedition",
+    "model": "ROG MAXIMUS Z690 HERO EVA EDITION",
+    "field": "pcie_layout",
+    "before": "ROG Hyper M.2 卡装入任一 G5 长槽时，另一 G5 长槽只以 x8 运行。",
+    "after": "ROG Hyper M.2 卡装入任一 G5 长槽时，另一 G5 长槽只以 x8 运行。\n将 ROG Hyper M.2 扩展卡装入 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，另一个插槽只能以 x8 运行。",
+    "quotes": [
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1, PCIEX16(G5)_2 will run x8 only and if ROG Hyper M.2 card is installed on PCIEX16(G5)_2, PCIEX16(G5)_1 will run x8 only."
+    ],
+    "url": "https://rog.asus.com/cz/motherboards/rog-maximus/rog-maximus-z690-hero-eva-edition-model/spec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz790herobtf",
+    "model": "ROG MAXIMUS Z790 HERO BTF",
+    "field": "m2_layout",
+    "before": "",
+    "after": "启用 M2_1 时，PCIEX16(G5)_1 只能以 x8 运行。",
+    "quotes": [
+      "When M.2_1 is enabled, PCIEX16(G5)_1 will run x8 only."
+    ],
+    "url": "https://rog.asus.com/cz/motherboards/rog-maximus/rog-maximus-z790-hero-btf/spec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz790herobtf",
+    "model": "ROG MAXIMUS Z790 HERO BTF",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "启用 M2_1 时，PCIEX16(G5)_1 只能以 x8 运行。",
+    "quotes": [
+      "When M.2_1 is enabled, PCIEX16(G5)_1 will run x8 only."
+    ],
+    "url": "https://rog.asus.com/cz/motherboards/rog-maximus/rog-maximus-z790-hero-btf/spec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz790heroeva02edition",
+    "model": "ROG MAXIMUS Z790 HERO EVA-02 EDITION",
+    "field": "m2_layout",
+    "before": "",
+    "after": "ROG Hyper M.2 扩展卡装在 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，Hyper M2_1 分别支持 PCIe 4.0 x4 或 PCIe 5.0 x4，Hyper M2_2 均停用。装在 PCIEX16(G4) 时，Hyper M2_1 和 Hyper M2_2 均支持 PCIe 4.0 x4。",
+    "quotes": [
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1, Hyper M.2_1 slot can support PCIe 4.0 x4 mode. When ROG Hyper M.2 card is installed on PCIEX16(G5)_2, Hyper M.2_1 slot can support PCIe 5.0 x4 mode. When ROG Hyper M.2 card is installed on PCIEX16(G4), Hyper M.2_1 and Hyper M.2_2 slots can support PCIe 4.0 x4 mode.",
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1 or PCIEX16(G5)_2, Hyper M.2_2 slot will be disabled. When ROG Hyper M.2 card is installed on PCIEX16(G4), Hyper M.2_1 and Hyper M.2_2 slots can support PCIe 4.0 x4 mode."
+    ],
+    "url": "https://rog.asus.com/me-en/motherboards/rog-maximus/rog-maximus-z790-hero-eva-02-edition/spec/"
+  },
+  {
+    "platform": "lga1700",
+    "key": "asus/rogmaximusz790heroeva02edition",
+    "model": "ROG MAXIMUS Z790 HERO EVA-02 EDITION",
+    "field": "pcie_layout",
+    "before": "",
+    "after": "将 ROG Hyper M.2 扩展卡装入 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，另一个插槽只能以 x8 运行。",
+    "quotes": [
+      "When ROG Hyper M.2 card is installed on PCIEX16(G5)_1, PCIEX16(G5)_2 will run x8 only and if ROG Hyper M.2 card is installed on PCIEX16(G5)_2, PCIEX16(G5)_1 will run x8 only."
+    ],
+    "url": "https://rog.asus.com/me-en/motherboards/rog-maximus/rog-maximus-z790-hero-eva-02-edition/spec/"
+  },
+  {
+    "platform": "am5",
+    "key": "asus/rogstrixx870eegamingwifi7neo影之刃零版",
+    "model": "ROG STRIX X870E-E GAMING WIFI7 NEO 影之刃零版",
+    "field": "rear_usb_c",
+    "before": "官网产品概述列 2 个 USB4 及 2 个 20Gbps USB-C 后置，另有 6 个后置 USB 2.0。",
+    "after": "华硕两张官方页面写法不一致。产品概述逐项列出后置 2 x USB4 40Gbps、2 x USB-C 20Gbps、6 x USB 2.0，本表按此填写。规格页摘要写双 USB4、1 个后置 10Gbps Type-C，另有 10 个 10Gbps 端口。选购前请以实物为准。",
+    "quotes": [
+      "Dual USB4",
+      "One USB 10Gbps Type-C",
+      "plus ten additional USB 10Gbps ports"
+    ],
+    "url": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/spec/"
+  }
+]

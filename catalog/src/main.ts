@@ -30,7 +30,8 @@ if (mounts.length === 1) {
           throw Error()
       }
       let mediaIssue = false
-      const data = valid(JSON.parse(new TextDecoder().decode(bytes)), platform, false, () => { mediaIssue = true })
+      const payload = JSON.parse(new TextDecoder().decode(bytes))
+      const data = valid(payload, platform, false, () => { mediaIssue = true })
       if (controller === ctrl) createApp(Catalog, { data, rev: match[2], mediaIssue }).mount(node)
     } catch {
       if (controller !== ctrl) return

@@ -33,9 +33,9 @@ export const info: Record<string,Platform> = {
     notice:'B460、H410 主板通常只支持 10 代，部分型号名带 H410、B460 的主板实际使用其他芯片组，11 代请以单板处理器一栏为准。'
   },
   lga1700: { workbook:true, local:true, vendor:'Intel', socket:'LGA1700', released:'2021-11', cpu:'酷睿 12 / 13 / 14 代', memory:'DDR4 / DDR5', unit:'款',
-    tiers:[['Z790','Z690'], ['B760','B660','H770','H670'], ['H610'], []] },
+    tiers:[['Z790','Z690'], ['B760','B660','H770','H670'], ['H610'], ['Q670','W680']] },
   am5: { vendor:'AMD', socket:'AM5', released:'2022-09', cpu:'锐龙 7000 / 8000G / 9000', memory:'DDR5', unit:'款', profile:'raphael',
-    tiers:[['X870E','X870','X670E','X670'], ['B650E','B650E/X870','B650'], ['A620','X600'], []] },
+    tiers:[['X870E','X870','X670E','X670'], ['B850','B650E','B650E/X870','B650'], ['B840','A620A','A620','X600'], ['PRO600','PRO665']] },
   lga1851: { vendor:'Intel', socket:'LGA1851', released:'2024-10', cpu:'酷睿 Ultra 200S', memory:'DDR5', unit:'条',
     tiers:[['Z890'], ['B860'], ['H810'], ['Q870','W880']] },
 }

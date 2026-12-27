@@ -15,8 +15,8 @@ const pictured = (slug: string) => {
 }
 const cpus = ['raphael','phoenix1','phoenix2'].map(cpu => 'am5/?v=1&cpu=' + cpu)
 const chips = (slug: string, q: string, list: string[]) => list.map(c => slug + '/?v=1' + q + '&chipset=' + encodeURIComponent(c))
-const intel1700 = chips('lga1700','',['Z790','Z690','B760','B660','H770','H670','H610'])
-const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B650E','B650E/X870','B650','A620','X600'])
+const intel1700 = chips('lga1700','',['Z790','Z690','B760','B660','H770','H670','H610','Q670','W680'])
+const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B850','B650E','B650E/X870','B650','B840','A620A','A620','X600','PRO600','PRO665'])
 const intel1851 = chips('lga1851','',['Z890','B860','H810','Q870','W880'])
 const pics = { lga1700:gallery('lga1700',''), am5:gallery('am5','&cpu=raphael'), lga1851:gallery('lga1851','') }
 const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
@@ -56,7 +56,7 @@ async function directory(page: Page) {
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual(list.map(h=>home+h))
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
-    for (const phrase of ['LGA1151（100 / 200 系）','833 款','酷睿 6 / 7 代','795 款','锐龙 1000 至 5000 / A 系列','627 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','479 款','B760 125','149 款','353 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
+    for (const phrase of ['LGA1151（100 / 200 系）','833 款','酷睿 6 / 7 代','795 款','锐龙 1000 至 5000 / A 系列','627 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1172 款','B760 446','734 款','374 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   expect(requests).toEqual([])

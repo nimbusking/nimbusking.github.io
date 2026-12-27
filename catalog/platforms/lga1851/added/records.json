@@ -1,0 +1,590 @@
+{
+  "onda/魔固z890prob/rev10": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 3,
+      "sata": 4,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 5,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 354
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 0
+  },
+  "onda/魔固z890prow/rev10": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 3,
+      "sata": 4,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 5,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 355
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 1
+  },
+  "onda/h810mb/rev10": {
+    "core": {
+      "chipset": "H810",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 5,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 356
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 2
+  },
+  "onda/h810itxb/rev10": {
+    "core": {
+      "chipset": "H810",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 357
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 3
+  },
+  "onda/魔固b860prob/rev10": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 358
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 4
+  },
+  "onda/魔固b860prow/rev10": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 359
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 5
+  },
+  "galaxy/星曜z890星辉wifi": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 5,
+      "sata": 4,
+      "x16": 3,
+      "wifi": "onboard",
+      "usb_a": 10,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 360
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 0
+  },
+  "galaxy/星曜z890曜夜wifi": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 5,
+      "sata": 4,
+      "x16": 3,
+      "wifi": "onboard",
+      "usb_a": 10,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 361
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 1
+  },
+  "galaxy/联盟b860mwifi黑武士": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 3,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 362
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 6 · 蓝牙 5.2"
+      }
+    },
+    "vendorIndex": 2
+  },
+  "galaxy/联盟b860mwifi黑武士v2": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 3,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 363
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 6 · 蓝牙 5.2"
+      }
+    },
+    "vendorIndex": 3
+  },
+  "supermicro/x14sae": {
+    "core": {
+      "chipset": "W880",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 2,
+      "sata": 8,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 3,
+      "usb_c": 2,
+      "lan": [
+        2.5,
+        1
+      ]
+    },
+    "ids": {
+      "": 364
+    },
+    "displayNotes": {
+      "": {
+        "pcie_x16_bandwidth": "x16（共享时 x8） / x8"
+      }
+    },
+    "vendorIndex": 0
+  },
+  "maxsun/msesportb860mwifi": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 2,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 365
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 6 · Intel AX101 · 蓝牙 5.2"
+      }
+    },
+    "vendorIndex": 0
+  },
+  "maxsun/msicraftz890vertexpro": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 4,
+      "sata": 4,
+      "x16": 3,
+      "wifi": "onboard",
+      "usb_a": 9,
+      "usb_c": 2,
+      "lan": [
+        5
+      ]
+    },
+    "ids": {
+      "": 366
+    },
+    "displayNotes": {
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16 或 x8 / x8 / x4",
+        "wifi": "Wi-Fi 7 · Intel BE200 · 蓝牙 5.4"
+      }
+    },
+    "vendorIndex": 1
+  },
+  "maxsun/msterminatorz890cwifi": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 4,
+      "sata": 4,
+      "x16": 4,
+      "wifi": "onboard",
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 367
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 2
+  },
+  "supermicro/c9z890mw": {
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 4,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 368
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 7 · 蓝牙 5.4"
+      }
+    },
+    "vendorIndex": 1
+  },
+  "supermicro/c9b860mw": {
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 4,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 369
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 7 · 蓝牙 5.4"
+      }
+    },
+    "vendorIndex": 2
+  },
+  "supermicro/c9q870m": {
+    "core": {
+      "chipset": "Q870",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 370
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 3
+  },
+  "erying/h810gaming": {
+    "core": {
+      "chipset": "H810",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 371
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 0
+  },
+  "gigabyte/b860gamingxwifi6e": {
+    "core": {
+      "chipset": "B860",
+      "form": "ATX",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 8,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 372
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "vendorIndex": 0
+  },
+  "gigabyte/z890aerod": {
+    "core": {
+      "chipset": "Z890",
+      "form": "E-ATX",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "x16": 3,
+      "m2": 4,
+      "sata": 8,
+      "wifi": "onboard",
+      "lan": [
+        10,
+        10
+      ],
+      "usb_a": 8,
+      "usb_c": 2
+    },
+    "ids": {
+      "": 373
+    },
+    "displayNotes": {
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16 或 x8 / x8 / x4"
+      }
+    },
+    "vendorIndex": 1
+  },
+  "msi/prob860mvcwifi6eiii": {
+    "core": {
+      "chipset": "B860",
+      "form": "M-ATX",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 3,
+      "sata": 4,
+      "x16": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 374
+    },
+    "displayNotes": {
+      "": {
+        "wifi": "Wi-Fi 6E · 蓝牙 5.3"
+      }
+    },
+    "vendorIndex": 0
+  }
+}

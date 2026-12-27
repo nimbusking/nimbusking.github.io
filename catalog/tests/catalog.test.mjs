@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildData, read, requireOriginal } from '../tools/data.mjs'
+import { buildOriginal as buildData, read, requireOriginal } from '../tools/data.mjs'
 import { valid, engine, initial, csv, encode, equal, val, imageUrl, largeImageUrl } from '../src/catalog.ts'
 const slug = 'lga1700'
 const data = valid(JSON.parse(buildData(slug)), slug)

@@ -1,0 +1,983 @@
+[
+  {
+    "target": "onda/魔固z890prob/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=717",
+    "evidence": "http://www.onda.cn/upfiles/20241029031106.jpg",
+    "reason": "黑色 PCB、银白散热片，魔固 Z890PRO-B Ver:1.00 丝印，2 DIMM、2 长 2 短 PCIe。",
+    "file": "d91758580624d87c8c588af379b748631f185b672935c6dcf7e595a8b925a98a.jpeg",
+    "original": "d91758580624d87c8c588af379b748631f185b672935c6dcf7e595a8b925a98a",
+    "caption": "型号旁为 Ver:1.00，板边另有 ARROWT4AV20 PCB 工程标记。",
+    "rgba": "3e5a04c730fc6a15ceb36763e94ce157800aa8209c501503f28f102f6e586f3d",
+    "thumb": {
+      "file": "541ccc350a43e5b14f424922.webp",
+      "w": 320,
+      "h": 320,
+      "sha256": "541ccc350a43e5b14f42492279634109ddfeaab69b919f69b825054b8eddb59c"
+    },
+    "large": {
+      "file": "2df790d3c249cf01a2378e24.webp",
+      "w": 1376,
+      "h": 1376,
+      "sha256": "2df790d3c249cf01a2378e24a6ce189a657e618c754b3d244d706e39ebd5f830"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1376x1376+60+60",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固z890prob/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=717",
+    "evidence": "http://www.onda.cn/upfiles/20241029031107.jpg",
+    "reason": "同款独立后置正视，2 HDMI、DP、Type-C、5 Type-A、红色网口、3 音频、2 天线预留孔。",
+    "file": "a9502cb6c3ce6a84cc19ad1afc08be3351f43c96c20a394fd45b653cbde87e38.jpeg",
+    "original": "a9502cb6c3ce6a84cc19ad1afc08be3351f43c96c20a394fd45b653cbde87e38",
+    "rgba": "a228d66341b62511b2f4f0b913d56e49c08c18115d1e038d6ddde774fedacd4e",
+    "thumb": {
+      "file": "fc93e83c490815ec68699c0c.webp",
+      "w": 360,
+      "h": 107,
+      "sha256": "fc93e83c490815ec68699c0ca5fccef9a67a48e4a836be66c947a33df2100cd8"
+    },
+    "large": {
+      "file": "ceab13d590306f6dd797ee45.webp",
+      "w": 1400,
+      "h": 416,
+      "sha256": "ceab13d590306f6dd797ee45aae02d9e77c1ed5ee09c415bec6968fb8f0ee05d"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1400x416+52+540",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固z890prow/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=730",
+    "evidence": "http://www.onda.cn/upfiles/20241204044511.jpg",
+    "reason": "白色 PCB、银白散热片，魔固 Z890PRO-W Ver:1.00 丝印，2 DIMM、2 长 2 短 PCIe。",
+    "file": "73f6943e8d219b813150057bc02b73181a43fbe6e9497e1e29d1ea8e839aeab5.jpeg",
+    "original": "73f6943e8d219b813150057bc02b73181a43fbe6e9497e1e29d1ea8e839aeab5",
+    "caption": "型号旁为 Ver:1.00，板边另有 OD_Z890PRD_W_V21 PCB 工程标记。",
+    "rgba": "aa3d6354cf6c840e9b5c41b7b37cd8e5533918beeb695759098de3494b479a64",
+    "thumb": {
+      "file": "c7a8f33935e07b71403444b1.webp",
+      "w": 318,
+      "h": 320,
+      "sha256": "c7a8f33935e07b71403444b1ac8485f596247ce6830590a68ee9b8b531cc8200"
+    },
+    "large": {
+      "file": "9599fd1b9dbd3e81117501ab.webp",
+      "w": 1408,
+      "h": 1416,
+      "sha256": "9599fd1b9dbd3e81117501ab44063975e60c093f26b42d0c6f9bcf896caa85e3"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1408x1416+44+44",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固z890prow/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=730",
+    "evidence": "http://www.onda.cn/upfiles/20241204044512.jpg",
+    "reason": "同款相册独立后置正视，2 HDMI、DP、Type-C、5 Type-A、红色网口、3 音频、2 天线预留孔。",
+    "file": "5a1c21db18423a6d3982f768320b86e62ad5d1f1cae3cba0f6b30ce2589c5ea9.jpeg",
+    "original": "5a1c21db18423a6d3982f768320b86e62ad5d1f1cae3cba0f6b30ce2589c5ea9",
+    "rgba": "ce185cbbfa718a926251d0346d564c91ccd5abb6657092a502e381ef3283cf93",
+    "thumb": {
+      "file": "7bb1522287fa05546ae5e968.webp",
+      "w": 360,
+      "h": 108,
+      "sha256": "7bb1522287fa05546ae5e9689212d9dd33c4ba103c90557633aeb6df8011e2aa"
+    },
+    "large": {
+      "file": "d094efaba14fa1027dec6a69.webp",
+      "w": 1392,
+      "h": 416,
+      "sha256": "d094efaba14fa1027dec6a699f6e613e6a61638457186dc0fc5faf9117958181"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1392x416+52+540",
+    "rotate": 0
+  },
+  {
+    "target": "onda/h810mb/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=776",
+    "evidence": "http://www.onda.cn/upfiles/20250916041404.jpg",
+    "reason": "H810M-B Ver:1.00 丝印清楚，黑色 PCB、2 DIMM、1 长 1 短 PCIe、4 SATA。",
+    "file": "aa8e7bc60663aa5d52c5b5bf4dac121b59ae2bfae5286521219e8a3da7495b4f.jpeg",
+    "original": "aa8e7bc60663aa5d52c5b5bf4dac121b59ae2bfae5286521219e8a3da7495b4f",
+    "caption": "板底另有 OD_H810-VH V1.12 PCB 工程编号。",
+    "rgba": "2cf77f2f3982086e905c8f8ae0c3b5dc089cbea6455d0fe28f3261e69201c844",
+    "thumb": {
+      "file": "d3ff6543c74ca28a0c689c1d.webp",
+      "w": 360,
+      "h": 308,
+      "sha256": "d3ff6543c74ca28a0c689c1de0599bc08136c93a95aa5f3d03c0d181dae9aae4"
+    },
+    "large": {
+      "file": "3b32aff3834fbd69b524c40f.webp",
+      "w": 1448,
+      "h": 1240,
+      "sha256": "3b32aff3834fbd69b524c40f4e360c7c64c6c5c011ee20c3a0220a79bd39795f"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1448x1240+28+132",
+    "rotate": 0
+  },
+  {
+    "target": "onda/h810mb/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=776",
+    "evidence": "http://www.onda.cn/upfiles/20250916041406.jpg",
+    "reason": "独立后置正视，HDMI、DP、Type-C、5 Type-A、LAN、3 音频、清 CMOS 按钮。",
+    "file": "b66aeff80d82458899dc372181b36c596e8a94438033a8c326dab72838b0622d.jpeg",
+    "original": "b66aeff80d82458899dc372181b36c596e8a94438033a8c326dab72838b0622d",
+    "rgba": "b882739f837f581afba373f2aeaeea7e239928fe3ba393a21b4421c9ed818b9c",
+    "thumb": {
+      "file": "5ae5c1c3238ebfb4838f7d11.webp",
+      "w": 360,
+      "h": 67,
+      "sha256": "5ae5c1c3238ebfb4838f7d113e08af6fdbdbac286f6411619dc4276d5eb26952"
+    },
+    "large": {
+      "file": "7aaa60fcac385d769360cd7e.webp",
+      "w": 1416,
+      "h": 264,
+      "sha256": "7aaa60fcac385d769360cd7e1a710267ffe06f778078a473649e9811f29e808b"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1416x264+44+620",
+    "rotate": 0
+  },
+  {
+    "target": "onda/h810itxb/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=778",
+    "evidence": "http://www.onda.cn/upfiles/20251024094936.jpg",
+    "reason": "黑色 ITX PCB、H810 ITX 丝印、2 DIMM、1 长 PCIe、4 SATA；同款相册包装写 H810ITX-B，布局一致。",
+    "file": "0bbb8f939430e08db83bba0f7a2707cddcf033627b20b0a93fae48a99593abf1.jpeg",
+    "original": "0bbb8f939430e08db83bba0f7a2707cddcf033627b20b0a93fae48a99593abf1",
+    "caption": "板上简称 H810 ITX，官方相册包装确认 H810ITX-B。",
+    "rgba": "d08f8c8a22a2882eb39247b2730bf7206fc59a82be3a3a4ccc7180814d5b7bf1",
+    "thumb": {
+      "file": "b373598b61918dee2eeae2cf.webp",
+      "w": 322,
+      "h": 320,
+      "sha256": "b373598b61918dee2eeae2cf8832897feb88dc3438bbcd245beb9b3a26034dfb"
+    },
+    "large": {
+      "file": "f6de9797962389dfc1b1d79b.webp",
+      "w": 1408,
+      "h": 1400,
+      "sha256": "f6de9797962389dfc1b1d79b4d70b275a2af5d33f21db3ba7b83e0eaf4ddb936"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1408x1400+44+52",
+    "rotate": 0
+  },
+  {
+    "target": "onda/h810itxb/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=778",
+    "evidence": "http://www.onda.cn/upfiles/20251024094937.jpg",
+    "reason": "独立后置正视，DP、HDMI、Type-C、6 Type-A、LAN、3 音频、清 CMOS、天线预留孔。",
+    "file": "f9add369e82fa34c82431dd3eb2dcdf4805721f31b20e45d26eb7dd20babe7a3.jpeg",
+    "original": "f9add369e82fa34c82431dd3eb2dcdf4805721f31b20e45d26eb7dd20babe7a3",
+    "rgba": "536955a5853aed0274ece573996bf7dd6d473ff0693dd7c5453cd40a6521311a",
+    "thumb": {
+      "file": "79193ab2ba87e8110059c3e2.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "79193ab2ba87e8110059c3e2140aadd37908b7bc056948abfabe99c7654e6c6a"
+    },
+    "large": {
+      "file": "fb0299bf28ee568d8c731f58.webp",
+      "w": 1400,
+      "h": 424,
+      "sha256": "fb0299bf28ee568d8c731f580a9f3a87735c00ca7e6677e5713dce878d9f1dda"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1400x424+52+540",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固b860prob/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=745",
+    "evidence": "http://www.onda.cn/upfiles/20250115010943.jpg",
+    "reason": "魔固 B860PRO-B Ver:1.00 丝印，黑 PCB、2 DIMM、1 长 1 短 PCIe、2 M.2、4 SATA。",
+    "file": "f4a75dccb4a119cbac150aa4fb06fae86f5069996ac44fc6cb12e1d9356662bb.jpeg",
+    "original": "f4a75dccb4a119cbac150aa4fb06fae86f5069996ac44fc6cb12e1d9356662bb",
+    "caption": "另有 OD_B86PRD-B_V20 PCB 工程编号，正式型号旁为 Ver:1.00。",
+    "rgba": "12900f21add5fe6fd7a791fb43976fd68ecdd160d1453996dca9862275105267",
+    "thumb": {
+      "file": "a979618d5d1f1b0d6b15f46d.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "a979618d5d1f1b0d6b15f46d370bb60191a6bb677be7de0e1df1033708a12afd"
+    },
+    "large": {
+      "file": "9c754315f16307bb8d2d6f04.webp",
+      "w": 1432,
+      "h": 1400,
+      "sha256": "9c754315f16307bb8d2d6f04ea98cd82cbf6e0a62fa878a30f2f111cc3e67a2c"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1432x1400+36+52",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固b860prob/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=745",
+    "evidence": "http://www.onda.cn/upfiles/20250115010944.jpg",
+    "reason": "独立正视，HDMI、DP、4 蓝色 Type-A、2 黑色 Type-A、LAN、3 音频。",
+    "file": "b8366f7cdfffa585f342532ae79a46e4a0e83b7a27a1958d898625650386f611.jpeg",
+    "original": "b8366f7cdfffa585f342532ae79a46e4a0e83b7a27a1958d898625650386f611",
+    "rgba": "e66e388cd4f4b8b501745d3c6f6eea0d33273dfdd4b41262d820dff77c0a3dcf",
+    "thumb": {
+      "file": "0ada3ffd8965d6168f940af4.webp",
+      "w": 360,
+      "h": 58,
+      "sha256": "0ada3ffd8965d6168f940af4fd76f9c9a0603e38c761e7fd993480ceefedc735"
+    },
+    "large": {
+      "file": "14d387b92b94bf489078527a.webp",
+      "w": 1432,
+      "h": 232,
+      "sha256": "14d387b92b94bf489078527ab3aae7791a839b53781954cb74c8099a47834f99"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1432x232+36+636",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/星曜z890星辉wifi",
+    "role": "board",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=659406467706785792",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3A19F2061442E71E915868956A93F94F4BD3FA3187C672773B119CE1AC3B860FE9278B930F84DC045/-1",
+    "reason": "BOOMSTAR Z890星辉 Wi-Fi 丝印，白色 PCB、4 DIMM、星形装甲、3 PCIe。",
+    "file": "fbfcc68d4d6fe404c21ee98f45ba197a73d7b6f5d41f8e6bf36866c3e53ffdcf.jpeg",
+    "original": "fbfcc68d4d6fe404c21ee98f45ba197a73d7b6f5d41f8e6bf36866c3e53ffdcf",
+    "rgba": "a08c2a8e179738cf8c7f19ce3bd8dbbbd82afef739f66ed01cea5d565fc5d09d",
+    "thumb": {
+      "file": "71de26e5c677e0359e40ba30.webp",
+      "w": 265,
+      "h": 320,
+      "sha256": "71de26e5c677e0359e40ba303b0f8c6f95f19d92a7d1fb6b09583f331ed7893e"
+    },
+    "large": {
+      "file": "6e69028da00369454692c06c.webp",
+      "w": 768,
+      "h": 928,
+      "sha256": "6e69028da00369454692c06c425c900a76cb0de7afba71d6ab4ff41e16adfa9b"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "768x928+460+20",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/星曜z890星辉wifi",
+    "role": "rear_io",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=659406467706785792",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3A19F2061442E71E915868956A93F94F47A27160C0BDDDA2510DA4FC539790F9E4509400842C15C8E/-1",
+    "reason": "官方斜视背板产品图，所有接口清楚：4 黑色 USB-A、6 其余 USB-A、USB-C、DP、HDMI、LAN、2 天线、5 音频和光纤、按钮。",
+    "file": "b917206ac283aaf998bfbe1066b6697ca6d7bec11c98ed45de874eef8dd93850.jpeg",
+    "original": "b917206ac283aaf998bfbe1066b6697ca6d7bec11c98ed45de874eef8dd93850",
+    "caption": "官网相册无独立接口正视，采用完整斜视背板图。",
+    "rgba": "3ead823da6d37c2c82715b5ab2e9f506b2bf2296ee27d42274551ebb6d0d0af7",
+    "thumb": {
+      "file": "81be39d48c59069f8ec434a6.webp",
+      "w": 360,
+      "h": 225,
+      "sha256": "81be39d48c59069f8ec434a6cd6c7e9d2c1ad397eb518b854c9e475071167cc2"
+    },
+    "large": {
+      "file": "c0f445c5bb365b4e75c33dd9.webp",
+      "w": 1280,
+      "h": 800,
+      "sha256": "c0f445c5bb365b4e75c33dd939a7c7440a92808771012af60d8a886114492a8d"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "1280x800+204+92",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/联盟b860mwifi黑武士",
+    "role": "board",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=700672245781106688",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC34F016681A9CD887BF49B6C65DEA29CABCA7DD9C8D2CA2E50F890D57F7FF63C6016F7CC3C5E35E74D/-1",
+    "reason": "丝印联盟 B860M Wi-Fi 黑武士，无 V2；黑 PCB、2 DIMM、1 长 1 短 PCIe、3 M.2。",
+    "file": "2b89c59406f06eea209cbdd0b8e849092c09ee3ca49298f70e1c22ba36f31a90.jpeg",
+    "original": "2b89c59406f06eea209cbdd0b8e849092c09ee3ca49298f70e1c22ba36f31a90",
+    "rgba": "2ce159cba9fff2debcfa58b191a447825d303af34c0bba85fd49da9892af2905",
+    "thumb": {
+      "file": "b556d837d9a345af7eceec91.webp",
+      "w": 296,
+      "h": 320,
+      "sha256": "b556d837d9a345af7eceec914010fb38faa37355ca4770cc0c2ac5701b287066"
+    },
+    "large": {
+      "file": "7801367c4cbf4fa9e54c9a75.webp",
+      "w": 880,
+      "h": 952,
+      "sha256": "7801367c4cbf4fa9e54c9a75fa0dbdebe1aa6e9e54906570f19b35b4888337d0"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "880x952+404+4",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/联盟b860mwifi黑武士",
+    "role": "rear_io",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=700672245781106688",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC34F016681A9CD887BF49B6C65DEA29CAB29A4CF780473DF9E2569C669634DC4CC3A46295FBB127FD3/-1",
+    "reason": "独立正视，4 黑色 USB-A、3 蓝色 USB-A、USB-C、HDMI、DP、LAN、2 天线、3 音频。",
+    "file": "ad90ed31cd3fdf0077526fd17f53769b8ca6f0d5e62e0c9d11741a8ec675d568.jpeg",
+    "original": "ad90ed31cd3fdf0077526fd17f53769b8ca6f0d5e62e0c9d11741a8ec675d568",
+    "rgba": "e74866858d1da0fa56ed7ea36000d350cf3c1e5105643bccbb403ddd7da467bc",
+    "thumb": {
+      "file": "f8442a20ce5ceff52b34ba3f.webp",
+      "w": 360,
+      "h": 71,
+      "sha256": "f8442a20ce5ceff52b34ba3f6d6c102675045257fc0fc6129000a6419151618a"
+    },
+    "large": {
+      "file": "a7dbbae34c0cd10818e8df59.webp",
+      "w": 1264,
+      "h": 248,
+      "sha256": "a7dbbae34c0cd10818e8df59f9c6e6279a4d2258aaa806ca6ff5c88b259f3376"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "1264x248+212+356",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/联盟b860mwifi黑武士v2",
+    "role": "board",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=832559655589908480",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC379DA9F7DC4C1D3D12244B75D512408B261C1F1BB0C52EB5C00FD64EAC97813722DD9CBFCA2A2791F/-1",
+    "reason": "明确 V2 丝印，黑 PCB、2 DIMM、1 长 1 短 PCIe、3 M.2，散热片 GALAX 白标。",
+    "file": "fbf02263777df0e84a75f59e65c2ab23666aeb7bc89cd84952f5ce01bc04095c.png",
+    "original": "fbf02263777df0e84a75f59e65c2ab23666aeb7bc89cd84952f5ce01bc04095c",
+    "rgba": "308b4e4ca5d3a0ddbc5db3ab657e4a705cfc5e68db37ed4c9817accdcb7f799b",
+    "thumb": {
+      "file": "e5e20d2a59e7332256eba598.webp",
+      "w": 300,
+      "h": 320,
+      "sha256": "e5e20d2a59e7332256eba5988f2f075d0ef25da952b2d6836d7eb94fd015323f"
+    },
+    "large": {
+      "file": "2bb0cf18e9c5ae8d4c15b064.webp",
+      "w": 844,
+      "h": 900,
+      "sha256": "2bb0cf18e9c5ae8d4c15b0643645343d165f4e87876e7e230cd33402fcfeabb3"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "844x900+423+30",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/联盟b860mwifi黑武士v2",
+    "role": "rear_io",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=832559655589908480",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC379DA9F7DC4C1D3D12244B75D512408B211BE0D08FB214C1E84FBECCD4FC4FFDC6D208607267D53E6/-1",
+    "reason": "V2 独立正视，4 黑色、2 蓝色 USB-A、Type-C、HDMI、DP、LAN、2 天线、3 音频，比初版少一蓝色 USB-A。",
+    "file": "f9a4bbf57827d29e2a775fa4aec1ea5e1827424ea2018ad07fba5a609dbde3c2.png",
+    "original": "f9a4bbf57827d29e2a775fa4aec1ea5e1827424ea2018ad07fba5a609dbde3c2",
+    "rgba": "314523e8c1ced268ff8657fcc63452dc7ef8e71bab77bd4a8f615997ac1c5895",
+    "thumb": {
+      "file": "33fcf988edaedd1395316e34.webp",
+      "w": 360,
+      "h": 66,
+      "sha256": "33fcf988edaedd1395316e344c7622d58173d2d64b1430923cdf0beb088ea40c"
+    },
+    "large": {
+      "file": "59437b0b8f67b001e7881b3c.webp",
+      "w": 1556,
+      "h": 284,
+      "sha256": "59437b0b8f67b001e7881b3c86bc9276444a46f4ab4bbc3620f209de9ea4be97"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "1556x284+67+338",
+    "rotate": 0
+  },
+  {
+    "target": "supermicro/x14sae",
+    "role": "board",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sae/Content/introduction/quick-reference/motherboard-layout-x14sae-all.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/x14sae/Content/Resources/Images/introduction/quick-reference/motherboard-photograph-top-x14sae.jpg",
+    "reason": "官方支持页独立无标注大照片，X14SAE REV:1.01 丝印，绿 PCB、4 DIMM、2 长 1 短 PCIe、8 SATA，未装 BMC 专属接口。",
+    "file": "01931ca20cef0f73798ed5c67b5bea352f7242dcd583bcac957059b035ba55e9.jpeg",
+    "original": "01931ca20cef0f73798ed5c67b5bea352f7242dcd583bcac957059b035ba55e9",
+    "caption": "官网产品页为 600 像素缩图，采用官方支持页原始照片。",
+    "rgba": "75068e6cd5beac0524f2909f51ac7355d8a8511562c2e7c72ee25a8bc43e882a",
+    "thumb": {
+      "file": "def5afc7cbea3a80e897192b.webp",
+      "w": 360,
+      "h": 296,
+      "sha256": "def5afc7cbea3a80e897192bacdebad1b150dd8084e9488188dc4ddbc9671e23"
+    },
+    "large": {
+      "file": "39022a34b25edd927e14e0e2.webp",
+      "w": 2048,
+      "h": 1683,
+      "sha256": "39022a34b25edd927e14e0e26353efdd2a9c93fdb9f0898fc725546bb4ccd848"
+    },
+    "width": 5000,
+    "height": 4082,
+    "crop": "4784x3931+100+42",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msterminatorz890cwifi",
+    "role": "board",
+    "ref": "https://www.maxsun.com/products/ms-terminator-z890-c-wifi",
+    "evidence": "https://www.maxsun.com/cdn/shop/files/d4f70b20ae08baa91175811c4f952f6f_09c03e8c-5ca6-4abb-a4bd-e32ad7713097.png?v=1795431034",
+    "reason": "TERMINATOR Z890-C 丝印，黑 PCB、白色装甲、4 DIMM、4 条全长物理 PCIe，与中文型号规格一致。",
+    "file": "38ace1953823fdb432e81d139569f1af67662fb02dd2e27b6d0d24e8de710831.png",
+    "original": "38ace1953823fdb432e81d139569f1af67662fb02dd2e27b6d0d24e8de710831",
+    "caption": "全球站原图 800×600，尝试 1600/2048 均返回同尺寸；有效板体约 440×540。",
+    "rgba": "92a081be52984b8bc245ed993b4214a7276947d8bee75f4968a8760983160026",
+    "thumb": {
+      "file": "3ccbf57544a3fea3cc50665a.webp",
+      "w": 260,
+      "h": 320,
+      "sha256": "3ccbf57544a3fea3cc50665a220d5377fe0bb4dfa9ef04627466bffde7913a3b"
+    },
+    "large": {
+      "file": "1314d23b908443b06c47d11e.webp",
+      "w": 449,
+      "h": 552,
+      "sha256": "1314d23b908443b06c47d11edd3b4baccf086e6d3c01ddea692ddafff1f1a0eb"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "449x552+175+24",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msterminatorz890cwifi",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com/products/ms-terminator-z890-c-wifi",
+    "evidence": "https://www.maxsun.com/cdn/shop/files/IO_b96f01c6-4db0-4260-8b74-fe2435a85830.png?v=1795431064",
+    "reason": "官方独立正视，8 蓝色 USB-A、DP、HDMI、CLR CMOS、LAN、2 天线、3 音频。",
+    "file": "69f8dc093beb26248089dfa40fc9e11ab77b5f3fd6d678cde9a64db5259f2ad6.png",
+    "original": "69f8dc093beb26248089dfa40fc9e11ab77b5f3fd6d678cde9a64db5259f2ad6",
+    "caption": "全球站 800×600 原图，尝试更大尺寸均返回同尺寸。",
+    "rgba": "bde82f17078590f01c3281ec80ba8c595cd9cbc5231d6a834661ffc5e062b59b",
+    "thumb": {
+      "file": "29a76058f205b211c4edabe0.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "29a76058f205b211c4edabe03da9e4a74dbd46dfec8423e70a797b4b841a8a9b"
+    },
+    "large": {
+      "file": "cb374fc077bf8be53ec4061d.webp",
+      "w": 784,
+      "h": 240,
+      "sha256": "cb374fc077bf8be53ec4061dbd47cc3b620f34d788572589a0c36e781de69972"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "784x240+8+180",
+    "rotate": 0
+  },
+  {
+    "target": "supermicro/c9z890mw",
+    "role": "board",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/introduction/quick-reference/motherboard-layout-c9-800.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/Resources/Images/introduction/quick-reference/motherboard-photograph-top-c9z890.jpg",
+    "reason": "官方支持页独立无标注大照片，C9Z890-MW REV:1.01 标签，黑 PCB、4 DIMM、1 长 2 短 PCIe、无线天线模块。",
+    "file": "adf355febdf73e34758a05f3e056ded40010b11edf6ed1c7aed151d7b41436a5.jpeg",
+    "original": "adf355febdf73e34758a05f3e056ded40010b11edf6ed1c7aed151d7b41436a5",
+    "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
+    "rgba": "7256af86d24fd50f1d0752d73a3767e2e0316a91df9e218cc4955bed40dd5956",
+    "thumb": {
+      "file": "077adf19f5c461dd77271bff.webp",
+      "w": 297,
+      "h": 320,
+      "sha256": "077adf19f5c461dd77271bffa28af59e58e6342de564defad79eea39d7095edb"
+    },
+    "large": {
+      "file": "c4e6b1ffd6b4d793b3ec7626.webp",
+      "w": 1903,
+      "h": 2048,
+      "sha256": "c4e6b1ffd6b4d793b3ec7626fa0567043b4529409c90056c36e31e9e36591dc9"
+    },
+    "width": 4826,
+    "height": 5168,
+    "crop": "4634x4986+91+75",
+    "rotate": 0
+  },
+  {
+    "target": "supermicro/c9b860mw",
+    "role": "board",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/introduction/quick-reference/motherboard-layout-c9-800.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/Resources/Images/introduction/quick-reference/motherboard-photograph-top-c9b860.jpg",
+    "reason": "官方支持页独立无标注大照片，C9B860-MW REV:1.01 丝印，黑 PCB、4 DIMM、1 长 2 短 PCIe、无线天线模块。",
+    "file": "7f249a2fee3935aa9a00e62f6ff8464e85ed853d2cff651a32aea531c0491a43.jpeg",
+    "original": "7f249a2fee3935aa9a00e62f6ff8464e85ed853d2cff651a32aea531c0491a43",
+    "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
+    "rgba": "680100f78c6ef30ef617bbaeb9daf9d3a5e50c5d0b84f2af292f3ed611d439cf",
+    "thumb": {
+      "file": "40cb8fa2dbae20c2dd84965e.webp",
+      "w": 305,
+      "h": 320,
+      "sha256": "40cb8fa2dbae20c2dd84965ef9b39814a30a6416e17fe09a15cb51b2bf9963a7"
+    },
+    "large": {
+      "file": "c0a10d186ee79f2173c6ddf9.webp",
+      "w": 1951,
+      "h": 2048,
+      "sha256": "c0a10d186ee79f2173c6ddf9f6591baec46bb225e3d5249311bf4837121518e1"
+    },
+    "width": 4733,
+    "height": 5026,
+    "crop": "4657x4889+27+12",
+    "rotate": 0
+  },
+  {
+    "target": "supermicro/c9q870m",
+    "role": "board",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/introduction/quick-reference/motherboard-layout-c9-800.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/Resources/Images/introduction/quick-reference/motherboard-photograph-top-c9q870.jpg",
+    "reason": "官方支持页独立无标注大照片，C9Q870-M REV:1.01 标签，黑 PCB、4 DIMM、1 长 2 短 PCIe，无后置无线天线模块。",
+    "file": "17534beac3531cfc739a7fd73604d61bec719052c857ac50234a65689118ae93.jpeg",
+    "original": "17534beac3531cfc739a7fd73604d61bec719052c857ac50234a65689118ae93",
+    "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
+    "rgba": "a72f86e16bdffb416583906df37d3651ae9110c18b1d360cfcf064cdb3c3a61c",
+    "thumb": {
+      "file": "70299068aee9a3528b19619e.webp",
+      "w": 312,
+      "h": 320,
+      "sha256": "70299068aee9a3528b19619e043013d30c70a591e21a5566cc483294b668405b"
+    },
+    "large": {
+      "file": "adee97fb856df4d6a5d0e084.webp",
+      "w": 1994,
+      "h": 2048,
+      "sha256": "adee97fb856df4d6a5d0e084672246348b4342ec598422ba36cf73764f1d38f7"
+    },
+    "width": 4856,
+    "height": 4928,
+    "crop": "4698x4825+59+59",
+    "rotate": 0
+  },
+  {
+    "target": "erying/h810gaming",
+    "role": "board",
+    "ref": "https://erying.cc/sys-nd/111.html",
+    "evidence": "https://33095899.s21i.faiusr.com/4/ABUIABAEGAAg1Z6I0gYogNaAywcwmBA4qwc.png",
+    "reason": "厂商新品发布文章中的独立正面产品实拍，ERYING 标记、G807J-V11 PCB 编号，黑 PCB、2 DIMM、2 M.2、4 SATA、LGA1851。",
+    "file": "edbdae225c75ec262bf2659c9d0538debb9159f25b942d9a40ad638814b6f0a1.png",
+    "original": "edbdae225c75ec262bf2659c9d0538debb9159f25b942d9a40ad638814b6f0a1",
+    "caption": "板上工程编号 G807J-V11；官方新品文章及同组宣传图明确 H810 Gaming。",
+    "rgba": "4249a89b31d07ae8a983770b2839a466113de641f868a154a8452170e4571562",
+    "thumb": {
+      "file": "239b64d66ab2dc3dd528de64.webp",
+      "w": 257,
+      "h": 320,
+      "sha256": "239b64d66ab2dc3dd528de64794dcc046c9bdbe719babe87d6ac939496472572"
+    },
+    "large": {
+      "file": "6f6952aa8713cadbc4e5217c.webp",
+      "w": 707,
+      "h": 879,
+      "sha256": "6f6952aa8713cadbc4e5217c3839a6bc34b9c39545b65429e244158a37ed9ccd"
+    },
+    "width": 2072,
+    "height": 939,
+    "crop": "707x879+649+21",
+    "rotate": 0
+  },
+  {
+    "target": "erying/h810gaming",
+    "role": "rear_io",
+    "ref": "https://erying.cc/sys-nd/111.html",
+    "evidence": "https://33095899.s21i.faiusr.com/4/ABUIABAEGAAg1Z6I0gYo5ZLPowQwkwo48gI.png",
+    "reason": "官方新品发布文章中的独立正面后置实拍，2 HDMI、DP、2 蓝色和4 黑色 USB-A、LAN、3 音频。",
+    "file": "b4cf1b4c8a1e7461e94a3811fe5c35b4caa353ce7a9561ec282e55102389a66d.png",
+    "original": "b4cf1b4c8a1e7461e94a3811fe5c35b4caa353ce7a9561ec282e55102389a66d",
+    "rgba": "c2b6abc949a6e752cca184af1e65dbf472c550401b004becd2253d353550677d",
+    "thumb": {
+      "file": "58f785e63a9c2f640942b72d.webp",
+      "w": 360,
+      "h": 87,
+      "sha256": "58f785e63a9c2f640942b72d5f13e943dc6df52fc1e10e549690d04018c0bafb"
+    },
+    "large": {
+      "file": "dc80076ef19876a4d4b6d9fb.webp",
+      "w": 998,
+      "h": 242,
+      "sha256": "dc80076ef19876a4d4b6d9fb052c97f348c37339385663545accaadd0b8b8056"
+    },
+    "width": 1299,
+    "height": 370,
+    "crop": "998x242+137+30",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固b860prow/rev10",
+    "role": "board",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=746",
+    "evidence": "http://www.onda.cn/upfiles/20250115054732.jpg",
+    "reason": "魔固 B860PRO-W Ver:1.00 丝印，白 PCB，2 DIMM、2 M.2、1 长 1 短 PCIe、4 SATA。",
+    "file": "613278130324ef804cf13f7e322b7b3fdc50f71d016d133cc85bb52fdd8916fd.jpeg",
+    "original": "613278130324ef804cf13f7e322b7b3fdc50f71d016d133cc85bb52fdd8916fd",
+    "caption": "板边 OD_B86PRD-W_V20 工程编号，正式型号旁 Ver:1.00。",
+    "rgba": "ada7a37cbe96f7301783ce7c69b0e3920eef986fe112b7ff3038442f1aa80432",
+    "thumb": {
+      "file": "48f65cfd196d10dac536dc45.webp",
+      "w": 325,
+      "h": 320,
+      "sha256": "48f65cfd196d10dac536dc45acc5da5d931db06d8019690eeba8717a76d321bf"
+    },
+    "large": {
+      "file": "21f3643fd9e02e4ad4dcfb16.webp",
+      "w": 1432,
+      "h": 1408,
+      "sha256": "21f3643fd9e02e4ad4dcfb163c5bdc3ed7cba893e0bad18b0637a36a62b1f7f4"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1432x1408+36+44",
+    "rotate": 0
+  },
+  {
+    "target": "onda/魔固b860prow/rev10",
+    "role": "rear_io",
+    "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=746",
+    "evidence": "http://www.onda.cn/upfiles/20250115054733.jpg",
+    "reason": "同款白色版独立后置正视，HDMI、DP、4 蓝色及 2 黑色 USB-A、LAN、3 音频。",
+    "file": "dd9705fc5d05af07ca261079e4da925a7947e86d13fb185b72051cfebf551069.jpeg",
+    "original": "dd9705fc5d05af07ca261079e4da925a7947e86d13fb185b72051cfebf551069",
+    "rgba": "c3d4a4ba040c9131e6c6403bbe1178190f4fcd7b47b497ffc9ef334cb4b8a7b8",
+    "thumb": {
+      "file": "6cf18bd19821d1333d3792cd.webp",
+      "w": 360,
+      "h": 59,
+      "sha256": "6cf18bd19821d1333d3792cdd62a8c59c2c28d97273b7468c3a2b7a77e2a4529"
+    },
+    "large": {
+      "file": "99688048f789b4baa9a143b0.webp",
+      "w": 1424,
+      "h": 232,
+      "sha256": "99688048f789b4baa9a143b087e739a715c10488d627f2fcd1217c12d77c2a9b"
+    },
+    "width": 1500,
+    "height": 1500,
+    "crop": "1424x232+36+636",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/星曜z890曜夜wifi",
+    "role": "board",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=659337569951158272",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3A19F2061442E71E91D0A929FC7EC0362E9CEDDF608E0105B177B05FFF5E290D2CE6A3D343350CEDB/-1",
+    "reason": "BOOMSTAR Z890曜夜 Wi-Fi 丝印，黑 PCB、青蓝星形装甲、4 DIMM、3 条物理全长 PCIe。",
+    "file": "e7f711519d4e9d24d6b0f132f2ac03965f094d489e6fe186e00abc0a4d383ef3.jpeg",
+    "original": "e7f711519d4e9d24d6b0f132f2ac03965f094d489e6fe186e00abc0a4d383ef3",
+    "rgba": "eb8a1a8987a636effdc6c21c0b6dcc2c9c4a9ea00e1dd9f18846eb67278dc02a",
+    "thumb": {
+      "file": "9a45a0a537bbcf1246a84770.webp",
+      "w": 264,
+      "h": 320,
+      "sha256": "9a45a0a537bbcf1246a847703008bda94781721c6345c0dc20e76cfed4b339c6"
+    },
+    "large": {
+      "file": "a685eddec9863a0d6d17c159.webp",
+      "w": 760,
+      "h": 920,
+      "sha256": "a685eddec9863a0d6d17c159160484135cf5513111ea9ba93d11c72d503a11f4"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "760x920+460+20",
+    "rotate": 0
+  },
+  {
+    "target": "galaxy/星曜z890曜夜wifi",
+    "role": "rear_io",
+    "ref": "https://www.szgalaxy.com/goods/detail?id=659337569951158272",
+    "evidence": "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3A19F2061442E71E91D0A929FC7EC0362BBFDEBDD27C5B2D915875548B006113BE0CC44733923EA9B/-1",
+    "reason": "同款黑色版背板斜视，4 黑色 USB-A、6 其余 USB-A、Type-C、DP、HDMI、LAN、天线双口、5 音频及光纤、按钮。",
+    "file": "b48ffbb114a39baefbdecbd390be19f5ada8b5b213e12bfd30827269457aef12.jpeg",
+    "original": "b48ffbb114a39baefbdecbd390be19f5ada8b5b213e12bfd30827269457aef12",
+    "caption": "官网独立相册无单独正视，详情与星辉共用并含有标注拼图，采用该型号原始完整斜拍。",
+    "rgba": "0baf7d4d7be766bc22e83bfcb006a74ba221da921bcfe54b303e2bb7d3b2862a",
+    "thumb": {
+      "file": "e3f35537d6089e48bb219517.webp",
+      "w": 360,
+      "h": 237,
+      "sha256": "e3f35537d6089e48bb219517913272a852864db3a7558b07439071dc25ebf501"
+    },
+    "large": {
+      "file": "2ac653e3622ac304dfde3a02.webp",
+      "w": 1240,
+      "h": 816,
+      "sha256": "2ac653e3622ac304dfde3a0207329c45cb58c9d3b1179e6225756c7b205e464a"
+    },
+    "width": 1690,
+    "height": 960,
+    "crop": "1240x816+228+92",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msicraftz890vertexpro",
+    "role": "board",
+    "ref": "https://www.maxsun.com.cn/2026/1214/7063.html",
+    "evidence": "https://www.maxsun.com.cn/uploadfile/2026/1214/20261214055036254.png",
+    "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
+    "file": "a31c59172f2e151c53b0eaa6ab25ca0a4d1647c7acfab14da2515acf055a7fe2.png",
+    "original": "a31c59172f2e151c53b0eaa6ab25ca0a4d1647c7acfab14da2515acf055a7fe2",
+    "rgba": "10937d403b7dbaa59807c491dd51c6bd2c12a3f13e951ceb4a19b2ad0e89782b",
+    "thumb": {
+      "file": "bdb8a1518ab5266d5631d374.webp",
+      "w": 264,
+      "h": 320,
+      "sha256": "bdb8a1518ab5266d5631d37432d151493873926df7565b9c30ab49025e3c4900"
+    },
+    "large": {
+      "file": "dd0d28c9af755d7329c4752b.webp",
+      "w": 445,
+      "h": 540,
+      "sha256": "dd0d28c9af755d7329c4752bc8c9b05522a8f83c7c253c317a2f6e9fe61abeee"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "445x540+178+19",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msesportb860mwifi",
+    "role": "board",
+    "ref": "https://www.maxsun.com.cn/2026/1221/7073.html",
+    "evidence": "https://www.maxsun.com.cn/uploadfile/2026/1221/20261221105341848.png",
+    "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
+    "file": "901897ca281d3f92570d05cf5d1208473de26c3be53f42839f98c02c7364141f.png",
+    "original": "901897ca281d3f92570d05cf5d1208473de26c3be53f42839f98c02c7364141f",
+    "rgba": "9e84d491f34988f76df9bc5b50343bb9a1310027453abefc0992ed730d40e565",
+    "thumb": {
+      "file": "7dc560d7c849f9142df4d64c.webp",
+      "w": 301,
+      "h": 320,
+      "sha256": "7dc560d7c849f9142df4d64c8d9d1a0f42ae9a8e41de63bd48caa9f32c3b11ed"
+    },
+    "large": {
+      "file": "a9894e5d189d96b5abe4ce1d.webp",
+      "w": 469,
+      "h": 498,
+      "sha256": "a9894e5d189d96b5abe4ce1d5a7942d39b050b5acb146249a555e2607b17599e"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "469x498+166+51",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msesportb860mwifi",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com.cn/2026/1221/7073.html",
+    "evidence": "https://www.maxsun.com.cn/uploadfile/2026/1221/20261221105341979.png",
+    "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
+    "file": "6c45a7473f24422cf9c98a9a809ebf417771d1eedf2afcc3802e6f80fe732236.png",
+    "original": "6c45a7473f24422cf9c98a9a809ebf417771d1eedf2afcc3802e6f80fe732236",
+    "rgba": "96ea6286799bc7d9929cb1d61ad5e58f41cc3ecc97dbf6d501a90c7c544de1fe",
+    "thumb": {
+      "file": "cb14490efa96c5ffc3cd1caa.webp",
+      "w": 360,
+      "h": 88,
+      "sha256": "cb14490efa96c5ffc3cd1caa08cc8e54b0be0dd62fcc73b98557d7f06a38de35"
+    },
+    "large": {
+      "file": "5ce7d42d4818e419e8c33942.webp",
+      "w": 692,
+      "h": 169,
+      "sha256": "5ce7d42d4818e419e8c33942afe938a313b9f3674ea2dc8388d5622d6ed2740f"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "692x169+52+201",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b860gamingxwifi6e",
+    "role": "board",
+    "ref": "https://www.aorus.com/motherboards/B860-GAMING-X-WIFI6E/gallery",
+    "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/ad42ea36d1075c336b91a8ed7f593d42/ProductRemoveBg/43206",
+    "reason": "正面原图，丝印 B860 GAMING X WIFI6E，4 DIMM、3 条全长槽，黑 PCB 银色散热片。",
+    "file": "8237844c8f6063e2e3b439ea418e93eab8a5a3cb2e863365104e6e093ea17622.png",
+    "original": "8237844c8f6063e2e3b439ea418e93eab8a5a3cb2e863365104e6e093ea17622",
+    "caption": "样板丝印 REV:1.0；官网规格同时覆盖 Rev.1.0/1.1。",
+    "rgba": "f06878a97fd13085f03d643ffa97b3b2fe624cdd6ade146efd84961670d666fb",
+    "thumb": {
+      "file": "f9a5353b3d609184ea3f686f.webp",
+      "w": 260,
+      "h": 320,
+      "sha256": "f9a5353b3d609184ea3f686fab2eb5b47f3ae501e2fa6f064c14b45a372e4d0b"
+    },
+    "large": {
+      "file": "9c720246b5be6557b240f9dd.webp",
+      "w": 1589,
+      "h": 1959,
+      "sha256": "9c720246b5be6557b240f9ddd23c3a79185c52584b3a2e14edc847b6727ed06d"
+    },
+    "width": 1589,
+    "height": 1959,
+    "crop": "1589x1959+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b860gamingxwifi6e",
+    "role": "rear_io",
+    "ref": "https://www.aorus.com/motherboards/B860-GAMING-X-WIFI6E/gallery",
+    "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/39ef7a17c14af8116aecdae4c16ad3bd/ProductRemoveBg/43208",
+    "reason": "独立后置正视，8 Type-A、1 Type-C、HDMI、DP、2.5GbE LAN、天线、3 音频孔；BIOS USB 白色。",
+    "file": "25c7109cbea75d3431ae55bd6d45ca614428c219732af4c99066a4ae7a647ba2.png",
+    "original": "25c7109cbea75d3431ae55bd6d45ca614428c219732af4c99066a4ae7a647ba2",
+    "caption": "与本型号官方相册 Rev.1.0 样板配套。",
+    "rgba": "9d21a05711bdd36aa2b2d2baef3e6950c006fa397e034fbaff0e8ebfaf0e2c88",
+    "thumb": {
+      "file": "797814d87a35bd5634cfdff2.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "797814d87a35bd5634cfdff22773cc3120dd7f17d59410bbf071d33a28d2664b"
+    },
+    "large": {
+      "file": "704d677bad2d0e1e51e8b6ee.webp",
+      "w": 1955,
+      "h": 598,
+      "sha256": "704d677bad2d0e1e51e8b6ee65ae193072f38cf19e90bd5ed404d08006d7ff8c"
+    },
+    "width": 1955,
+    "height": 598,
+    "crop": "1955x598+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/z890aerod",
+    "role": "board",
+    "ref": "https://www.aorus.com/motherboards/Z890-AERO-D/gallery",
+    "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/1e8bf32056b6306b753464c12e4b884d/ProductRemoveBg/42615",
+    "reason": "正面原图，丝印 Z890 AERO D、白色 PCB、4 DIMM、3 条全长槽、双 8Pin。",
+    "file": "c80319e90d604b516d97bdea143d9ef06b0ad9a36bf5dce47f918d863c35d546.png",
+    "original": "c80319e90d604b516d97bdea143d9ef06b0ad9a36bf5dce47f918d863c35d546",
+    "caption": "样板丝印 REV:1.0。",
+    "rgba": "975ee1f8cfa0de0430e3c807916cd176b01193d6dad4685237487ddb4a256a74",
+    "thumb": {
+      "file": "c591db325d40fab3b391078d.webp",
+      "w": 302,
+      "h": 320,
+      "sha256": "c591db325d40fab3b391078d65ed0186883fbd3d5a65c2210b25609eb386b2e8"
+    },
+    "large": {
+      "file": "d7a394e99fddc80030797a68.webp",
+      "w": 1753,
+      "h": 1859,
+      "sha256": "d7a394e99fddc80030797a68a93d8e74e8319b2a8f5ca22ed4ba31a427504106"
+    },
+    "width": 1753,
+    "height": 1859,
+    "crop": "1753x1859+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/z890aerod",
+    "role": "rear_io",
+    "ref": "https://www.aorus.com/motherboards/Z890-AERO-D/gallery",
+    "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/a2f387ba13afe3141bdff335ff7228da/ProductRemoveBg/42618",
+    "reason": "独立后置正视，8 Type-A、2 雷电 Type-C、DP IN、HDMI、双 10GbE、天线、2 音频孔。",
+    "file": "7a7af47d13a28ff3e223955343f327e2c249ff1493234d5779d52f4166e07456.png",
+    "original": "7a7af47d13a28ff3e223955343f327e2c249ff1493234d5779d52f4166e07456",
+    "rgba": "9d6635aca0dfc6a5df54e843300d6ed594b9015892214cc4e125d14ff1321232",
+    "thumb": {
+      "file": "0e3ad7fee9fa0c738342b5aa.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "0e3ad7fee9fa0c738342b5aaf277e185507fd12c220dbd91b4b3a2713fb3fcf7"
+    },
+    "large": {
+      "file": "be9b12817cee1565189d8ec0.webp",
+      "w": 1835,
+      "h": 557,
+      "sha256": "be9b12817cee1565189d8ec0c0f5b07b2f0e4a78ba9b087034ade8d55c684374"
+    },
+    "width": 1835,
+    "height": 557,
+    "crop": "1835x557+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "msi/prob860mvcwifi6eiii",
+    "role": "board",
+    "ref": "https://us.msi.com/Motherboard/PRO-B860M-VC-WIFI6E-III/Gallery",
+    "evidence": "https://storage-asset.msi.com/global/picture/product/product_1784602612e11c06c4208fabac0a9331ef74052a30.webp",
+    "reason": "正面原图，丝印 PRO B860M-VC WIFI6E III，4 DIMM、4 条全长槽，黑色 PCB。",
+    "file": "8967c48dfef1a8c3a6f3eafe9c24abf3425d7015a3b11258cc69dcac2437c5ed.webp",
+    "original": "8967c48dfef1a8c3a6f3eafe9c24abf3425d7015a3b11258cc69dcac2437c5ed",
+    "caption": "PCB 工程丝印 MS-7E42 VER:4.0。",
+    "rgba": "1c143e5377629e00b8857434dfd12488031f063a817f3bf2f2828e12d842d867",
+    "thumb": {
+      "file": "1f34e0c8961c59c31f4ed259.webp",
+      "w": 331,
+      "h": 320,
+      "sha256": "1f34e0c8961c59c31f4ed259121cf26bd39a858b271f29ff33282dc16f09317b"
+    },
+    "large": {
+      "file": "e6a5b44afb018f9722465bee.webp",
+      "w": 1330,
+      "h": 1286,
+      "sha256": "e6a5b44afb018f9722465beef1c2931c4195449185c748bdf01ac34344b28621"
+    },
+    "width": 1800,
+    "height": 1440,
+    "crop": "1330x1286+231+77",
+    "rotate": 0
+  },
+  {
+    "target": "msi/prob860mvcwifi6eiii",
+    "role": "rear_io",
+    "ref": "https://us.msi.com/Motherboard/PRO-B860M-VC-WIFI6E-III/Gallery",
+    "evidence": "https://storage-asset.msi.com/global/picture/product/product_1784602617b9b5b7707c22efcc53909d7b116d55bb.webp",
+    "reason": "独立后置正视，无标注引线；4 黑色、1 蓝色、2 红色 Type-A，1 Type-C，HDMI、LAN、2 天线、3 音频。",
+    "file": "e1437b64851d653d2e7856a52839208dd4424e46347559328ead6c67889b0871.webp",
+    "original": "e1437b64851d653d2e7856a52839208dd4424e46347559328ead6c67889b0871",
+    "rgba": "13c615dae87fe071275c42ddf836f3c7e94f3b5bdd61b9e2927466cf5cdb245a",
+    "thumb": {
+      "file": "261e469ecf2eb7adef162ac3.webp",
+      "w": 360,
+      "h": 83,
+      "sha256": "261e469ecf2eb7adef162ac3a81bc21a46fd0affe17cd4da3a04b1e83ce20b9c"
+    },
+    "large": {
+      "file": "fd0ac522b7e44f838d8a743c.webp",
+      "w": 1724,
+      "h": 398,
+      "sha256": "fd0ac522b7e44f838d8a743cc08fa431dc5629b62cb909716df852b47aeeba55"
+    },
+    "width": 1800,
+    "height": 1440,
+    "crop": "1724x398+38+490",
+    "rotate": 0
+  }
+]
