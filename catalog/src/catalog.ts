@@ -428,7 +428,7 @@ export function engine(data: Data) {
     both: '主板和接口图', board: '仅主板图', rear_io: '仅接口图', none: '暂无图片',
   }
   const omitted = processors ? data.fields.filter(({ key }) => !data.boards.some(b =>
-    (b.raw[key] != null && b.raw[key] !== '') || b.links[key] || b.notes[key]?.length
+    (b.raw[key] != null && b.raw[key] !== '') || b.edits?.[key] || b.links[key] || b.notes[key]?.length
   )) : []
   const displayFields = omitted.length ? data.fields.filter(f => !omitted.includes(f)) : data.fields
   const fields = new Map(displayFields.map(f => [f.key, f]))

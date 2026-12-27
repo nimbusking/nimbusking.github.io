@@ -38,7 +38,8 @@
       "rear_usb_c": "后置 Type-C 理论速率 40Gbps，支持数据与视频。",
       "actual_phases": "厂商标称 Dr.MOS 供电，未公开具体型号和拓扑。",
       "pcie_x16_bandwidth": "第二条长槽电气带宽 x4，厂商未注明其 PCIe 代际。"
-    }
+    },
+    "vcore_mosfet": "DrMOS"
   },
   {
     "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=730",
@@ -79,7 +80,8 @@
       "rear_usb_c": "后置 Type-C 理论速率 40Gbps，支持数据与视频。",
       "actual_phases": "厂商标称 Dr.MOS 供电，未公开具体型号和拓扑。",
       "pcie_x16_bandwidth": "第二条长槽电气带宽 x4，厂商未注明其 PCIe 代际。"
-    }
+    },
+    "vcore_mosfet": "DrMOS"
   },
   {
     "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=776",
@@ -193,7 +195,9 @@
       "pcie_x16_count": "官网此型号 Ver1.0 页面样板丝印 OD_B86PRO-B_V2.0，长槽数量按该页面的官方整板图。",
       "rear_usb_total": "官网 Ver1.0 产品图样板丝印 V2.0，按该页面背板图统计。",
       "pcie_layout": "第二槽为 x4 短槽，厂商未注明代际。"
-    }
+    },
+    "vcore_mosfet": "DrMOS",
+    "vrm_cooling": "加大型 VRM 散热片"
   },
   {
     "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=746",
@@ -235,6 +239,8 @@
       "pcie_x16_count": "官网此型号 Ver1.0 页面样板丝印 OD_B86PRO-W_V2.0，长槽数量按该页面的官方整板图。",
       "rear_usb_total": "官网 Ver1.0 产品图样板丝印 V2.0，按该页面背板图统计。",
       "pcie_layout": "第二槽为 x4 短槽，厂商未注明代际。"
-    }
+    },
+    "vcore_mosfet": "DrMOS",
+    "vrm_cooling": "加大型 VRM 散热片"
   }
 ]

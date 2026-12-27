@@ -95,6 +95,9 @@ export function buildOriginal(slug, media = false, imageHashes = new Map(), deli
         fields.splice(fields.findLastIndex(f=>f.group===field.group)+1,0,field)
     }
     const data = buildVendor({ slug, get, fields, name: platforms[slug].name, safe, sha, count, quantity })
+    // 列名不属于核对过的资料，在算完来源摘要后再改，图片凭证不受影响。
+    if (info[slug].processors) data.fields = data.fields.map(f =>
+      f.key === 'actual_phases' ? {...f, label:'供电相数（厂商标称）'} : f)
     if (media) {
       const boards = new Map(data.boards.map(b => [b.id, b]))
       const photos = get('media')
@@ -300,5 +303,6 @@ export function platformJsonLimit(file) {
   const slug = file.split('/').pop().split('.')[0]
   if (slug === 'am5') return 8300000
   if (slug === 'lga1700') return 4250000
+  if (slug === 'am4') return 2800000
   return 2600000
 }

@@ -14281,7 +14281,12 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-B850M I-CAFE",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://download.maxsun.com.cn:8443/mb/bios/MS-B850MI-CAFE/MS-B850MI-CAFE_V1.0.pdf"
+      ],
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb850micafeii": {
@@ -14352,7 +14357,12 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-B850M I-CAFE II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://download.maxsun.com.cn:8443/mb/bios/MS-B850MI-CAFEII/MS-B850MI-CAFEII_V1.0.pdf"
+      ],
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "maxsun/msb850micafepro": {
@@ -14425,7 +14435,8 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-B850M I-CAFE PRO",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengera620a25g": {
@@ -14491,7 +14502,8 @@
       "model": "MS-Challenger A620A 2.5G",
       "notes": {
         "cpu_support": "锐龙 9000 受 90W TDP 限制，至少 BIOS B2.8D 支持；R7000、R8000G1、R8000G2 未确认"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerb650m": {
@@ -14703,7 +14715,8 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-Challenger B650M-K V1",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb650mkwifi": {
@@ -14841,7 +14854,8 @@
       "model": "MS-Challenger B650M V2",
       "notes": {
         "cpu_support": "锐龙 9000 至少 BIOS B3.5G 支持；R8000G1 支持表列出；R8000G2 支持表列出；锐龙 8000 使用最新 BIOS"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb650mverv3": {
@@ -15192,7 +15206,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Challenger B650M WIFI(Ver.V3) (Rev. V3)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb850mbwifi": {
@@ -15345,7 +15360,9 @@
       "pcie3_x1": "1x",
       "brand": "Maxsun",
       "model": "MS-Challenger B850M-K",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerb850mkwifi": {
@@ -15414,7 +15431,8 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-Challenger B850M-K WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb850mpluswifi": {
@@ -15487,7 +15505,9 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Challenger B850M PLUS WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerb850mpwifi": {
@@ -15639,7 +15659,8 @@
       "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B650ITX WIFI ICE (Ver.V1) (Rev. V1)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msesportb650mwifiice": {
@@ -15715,7 +15736,8 @@
       "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B650M WIFI ICE",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msesportb850itxwifiice": {
@@ -15934,7 +15956,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-eSport B850M PRO WIFI6E",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "maxsun/msesportb850mwifi6e": {
@@ -16004,7 +16027,9 @@
       "hdmi": "1x HDMI",
       "brand": "Maxsun",
       "model": "MS-eSport B850M WIFI6E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msesportb850mwifiice": {
@@ -16079,7 +16104,8 @@
       "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B850M WIFI ICE",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msicraftb850aiga": {
@@ -16495,7 +16521,8 @@
       "model": "MS-iCraft X870M",
       "notes": {
         "rear_usb_c": "USB4 40G ×2，计入后置 Type-C。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb650m": {
@@ -16570,7 +16597,11 @@
       "model": "MS-Terminator B650M",
       "notes": {
         "audio_jacks": "后置六个音频接口含光纤，模拟孔为五个。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/terminator-b650m"
+      ]
     }
   },
   "maxsun/msterminatorb650mwifiice": {
@@ -16645,7 +16676,8 @@
       "model": "MS-Terminator B650M WIFI ICE",
       "notes": {
         "audio_jacks": "后置六个音频接口含光纤，模拟孔为五个。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb850bkbwifi": {
@@ -16728,7 +16760,12 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B850BKB WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1",
+      "sources": [
+        "https://www.maxsun.com/products/ms-terminator-b850bkb-wifi"
+      ],
+      "vcore_mosfet": "110A SPS"
     }
   },
   "maxsun/msterminatorb850mdarkwifi": {
@@ -16804,7 +16841,8 @@
       "model": "MS-Terminator B850M DARK WIFI",
       "notes": {
         "audio_jacks": "后置六个音频接口含光纤，模拟孔为五个。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb850mprodarkwifi": {
@@ -16950,7 +16988,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B850M PRO II WIFI7",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "maxsun/msterminatorb850mprowifi": {
@@ -17102,7 +17141,8 @@
       "model": "MS-Terminator B850M WIFI",
       "notes": {
         "audio_jacks": "后置六个音频接口含光纤，模拟孔为五个。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "jingyue/b650emaurora": {
@@ -17173,7 +17213,8 @@
       "rear_usb_total": "7A，Type-C 数量未确认",
       "brand": "Jingyue",
       "model": "B650EM AURORA",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b650emaurorab": {
@@ -17247,7 +17288,8 @@
       "model": "B650EM AURORA-B",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b650emaurorawifib": {
@@ -17321,7 +17363,8 @@
       "model": "B650EM AURORA WIFI-B",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b650esnowdream": {
@@ -17394,7 +17437,8 @@
       "model": "B650E Snow Dream",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b650inightdevil": {
@@ -17464,7 +17508,8 @@
       "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Jingyue",
       "model": "B650I NIGHT DEVIL",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b650inightdevil~v23": {
@@ -17531,7 +17576,8 @@
       "model": "B650I Night Devil (Rev. V2.3)",
       "notes": {
         "cpu_support": "R8000G1、R8000G2 系列未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b650md": {
@@ -17598,7 +17644,8 @@
       "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Jingyue",
       "model": "B650M-D",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b650mgaming": {
@@ -17878,7 +17925,8 @@
       "rear_usb_total": "7A，Type-C 数量未确认",
       "brand": "Jingyue",
       "model": "B650M Night Devil",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b650mnightdevilwifi": {
@@ -17951,7 +17999,8 @@
       "model": "B650M Night Devil WIFI",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b650mpro": {
@@ -18166,7 +18215,8 @@
       "model": "B650M Snow Dream",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b650msnowdreamwifi": {
@@ -18239,7 +18289,8 @@
       "model": "B650M Snow Dream WIFI",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b850inightdevilwifi": {
@@ -18471,7 +18522,8 @@
       "model": "B850M AURORA",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b850maurorab": {
@@ -18544,7 +18596,8 @@
       "model": "B850M AURORA-B",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/b850mpro": {
@@ -18615,7 +18668,11 @@
       "actual_phases": "9",
       "brand": "Jingyue",
       "model": "B850M PRO",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A SPS",
+      "sources": [
+        "https://jginyue.com/index/Article/show/cat_id/25/id/237"
+      ]
     }
   },
   "jingyue/b850mpro~v111": {
@@ -18759,7 +18816,8 @@
       "model": "B850M Snow Dream WIFI",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b850msnowdreamwifi~v112": {
@@ -18832,7 +18890,8 @@
       "model": "B850M Snow Dream WIFI (Rev. V1.12)",
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "onda/b650mbver10": {
@@ -19412,7 +19471,8 @@
       "notes": {
         "cpu_support": "锐龙 8000 至少 BIOS 2.02 已支持；锐龙 9000 至少 BIOS 2.04 已支持",
         "pcie_x16_bandwidth": "官方正面图确认两条物理长槽；第二条电气为 x4。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b650pluswifi6gb": {
@@ -19485,7 +19545,8 @@
       "notes": {
         "cpu_support": "锐龙 8000 至少 BIOS 1.03 已支持；锐龙 9000 至少 BIOS 2.04 已支持",
         "pcie_x16_bandwidth": "官方正面图确认两条物理长槽；第二条电气为 x4。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b650pluswver20": {
@@ -19558,7 +19619,8 @@
       "notes": {
         "cpu_support": "锐龙 8000 至少 BIOS 2.02 已支持；锐龙 9000 至少 BIOS 2.04 已支持",
         "pcie_x16_bandwidth": "官方正面图确认两条物理长槽；第二条电气为 x4。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b650probver30": {
@@ -19630,7 +19692,8 @@
       "model": "魔固B650PRO-B（Ver3.0） (Rev. 3.0)",
       "notes": {
         "cpu_support": "锐龙 9000 至少 BIOS 3.01 已支持"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "onda/魔固b650prover10": {
@@ -19776,7 +19839,8 @@
       "model": "魔固B650PRO-W（Ver3.0）",
       "notes": {
         "cpu_support": "锐龙 9000 至少 BIOS 3.01 已支持"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "soyo/sy永恒b650itxwifi": {
@@ -19837,7 +19901,8 @@
       "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Soyo",
       "model": "SY-永恒 B650ITX WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy永恒b850itxwifi": {
@@ -19898,7 +19963,8 @@
       "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Soyo",
       "model": "SY-永恒 B850ITX WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy焱龙b650matxwifi": {
@@ -19958,7 +20024,8 @@
       "notes": {
         "hdmi": "官网规格列 1 个 HDMI，同型号官方背板图标有 2 个 HDMI。数量冲突，暂留空。",
         "displayport": "官网规格列 1 个 DP，同型号官方背板图标有 2 个 DP。数量冲突，暂留空。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "biostar/a620mhaurora": {
@@ -20033,7 +20100,11 @@
       "hdmi": "1x HDMI",
       "brand": "Biostar",
       "model": "A620MH AURORA",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1152"
+      ]
     }
   },
   "biostar/a620mhc": {
@@ -20106,7 +20177,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "A620MHC",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1184"
+      ]
     }
   },
   "biostar/a620ms": {
@@ -20178,7 +20253,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "A620MS",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1153"
+      ]
     }
   },
   "biostar/a620mse": {
@@ -20251,7 +20330,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "A620MS-E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1183"
+      ]
     }
   },
   "biostar/a620mt": {
@@ -20324,7 +20407,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "A620MT",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1129"
+      ]
     }
   },
   "biostar/b650ms2": {
@@ -20396,7 +20483,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B650MS2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1136"
+      ]
     }
   },
   "biostar/b650ms2e": {
@@ -20469,7 +20560,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B650MS2-E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1154"
+      ]
     }
   },
   "biostar/b650mtepro": {
@@ -20543,7 +20638,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B650MT-E PRO",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1142"
+      ]
     }
   },
   "biostar/b650mx3dpro+": {
@@ -20617,7 +20716,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B650M X3D PRO+",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1178"
+      ]
     }
   },
   "biostar/b840mte": {
@@ -20690,7 +20793,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B840MT-E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1182"
+      ]
     }
   },
   "biostar/b850msilver": {
@@ -20770,7 +20877,11 @@
       "displayport": "2x DP",
       "brand": "Biostar",
       "model": "B850M-SILVER",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1163"
+      ]
     }
   },
   "biostar/b850mt2edj": {
@@ -20843,7 +20954,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B850MT2-E DJ",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1177"
+      ]
     }
   },
   "biostar/b850mtepro": {
@@ -20923,7 +21038,11 @@
       "displayport": "1x DP",
       "brand": "Biostar",
       "model": "B850MT-E PRO",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1197"
+      ]
     }
   },
   "galaxy/b650ma": {
@@ -20980,7 +21099,11 @@
       "model": "B650M-A",
       "notes": {
         "cpu_support": "锐龙 7000、8000 系列未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3B1C02B525A354A252F0EE258BD274462741ADE27504A9C776153AAB4FC0BA3793EEBA54CCBC5CBAC/-1"
+      ]
     }
   },
   "galaxy/联盟b650mwifi黑武士plus": {
@@ -21046,7 +21169,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "联盟 B650M Wi-Fi 黑武士 PLUS",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "galaxy/联盟b650mwifi黑武士plusv2": {
@@ -21109,7 +21233,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "联盟 B650M Wi-Fi 黑武士 PLUS V2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "ecs/a620aam5m7": {
@@ -22119,7 +22244,8 @@
       "model": "X870 Challenger WiFi",
       "notes": {
         "m2_layout": "M2_2 与 USB4 共用 PCIe 4.0 x4；安装 SSD 后各运行 x2，可在 BIOS 将 M2_2 设为 x4，但会停用 USB4。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/x870echallengerwifi": {
@@ -22211,7 +22337,8 @@
       "vcore_mosfet": "110A SPS",
       "brand": "ASRock",
       "model": "X870E Challenger WiFi",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/a620amhvs": {
@@ -22291,7 +22418,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "A620AM-HVS",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/a620amp": {
@@ -22377,7 +22506,8 @@
       "manual_en": "https://download.asrock.com/Manual/A620AM-P.pdf",
       "brand": "ASRock",
       "model": "A620AM-P",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/a620amproa": {
@@ -22819,7 +22949,9 @@
       "manual_en": "https://download.asrock.com/Manual/A620AM-P%20WiFi.pdf",
       "brand": "ASRock",
       "model": "A620AM-P WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/a620amx": {
@@ -22909,7 +23041,8 @@
       "manual_en": "https://download.asrock.com/Manual/A620AM-X.pdf",
       "brand": "ASRock",
       "model": "A620AM-X",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/a620amxwifi": {
@@ -23081,7 +23214,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "A620M-HDV/M.2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/a620mhdvm2+": {
@@ -23165,7 +23300,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "A620M-HDV/M.2+",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/a620mhdvp": {
@@ -23334,7 +23471,8 @@
       "manual_en": "https://download.asrock.com/Manual/A620M%20Pro%20RS%20WiFi.pdf",
       "brand": "ASRock",
       "model": "A620M Pro RS WiFi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650mhdvm2": {
@@ -23418,7 +23556,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650M-HDV/M.2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650mhdvm2white": {
@@ -23506,7 +23646,8 @@
       "manual_en": "https://download.asrock.com/Manual/B650M-HDVM.2%20White.pdf",
       "brand": "ASRock",
       "model": "B650M-HDV/M.2 White",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b650mhm2+wifi": {
@@ -23580,7 +23721,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650M-H/M.2+ WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650mproagen5wifi6e": {
@@ -23806,10 +23949,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+"
+        "memory_frequency": "超频频率 8000+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -23846,7 +23994,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650M Pro X3D WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b650rockwifi7": {
@@ -24014,7 +24164,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B840M-HVS",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850challengerwifiwhite": {
@@ -24097,7 +24249,9 @@
       "model": "B850 Challenger WiFi White",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850livemixerwifi": {
@@ -24139,10 +24293,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+"
+        "memory_frequency": "超频频率 8000+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -24182,7 +24341,10 @@
       "model": "B850 LiveMixer WiFi",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "80A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b850ma": {
@@ -24266,7 +24428,9 @@
       "model": "B850M-A",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850mchallenger": {
@@ -24482,10 +24646,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+"
+        "memory_frequency": "超频频率 8000+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -24523,7 +24692,9 @@
       "model": "B850M Challenger WiFi White",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850mproa": {
@@ -24749,10 +24920,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+"
+        "memory_frequency": "超频频率 8000+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -24789,7 +24965,10 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B850M Pro Plus WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b850mprors": {
@@ -24881,7 +25060,11 @@
       "model": "B850M Pro RS",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/AMD/B850M%20Pro%20RS/index.cn.asp"
+      ]
     }
   },
   "asrock/b850mprorswifi": {
@@ -24973,7 +25156,11 @@
       "model": "B850M Pro RS WiFi",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/AMD/B850M%20Pro%20RS%20WiFi/index.cn.asp"
+      ]
     }
   },
   "asrock/b850mprorswifiwhite": {
@@ -25065,7 +25252,11 @@
       "model": "B850M Pro RS WiFi White",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/AMD/B850M%20Pro%20RS%20WiFi%20White/index.cn.asp"
+      ]
     }
   },
   "asrock/b850mrockwifi": {
@@ -25149,7 +25340,9 @@
       "model": "B850M Rock WiFi",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850msteellegendwifi": {
@@ -25239,7 +25432,12 @@
       "manual_en": "https://download.asrock.com/Manual/B850M%20Steel%20Legend%20WiFi.pdf",
       "brand": "ASRock",
       "model": "B850M Steel Legend WiFi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/AMD/B850M%20Steel%20Legend%20WiFi/index.cn.asp"
+      ],
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b850mx": {
@@ -25323,7 +25521,9 @@
       "model": "B850M-X",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850mxr20": {
@@ -25407,7 +25607,9 @@
       "model": "B850M-X R2.0",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850mxwifi": {
@@ -25491,7 +25693,9 @@
       "model": "B850M-X WiFi",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850mxwifir20": {
@@ -25575,7 +25779,9 @@
       "model": "B850M-X WiFi R2.0",
       "notes": {
         "m2_layout": "中英文规格页 M2_1 带宽标示不一，按本型号英文手册分处理器脚注为准。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b850proa": {
@@ -25665,7 +25871,8 @@
       "model": "B850 Pro-A",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/b850proawifi": {
@@ -25755,7 +25962,8 @@
       "model": "B850 Pro-A WiFi",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/b850prors": {
@@ -25845,7 +26053,8 @@
       "model": "B850 Pro RS",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/b850prorswifi": {
@@ -25935,7 +26144,8 @@
       "model": "B850 Pro RS WiFi",
       "notes": {
         "m2_layout": "M2_3 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x870echallengerwifiwhite": {
@@ -26026,7 +26236,8 @@
       "manual_en": "https://download.asrock.com/Manual/X870E%20Challenger%20WiFi%20White.pdf",
       "brand": "ASRock",
       "model": "X870E Challenger WiFi White",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "110A SPS"
     }
   },
   "asrock/x870etaichilite": {
@@ -26120,7 +26331,12 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）",
       "brand": "ASRock",
       "model": "X870E Taichi Lite",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "110A SPS",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/AMD/X870E%20Taichi%20Lite/index.cn.asp"
+      ],
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/x870etaichiocf": {
@@ -26216,7 +26432,9 @@
       "model": "X870E Taichi OCF",
       "notes": {
         "m2_layout": "处理器分表只列厂商明确分系列的 M2_1；M2_2 未明确分系列带宽。"
-      }
+      },
+      "vcore_mosfet": "110A SPS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/x870proawifi": {
@@ -26309,7 +26527,8 @@
       "model": "X870 Pro-A WiFi",
       "notes": {
         "m2_layout": "M2_2 安装 SSD 时，SATA3_3 和 SATA3_4 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x870prors": {
@@ -26401,7 +26620,8 @@
       "model": "X870 Pro RS",
       "notes": {
         "m2_layout": "M2_2 安装 SSD 时，PCIE2 停用。"
-      }
+      },
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x870taichicreator": {
@@ -26496,7 +26716,8 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE3 [芯片组] PCIe 3.0 x16（x4）",
       "brand": "ASRock",
       "model": "X870 Taichi Creator",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "80A SPS"
     }
   },
   "asrock/a620ilightningwifi": {
@@ -26583,7 +26804,13 @@
       "manual_en": "https://download.asrock.com/Manual/A620I%20Lightning%20WiFi.pdf",
       "brand": "ASRock",
       "model": "A620I Lightning WiFi",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://asrock.com/MB/AMD/A620I%20Lightning%20WiFi/index.asp"
+      ],
+      "vcore_mosfet": "60A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/a620mc": {
@@ -26627,10 +26854,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 6400+"
+        "memory_frequency": "超频频率 6400+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -26663,7 +26895,9 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [CPU] PCIe 3.0 x16（x1）\nPCIE3 [CPU] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 3.0 x16（x2）",
       "brand": "ASRock",
       "model": "A620M-C",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/a620mcr20": {
@@ -26707,10 +26941,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 6400+"
+        "memory_frequency": "超频频率 6400+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -26743,7 +26982,9 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [CPU] PCIe 3.0 x16（x1）\nPCIE3 [CPU] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 3.0 x16（x2）",
       "brand": "ASRock",
       "model": "A620M-C R2.0",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/a620mprors": {
@@ -26823,7 +27064,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "A620M Pro RS",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "asrock/b650etaichi": {
@@ -26904,7 +27147,10 @@
       "audio_jacks": "2x",
       "brand": "ASRock",
       "model": "B650E Taichi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "105A SPS",
+      "vrm_cooling": "加大型 VRM 散热装甲",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/b650etaichilite": {
@@ -26985,7 +27231,10 @@
       "audio_jacks": "2x",
       "brand": "ASRock",
       "model": "B650E Taichi Lite",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "105A SPS",
+      "vrm_cooling": "加大型 VRM 散热装甲",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/b650ilightningwifi": {
@@ -27072,7 +27321,13 @@
       "manual_en": "https://download.asrock.com/Manual/B650I%20Lightning%20WiFi.pdf",
       "brand": "ASRock",
       "model": "B650I Lightning WiFi",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://asrock.com/mb/amd/B650I%20Lightning%20WiFi/"
+      ],
+      "vcore_mosfet": "60A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b650mc": {
@@ -27116,10 +27371,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 6200+"
+        "memory_frequency": "超频频率 6200+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27152,7 +27412,9 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [芯片组] PCIe 3.0 x16（x1）\nPCIE3 [芯片组] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "B650M-C",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650mpglightning": {
@@ -27240,7 +27502,12 @@
       "manual_en": "https://download.asrock.com/Manual/B650M%20PG%20Lightning.pdf",
       "brand": "ASRock",
       "model": "B650M PG Lightning",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1",
+      "sources": [
+        "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp"
+      ],
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650mpgriptidewifi": {
@@ -27330,7 +27597,13 @@
       "model": "B650M PG Riptide WiFi",
       "notes": {
         "m2_layout": "支持 ASRock U.2 Kit"
-      }
+      },
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://pg.asrock.com/mb/AMD/B650M%20PG%20Riptide%20WiFi/"
+      ],
+      "vcore_mosfet": "50A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b650mpgriptidewifiwhite": {
@@ -27410,7 +27683,13 @@
       "model": "B650M PG Riptide WiFi White",
       "notes": {
         "m2_layout": "支持 ASRock U.2 Kit"
-      }
+      },
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://pg.asrock.com/MB/AMD/B650M%20PG%20Riptide%20WiFi%20White/index.us.asp"
+      ],
+      "vcore_mosfet": "50A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b650mprors": {
@@ -27490,7 +27769,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650M Pro RS",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "asrock/b650mprorswifi": {
@@ -27571,7 +27852,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650M Pro RS WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b650pglightningwifi": {
@@ -27651,7 +27934,11 @@
       "model": "B650 PG Lightning WiFi",
       "notes": {
         "m2_layout": "支持 ASRock U.2 Kit"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.asrock.com/mb/overview.asp?Model=B650+PG+Lightning+WiFi"
+      ]
     }
   },
   "asrock/b650prorswifi": {
@@ -27685,10 +27972,15 @@
     "phoenix2": {},
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 7200+"
+        "memory_frequency": "超频频率 7200+",
+        "cpu_power_connectors": "4-pin 接口可选"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      },
+      "phoenix2": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27723,7 +28015,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B650 Pro RS WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b650steellegendwifi": {
@@ -27805,7 +28099,10 @@
       "audio_jacks": "2x",
       "brand": "ASRock",
       "model": "B650 Steel Legend WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b850ilightningwifi": {
@@ -28146,7 +28443,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B850 Rock WiFi 7",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/b850steellegendwifi": {
@@ -28226,7 +28524,9 @@
       "audio_jacks": "2x",
       "brand": "ASRock",
       "model": "B850 Steel Legend WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x600tmitx": {
@@ -28376,7 +28676,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "X870 Challenger WiFi White",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x870etaichiwhite": {
@@ -28459,7 +28761,9 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）",
       "brand": "ASRock",
       "model": "X870E Taichi White",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "asrock/x870livemixerwifi": {
@@ -28542,7 +28846,9 @@
       "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16\nPCIE2 [芯片组] PCIe 3.0 x16（x4）\nPCIE3 [芯片组] PCIe 3.0 x16（x4）",
       "brand": "ASRock",
       "model": "X870 LiveMixer WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "asrock/x870novawifi": {
@@ -28716,7 +29022,9 @@
       "model": "BATTLE-AX B650A-GHA WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 当M2_3插槽使用M.2硬盘时，PCle 4.0x4插槽将被屏蔽"
-      }
+      },
+      "actual_phases": "16+2+1",
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "colorful/battleaxb650meprov14": {
@@ -28793,7 +29101,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=18e41687-1547-43fb-be99-ad6e6ef63dd3&mid=84",
       "brand": "Colorful",
       "model": "BATTLE-AX B650M-E PRO V14",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb650mewifiv14": {
@@ -28870,7 +29179,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=6c487477-66f6-436e-a742-cfc761bb0a2f&mid=84",
       "brand": "Colorful",
       "model": "BATTLE-AX B650M-E WIFI V14",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb650mpluswifiv15": {
@@ -28951,7 +29261,8 @@
       "model": "BATTLE-AX B650M-PLUS WIFI V15",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb650mtv14": {
@@ -29030,7 +29341,8 @@
       "model": "BATTLE-AX B650M-T V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb650mtwifiv14": {
@@ -29109,7 +29421,8 @@
       "model": "BATTLE-AX B650M-T WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb650mwhitewifiv15": {
@@ -29190,7 +29503,8 @@
       "model": "BATTLE-AX B650M-WHITE WIFI V15",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb840mdprov14": {
@@ -29267,7 +29581,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=7513c1d3-f9ae-4a31-9263-a4039aa1a378&mid=84",
       "brand": "Colorful",
       "model": "BATTLE-AX B840M-D PRO V14",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb850mewifiv14": {
@@ -29346,7 +29661,8 @@
       "model": "BATTLE-AX B850M-E WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb850mgamingwifi6ev14": {
@@ -29425,7 +29741,8 @@
       "model": "BATTLE-AX B850M-GAMING WIFI6E V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb850mghawifiv14": {
@@ -29504,7 +29821,8 @@
       "model": "BATTLE-AX B850M-GHA WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb850mplusprowifiv14": {
@@ -29584,7 +29902,8 @@
       "model": "BATTLE-AX B850M-PLUS PRO WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb850mplusswifi7v14": {
@@ -29743,7 +30062,8 @@
       "model": "BATTLE-AX B850M-PLUS S WIFI7 V15",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb850mpluswifiv14": {
@@ -29902,7 +30222,8 @@
       "model": "BATTLE-AX B850M-T WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb850mtwifiver14": {
@@ -29981,7 +30302,8 @@
       "model": "BATTLE-AX B850M-T WIFI Ver1.4",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxx870aghawifiv14": {
@@ -30062,7 +30384,8 @@
       "model": "BATTLE-AX X870A-GHA WIFI V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 当 M2_3 插槽使用 M.2 硬盘时，PCIe 4.0 x4 插槽将被屏蔽"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/colorfireb850mameowwifi橘影橙": {
@@ -30141,7 +30464,8 @@
       "model": "COLORFIRE B850M-A MEOW WIFI橘影橙",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfireb850mameowwifi橘影橙ver14": {
@@ -30220,7 +30544,8 @@
       "model": "COLORFIRE B850M-A MEOW WIFI橘影橙 Ver1.4",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfireb850mmeowwifi7v14": {
@@ -30381,7 +30706,8 @@
       "model": "CVN B850 GAMING PRO WIFI7 V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/cvnb850igamingfrozenv14": {
@@ -30459,7 +30785,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=b49b7202-6db9-47ab-ab14-4d2f227e57b8&mid=84",
       "brand": "Colorful",
       "model": "CVN B850I GAMING FROZEN V14",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/cvnb850markfrozenv14": {
@@ -30539,7 +30866,8 @@
       "model": "CVN B850M ARK FROZEN V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/cvnb850mgamingfrozenv14": {
@@ -30620,7 +30948,8 @@
       "model": "CVN B850M GAMING FROZEN V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/cvnb850mgamingfrozenv14a": {
@@ -30701,7 +31030,8 @@
       "model": "CVN B850M GAMING FROZEN V14A",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/cvnx870arkfrozenv14": {
@@ -30783,7 +31113,8 @@
       "model": "CVN X870 ARK FROZEN V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 当PCIe 4.0 x4插槽接入设备时，M2_3 插槽将被屏蔽"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/cvnx870earkfrozenv14": {
@@ -30862,7 +31193,8 @@
       "model": "CVN X870E ARK FROZEN V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 PCIe 5.0 x16 插槽与 M2_2 或 M2_3 插槽共享带宽，当 M2_2 或 M2_3 插槽接入设备时，PCIe 5.0 x16 插槽将以 x8 模式运⾏"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/icafeb850plusdeluxev14": {
@@ -30941,7 +31273,10 @@
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。",
         "sata_count": "官网整板及斜视图确认没有 SATA 插座。"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igameb850iminiocv14": {
@@ -31017,7 +31352,8 @@
       "model": "iGame B850I MINI OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/igameb850iminiwocv14": {
@@ -31093,7 +31429,8 @@
       "model": "iGame B850I MINI W OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/igameb850multraocv14": {
@@ -31171,7 +31508,8 @@
       "model": "iGame B850M ULTRA-OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/igameb850multrasv14": {
@@ -31251,7 +31589,8 @@
       "model": "iGame B850M ULTRA-S V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870esennav14": {
@@ -31330,7 +31669,8 @@
       "model": "iGame X870E Senna V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 PCIe 5.0 x16 插槽与 M2_2 或 M2_3 插槽共享带宽，当 M2_2 或 M2_3 插槽接入设备时，PCIe 5.0 x16 插槽将以 x8 模式运⾏"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870eultrasv14": {
@@ -31409,7 +31749,8 @@
       "model": "iGame X870E ULTRA-S V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 PCIe 5.0 x16 插槽与 M2_2 或 M2_3 插槽共享带宽，当 M2_2 或 M2_3 插槽接入设备时，PCIe 5.0 x16 插槽将以 x8 模式运⾏"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870evulcanocv14": {
@@ -31484,7 +31825,8 @@
       "model": "iGame X870E VULCAN OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 PCIe 5.0 x16 插槽与 M2_2 或 M2_3 插槽共享带宽，当 M2_2 或 M2_3 插槽接入设备时，PCIe 5.0 x16 插槽将以 x8 模式运⾏"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870evulcanwocv14": {
@@ -31559,7 +31901,8 @@
       "model": "iGame X870E VULCAN W OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 M2_2 与 USB4 共享通道，默认带宽为 ×2；可在 BIOS 内切换至 ×4 速率，开启后 USB4 功能将自动禁用"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870evulcanxocv14": {
@@ -31634,7 +31977,8 @@
       "model": "iGame X870E VULCAN X OC V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 M2_2 与 USB4 共享通道，默认带宽为 ×2；可在 BIOS 内切换至 ×4 速率，开启后 USB4 功能将自动禁用"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/igamex870柒小希首发纪念版v14": {
@@ -31716,7 +32060,8 @@
       "model": "iGame X870 柒小希首发纪念版 V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。 当PCIe 4.0 x4插槽接入设备时，M2_3 插槽将被屏蔽"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/网驰b650mgdeluxev15": {
@@ -31793,7 +32138,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=42a87601-5506-4ffe-ba8f-881936275e5c&mid=84",
       "brand": "Colorful",
       "model": "网驰 B650M-G DELUXE V15",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/网驰b650mplusdeluxev14": {
@@ -31873,7 +32219,8 @@
       "model": "网驰 B650M-PLUS DELUXE V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/网驰b850mgdeluxev15": {
@@ -31950,7 +32297,8 @@
       "product_page": "https://www.colorful.cn/home/product?id=85f0b7ab-fd36-4eac-bb2c-5dd8aff0feba&mid=84",
       "brand": "Colorful",
       "model": "网驰 B850M-G DELUXE V15",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/网驰b850mplusdeluxev14": {
@@ -32030,7 +32378,8 @@
       "model": "网驰 B850M-PLUS DELUXE V14",
       "notes": {
         "m2_layout": "PCIe 5.0 支持取决于所用处理器。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/b650gamingplus": {
@@ -32074,10 +32423,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 7200+"
+        "memory_frequency": "超频频率 7200+",
+        "actual_phases": "Duet Rail 供电，标题另写12+2"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电，标题另写12+2"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电，标题另写12+2"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -32118,7 +32472,13 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "B650 GAMING PLUS",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B650-GAMING-PLUS/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b650mprojectzero": {
@@ -32198,7 +32558,11 @@
       "model": "B650M PROJECT ZERO",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B650M-PROJECT-ZERO.pdf"
+      ]
     }
   },
   "msi/b840gamingpluswifi": {
@@ -32287,7 +32651,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B840 GAMING PLUS WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B840-GAMING-PLUS-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/B840-GAMING-PLUS-WIFI.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/b840mgamingpluswifi6e": {
@@ -32375,7 +32746,12 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B840M GAMING PLUS WIFI6E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B840M-GAMING-PLUS-WIFI6E.pdf"
+      ]
     }
   },
   "msi/b840mgamingwifi6e": {
@@ -32465,7 +32841,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B840M GAMING WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B840M-GAMING-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850gamingpluswifi": {
@@ -32557,7 +32939,12 @@
       "model": "B850 GAMING PLUS WIFI",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B850-GAMING-PLUS-WIFI.pdf"
+      ]
     }
   },
   "msi/b850gamingpluswifi6e": {
@@ -32647,7 +33034,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850 GAMING PLUS WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850-GAMING-PLUS-WIFI6E/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/B850-GAMING-PLUS-WIFI6E.pdf"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/b850gamingpluswifipz": {
@@ -32739,7 +33133,12 @@
       "model": "B850 GAMING PLUS WIFI PZ",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B850-GAMING-PLUS-WIFI-PZ.pdf"
+      ]
     }
   },
   "msi/b850gamingprowifi6e": {
@@ -32783,10 +33182,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -32829,7 +33233,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850 GAMING PRO WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850-GAMING-PRO-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "55A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850mgamingpluswifi": {
@@ -32873,10 +33284,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "原文另标 8 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 8 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 8 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -32919,7 +33335,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850M GAMING PLUS WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850M-GAMING-PLUS-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "60A SPS"
     }
   },
   "msi/b850mgamingpluswifi6e": {
@@ -32963,10 +33385,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -33009,7 +33436,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850M GAMING PLUS WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "10+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850M-GAMING-PLUS-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850mgamingprowifi6e": {
@@ -33101,7 +33534,14 @@
       "model": "B850M GAMING PRO WIFI6E",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850M-GAMING-PRO-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "55A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850mgamingwifi": {
@@ -33191,7 +33631,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850M GAMING WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850M-GAMING-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850mgamingwifi6e": {
@@ -33235,10 +33681,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -33281,7 +33732,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "B850M GAMING WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850M-GAMING-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/b850mlgedition": {
@@ -33373,7 +33830,12 @@
       "model": "B850 MLG EDITION",
       "notes": {
         "m2_layout": "在 M2_3 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B850-MLG-EDITION.pdf"
+      ]
     }
   },
   "msi/b850mpower": {
@@ -33417,10 +33879,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "10200 - 5600 (OC)"
+        "memory_frequency": "10200 - 5600 (OC)",
+        "actual_phases": "原文另标 12 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 12 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 12 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -33463,7 +33930,13 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "B850MPOWER",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B850MPOWER/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "60A SPS"
     }
   },
   "msi/magb650mmortar": {
@@ -33554,7 +34027,12 @@
       "model": "MAG B650M MORTAR",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B650M-MORTAR/Overview"
+      ]
     }
   },
   "msi/magb850gamingplusmaxwifi": {
@@ -33598,10 +34076,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -33646,7 +34129,13 @@
       "model": "MAG B850 GAMING PLUS MAX WIFI",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850-GAMING-PLUS-MAX-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/magb850mgamingplusmaxwifi": {
@@ -33690,10 +34179,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "原文另标 10 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 10 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 10 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -33736,7 +34230,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "MAG B850M GAMING PLUS MAX WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "10+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-GAMING-PLUS-MAX-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-B850M-GAMING-PLUS-MAX-WIFI.pdf"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/magb850mgamingpromaxwifi": {
@@ -33826,7 +34327,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "MAG B850M GAMING PRO MAX WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-GAMING-PRO-MAX-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-B850M-GAMING-PRO-MAX-WIFI.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/magb850mmortar": {
@@ -33916,7 +34424,14 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MAG B850M MORTAR",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "60A SPS",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-MORTAR/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-B850M-MORTAR.pdf"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/magb850mmortarmaxwifi": {
@@ -33960,10 +34475,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8400 - 5600 (OC)"
+        "memory_frequency": "8400 - 5600 (OC)",
+        "actual_phases": "原文另标 14 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 14 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 14 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -34005,7 +34525,14 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MAG B850M MORTAR MAX WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-MORTAR-MAX-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/magb850mmortarmaxwifirev2": {
@@ -34091,7 +34618,11 @@
       "sata_count": "2x",
       "brand": "MSI",
       "model": "MAG B850M MORTAR MAX WIFI (Rev 2) (Rev. 2)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-MORTAR-MAX-WIFI-Rev-2/Gallery"
+      ]
     }
   },
   "msi/magb850mmortarwifi": {
@@ -34135,10 +34666,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电；原文另标 12 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -34181,7 +34717,14 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MAG B850M MORTAR WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850M-MORTAR-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "60A SPS",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/magb850tomahawkmaxwifi": {
@@ -34225,10 +34768,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8400 - 5600 (OC)"
+        "memory_frequency": "8400 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -34271,7 +34819,14 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MAG B850 TOMAHAWK MAX WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/magb850tomahawkmaxwifiii": {
@@ -34315,10 +34870,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8400 - 5600 (OC)"
+        "memory_frequency": "8400 - 5600 (OC)",
+        "actual_phases": "原文另标 14 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 14 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 14 相"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -34361,7 +34921,14 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MAG B850 TOMAHAWK MAX WIFI II",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI-II/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/magx870etomahawkmaxwifipz": {
@@ -34454,7 +35021,14 @@
       "model": "MAG X870E TOMAHAWK MAX WIFI PZ",
       "notes": {
         "m2_layout": "锐龙 8500/8300 停用 M2_2；M2_2 与背板 USB4 共享 PCIe 5.0 x4，安装 SSD 后各 x2，可在 BIOS 设 M2_2 x4 并停用 USB4。"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI-PZ/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/magx870etomahawkwifi": {
@@ -34498,10 +35072,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8400 - 5600 (OC)"
+        "memory_frequency": "8400 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电；原文另标 14 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -34547,7 +35126,14 @@
       "model": "MAG X870E TOMAHAWK WIFI",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-X870E-TOMAHAWK-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/megx870eacemax": {
@@ -34593,10 +35179,15 @@
     "displayNotes": {
       "raphael": {
         "memory_frequency": "9000 - 5600 (OC)",
-        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8",
+        "actual_phases": "原文另标 18 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 18 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 18 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -34639,7 +35230,14 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。",
         "pcie_layout": "PCI_E3 在锐龙 8000 系列均最高 PCIe 4.0 x4；与 M2_1 共享带宽，使用 PCI_E3 时 M2_1 降至 x2，BIOS 可设 PCI_E3 x4 并停用 M2_1。"
-      }
+      },
+      "actual_phases": "18+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MEG-X870E-ACE-MAX/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/MEG-X870E-ACE-MAX.pdf"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "msi/megx870eacemaxdracoepicedition": {
@@ -34729,7 +35327,13 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。",
         "pcie_layout": "PCI_E3 在锐龙 8000 系列均最高 PCIe 4.0 x4；与 M2_1 共享带宽，使用 PCI_E3 时 M2_1 降至 x2，BIOS 可设 PCI_E3 x4 并停用 M2_1。"
-      }
+      },
+      "actual_phases": "18+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MEG-X870E-ACE-MAX-DRACO-EPIC-EDITION/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "msi/megx870egodlikemax": {
@@ -34819,7 +35423,13 @@
       "notes": {
         "m2_layout": "XPANDER-Z · M.2 1 PCIe 5.0 x4 · 2280\nXPANDER-Z · M.2 2 PCIe 5.0 x4 · 2280\n扩展卡实际速率取决于插槽；8500/8300 的板载 M2_2 不可用。",
         "pcie_layout": "M2_4 安装 SSD 时 PCI_E3 降至 x2，可在 BIOS 将 PCI_E3 设为 x4 并停用 M2_4。"
-      }
+      },
+      "actual_phases": "24+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MEG-X870E-GODLIKE-MAX/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "msi/megx870egodlikexedition": {
@@ -34909,7 +35519,13 @@
       "notes": {
         "m2_layout": "XPANDER-Z · M.2 1 PCIe 5.0 x4 · 2280\nXPANDER-Z · M.2 2 PCIe 5.0 x4 · 2280\n扩展卡实际速率取决于插槽；8500/8300 的板载 M2_2 不可用。",
         "pcie_layout": "M2_4 安装 SSD 时 PCI_E3 降至 x2，可在 BIOS 将 PCI_E3 设为 x4 并停用 M2_4。"
-      }
+      },
+      "actual_phases": "24+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MEG-X870E-GODLIKE-X-EDITION/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "msi/megx870eunifyxmax": {
@@ -34954,10 +35570,15 @@
     "displayNotes": {
       "raphael": {
         "memory_frequency": "10600 - 5600 (OC)",
-        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8",
+        "actual_phases": "原文另标 18 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 18 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 18 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -35000,7 +35621,14 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。",
         "pcie_layout": "M2_5 安装 SSD 时 PCI_E3 停用，可在 BIOS 启用 PCI_E3 并停用 M2_5。"
-      }
+      },
+      "actual_phases": "18+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MEG-X870E-UNIFY-X-MAX/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/MEG-X870E-UNIFY-X-MAX.pdf"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "110A SPS"
     }
   },
   "msi/mpgb850edgetiwifi": {
@@ -35092,7 +35720,13 @@
       "model": "MPG B850 EDGE TI WIFI",
       "notes": {
         "m2_layout": "在 M2_3 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-B850-EDGE-TI-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/mpgb850iedgetiwifi": {
@@ -35179,7 +35813,13 @@
       "audio_jacks": "2x",
       "brand": "MSI",
       "model": "MPG B850I EDGE TI WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-B850I-EDGE-TI-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/mpgb850medgetimaxwifirev1": {
@@ -35265,7 +35905,11 @@
       "product_page": "https://www.msi.cn/Motherboard/MPG-B850M-EDGE-TI-MAX-WIFI/Specification",
       "brand": "MSI",
       "model": "MPG B850M EDGE TI MAX WIFI (Rev 1) (Rev. 1)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-B850M-EDGE-TI-MAX-WIFI/Gallery"
+      ]
     }
   },
   "msi/mpgb850medgetimaxwifirev2": {
@@ -35351,7 +35995,11 @@
       "product_page": "https://www.msi.cn/Motherboard/MPG-B850M-EDGE-TI-MAX-WIFI-Rev-2/Specification",
       "brand": "MSI",
       "model": "MPG B850M EDGE TI MAX WIFI (Rev 2) (Rev. 2)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-B850M-EDGE-TI-MAX-WIFI-Rev-2/Gallery"
+      ]
     }
   },
   "msi/mpgx870ecarbonmaxwifi": {
@@ -35397,10 +36045,15 @@
     "displayNotes": {
       "raphael": {
         "memory_frequency": "9000 - 5600 (OC)",
-        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4",
+        "actual_phases": "原文另标 18 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 18 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 18 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -35442,7 +36095,13 @@
       "model": "MPG X870E CARBON MAX WIFI",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "actual_phases": "18+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-X870E-CARBON-MAX-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 散热片、导热垫"
     }
   },
   "msi/mpgx870eedgetiwifi": {
@@ -35486,10 +36145,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8400 - 5600 (OC)"
+        "memory_frequency": "8400 - 5600 (OC)",
+        "actual_phases": "原文另标 14 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 14 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 14 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -35535,7 +36199,14 @@
       "model": "MPG X870E EDGE TI WIFI",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-X870E-EDGE-TI-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "80A SPS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/mpgx870iedgetievowifi": {
@@ -35626,7 +36297,13 @@
       "notes": {
         "m2_layout": "板载 M2_1、M2_2；附带 5-in-1 XPANDER 卡另有 M2_3，未计入板载数量；M2_2 只支持单面 SSD。",
         "sata_count": "由附送的 XPANDER 扩展卡提供。"
-      }
+      },
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-X870I-EDGE-TI-EVO-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "msi/proa620mb": {
@@ -35700,7 +36377,11 @@
       "vga": "1x VGA",
       "brand": "MSI",
       "model": "PRO A620M-B",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-A620M-B/Gallery"
+      ]
     }
   },
   "msi/proa620mcex": {
@@ -35785,7 +36466,8 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_1 插槽不可用。",
         "vga": "另有 1 个 DVI-D 输出。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob650awifi": {
@@ -35877,7 +36559,12 @@
       "notes": {
         "pcie_layout": "PCI_E2 与 M2_3 共享带宽。两个插槽都安装设备时，PCI_E2 以 x2 速率运行，M2_3 以 x2 速率运行。",
         "m2_layout": "M2_3 与 PCI_E2 共享带宽。两个插槽都安装设备时，M2_3 以 x2 速率运行，PCI_E2 以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B650-A-WIFI.pdf"
+      ]
     }
   },
   "msi/prob650ma": {
@@ -35957,7 +36644,13 @@
       "model": "PRO B650M-A",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B650M-A.pdf",
+        "https://www.msi.com/Motherboard/PRO-B650M-A/Gallery"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob650mx": {
@@ -36033,7 +36726,11 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B650M-X/Specification",
       "brand": "MSI",
       "model": "PRO B650M-X",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B650M-X/Gallery"
+      ]
     }
   },
   "msi/prob650pwifi": {
@@ -36123,7 +36820,12 @@
       "model": "PRO B650-P WIFI",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B650-P-WIFI.pdf"
+      ]
     }
   },
   "msi/prob650s": {
@@ -36199,7 +36901,11 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-B650-S/Specification",
       "brand": "MSI",
       "model": "PRO B650-S",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B650-S/Gallery"
+      ]
     }
   },
   "msi/prob650vcwifi": {
@@ -36289,7 +36995,8 @@
       "model": "PRO B650-VC WIFI",
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/prob650vcwifiii": {
@@ -36368,7 +37075,11 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。",
         "pcie_layout": "本型号规格仅给 CPU 槽最高 PCIe 4.0 x16，官方同型号手册未取得（404），分系列带宽未注明。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B650-VC-WIFI-II/Gallery"
+      ]
     }
   },
   "msi/prob840mb": {
@@ -36458,7 +37169,12 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B840M-B",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B840M-B/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob840mpwifi6e": {
@@ -36547,7 +37263,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B840M-P WIFI6E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B840M-P-WIFI6E/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/prob840pwifi": {
@@ -36633,7 +37355,14 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B840-P-WIFI/Specification",
       "brand": "MSI",
       "model": "PRO B840-P WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B840-P-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B840-P-WIFI.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/prob840vcwifi": {
@@ -36719,7 +37448,11 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-B840-VC-WIFI/Specification",
       "brand": "MSI",
       "model": "PRO B840-VC WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B840-VC-WIFI.pdf"
+      ]
     }
   },
   "msi/prob850ma": {
@@ -36809,7 +37542,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B850M-A",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-A/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "60A SPS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/prob850mawifi": {
@@ -36896,7 +37636,14 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-A-WIFI/Specification",
       "brand": "MSI",
       "model": "PRO B850M-A WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-A-WIFI/Overview",
+        "https://www.msi.cn/Motherboard/PRO-B850M-A-WIFI/Gallery"
+      ],
+      "vcore_mosfet": "60A SPS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob850mawifipz": {
@@ -36986,7 +37733,13 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B850M-A WIFI PZ",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-A-WIFI-PZ/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "60A SPS"
     }
   },
   "msi/prob850mbgen4": {
@@ -37073,7 +37826,13 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-B-GEN4/Specification",
       "brand": "MSI",
       "model": "PRO B850M-B GEN4",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-B-GEN4/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/prob850meevo": {
@@ -37158,7 +37917,12 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B850M-E EVO",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-E-EVO/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob850mg": {
@@ -37245,7 +38009,14 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-G/Specification",
       "brand": "MSI",
       "model": "PRO B850M-G",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-G/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B850M-G.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/prob850mpwifi": {
@@ -37332,7 +38103,13 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-P-WIFI/Specification",
       "brand": "MSI",
       "model": "PRO B850M-P WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-P-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B850M-P-WIFI.pdf"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/prob850mvcwifi6e": {
@@ -37419,7 +38196,11 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-B850M-VC-WIFI6E/Specification",
       "brand": "MSI",
       "model": "PRO B850M-VC WIFI6E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850M-VC-WIFI6E/Gallery"
+      ]
     }
   },
   "msi/prob850mx": {
@@ -37504,7 +38285,13 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-X/Specification",
       "brand": "MSI",
       "model": "PRO B850M-X",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "7+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-X/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/prob850mxevo": {
@@ -37588,7 +38375,14 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850M-X-EVO/Specification",
       "brand": "MSI",
       "model": "PRO B850M-X EVO",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850M-X-EVO/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B850M-X-EVO.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/prob850pwifi": {
@@ -37632,10 +38426,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "原文标称 Duet Rail 供电"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文标称 Duet Rail 供电"
+      },
+      "phoenix2": {
+        "actual_phases": "原文标称 Duet Rail 供电"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -37677,7 +38476,14 @@
       "model": "PRO B850-P WIFI",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850-P-WIFI/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B850-P-WIFI.pdf"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片",
+      "actual_phases": "12+2+1"
     }
   },
   "msi/prob850swifi6e": {
@@ -37764,7 +38570,11 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-B850-S-WIFI6E/Specification",
       "brand": "MSI",
       "model": "PRO B850-S WIFI6E",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850-S-WIFI6E/Gallery"
+      ]
     }
   },
   "msi/prob850vcwifi": {
@@ -37853,7 +38663,11 @@
       "model": "PRO B850-VC WIFI",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850-VC-WIFI/Gallery"
+      ]
     }
   },
   "msi/prob850vcwifi6e": {
@@ -37942,7 +38756,11 @@
       "model": "PRO B850-VC WIFI6E",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850-VC-WIFI6E/Gallery"
+      ]
     }
   },
   "msi/prob850xevo": {
@@ -37986,10 +38804,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -38029,7 +38852,13 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-B850-X-EVO/Specification",
       "brand": "MSI",
       "model": "PRO B850-X EVO",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B850-X-EVO/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "msi/prox870epwifi": {
@@ -38114,7 +38943,12 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO X870E-P WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-X870E-P-WIFI.pdf"
+      ]
     }
   },
   "msi/prox870esevowifi": {
@@ -38156,10 +38990,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "原文另标 12 相"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "原文另标 12 相"
+      },
+      "phoenix2": {
+        "actual_phases": "原文另标 12 相"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -38199,7 +39038,14 @@
       "product_page": "https://www.msi.cn/Motherboard/PRO-X870E-S-EVO-WIFI/Specification",
       "brand": "MSI",
       "model": "PRO X870E-S EVO WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-X870E-S-EVO-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "60A SPS",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/x870egamingpluswifi": {
@@ -38241,10 +39087,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "8200 - 5600 (OC)"
+        "memory_frequency": "8200 - 5600 (OC)",
+        "actual_phases": "Duet Rail 供电"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "Duet Rail 供电"
+      },
+      "phoenix2": {
+        "actual_phases": "Duet Rail 供电"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -38287,7 +39138,14 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "X870E GAMING PLUS WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+2+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/X870E-GAMING-PLUS-WIFI/Overview"
+      ],
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "60A SPS",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫"
     }
   },
   "sapphire/b650me": {
@@ -38361,7 +39219,9 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_sapphire-b650m-e",
       "brand": "Sapphire",
       "model": "B650M-E",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "每相 60A",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "sapphire/nitro+b850awifi7": {
@@ -38441,7 +39301,10 @@
       "model": "NITRO+ B850A WIFI 7",
       "notes": {
         "pcie_layout": "M2_3 装 SSD 时 PCIEx16_2 停用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "sapphire/nitro+b850mwifi": {
@@ -38519,7 +39382,10 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_nitro_b850m-wifi",
       "brand": "Sapphire",
       "model": "NITRO+ B850M WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "sapphire/nitro+x870eaphantomlinkedition": {
@@ -38599,7 +39465,11 @@
       "model": "NITRO+ X870EA PhantomLink Edition",
       "notes": {
         "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。"
-      }
+      },
+      "actual_phases": "16+2+1",
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 90A",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "sapphire/nitro+x870eaphantomlinkpolaredition": {
@@ -38679,7 +39549,11 @@
       "model": "NITRO+ X870EA PhantomLink Polar Edition",
       "notes": {
         "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。"
-      }
+      },
+      "actual_phases": "16+2+1",
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 90A",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "sapphire/pulsea620am": {
@@ -38755,7 +39629,10 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_pulse_a620am",
       "brand": "Sapphire",
       "model": "PULSE A620AM",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "VRM 散热装甲"
     }
   },
   "sapphire/pulseb850mwifi": {
@@ -38830,7 +39707,10 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_pulse_b850m",
       "brand": "Sapphire",
       "model": "PULSE B850M WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "每相 60A",
+      "vrm_cooling": "VRM 散热装甲",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "sapphire/pureb850awifi7": {
@@ -38910,7 +39790,10 @@
       "model": "PURE B850A WIFI 7",
       "notes": {
         "pcie_layout": "M2_3 装 SSD 时 PCIEx16_2 停用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "sapphire/pureb850mwifi": {
@@ -38988,7 +39871,10 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_pure_b850m-wifi",
       "brand": "Sapphire",
       "model": "PURE B850M WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "sapphire/purex870awifi7": {
@@ -39068,7 +39954,10 @@
       "model": "PURE X870A WIFI 7",
       "notes": {
         "pcie_layout": "M2_3 装 SSD 时 PCIEx16_2 停用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "每相 55A",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "nzxt/n7b850": {
@@ -39150,7 +40039,12 @@
       "notes": {
         "cpu_support": "锐龙 9000 中 Ryzen 7 9800X3D 及更新处理器 需 BIOS 3.20 或更新版本。",
         "pcie_layout": "第二、第三长槽代际在规格页与手册分别写作 PCIe 3.0、4.0，尚待厂商确认。"
-      }
+      },
+      "actual_phases": "16+2+1",
+      "sources": [
+        "https://nzxt.com/products/n7-b850"
+      ],
+      "vcore_mosfet": "80A DrMOS"
     }
   },
   "nzxt/n9x870e": {
@@ -39224,7 +40118,13 @@
       "model": "N9 X870E",
       "notes": {
         "cpu_support": "锐龙 9000 中 Ryzen 7 9800X3D 需 BIOS 3.20 或更新版本。"
-      }
+      },
+      "actual_phases": "20+2+1",
+      "sources": [
+        "https://nzxt.com/products/n9-x870e"
+      ],
+      "vcore_mosfet": "110A SPS",
+      "vrm_cooling": "VRM 散热片、导热垫、风扇"
     }
   },
   "asus/b650emaxgamingwifi": {
@@ -39324,7 +40224,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/b650emaxgamingwifiw": {
@@ -39424,7 +40325,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/b650emmaxgamingwifi": {
@@ -39520,7 +40422,11 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用部分 8000 系列处理器时，PCIEX16 (G4)_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b650em-max-gaming-wifi/"
+      ]
     }
   },
   "asus/b840maywgamingwifi": {
@@ -39613,7 +40519,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b840m-ayw-gaming-wifi/"
+      ]
     }
   },
   "asus/b840mmaxgamingax": {
@@ -39704,7 +40614,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b840m-max-gaming-ax/"
+      ]
     }
   },
   "asus/b850maxgamingwifi": {
@@ -39801,7 +40715,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi/"
+      ],
+      "vcore_mosfet": "分立 MOSFET"
     }
   },
   "asus/b850maxgamingwifiw": {
@@ -39901,7 +40821,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b850-max-gaming-wifi-w/"
+      ]
     }
   },
   "asus/b850maywgamingocwifi7w": {
@@ -39993,7 +40917,14 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-oc-wifi7-w/",
+        "https://www.asus.com/it/motherboards-components/motherboards/others/b850m-ayw-gaming-oc-wifi7-w/where-to-buy/"
+      ],
+      "actual_phases": "12+2+1"
     }
   },
   "asus/b850maywgamingwifi": {
@@ -40087,7 +41018,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b850m-ayw-gaming-wifi/"
+      ]
     }
   },
   "asus/b850meaywgamingwifi": {
@@ -40177,7 +41112,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/b850mmaxgamingwifi": {
@@ -40272,7 +41208,11 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/"
+      ]
     }
   },
   "asus/exb650emv7plus": {
@@ -40364,7 +41304,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b650em-v7-plus/"
+      ]
     }
   },
   "asus/exb650mv7": {
@@ -40452,7 +41396,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/exb650mv7plus": {
@@ -40541,7 +41486,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/exb850mv7": {
@@ -40633,7 +41579,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v7/"
+      ]
     }
   },
   "asus/exb850mv9": {
@@ -40725,7 +41675,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v9/"
+      ]
     }
   },
   "asus/primea620ama": {
@@ -40821,7 +41775,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620am-a/"
+      ]
     }
   },
   "asus/primea620amk": {
@@ -41005,7 +41963,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_2 与 PCIEX16(G3)_1 共享带宽。PCIEX16(G3)_1 被占用时，M2_2 最高为 x2，部分配置下可能停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_2 与 PCIEX16(G3)_1 共享带宽。PCIEX16(G3)_1 被占用时，M2_2 最高为 x2，部分配置下可能停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-a620a-plus-wifi/"
+      ]
     }
   },
   "asus/primea620pluswifi": {
@@ -41094,7 +42056,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primea620pluswifi6": {
@@ -41184,7 +42147,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 3.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_2 与 PCIe x16_2、PCIe x16_3 共享带宽，任一插槽被占用时 M2_2 以 x2 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650ema": {
@@ -41279,7 +42243,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a/"
+      ]
     }
   },
   "asus/primeb650emawifi": {
@@ -41374,7 +42342,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a-wifi/"
+      ]
     }
   },
   "asus/primeb650ma": {
@@ -41465,7 +42437,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650maax": {
@@ -41562,7 +42535,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用部分 8000 系列处理器时，SATA6G_E34 端口停用。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650maax6": {
@@ -41654,7 +42628,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650maax6ii": {
@@ -41746,7 +42721,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用部分 8000 系列处理器时，PCIEX16_4 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650maaxii": {
@@ -41844,7 +42820,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用部分 8000 系列处理器时，SATA6G_E34 端口停用。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650maii": {
@@ -41937,7 +42914,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650mawifiii": {
@@ -42030,7 +43008,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb650pluswifi": {
@@ -42107,7 +43086,7 @@
       "rgb_12v": "1x",
       "front_usb_c": "1x 5G",
       "fan_headers": "12x",
-      "cpu_power_connectors": "2x 8-pin",
+      "cpu_power_connectors": "1x 8-pin",
       "flash_bios": "背板按钮",
       "spdif": "后置光纤",
       "clear_cmos": "跳线",
@@ -42125,7 +43104,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650-plus-wifi/"
+      ]
     }
   },
   "asus/primeb840ma": {
@@ -42219,7 +43202,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a/"
+      ]
     }
   },
   "asus/primeb840mawifi": {
@@ -42313,7 +43300,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-a-wifi/"
+      ]
     }
   },
   "asus/primeb840mk": {
@@ -42406,7 +43397,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840m-k/"
+      ]
     }
   },
   "asus/primeb840mr": {
@@ -42592,7 +43587,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "PCIEX16(G3)_1、PCIEX16(G3)_3 和 PCIEX1(G3) 与 PCIEX16(G3)_2 共享带宽，前三者任一被占用时 PCIEX16(G3)_2 以 x1 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b840-plus-wifi/"
+      ]
     }
   },
   "asus/primeb850ma": {
@@ -42687,7 +43686,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a/"
+      ]
     }
   },
   "asus/primeb850mawifi": {
@@ -42782,7 +43785,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a-wifi/"
+      ]
     }
   },
   "asus/primeb850mk": {
@@ -42877,7 +43884,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/"
+      ]
     }
   },
   "asus/primeb850plus": {
@@ -42972,7 +43983,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus/"
+      ]
     }
   },
   "asus/primeb850pluswifi": {
@@ -43071,7 +44086,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3)_1/2 与 SATA6G_1/2 共享带宽。PCIEX16(G3)_1 或 PCIEX16(G3)_2 运行时，SATA6G_1/2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850-plus-wifi/"
+      ]
     }
   },
   "asus/primex670p": {
@@ -43165,7 +44184,9 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIe 3.0 x1 插槽与 SATA6G_3/4 共享带宽。该插槽安装设备后，SATA6G_3/4 均不可用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/proa620atcsm": {
@@ -43488,7 +44509,9 @@
       "notes": {
         "m2_layout": "M2_3 插槽与 PCIEX16_3 共享带宽。PCIEX16_3 以 PCIe x4 模式运行时，M2_3 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16_3 与 M2_3 插槽共享带宽。M2_3 以 PCIe x4 模式运行时，PCIEX16_3 停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/proartb850creatorwifineo": {
@@ -43574,7 +44597,12 @@
       "notes": {
         "m2_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n同时使用 PCIEX16(G5)_1 和 PCIE16(G5)_2 时，两槽各以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/proart/proart-b850-creator-wifi-neo/"
+      ]
     }
   },
   "asus/prob650mctcsm": {
@@ -43662,7 +44690,8 @@
       "notes": {
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，第二个支持 x4 或 x2，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/prowsb850macese": {
@@ -43758,7 +44787,8 @@
       "notes": {
         "m2_layout": "U.2 与 SATA 端口共享带宽。在 BIOS 菜单中启用 U.2 以支持 NVMe 存储设备，SATA 端口将停用。\nMCIO 与 M2_2 共享带宽，MCIO 运行时 M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/rogcrosshair2006": {
@@ -43854,7 +44884,12 @@
         "m2_layout": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。",
         "rear_usb_c": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "110A 功率级",
+      "sources": [
+        "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-2006/"
+      ]
     }
   },
   "asus/rogcrosshairx870eapex": {
@@ -43945,7 +44980,13 @@
       "notes": {
         "m2_layout": "仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
         "pcie_layout": "同时使用 PCIEX16_1 和 PCIEX16_2 时，两槽各以 x8 运行。\n仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均停用。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4 模式。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "18+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-apex/"
+      ],
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "asus/rogcrosshairx870edarkhero": {
@@ -44040,7 +45081,13 @@
         "m2_layout": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。",
         "rear_usb_c": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "20+2+2",
+      "sources": [
+        "https://rog.asus.com/us/motherboards/rog-crosshair/rog-crosshair-x870e-dark-hero/"
+      ],
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "asus/rogcrosshairx870eedition20": {
@@ -44134,7 +45181,12 @@
         "m2_layout": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。\nUSB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4、x4/x4/x4/x4 模式。",
         "rear_usb_c": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "110A 功率级",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-edition-20/gallery/"
+      ]
     }
   },
   "asus/rogcrosshairx870eextreme": {
@@ -44228,7 +45280,12 @@
       "notes": {
         "m2_layout": "仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
         "pcie_layout": "同时使用 PCIEX16_1 和 PCIEX16_2 时，两槽各以 x8 运行。\n仅启用 M2_2、仅启用 M2_3 或两个都启用时，PCIEX16_1 均以 x8 运行。仅启用 M2_3 时 PCIEX16_2 以 x4 运行，另两种情况 PCIEX16_2 停用。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均停用。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4 模式。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "110A 功率级",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-extreme/"
+      ]
     }
   },
   "asus/rogcrosshairx870eglacial": {
@@ -44322,7 +45379,13 @@
         "m2_layout": "另有 DIMM.2 扩展卡接口，数量未计入板载 M.2。\nUSB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "PCIEX16_1 以 PCIe 5.0 x16 运行时，PCIEX16_2 以 PCIe 3.0 x4 运行。可在 BIOS 调整带宽。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。这两组处理器下第二个 CPU 长槽均以 PCIe 3.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x8、x8/x4/x4、x4/x4/x4/x4 模式。",
         "rear_usb_c": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "24+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/ROG-CROSSHAIR-X870E-GLACIAL/"
+      ],
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "asus/rogcrosshairx870eherobtf": {
@@ -44415,7 +45478,13 @@
       "notes": {
         "m2_layout": "启用 M2_2 时，PCIEX16_1 以 x8 运行，M2_3 以 x4 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。",
         "pcie_layout": "启用 M2_2 时，PCIEX16_1 以 x8 运行，M2_3 以 x4 运行。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。\n使用 Ryzen 9000 或 7000 系列桌面处理器时，PCIe 5.0 长槽支持 x16、x8/x4/x4 模式。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "18+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero-btf/"
+      ],
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "asus/rogstrixb850agamingwifi": {
@@ -44505,7 +45574,12 @@
       "model": "ROG STRIX B850-A GAMING WIFI",
       "notes": {
         "m2_layout": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi/"
+      ],
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/rogstrixb850agamingwifi7neo": {
@@ -44598,7 +45672,13 @@
       "notes": {
         "m2_layout": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时仅支持 PCIe 4.0 x2。",
         "pcie_layout": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "14+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi7-neo/"
+      ],
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/rogstrixb850egamingwifi": {
@@ -44693,7 +45773,13 @@
       "notes": {
         "pcie_layout": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。\n启用 M2_2 或 M2_3 时，PCIEX16(G5) 以 x8 运行。",
         "m2_layout": "M2_4 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_4 插槽停用。\n启用 M2_2 或 M2_3 时，PCIEX16(G5) 以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 和 M2_3 停用。"
-      }
+      },
+      "actual_phases": "16+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-e-gaming-wifi/"
+      ],
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "90A 功率级"
     }
   },
   "asus/rogstrixb850fgamingwifi": {
@@ -44783,7 +45869,13 @@
       "model": "ROG STRIX B850-F GAMING WIFI",
       "notes": {
         "m2_layout": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。"
-      }
+      },
+      "actual_phases": "16+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi/"
+      ],
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/rogstrixb850fgamingwifi7neo": {
@@ -44875,7 +45967,13 @@
       "notes": {
         "m2_layout": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时仅支持 PCIe 4.0 x2。",
         "pcie_layout": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。"
-      }
+      },
+      "actual_phases": "16+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi7-neo/"
+      ],
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/rogstrixb850ggamingwifi": {
@@ -44968,7 +46066,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/rogstrixb850igamingwifi": {
@@ -45059,7 +46158,12 @@
         "pcie_layout": "厂商原文如此：英文手册列锐龙 8000 系列 PCIe 4.0 x16 插槽，实际电气带宽未分列。",
         "pcie_x16_bandwidth": "厂商原文如此：8000 系列标称 x16 插槽，未注明实际电气带宽。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_1 与 M2_2 均列为 PCIe 4.0 x4，M2_2 规格因处理器而异。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "10+2+1",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/"
+      ]
     }
   },
   "asus/rogstrixb850igamingwifi7w": {
@@ -45149,7 +46253,13 @@
         "pcie_layout": "厂商原文如此：英文手册列锐龙 8000 系列 PCIe 4.0 x16 插槽，实际电气带宽未分列。",
         "pcie_x16_bandwidth": "厂商原文如此：8000 系列标称 x16 插槽，未注明实际电气带宽。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_1 与 M2_2 均列为 PCIe 4.0 x4，M2_2 规格因处理器而异。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "10+2+1",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi7-w/"
+      ],
+      "vcore_mosfet": "90A 功率级"
     }
   },
   "asus/rogstrixx870eagamingwifi7neo": {
@@ -45244,7 +46354,13 @@
         "m2_layout": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
         "rear_usb_c": "USB4 40Gbps 端口与 M2_2 共享带宽。M2_2 安装设备时，USB4 控制器与 M2_2 各最高以 x2 运行。在 BIOS 中将 M2_2 设为最高 x4 后，USB4 40Gbps 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "16+2+2",
+      "sources": [
+        "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/"
+      ],
+      "vcore_mosfet": "90A 功率级"
     }
   },
   "asus/rogstrixx870eegamingwifi7neo": {
@@ -45339,7 +46455,13 @@
         "m2_layout": "M2_3 与 PCIEX16(G4) 共享带宽。在 M2_3 上安装 M.2 硬盘时，PCIEX16(G4) 停用。\n后置 USB 40Gbps Type-C 端口与 M2_2 共享带宽。M2_2 安装设备时，两者均以 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，这些端口停用。\n使用 Ryzen 8700、8600、8400 系列时，M2_2 支持 PCIe 4.0 x4，使用 Ryzen 8500、8300 系列时停用。",
         "pcie_layout": "使用 Ryzen 8700、8600、8400 系列时，首个 CPU 长槽以 PCIe 4.0 x8 运行，使用 Ryzen 8500、8300 系列时以 PCIe 4.0 x4 运行。",
         "rear_usb_c": "后置 USB 40Gbps Type-C 端口与 M2_2 共享带宽。M2_2 安装设备时，两者均以 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，这些端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "18+2+2",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo/"
+      ],
+      "vcore_mosfet": "110A 功率级"
     }
   },
   "asus/rogstrixx870ehgamingwifi7": {
@@ -45429,7 +46551,13 @@
       "notes": {
         "m2_layout": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_1 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "16+2+1",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7/"
+      ],
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/rogstrixx870ehgamingwifi7hatsunemikuedition": {
@@ -45518,7 +46646,13 @@
       "notes": {
         "m2_layout": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_1 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_2 与 PCIEX16(G5) 共享带宽。M2_2 安装 SSD 时，PCIEX16(G5) 只能以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "16+2+1",
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-h-gaming-wifi7-hatsune-miku-edition/"
+      ],
+      "vcore_mosfet": "80A 功率级"
     }
   },
   "asus/tufgaminga620amplus": {
@@ -45613,7 +46747,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus/"
+      ]
     }
   },
   "asus/tufgaminga620ampluswifi": {
@@ -45708,7 +46846,11 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620am-plus-wifi/"
+      ]
     }
   },
   "asus/tufgaminga620mplus": {
@@ -45801,7 +46943,8 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/tufgaminga620prowifi": {
@@ -45894,7 +47037,12 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "任一 PCIEX1 插槽安装设备时，PCIEX16_2 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620-pro-wifi/"
+      ],
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650eewifi": {
@@ -45987,7 +47135,12 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650e-e-wifi/"
+      ],
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650emewifi": {
@@ -46079,7 +47232,9 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650empluswifi": {
@@ -46156,7 +47311,7 @@
       "rgb_5v": "3x",
       "front_usb_c": "1x 5G",
       "fan_headers": "12x",
-      "cpu_power_connectors": "4x 8-pin",
+      "cpu_power_connectors": "2x 8-pin",
       "flash_bios": "背板按钮",
       "clear_cmos": "跳线",
       "audio_jacks": "3x",
@@ -46171,7 +47326,9 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650epluswifi": {
@@ -46263,7 +47420,9 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650ewifi": {
@@ -46351,7 +47510,9 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650me": {
@@ -46393,10 +47554,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 7600+"
+        "memory_frequency": "超频频率 7600+",
+        "actual_phases": "同页简写为 8+2"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "同页简写为 8+2"
+      },
+      "phoenix2": {
+        "actual_phases": "同页简写为 8+2"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -46442,7 +47608,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "8+2+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650m-e/"
+      ]
     }
   },
   "asus/tufgamingb650mplus": {
@@ -46530,7 +47702,9 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb650plus": {
@@ -46617,7 +47791,9 @@
       "notes": {
         "m2_layout": "M2_3 与 PCIEX16_2 共享带宽，M2_3 被占用时 PCIEX16_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_3 与 PCIEX16_2 共享带宽，M2_3 被占用时 PCIEX16_2 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb850btfwifiw": {
@@ -46710,7 +47886,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_3 插槽与 PCIEX16(G4) 共享带宽。PCIEX16(G4) 插槽运行时，M2_3 插槽停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-btf-wifi-w/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850ewifi": {
@@ -46802,7 +47984,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-e-wifi/"
+      ],
+      "actual_phases": "8+2+1"
     }
   },
   "asus/tufgamingb850iwifineo": {
@@ -46895,7 +48083,13 @@
       "notes": {
         "pcie_layout": "厂商原文如此：英文手册列锐龙 8000 系列 PCIe 4.0 x16 插槽，实际电气带宽未分列。",
         "pcie_x16_bandwidth": "厂商原文如此：8000 系列标称 x16 插槽，未注明实际电气带宽。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850i-wifi-neo/"
+      ],
+      "actual_phases": "8+2+1"
     }
   },
   "asus/tufgamingb850mewifi": {
@@ -46987,7 +48181,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-e-wifi/"
+      ],
+      "actual_phases": "8+2+1"
     }
   },
   "asus/tufgamingb850mplus": {
@@ -47079,7 +48279,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850mplusii": {
@@ -47172,7 +48378,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850mpluswifi": {
@@ -47264,7 +48476,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850mpluswifi7": {
@@ -47357,7 +48575,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850mpluswifi7w": {
@@ -47449,7 +48673,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-wifi7-w/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850mwifi": {
@@ -47541,7 +48771,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-wifi/"
+      ],
+      "actual_phases": "8+2+1"
     }
   },
   "asus/tufgamingb850pluswifi": {
@@ -47633,7 +48869,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G4) 与 M2_3 共享带宽。M2_3 运行时，PCIEX16(G4) 停用。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingb850prowifi7wneo": {
@@ -47727,7 +48969,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "M2_3 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/"
+      ],
+      "actual_phases": "14+2+1"
     }
   },
   "asus/tufgamingx670eplus": {
@@ -47810,7 +49058,9 @@
       "notes": {
         "m2_layout": "M2_2 插槽与 SATA6G_1&2 共享带宽。M2_2 以 PCIe x4 模式运行时，SATA6G_1&2 停用。",
         "pcie_layout": "使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingx870epluswifi7": {
@@ -47852,10 +49102,15 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+MT/s"
+        "memory_frequency": "超频频率 8000+MT/s",
+        "actual_phases": "同页简写为 16+2+1"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "actual_phases": "同页简写为 16+2+1"
+      },
+      "phoenix2": {
+        "actual_phases": "同页简写为 16+2+1"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -47901,7 +49156,13 @@
         "pcie_x16_bandwidth": "锐龙 8000 系列带宽因具体处理器而异，厂商未分别列出。",
         "m2_layout": "M2_2 与 PCIex16(G5)_1 共享带宽，M2_2 以 PCIe x4 运行时，PCIex16(G5)_1 以 x8 运行。\n使用 AMD Ryzen 8000 系列桌面处理器时，M2_2 停用。",
         "pcie_layout": "M2_2 与 PCIex16(G5)_1 共享带宽，M2_2 以 PCIe x4 运行时，PCIex16(G5)_1 以 x8 运行。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A SPS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/"
+      ],
+      "actual_phases": "16+2+1+1"
     }
   },
   "asus/tufgamingx870prowifi7wneo": {
@@ -47997,7 +49258,13 @@
         "m2_layout": "M2_4 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n两个 USB4（40Gbps）端口与 M2_2 共享带宽。M2_2 默认以 PCIe x2 运行，安装设备时 USB4 控制器以 PCIe 4.0 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，两个 USB4 端口停用。",
         "pcie_layout": "M2_4 与 PCIEX16(G4) 共享带宽。只使用其中一个时以 PCIe 4.0 x4 运行，同时使用时各以 PCIe 4.0 x2 运行。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
         "rear_usb_c": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。M2_2 默认以 PCIe x2 运行，安装设备时 USB4 控制器以 PCIe 4.0 x2 运行。在 BIOS 中将 M2_2 切换至 x4 后，两个 USB4 端口停用。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A SPS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870-pro-wifi7-w-neo/"
+      ],
+      "actual_phases": "16+2+1"
     }
   },
   "asus/x870aywgamingwifiw": {
@@ -48095,7 +49362,12 @@
         "m2_layout": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
         "rear_usb_c": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/x870-ayw-gaming-wifi-w/"
+      ]
     }
   },
   "asus/x870maxgamingwifi7": {
@@ -48193,7 +49465,12 @@
         "m2_layout": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
         "rear_usb_c": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/"
+      ]
     }
   },
   "asus/x870maxgamingwifi7w": {
@@ -48291,7 +49568,12 @@
         "m2_layout": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，M2_2 支持 PCIe 4.0 x4 或 x2，具体取决于处理器。",
         "pcie_layout": "PCIEX16(G3) 与 SATA6G_3、SATA6G_4 共享带宽。PCIEX16(G3) 运行时，这两个 SATA 端口停用。可在 BIOS 调整默认设置。\n使用 Ryzen 8000 系列桌面处理器时，首个 CPU 长槽支持 x8 或 x4，具体取决于处理器。",
         "rear_usb_c": "两个 USB4（40Gbps）端口与 M2_2 共享带宽。任一端口运行时，M2_2 停用。可在 BIOS 调整默认设置。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "80A DrMOS",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/"
+      ]
     }
   },
   "asrock/a620mcwifi6r20": {
@@ -48375,7 +49657,9 @@
       "notes": {
         "m2_layout": "规格正文称 M2_1 Gen4x4，脚注称 7000/9000 Gen5x4，代际待确认。",
         "pcie_layout": "Phoenix 2 停用 PCIE2、PCIE3；PCIE4 分系列带宽未注明。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/a620mgaming": {
@@ -48454,7 +49738,8 @@
       "notes": {
         "m2_layout": "使用 Ryzen 8500/ 8300 系列处理器时，M2_2 插槽不可用。",
         "wifi": "复核指出规格表标 Wi-Fi 6E，但官方整板与背板图未见天线接口，图文矛盾。整板图可见 M2_WIFI1 位置。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/b650egamingwifi": {
@@ -48538,7 +49823,13 @@
       "product_page": "https://www.msi.com/Motherboard/B650E-GAMING-WIFI/Specification",
       "brand": "MSI",
       "model": "B650E GAMING WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B650E-GAMING-WIFI.pdf",
+        "https://www.msi.com/Motherboard/B650E-GAMING-WIFI/Gallery"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/maga620amgamingevowifi5": {
@@ -48615,7 +49906,13 @@
       "product_page": "https://www.msi.com/Motherboard/MAG-A620AM-GAMING-EVO-WIFI5/Specification",
       "brand": "MSI",
       "model": "MAG A620AM GAMING EVO WIFI5",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-A620AM-GAMING-EVO-WIFI5.pdf",
+        "https://www.msi.com/Motherboard/MAG-A620AM-GAMING-EVO-WIFI5/Gallery"
+      ],
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/magb850tomahawkwifi": {
@@ -48702,7 +49999,13 @@
       "product_page": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-WIFI/Specification",
       "brand": "MSI",
       "model": "MAG B850 TOMAHAWK WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-B850-TOMAHAWK-WIFI.pdf",
+        "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-WIFI/Gallery"
+      ],
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/magx870egamingmaxwifi": {
@@ -48787,7 +50090,13 @@
       "product_page": "https://www.msi.com/Motherboard/MAG-X870E-GAMING-MAX-WIFI/Specification",
       "brand": "MSI",
       "model": "MAG X870E GAMING MAX WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-X870E-GAMING-MAX-WIFI.pdf",
+        "https://www.msi.com/Motherboard/MAG-X870E-GAMING-MAX-WIFI/Gallery"
+      ],
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/proa620ambevo": {
@@ -48874,7 +50183,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO A620AM-B EVO",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proa620ameevo": {
@@ -48959,7 +50269,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO A620AM-E EVO",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proa620amgevowifi": {
@@ -49044,7 +50355,8 @@
       "model": "PRO A620AM-G EVO WIFI",
       "notes": {
         "pcie_layout": "本型号规格及英文手册只给 CPU 槽最高 PCIe 4.0 x16，未分 8700/8500 电气带宽。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob840vcwifi6e": {
@@ -49214,7 +50526,11 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-B840M-P-EVO-WIFI6E-PZ/Specification",
       "brand": "MSI",
       "model": "PRO B840M-P EVO WIFI6E PZ",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B840M-P-EVO-WIFI6E-PZ.pdf"
+      ]
     }
   },
   "msi/prob850vevowifi": {
@@ -49301,7 +50617,11 @@
       "model": "PRO B850-V EVO WIFI",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850-V-EVO-WIFI/Gallery"
+      ]
     }
   },
   "msi/prob850vcevowifi6e": {
@@ -49390,7 +50710,11 @@
       "model": "PRO B850-VC EVO WIFI6E",
       "notes": {
         "pcie_layout": "PCI_E2、PCI_E3 和 PCI_E4 共享带宽，在 PCI_E2 或 PCI_E4 插槽安装设备时，PCI_E3 插槽以 x2 速率运行。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B850-VC-EVO-WIFI6E/Gallery"
+      ]
     }
   },
   "msi/prox870exevo": {
@@ -49475,7 +50799,13 @@
       "product_page": "https://www.msi.com/Motherboard/PRO-X870E-X-EVO/Specification",
       "brand": "MSI",
       "model": "PRO X870E-X EVO",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-X870E-X-EVO.pdf",
+        "https://www.msi.com/Motherboard/PRO-X870E-X-EVO/Gallery"
+      ],
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/prob840mbwifi6e": {
@@ -49558,7 +50888,8 @@
       "notes": {
         "m2_layout": "8500/8300 的 M2_2 为 PCIe 4.0 x2；M2_1 未按 CPU 分列。",
         "hdmi": "无登记背板图，按官方文字。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "asus/rogstrixx870eegamingwifi7neo影之刃零版": {
@@ -49625,7 +50956,12 @@
         "rear_usb_c": "华硕两张官方页面写法不一致。产品概述逐项列出后置 2 x USB4 40Gbps、2 x USB-C 20Gbps、6 x USB 2.0，本表按此填写。规格页摘要写双 USB4、1 个后置 10Gbps Type-C，另有 10 个 10Gbps 端口。选购前请以实物为准。",
         "pcie_layout": "官网主显卡槽标 PCIe 5.0 x16，第二长槽电气规格未注明；图中可见两条长槽。",
         "hdmi": "无登记背板图，按官方文字。"
-      }
+      },
+      "vrm_cooling": "VRM 散热装甲、导热垫",
+      "sources": [
+        "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/"
+      ],
+      "vcore_mosfet": "每相 110A"
     }
   }
 }

@@ -70,7 +70,9 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "Z790 Pro RS WiFi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b760prorswifiwhite": {
@@ -143,7 +145,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760 Pro RS WiFi White",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b660mprors": {
@@ -215,7 +218,8 @@
       "model": "B660M Pro RS",
       "notes": {
         "m2_layout": "支持华擎 U.2 套件；若 M2_2 插槽被 SATA 型 M.2 设备占用，SATA3_0 将关闭.；"
-      }
+      },
+      "actual_phases": "8"
     }
   },
   "asrock/h610mcomboii": {
@@ -363,7 +367,8 @@
       "model": "Z690 Extreme",
       "notes": {
         "m2_layout": "支持华擎 U.2 套件；若 M2_2 插槽被 SATA 型 M.2 设备占用，SATA3_7 将关闭.；"
-      }
+      },
+      "vcore_mosfet": "60A SPS"
     }
   },
   "asrock/b760mprorswifi": {
@@ -509,7 +514,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760M Pro RS/D4",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b760mproawifi": {
@@ -582,7 +588,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760M Pro-A WiFi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mproa": {
@@ -655,7 +662,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760M Pro-A",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mitxgen5wifi": {
@@ -726,7 +734,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760M-ITX Gen5 WiFi",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mxd4gen5": {
@@ -1225,7 +1234,8 @@
       "model": "Z690 Steel Legend/D5",
       "notes": {
         "m2_layout": "支持华擎 U.2 套件；若 M2_2 插槽被 SATA 型 M.2 设备占用，SATA3_7 将关闭.；"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/z690steellegend": {
@@ -1299,7 +1309,8 @@
       "model": "Z690 Steel Legend",
       "notes": {
         "m2_layout": "支持华擎 U.2 套件；若 M2_2 插槽被 SATA 型 M.2 设备占用，SATA3_7 将关闭.；"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/q670mvpro": {
@@ -1437,7 +1448,8 @@
       "audio_jacks": "3x",
       "brand": "ASRock",
       "model": "B760M Pro RS WiFi White",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/z790ilightningwifi": {
@@ -1505,7 +1517,14 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "Z790I Lightning WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://pg.asrock.com/MB/Intel/Z790I%20Lightning%20WiFi/index.us.asp"
+      ],
+      "vcore_mosfet": "110A SPS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/b760mpgriptide": {
@@ -1533,7 +1552,9 @@
       "": 501
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "cpu_power_connectors": "4-pin ATX12V2 可选"
+      }
     },
     "values": {
       "form_factor": "M-ATX",
@@ -1572,7 +1593,12 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M PG Riptide",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://pg.asrock.com/mb/Intel/B760M%20PG%20Riptide/"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "asrock/b760mpglightning": {
@@ -1636,7 +1662,10 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M PG Lightning",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760ilightningwifi": {
@@ -1704,7 +1733,14 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760I Lightning WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/photo/B760I%20Lightning%20WiFi(L6).png"
+      ],
+      "actual_phases": "14+1+1",
+      "vcore_mosfet": "SPS",
+      "vrm_cooling": "加大型 VRM 散热装甲"
     }
   },
   "asrock/z690aqua": {
@@ -1775,7 +1811,10 @@
       "model": "Z690 AQUA",
       "notes": {
         "m2_layout": "M2_2 装 SATA SSD 时 SATA3_0 停用。"
-      }
+      },
+      "actual_phases": "20",
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "105A SPS"
     }
   },
   "asrock/z690taichirazeredition": {
@@ -1842,7 +1881,9 @@
       "model": "Z690 Taichi Razer Edition",
       "notes": {
         "m2_layout": "支持 ASRock U.2 Kit"
-      }
+      },
+      "actual_phases": "20",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/z790taichi": {
@@ -1916,7 +1957,11 @@
       "model": "Z790 Taichi",
       "notes": {
         "m2_layout": "M2_1 占用时 PCIE1 降至 x8；PCIE2 占用时 M2_1 停用；PCIE3 占用时 SATA3_0～3 停用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/photo/Z790%20Taichi(L6).png"
+      ]
     }
   },
   "asrock/z790taichilite": {
@@ -1990,7 +2035,8 @@
       "model": "Z790 Taichi Lite",
       "notes": {
         "m2_layout": "M2_1 占用时 PCIE1 降至 x8；PCIE2 占用时 M2_1 停用；PCIE3 占用时 SATA3_0～3 停用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/z690aquaoc": {
@@ -2061,7 +2107,9 @@
       "model": "Z690 AQUA OC",
       "notes": {
         "m2_layout": "M2_2 装 SATA SSD 时 SATA3_0 停用。"
-      }
+      },
+      "actual_phases": "20",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/b760prorswifi": {
@@ -2124,7 +2172,8 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760 Pro RS WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "asrock/b760prorsd4wifi": {
@@ -2152,7 +2201,9 @@
       "": 510
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "cpu_power_connectors": "4-pin 接口可选"
+      }
     },
     "values": {
       "form_factor": "ATX",
@@ -2191,7 +2242,8 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760 Pro RS/D4 WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "asrock/b760mc": {
@@ -2259,7 +2311,10 @@
       "model": "B760M-C",
       "notes": {
         "wifi": "手册第 1.6 节明确随板提供无线模块，选配的是外接天线，背板有双天线座。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b760mcx": {
@@ -2327,7 +2382,10 @@
       "model": "B760M-CX",
       "notes": {
         "wifi": "手册第 1.7 节明确随板提供无线模块，选配的是外接天线，背板有双天线座。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asrock/b760mcd4": {
@@ -2393,7 +2451,13 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M-C/D4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/photo/B760M-CD4(L5).png"
+      ],
+      "actual_phases": "6+1+1",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mprorsd4gen5wifi": {
@@ -2460,7 +2524,10 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M Pro RS/D4 Gen5 WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "8+1+1",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mprorsd4gen5": {
@@ -2527,7 +2594,8 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M Pro RS/D4 Gen5",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "asrock/b760mproad4wifi": {
@@ -2594,7 +2662,10 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M Pro-A/D4 WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/b760mproad4": {
@@ -2661,7 +2732,10 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "B760M Pro-A/D4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asrock/h610mxd5gen5wifi": {
@@ -2725,7 +2799,9 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "H610M-X D5 Gen5 WiFi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "6+1+1"
     }
   },
   "asrock/h610mxd5": {
@@ -2789,7 +2865,12 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "H610M-X D5",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/photo/H610M-X%20D5(L2).png"
+      ],
+      "actual_phases": "6+1+1"
     }
   },
   "asrock/h610mhdvm2d5gen5": {
@@ -2854,7 +2935,9 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "H610M-HDV/M.2 D5 Gen5",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "6+1+1"
     }
   },
   "asrock/z790prorsd4": {
@@ -2917,7 +3000,14 @@
       "hdmi": "1x HDMI",
       "brand": "ASRock",
       "model": "Z790 Pro RS/D4",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热装甲",
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.asrockchina.com.cn/mb/photo/Z790%20Pro%20RSD4(L6).png"
+      ]
     }
   },
   "asrock/b760m": {
@@ -2973,7 +3063,8 @@
       "displayport": "1x DP",
       "brand": "ASRock",
       "model": "B760M",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "asrock/h610tmitx": {
@@ -3029,7 +3120,8 @@
         "form_factor": "Thin Mini-ITX",
         "rear_usb_c": "选购版本后置 2x USB 3.2 Gen2 Type-A 替代 1A1C。",
         "hdmi": "另有 1 个内部 HDMI2 接口，后置仅 HDMI1。"
-      }
+      },
+      "actual_phases": "4"
     }
   },
   "asrockrack/w680ws": {
@@ -3166,7 +3258,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=258490e4-bceb-4b09-af63-92d0c7c35213",
       "brand": "Colorful",
       "model": "H610M-D EVO V21",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=258490e4-bceb-4b09-af63-92d0c7c35213"
+      ]
     }
   },
   "colorful/battleaxb760mdprov20": {
@@ -3232,7 +3328,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=d08ff7b1-dbef-4e8b-9090-3c3bc5942ee0",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-D PRO V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=d08ff7b1-dbef-4e8b-9090-3c3bc5942ee0"
+      ]
     }
   },
   "colorful/battleaxb760mfv20a": {
@@ -3301,7 +3401,8 @@
       "model": "BATTLE-AX B760M-F V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mplusswifi7v20": {
@@ -3371,7 +3472,9 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=384a7a80-a542-4e50-841d-8d058421260d",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-PLUS S WIFI7 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mewifiv21a": {
@@ -3441,7 +3544,8 @@
       "model": "BATTLE-AX B760M-E WIFI V21A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mewifiv20": {
@@ -3510,7 +3614,11 @@
       "model": "BATTLE-AX H610M-E WIFI V20",
       "notes": {
         "rear_usb_total": "产品概述与背板图一致，后置 USB 3.2 Gen 1 和 USB 2.0 各 2 个，均为 Type-A。规格页误列 4 个 USB 2.0。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=3b1ef3a0-3b95-4156-a98b-00f87ad66ecc"
+      ]
     }
   },
   "colorful/h610mdv20a": {
@@ -3578,7 +3686,8 @@
       "model": "H610M-D V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/cvnb760ifrozenwifiv20": {
@@ -3644,7 +3753,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=f69ac184-5095-4bf3-ba1f-da51c20a25f3",
       "brand": "Colorful",
       "model": "CVN B760I FROZEN WIFI V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=f69ac184-5095-4bf3-ba1f-da51c20a25f3"
+      ]
     }
   },
   "colorful/battleaxb760mgwifiv20a": {
@@ -3714,7 +3827,8 @@
       "model": "BATTLE-AX B760M-G WIFI V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mghawifid5v20": {
@@ -3782,7 +3896,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=675fe99e-f855-4034-bdbf-9b480b0a951d",
       "brand": "Colorful",
       "model": "BATTLE-AX H610M-GHA WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=675fe99e-f855-4034-bdbf-9b480b0a951d"
+      ]
     }
   },
   "colorful/battleaxb760mghawifid5v20": {
@@ -3850,7 +3968,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=f59b9de2-825a-47d0-9c1b-72a04588aa67",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-GHA WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=f59b9de2-825a-47d0-9c1b-72a04588aa67"
+      ]
     }
   },
   "colorful/colorfireb760mmeowwifid5orange": {
@@ -3920,7 +4042,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=5026eb34-035f-4918-809f-068ec5ce9940",
       "brand": "Colorful",
       "model": "COLORFIRE B760M-MEOW WIFI D5 ORANGE",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=5026eb34-035f-4918-809f-068ec5ce9940"
+      ]
     }
   },
   "colorful/igamez690d5ultrav20": {
@@ -3981,7 +4108,13 @@
       "model": "iGame Z690D5 ULTRA V20",
       "notes": {
         "cpu_support": "14 代 BIOS 1006；13 代 BIOS 1004"
-      }
+      },
+      "vcore_mosfet": "90A DrMOS",
+      "sources": [
+        "https://www.colorful.cn/home/product?id=905&mid=84",
+        "https://test.colorful.cn/en/home/product?mid=84&id=955"
+      ],
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/battleaxb660mdv20": {
@@ -4039,7 +4172,11 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Colorful",
       "model": "BATTLE-AX B660M-D V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=962"
+      ]
     }
   },
   "colorful/cvnb660mgamingprov20": {
@@ -4157,7 +4294,11 @@
       "model": "CVN B660M GAMING FROZEN V20",
       "notes": {
         "cpu_support": "14 代 BIOS 1008；13 代 BIOS 1005"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=947"
+      ]
     }
   },
   "colorful/cvnb660igamingv20": {
@@ -4220,7 +4361,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=956",
       "brand": "Colorful",
       "model": "CVN B660I GAMING V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=956"
+      ]
     }
   },
   "colorful/cvnb660igamingfrozenv20": {
@@ -4283,7 +4428,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=957",
       "brand": "Colorful",
       "model": "CVN B660I GAMING FROZEN V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=957"
+      ]
     }
   },
   "colorful/battleaxb660mdprov20": {
@@ -4338,7 +4487,11 @@
       "model": "BATTLE-AX B660M-D PRO V20",
       "notes": {
         "audio_jacks": "规格页写 6 个音频口，背板图只见 3 个模拟音频孔，数量暂留空。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=954"
+      ]
     }
   },
   "colorful/battleaxb660mhddeluxev20": {
@@ -4392,7 +4545,11 @@
       "notes": {
         "cpu_support": "14 代 BIOS 1013；13 代 BIOS 1011",
         "audio_jacks": "规格页写 6 个音频口，背板图只见 3 个模拟音频孔，数量暂留空。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=937"
+      ]
     }
   },
   "colorful/igameb760multrazd5v20": {
@@ -4463,7 +4620,9 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=d30cf6f6-e38a-411d-8b08-76b69a84324a",
       "brand": "Colorful",
       "model": "iGame B760M ULTRA Z D5 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "colorful/cvnb760mfrozenwifid5v20": {
@@ -4534,7 +4693,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=2cad180f-9ae4-480f-ab56-450bc14489f8",
       "brand": "Colorful",
       "model": "CVN B760M FROZEN WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=2cad180f-9ae4-480f-ab56-450bc14489f8"
+      ]
     }
   },
   "colorful/cvnb760mfrozenwifiv20": {
@@ -4604,7 +4768,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=f9c6d3b6-61c5-42a5-abe6-a570d1e6b25a",
       "brand": "Colorful",
       "model": "CVN B760M FROZEN WIFI V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=f9c6d3b6-61c5-42a5-abe6-a570d1e6b25a"
+      ]
     }
   },
   "colorful/cvnb760mbackfrozenwifiv20": {
@@ -4675,7 +4844,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=99b59f53-ec6d-46bb-8bad-263bc1c75493",
       "brand": "Colorful",
       "model": "CVN B760M-BACK FROZEN WIFI V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=99b59f53-ec6d-46bb-8bad-263bc1c75493"
+      ]
     }
   },
   "colorful/battleaxb760mpluswifid5v21": {
@@ -4747,7 +4921,9 @@
       "model": "BATTLE-AX B760M-PLUS WIFI D5 V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/cvnb760mplusfrozenwifid5v20": {
@@ -4818,7 +4994,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=8f9f4f48-79cb-4ede-9d11-1d4430edaf7a",
       "brand": "Colorful",
       "model": "CVN B760M-PLUS FROZEN WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=8f9f4f48-79cb-4ede-9d11-1d4430edaf7a"
+      ]
     }
   },
   "colorful/cvnb760ifrozenwifid5v20": {
@@ -4884,7 +5065,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=6345d813-98af-49d9-95e6-d1578cfed8c8",
       "brand": "Colorful",
       "model": "CVN B760I FROZEN WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=6345d813-98af-49d9-95e6-d1578cfed8c8"
+      ]
     }
   },
   "colorful/cvnb760mplusprowifid5v20": {
@@ -4955,7 +5140,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=98079b0b-1628-4ba9-ba9a-7de336b094a8",
       "brand": "Colorful",
       "model": "CVN B760M-PLUS PRO WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=98079b0b-1628-4ba9-ba9a-7de336b094a8"
+      ]
     }
   },
   "colorful/cvnb760iafrozenwifiv20": {
@@ -5025,7 +5215,8 @@
       "model": "CVN B760I-A FROZEN WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfireb760mmeowwifid5orangev21": {
@@ -5096,7 +5287,9 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=413a53ee-be28-4c43-b2be-c12d6d5d6a2a",
       "brand": "Colorful",
       "model": "COLORFIRE B760M-MEOW WIFI D5 ORANGE V21",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/colorfireb760mameowwifid5orange": {
@@ -5159,7 +5352,8 @@
       "audio_jacks": "3x",
       "brand": "Colorful",
       "model": "COLORFIRE B760M-A MEOW WIFI D5 ORANGE",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mtwifiv21a": {
@@ -5228,7 +5422,8 @@
       "model": "BATTLE-AX B760M-T WIFI V21A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mtwifid5v20a": {
@@ -5298,7 +5493,8 @@
       "model": "BATTLE-AX B760M-T WIFI D5 V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mgwifiv20": {
@@ -5368,7 +5564,8 @@
       "model": "BATTLE-AX B760M-G WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mkd5v21a": {
@@ -5438,7 +5635,8 @@
       "model": "BATTLE-AX B760M-K D5 V21A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mkd5v21": {
@@ -5506,7 +5704,8 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=bd7cee4e-18d1-4341-b563-a496ccadb30b",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-K D5 V21",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mfv20": {
@@ -5575,7 +5774,8 @@
       "model": "BATTLE-AX B760M-F V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mtwifiv21": {
@@ -5644,7 +5844,8 @@
       "model": "BATTLE-AX B760M-T WIFI V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mghawifiv21": {
@@ -5712,7 +5913,8 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=55c40f84-e679-4a66-96c9-a40120143789",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-GHA WIFI V21",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mewifiv21": {
@@ -5782,7 +5984,11 @@
       "model": "BATTLE-AX B760M-E WIFI V21",
       "notes": {
         "memory_type": "2 条 DDR4，最高 64 GB，支持 DDR4-4400（OC）。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.colorfulgroup.com/en/home/product?mid=84&id=73b93570-85a4-4c03-a3d9-6aa22de6bd9f"
+      ]
     }
   },
   "colorful/battleaxb760mtwifid5v20": {
@@ -5853,7 +6059,8 @@
       "notes": {
         "memory_type": "2 条 DDR5，最高 96 GB，支持 DDR5-7200（OC）。",
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mhdprov20": {
@@ -5920,7 +6127,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=eb06be7f-09f7-4883-b04a-2df0fe76ec7b",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-HD PRO V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.colorful.cn/home/product?id=97d0fa5e-09cb-4e0e-ad7c-2a42256bb9e6&mid=84"
+      ]
     }
   },
   "colorful/battleaxb760mtwifiv20": {
@@ -5987,7 +6198,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=0b4331d5-3613-4843-86de-a3018c4e609f",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-T WIFI V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=0b4331d5-3613-4843-86de-a3018c4e609f"
+      ]
     }
   },
   "colorful/battleaxb760mgwhitewifid5v20": {
@@ -6055,7 +6270,8 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=2f684995-6a11-4563-9fc2-189f0be53b33",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-G WHITE WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mghawifiv20": {
@@ -6125,7 +6341,8 @@
       "model": "BATTLE-AX B760M-GHA WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mplusv20": {
@@ -6194,7 +6411,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=daf2efcd-ca5e-47a2-b764-7baaec834f1e",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-PLUS V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=daf2efcd-ca5e-47a2-b764-7baaec834f1e"
+      ]
     }
   },
   "colorful/battleaxb760mgankwifiv20a": {
@@ -6263,7 +6484,8 @@
       "model": "BATTLE-AX B760M-GANK WIFI V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mkd5v20": {
@@ -6328,7 +6550,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=65ef4612-285e-40fd-9c13-98f8a81934b2",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-K D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=65ef4612-285e-40fd-9c13-98f8a81934b2"
+      ]
     }
   },
   "colorful/battleaxb760mtprov20": {
@@ -6394,7 +6620,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=c4906304-2d78-440a-af13-4b0a77fc5a80",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-T PRO V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=c4906304-2d78-440a-af13-4b0a77fc5a80"
+      ]
     }
   },
   "colorful/h610mcarryv20a": {
@@ -6462,7 +6692,8 @@
       "model": "H610M-Carry V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mewifiv21a": {
@@ -6532,7 +6763,8 @@
       "model": "BATTLE-AX H610M-E WIFI V21A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mgwifiv20a": {
@@ -6602,7 +6834,8 @@
       "model": "BATTLE-AX H610M-G WIFI V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/h610mdv20": {
@@ -6671,7 +6904,8 @@
       "notes": {
         "memory_type": "支持 DDR4-3200、2933、2666、2400 MHz。",
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfulh610mpwifiv20a": {
@@ -6739,7 +6973,8 @@
       "model": "Colorful H610M-P WIFI V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mgwifiv20": {
@@ -6809,7 +7044,8 @@
       "model": "BATTLE-AX H610M-G WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfulh610mpwifiv20": {
@@ -6877,7 +7113,8 @@
       "model": "Colorful H610M-P WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/h610mdd5v20": {
@@ -6945,7 +7182,8 @@
       "model": "H610M-D D5 V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mpwifid5v20": {
@@ -7013,7 +7251,8 @@
       "model": "BATTLE-AX H610M-P WIFI D5 V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mplusd5v20": {
@@ -7083,7 +7322,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=9058e633-443d-484a-85a3-cbff8e19f07b",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-PLUS D5 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=9058e633-443d-484a-85a3-cbff8e19f07b"
+      ]
     }
   },
   "colorful/battleaxb760mfprov20": {
@@ -7151,7 +7394,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=62c83aa4-82c2-4908-adf7-a10531a3001b",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-F PRO V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=62c83aa4-82c2-4908-adf7-a10531a3001b"
+      ]
     }
   },
   "colorful/igamez790d5vulcanxv20": {
@@ -7227,7 +7474,8 @@
       "notes": {
         "m2_layout": "M2_1 安装 SSD 时 PCIe 5.0 x16 插槽降至 x8。SATA_5、SATA_6 不支持 RAID。",
         "form_factor": "尺寸 305x 277 mm"
-      }
+      },
+      "vcore_mosfet": "105A DrMOS"
     }
   },
   "colorful/igamez790d5vulcanwv20": {
@@ -7303,7 +7551,8 @@
       "notes": {
         "m2_layout": "M2_1 安装 SSD 时 PCIe 5.0 x16 插槽降至 x8。SATA_5、SATA_6 不支持 RAID。",
         "form_factor": "尺寸 305x 277 mm"
-      }
+      },
+      "vcore_mosfet": "105A DrMOS"
     }
   },
   "colorful/cvnz790d5arkfrozenv20": {
@@ -7375,7 +7624,8 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=0a1a4657-cd48-40f8-b4a3-e0065223164f",
       "brand": "Colorful",
       "model": "CVN Z790D5 ARK FROZEN V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "90A DrMOS"
     }
   },
   "colorful/igamez790d5loongeditionv20": {
@@ -7447,7 +7697,12 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=64286cb3-ba15-46d0-844d-fa499aeecf3e",
       "brand": "Colorful",
       "model": "iGame Z790D5 Loong Edition V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "90A DrMOS",
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=64286cb3-ba15-46d0-844d-fa499aeecf3e"
+      ]
     }
   },
   "colorful/battleaxb760mpluswifid5v20": {
@@ -7519,7 +7774,9 @@
       "model": "BATTLE-AX B760M-PLUS WIFI D5 V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mpluswifiv20": {
@@ -7589,7 +7846,9 @@
       "pcie4_x4": "0x",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-PLUS WIFI V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mwhitewifid5v20": {
@@ -7659,7 +7918,12 @@
       "rear_usb_c": "1x 10G",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-WHITE WIFI D5 V20",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=f1d0d07b-88b7-43d3-925f-471b8e217101"
+      ]
     }
   },
   "colorful/battleaxb760mwhitewifiv20": {
@@ -7729,7 +7993,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=97cd9992-2452-4985-8558-94de4c926bcc",
       "brand": "Colorful",
       "model": "BATTLE-AX B760M-WHITE WIFI V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=97cd9992-2452-4985-8558-94de4c926bcc"
+      ]
     }
   },
   "colorful/battleaxb760mwhitewifid5v21": {
@@ -7801,7 +8069,9 @@
       "model": "BATTLE-AX B760M-WHITE WIFI D5 V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mwhitewifiv21": {
@@ -7873,7 +8143,9 @@
       "model": "BATTLE-AX B760M-WHITE WIFI V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mpluswifiv21": {
@@ -7945,7 +8217,9 @@
       "model": "BATTLE-AX B760M-PLUS WIFI V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "vcore_mosfet": "60A DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "colorful/battleaxb760mgwhitewifid5v21": {
@@ -8014,7 +8288,8 @@
       "model": "BATTLE-AX B760M-G WHITE WIFI D5 V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mgwhitewifid5v20a": {
@@ -8084,7 +8359,8 @@
       "model": "BATTLE-AX B760M-G WHITE WIFI D5 V20A",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mgwifiv21": {
@@ -8154,7 +8430,8 @@
       "notes": {
         "memory_type": "支持 DDR4-4800（OC），规格表所列最低频率为 2400 MHz。",
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxb760mgwifid5v21": {
@@ -8223,7 +8500,8 @@
       "model": "BATTLE-AX B760M-G WIFI D5 V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/colorfulh610ismartwifiv20": {
@@ -8290,7 +8568,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=e111ab0f-2adf-4feb-a45d-0c66a4aa8b63",
       "brand": "Colorful",
       "model": "Colorful H610I SMART WIFI V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=e111ab0f-2adf-4feb-a45d-0c66a4aa8b63"
+      ]
     }
   },
   "colorful/h610mem2v20": {
@@ -8354,7 +8636,11 @@
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=0e9aef64-55a5-4306-9a38-3649f81730ae",
       "brand": "Colorful",
       "model": "H610M-E M.2 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=0e9aef64-55a5-4306-9a38-3649f81730ae"
+      ]
     }
   },
   "colorful/h610mtm2v20": {
@@ -8412,7 +8698,11 @@
       "model": "H610M-T M.2 V20",
       "notes": {
         "cpu_support": "14 代 BIOS 1007；13 代 BIOS 1006"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=951"
+      ]
     }
   },
   "colorful/h610mdm2v20a": {
@@ -8470,7 +8760,11 @@
       "model": "H610M-D M.2 V20A",
       "notes": {
         "cpu_support": "13 代 BIOS 1006；14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=949"
+      ]
     }
   },
   "colorful/h610mdm2v20": {
@@ -8528,7 +8822,11 @@
       "model": "H610M-D M.2 V20",
       "notes": {
         "cpu_support": "14 代 BIOS 1008；13 代 BIOS 1006"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=948"
+      ]
     }
   },
   "colorful/h610mkm2v20": {
@@ -8585,7 +8883,11 @@
       "m2_count": "1x",
       "brand": "Colorful",
       "model": "H610M-K M.2 V20",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://test.colorful.cn/en/home/product?mid=84&id=950"
+      ]
     }
   },
   "colorful/battleaxh610mawifiv20": {
@@ -8655,7 +8957,8 @@
       "model": "BATTLE-AX H610M-A WIFI V20",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/battleaxh610mewifiv21": {
@@ -8725,7 +9028,8 @@
       "model": "BATTLE-AX H610M-E WIFI V21",
       "notes": {
         "audio_codec_dac": "支持 5.1 声道。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "colorful/h610mem2v21": {
@@ -8791,7 +9095,8 @@
       "m2_layout": "M2_1 [芯片组] PCIe 3.0 x4 · 2242/2280",
       "brand": "Colorful",
       "model": "H610M-E M.2 V21",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb760mh": {
@@ -8901,7 +9206,11 @@
       "model": "MS-Q670M vPro",
       "notes": {
         "cpu_support": "官方 BIOS E1.0D 原始版本已支持 14 代。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.maxsun.com/products/q670m-vpro"
+      ]
     }
   },
   "maxsun/msicraftb660mwifi": {
@@ -9023,7 +9332,8 @@
       "model": "MS-终结者 B660M RED",
       "notes": {
         "cpu_support": "14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b660mfv2": {
@@ -9079,7 +9389,9 @@
       "model": "MS-挑战者 B660M-F V2",
       "notes": {
         "cpu_support": "14 代需 BIOS B1.5G（2023-11-27）或更新版本。"
-      }
+      },
+      "cpu_power_connectors": "1x 4-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "maxsun/mschallengerb660m25g": {
@@ -9193,7 +9505,12 @@
       "model": "MS-B660M GAMING WIFI ICE",
       "notes": {
         "chipset": "产品名为 B660M，官网规格写 Intel B760 芯片组，按规格页记录。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/b660m-gaming-wifi-ice"
+      ]
     }
   },
   "maxsun/ms终结者b660m": {
@@ -9254,7 +9571,8 @@
       "model": "MS-终结者 B660M",
       "notes": {
         "cpu_support": "13 代、14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b660m": {
@@ -9315,7 +9633,8 @@
       "model": "MS-挑战者 B660M",
       "notes": {
         "cpu_support": "13 代、14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms里程碑b660m": {
@@ -9374,7 +9693,8 @@
         "cpu_support": "13 代需 BIOS H4.1G（2022-10-28）或更新版本，14 代未确认。",
         "hdmi": "官网同页概述写 1x DP + 2x HDMI，规格写 2x DP + 1x HDMI，无图可核，数量待确认。",
         "displayport": "官网同页概述写 1x DP + 2x HDMI，规格写 2x DP + 1x HDMI，无图可核，数量待确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b660mk": {
@@ -9430,7 +9750,8 @@
       "model": "MS-挑战者 B660M-K",
       "notes": {
         "cpu_support": "13 代、14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b660mkv20": {
@@ -9487,7 +9808,8 @@
       "model": "MS-挑战者 B660M-K V2.0",
       "notes": {
         "cpu_support": "13 代、14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b660mf": {
@@ -9544,7 +9866,8 @@
       "model": "MS-挑战者 B660M-F",
       "notes": {
         "cpu_support": "13 代、14 代未确认。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b760m25g": {
@@ -9603,7 +9926,8 @@
       "model": "MS-挑战者 B760M 2.5G",
       "notes": {
         "cpu_support": "官方 BIOS B1.7D 起支持 14 代。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b760mf": {
@@ -9660,7 +9984,11 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-挑战者 B760M-F",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/challenger-b760m-f"
+      ]
     }
   },
   "maxsun/msb760mgamingwifigankv2": {
@@ -9778,7 +10106,11 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-挑战者 B760M",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/ms-challenger-b760m"
+      ]
     }
   },
   "maxsun/msb760mgamingwifigankv1": {
@@ -9895,7 +10227,9 @@
       "ethernet": "1x 2.5GbE",
       "brand": "Maxsun",
       "model": "MS-Terminator B760ITX D4 WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+2",
+      "vcore_mosfet": "60A DrMOS"
     }
   },
   "maxsun/ms终结者b760mgaming": {
@@ -9952,7 +10286,8 @@
       "wifi": "OPT · M.2 Key E",
       "brand": "Maxsun",
       "model": "MS-终结者 B760M GAMING",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760mgamingwifiaced4": {
@@ -10065,7 +10400,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-里程碑 B760M D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760mgamingwifiace": {
@@ -10180,7 +10516,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-Milestone B760M D5P",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorh770ytxd5wifi": {
@@ -10405,7 +10742,8 @@
       "displayport": "2x DP",
       "brand": "Maxsun",
       "model": "MS-Challenger B760ITX D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md5wifi6e": {
@@ -10462,7 +10800,8 @@
       "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D5 WIFI6E",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md4wifi6e": {
@@ -10523,7 +10862,8 @@
       "model": "MS-Terminator B760M D4 WIFI6E",
       "notes": {
         "cpu_support": "官方 BIOS H5.2G 起支持 14 代。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760mgamingwifiaceii": {
@@ -10577,7 +10917,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-B760M GAMING WIFI ACE II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "maxsun/msb760mgamingwifiaced4ii": {
@@ -10631,7 +10972,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-B760M GAMING WIFI ACE D4 II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "maxsun/mschallengerb760md4wifi": {
@@ -10745,7 +11087,8 @@
       "displayport": "2x DP",
       "brand": "Maxsun",
       "model": "MS-Challenger B760ITX D5 WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760itxd4wifiv2": {
@@ -10801,7 +11144,9 @@
       "ethernet": "1x 2.5GbE",
       "brand": "Maxsun",
       "model": "MS-Terminator B760ITX D4 WIFI V2",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760micafe": {
@@ -10857,7 +11202,12 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-B760M I-CAFE",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/ms-b760m-i-cafe"
+      ]
     }
   },
   "maxsun/mschallengerb760md5": {
@@ -10913,7 +11263,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-Challenger B760M D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760mgamingwifiice": {
@@ -10961,7 +11312,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-B760M GAMING WIFI ICE",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerb760md5wifi": {
@@ -11018,7 +11370,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-Challenger B760M D5 WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerb760mfwifi": {
@@ -11066,7 +11419,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-Challenger B760M-F WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/msb760mgamingwifid5": {
@@ -11125,7 +11479,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-B760M GAMING WIFI D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msb760mgamingwifid5w": {
@@ -11182,7 +11537,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-B760M GAMING WIFI D5 W",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/ms挑战者b760mnd5": {
@@ -11239,7 +11595,8 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-挑战者 B760M-N D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msmilestoneb760md5l": {
@@ -11317,7 +11674,9 @@
       "": 653
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "厂商另标称总计10相"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -11345,7 +11704,13 @@
       "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "brand": "Maxsun",
       "model": "MS-终结者 Z790M D5",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1",
+      "sources": [
+        "https://www.maxsun.com/products/terminator-z790m-d5"
+      ],
+      "vcore_mosfet": "50A DrMOS",
+      "pwm_controller": "RT3628AE"
     }
   },
   "maxsun/msterminatorz790md5ice": {
@@ -11397,7 +11762,12 @@
       "notes": {
         "ethernet": "文字双 2.5G 网口，背板仅见一个 RJ45。",
         "audio_jacks": "规格写 6 个音频插孔，背板图为 5 个模拟孔和 1 个光纤口，模拟孔数量暂留空。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.maxsun.com/products/terminator-z790m-d5-ice"
+      ],
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msicraftz790wifiv2": {
@@ -11426,7 +11796,9 @@
       "": 655
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "cpu_power_connectors": "支持单8针开机"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -11452,7 +11824,10 @@
       "spdif": "后置光纤",
       "brand": "Maxsun",
       "model": "MS-iCraft Z790 WIFI V2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 热管",
+      "pwm_controller": "RAA229131"
     }
   },
   "maxsun/msterminatorz790a": {
@@ -11513,7 +11888,12 @@
       "model": "MS-Terminator Z790-A",
       "notes": {
         "pcie_layout": "第一长槽可拆分为 x8+x8。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.maxsun.com/products/terminator-z790-a"
+      ],
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorz790mgaming": {
@@ -11569,7 +11949,9 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator Z790M Gaming",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorz790awifi": {
@@ -11627,7 +12009,8 @@
       "model": "MS-Terminator Z790-A WIFI",
       "notes": {
         "pcie_layout": "第一长槽可拆分为 x8+x8。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "maxsun/ms挑战者h610ma": {
@@ -11678,7 +12061,9 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-挑战者 H610M-A",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 4-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msworkstationw680d4": {
@@ -11790,7 +12175,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-iCraft B760M CROSS",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "maxsun/msb760micafed4": {
@@ -11843,7 +12229,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-B760M I-CAFE D4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "maxsun/mschallengerb760mhwifi": {
@@ -11955,7 +12342,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D4 V2",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md4wifiv2": {
@@ -12014,7 +12402,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D4 WIFI V2",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md4wifi6ev2": {
@@ -12073,7 +12462,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D4 WIFI6E V2",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerb760md4/v1": {
@@ -12297,7 +12687,12 @@
       "model": "MS-iCraft B760M WIFI",
       "notes": {
         "cpu_support": "官方 BIOS E1.5D 起支持 14 代。"
-      }
+      },
+      "vcore_mosfet": "60A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/ms-icraft-b760m-wifi"
+      ],
+      "pwm_controller": "MP2960"
     }
   },
   "maxsun/msterminatorb760bkbd5wifi": {
@@ -12352,7 +12747,8 @@
       "notes": {
         "m2_layout": "另有 SFF-8654 4i 接口，支持 PCIe 4.0 x4/x2。M.2_B 位于主板背面。",
         "sata_count": "另有 1x SFF-8654 4i（PCIe 4.0 x4）。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/msterminatorb760mgkd5ice": {
@@ -12406,7 +12802,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M GKD5 ICE",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "maxsun/msterminatorb760md5": {
@@ -12463,7 +12860,8 @@
       "wifi": "OPT · M.2 Key E",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D5",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md5wifi": {
@@ -12520,7 +12918,8 @@
       "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D5 WIFI",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760mgkd5dark": {
@@ -12575,7 +12974,8 @@
       "wifi": "NONE",
       "brand": "Maxsun",
       "model": "MS-Terminator B760M GKD5 DARK",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "maxsun/msterminatorb760mgkd5wifi": {
@@ -12691,7 +13091,12 @@
       "model": "MS-Terminator B760M D4",
       "notes": {
         "cpu_support": "官方 BIOS H5.2G 起支持 14 代。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS",
+      "pwm_controller": "RT3628AE",
+      "sources": [
+        "https://www.maxsun.com/products/terminator-b760m-d4"
+      ]
     }
   },
   "maxsun/msterminatorb760md4wifi": {
@@ -12752,7 +13157,8 @@
       "model": "MS-Terminator B760M D4 WIFI",
       "notes": {
         "cpu_support": "官方 BIOS H5.2G 起支持 14 代。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msterminatorb760md4ice": {
@@ -12808,7 +13214,8 @@
       "rear_usb_a_480m": 6,
       "brand": "Maxsun",
       "model": "MS-Terminator B760M D4 ICE",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/mschallengerh610mh": {
@@ -12863,7 +13270,8 @@
       "model": "MS-Challenger H610M-H",
       "notes": {
         "wifi": "官网未列无线。官方图片上除存储 M.2 外还有一个 M.2 形插座，用途未注明。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerh610mhv1": {
@@ -12917,7 +13325,8 @@
       "wifi": "NONE",
       "brand": "Maxsun",
       "model": "MS-Challenger H610M-H V1",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerh610mhwifi": {
@@ -12973,7 +13382,8 @@
       "model": "MS-Challenger H610M-H WIFI",
       "notes": {
         "wifi": "文字板载 RTL8821CE，背板没有天线接口，正面未见确定的无线模块。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerh610mfwifi6": {
@@ -13081,7 +13491,8 @@
       "rear_usb_a_480m": 3,
       "brand": "Maxsun",
       "model": "MS-Challenger H610M-H V1 WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/mschallengerh610mwifi": {
@@ -13136,7 +13547,8 @@
       "displayport": "1x DP",
       "brand": "Maxsun",
       "model": "MS-Challenger H610M WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/ms挑战者h610itx25g": {
@@ -13192,7 +13604,12 @@
       "wifi": "OPT · M.2 Key E",
       "brand": "Maxsun",
       "model": "MS-挑战者 H610ITX 2.5G",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/ms-challenger-h610itx-2-5g"
+      ],
+      "pwm_controller": "RT3628AE"
     }
   },
   "maxsun/ms里程碑h610m25g": {
@@ -13354,7 +13771,8 @@
       "model": "MS-挑战者 H610M-R",
       "notes": {
         "cpu_support": "官方 BIOS E1.8G 起支持 14 代。"
-      }
+      },
+      "cpu_power_connectors": "1x 4-pin"
     }
   },
   "maxsun/msh610m666wifi": {
@@ -13409,7 +13827,9 @@
       "model": "MS-H610M 666 WIFI",
       "notes": {
         "cpu_support": "官方 BIOS B1.4G 起支持 14 代。"
-      }
+      },
+      "cpu_power_connectors": "1x 4-pin",
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "maxsun/msh610m666wifi6": {
@@ -13694,7 +14114,8 @@
       "model": "MS-Milestone H610M 2.5G V3",
       "notes": {
         "cpu_support": "官方 BIOS E1.0D 原始版本已支持 14 代。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "maxsun/ms挑战者h610m": {
@@ -13753,7 +14174,11 @@
       "vga": "1x VGA",
       "brand": "Maxsun",
       "model": "MS-挑战者 H610M",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/challenger-h610m"
+      ]
     }
   },
   "maxsun/ms挑战者h610mf": {
@@ -13812,7 +14237,11 @@
       "pcie_x16_bandwidth": "未注明",
       "brand": "Maxsun",
       "model": "MS-挑战者 H610M-F",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A DrMOS",
+      "sources": [
+        "https://www.maxsun.com/products/challenger-h610m-f"
+      ]
     }
   },
   "ecs/b760h7m": {
@@ -13873,8 +14302,11 @@
         "cpu_support": "厂商标称 TDP 上限 125 W。"
       },
       "sources": [
-        "https://campaign.ecs.com.tw/document/productguide2026.pdf"
-      ]
+        "https://campaign.ecs.com.tw/document/productguide2026.pdf",
+        "https://www.ecs.com.tw/en/product/Motherboard/B760H7-M/specification"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "8+1+1"
     }
   },
   "ecs/q670h7m9": {
@@ -13936,8 +14368,11 @@
         "vga": "后置另有 1 个 DVI 接口。"
       },
       "sources": [
-        "https://campaign.ecs.com.tw/document/productguide2026.pdf"
-      ]
+        "https://campaign.ecs.com.tw/document/productguide2026.pdf",
+        "https://www.ecs.com.tw/en/product/Motherboard/Q670H7-M9/specification"
+      ],
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "9"
     }
   },
   "ecs/h610h7m7v50": {
@@ -13999,8 +14434,11 @@
         "vga": "后置另有 1 个 DVI 接口。"
       },
       "sources": [
-        "https://campaign.ecs.com.tw/document/productguide2026.pdf"
-      ]
+        "https://campaign.ecs.com.tw/document/productguide2026.pdf",
+        "https://www.ecs.com.tw/en/product/Motherboard/H610H7-M7_V5.0/specification"
+      ],
+      "actual_phases": "7+1",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "ecs/b760h7m2": {
@@ -14061,8 +14499,10 @@
         "cpu_support": "厂商标称 TDP 上限 95 W。"
       },
       "sources": [
-        "https://campaign.ecs.com.tw/document/productguide2026.pdf"
-      ]
+        "https://campaign.ecs.com.tw/document/productguide2026.pdf",
+        "https://www.ecs.com.tw/en/product/Motherboard/B760H7-M2/specification"
+      ],
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "ecs/b760h7m8v10": {
@@ -14484,7 +14924,11 @@
       "audio_jacks": "3x",
       "brand": "Biostar",
       "model": "H610MS (Rev. 6.0)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1124"
+      ]
     }
   },
   "biostar/h610mted5": {
@@ -14542,7 +14986,11 @@
       "audio_jacks": "3x",
       "brand": "Biostar",
       "model": "H610MT-E D5 (Rev. 6.0)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1179"
+      ]
     }
   },
   "biostar/h610mhdd5": {
@@ -14601,7 +15049,11 @@
       "model": "H610MHD D5 (Rev. 6.3)",
       "notes": {
         "vga": "后置另有 1 个 DVI 接口。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1138"
+      ]
     }
   },
   "biostar/h610mx2ed5/61": {
@@ -14661,7 +15113,11 @@
       "model": "H610MX2-E D5 (Rev. 6.1)",
       "notes": {
         "vga": "后置另有 1 个 DVI 接口。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1104"
+      ]
     }
   },
   "biostar/h610mte/61": {
@@ -14719,7 +15175,11 @@
       "audio_jacks": "3x",
       "brand": "Biostar",
       "model": "H610MT-E (Rev. 6.1)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1148"
+      ]
     }
   },
   "biostar/h610mhpe/10": {
@@ -14777,7 +15237,11 @@
       "audio_jacks": "3x",
       "brand": "Biostar",
       "model": "H610MHP-E (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1143"
+      ]
     }
   },
   "biostar/h610mhc20/60": {
@@ -14835,7 +15299,11 @@
       "audio_jacks": "3x",
       "brand": "Biostar",
       "model": "H610MHC 2.0 (Rev. 6.0)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1175"
+      ]
     }
   },
   "biostar/b660msilver/50": {
@@ -14895,7 +15363,11 @@
       "model": "B660M-SILVER (Rev. 5.0)",
       "notes": {
         "vga": "后置另有 1 个 DVI-D 接口。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1064"
+      ]
     }
   },
   "biostar/z690mx2ed4/60": {
@@ -14955,7 +15427,11 @@
       "model": "Z690MX2-E D4 (Rev. 6.0)",
       "notes": {
         "vga": "后置另有 1 个 DVI 接口。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.biostar-europe.com/app/en/mb/export/spec_export.php?S_ID=1170"
+      ]
     }
   },
   "supermicro/x13sae": {
@@ -15017,7 +15493,9 @@
       "notes": {
         "pcie_x16_bandwidth": "双槽同时使用时为 x8/x8。",
         "vga": "后置另有 1 个 DVI-D 接口。"
-      }
+      },
+      "actual_phases": "5",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "supermicro/x13saef": {
@@ -15081,7 +15559,9 @@
       "notes": {
         "pcie_x16_bandwidth": "双槽同时使用时为 x8/x8。",
         "vga": "后置另有 1 个 DVI-D 接口。"
-      }
+      },
+      "actual_phases": "5",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "supermicro/c9z790cgw": {
@@ -15141,7 +15621,9 @@
       "model": "C9Z790-CGW",
       "notes": {
         "pcie_x16_bandwidth": "两条 CPU 长槽支持 x16/空或 x8/x8。"
-      }
+      },
+      "actual_phases": "5",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "supermicro/c9z790cg": {
@@ -15202,7 +15684,9 @@
       "notes": {
         "pcie_x16_bandwidth": "两条 CPU 长槽支持 x16/空或 x8/x8。",
         "wifi": "板上有 M.2-E1 插槽，官方未说明本款可用。"
-      }
+      },
+      "actual_phases": "5",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "erying/幻翼phantomwingb760iargbddr4": {
@@ -15460,7 +15944,8 @@
       "m2_layout": "M.2 PCIe 3.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "H610M D3W WIFI6 (Rev. 1.1)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "5+1+1"
     }
   },
   "gigabyte/b760mds3hgen5": {
@@ -15618,7 +16103,9 @@
       "": 727
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "16相为8+8并联"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -15656,7 +16143,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280\nM.2 PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "Z790 UD WIFI7 (Rev. 1.2)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+1"
     }
   },
   "gigabyte/z690udaxv2/10": {
@@ -15684,7 +16172,9 @@
       "": 728
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "16相为8+8并联"
+      }
     },
     "values": {
       "chipset": "Z690",
@@ -15722,7 +16212,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280\nM.2 PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "Z690 UD AX V2 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+1"
     }
   },
   "gigabyte/z790dwifi/10": {
@@ -16078,7 +16569,9 @@
       "": 734
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -16115,7 +16608,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2280\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2280",
       "brand": "Gigabyte",
       "model": "Z790 D AC (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/z790dax/1x": {
@@ -16441,7 +16935,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -16528,7 +17022,9 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX1_1 PCIe 3.0 x16（x1）\nPCIEX1_2 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "B660 GAMING X DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "gigabyte/b660maoruseliteddr4/1x": {
@@ -16576,7 +17072,7 @@
       "rear_usb_a_5g": 2,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -16643,7 +17139,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -16709,7 +17205,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -16796,7 +17292,9 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX1 PCIe 3.0 x1",
       "brand": "Gigabyte",
       "model": "B660M GAMING DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "gigabyte/b660mgamingx/10": {
@@ -16862,7 +17360,9 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M GAMING X (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "gigabyte/b660mgamingxddr4/1x": {
@@ -16928,7 +17428,9 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M GAMING X DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "gigabyte/b760aoruselite/10": {
@@ -16956,7 +17458,9 @@
       "": 747
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -16979,7 +17483,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -16995,7 +17499,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280/22110",
       "brand": "Gigabyte",
       "model": "B760 AORUS ELITE (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/b760aoruseliteaxddr4/1x": {
@@ -17023,7 +17528,9 @@
       "": 748
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -17045,7 +17552,7 @@
       "rear_usb_a_10g": 1,
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -17062,7 +17569,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760 AORUS ELITE AX DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/b760aoruseliteddr4/10": {
@@ -17090,7 +17598,9 @@
       "": 749
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -17112,7 +17622,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -17129,7 +17639,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760 AORUS ELITE DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/b760ds3hacddr4/1x": {
@@ -17195,7 +17706,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760 DS3H AC DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1"
     }
   },
   "gigabyte/b760ds3hax/1x": {
@@ -17261,7 +17773,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "B760 DS3H AX (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1"
     }
   },
   "gigabyte/b760ds3haxddr4/1x": {
@@ -17327,7 +17840,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760 DS3H AX DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1"
     }
   },
   "gigabyte/b760ds3hddr4/11": {
@@ -17393,7 +17907,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760 DS3H DDR4 (Rev. 1.1)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+2+1"
     }
   },
   "gigabyte/b760ds3hgen5": {
@@ -17591,7 +18106,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280/22110",
       "brand": "Gigabyte",
       "model": "B760 GAMING X (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1"
     }
   },
   "gigabyte/b760gamingxddr4gen5": {
@@ -17841,7 +18357,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -17885,7 +18401,9 @@
       "": 761
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -17908,7 +18426,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -17924,7 +18442,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280/22110",
       "brand": "Gigabyte",
       "model": "B760M AORUS ELITE (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/b760maoruseliteddr4/1x": {
@@ -17952,7 +18471,9 @@
       "": 762
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "12相为6+6并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -17974,7 +18495,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -17991,7 +18512,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760M AORUS ELITE DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "12+1+1"
     }
   },
   "gigabyte/b760maoruseliteddr4gen5": {
@@ -18043,7 +18565,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18111,7 +18633,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18179,7 +18701,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18249,7 +18771,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18293,7 +18815,9 @@
       "": 767
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "14相为7+7并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -18316,7 +18840,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18331,7 +18855,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280/22110",
       "brand": "Gigabyte",
       "model": "B760M AORUS PRO (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+1+1"
     }
   },
   "gigabyte/b760maorusproddr4/10": {
@@ -18359,7 +18884,9 @@
       "": 768
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "14相为7+7并联"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -18381,7 +18908,7 @@
       "rear_usb_a_5g": 3,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -18398,7 +18925,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760M AORUS PRO DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "14+1+1"
     }
   },
   "gigabyte/b760mc/10": {
@@ -18464,7 +18992,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2280\nM.2 PCIe 3.0 x1 · 2280\nM.2 PCIe 3.0 x1 · 2280",
       "brand": "Gigabyte",
       "model": "B760M C (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+1+1"
     }
   },
   "gigabyte/b760mcddr4": {
@@ -18863,7 +19392,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "B760M DS3H AX (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1"
     }
   },
   "gigabyte/b760mds3haxddr4/10111213": {
@@ -18929,7 +19459,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760M DS3H AX DDR4 (Rev. 1.0/1.1/1.2/1.3)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1"
     }
   },
   "gigabyte/b760mds3haxddr4/1415": {
@@ -18995,7 +19526,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "B760M DS3H AX DDR4 (Rev. 1.4/1.5)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1"
     }
   },
   "gigabyte/b760mds3hddr4gen5": {
@@ -19328,7 +19860,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "B760M GAMING (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1"
     }
   },
   "gigabyte/b760mgamingacddr4gen5": {
@@ -19462,7 +19995,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "B760M GAMING DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+2+1"
     }
   },
   "gigabyte/b760mgamingwifi6plusgen5": {
@@ -19729,7 +20263,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280/22110",
       "brand": "Gigabyte",
       "model": "B760M GAMING X (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1"
     }
   },
   "gigabyte/b760mgamingxddr4/10": {
@@ -19795,7 +20330,8 @@
       "dimm_slots": 4,
       "brand": "Gigabyte",
       "model": "B760M GAMING X DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8+1+1"
     }
   },
   "gigabyte/b760mgamingxddr4gen5": {
@@ -20187,7 +20723,8 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16",
       "brand": "Gigabyte",
       "model": "H610I (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610iddr4/10": {
@@ -20252,7 +20789,8 @@
       "pcie_layout": "PCIEX16 PCIe 4.0 x16",
       "brand": "Gigabyte",
       "model": "H610I DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610md3hddr4/10": {
@@ -20316,7 +20854,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M D3H DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+1+1"
     }
   },
   "gigabyte/h610md3hwifiddr4": {
@@ -20379,7 +20918,8 @@
       "m2_layout": "M2P_SB PCIe 3.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 3.0 x2 · 2260/2280",
       "brand": "Gigabyte",
       "model": "H610M D3H WIFI DDR4",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+1+1"
     }
   },
   "gigabyte/h610md3w/10": {
@@ -20442,7 +20982,8 @@
       "m2_layout": "M.2 PCIe 3.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "H610M D3W (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "5+1+1"
     }
   },
   "gigabyte/h610md3wddr4/10": {
@@ -20504,7 +21045,8 @@
       "m2_layout": "M.2 PCIe 3.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "H610M D3W DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "5+1+1"
     }
   },
   "gigabyte/h610mgamingwifiddr4/10": {
@@ -20632,7 +21174,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M H GEN5",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610mhv2/10": {
@@ -20696,7 +21239,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M H V2 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610mkddr4/20": {
@@ -20946,7 +21490,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M S2 V3 DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610ms2h/10": {
@@ -21013,7 +21558,8 @@
       "model": "H610M S2H (Rev. 1.0)",
       "notes": {
         "vga": "后置另有 1 个 DVI-D 接口。"
-      }
+      },
+      "actual_phases": "6+1+1"
     }
   },
   "gigabyte/h610ms2hv2/10": {
@@ -21078,7 +21624,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M S2H V2 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/h610ms2hv2ddr4/10": {
@@ -21145,7 +21692,8 @@
       "model": "H610M S2H V2 DDR4 (Rev. 1.0)",
       "notes": {
         "vga": "后置另有 1 个 DVI-D 接口。"
-      }
+      },
+      "actual_phases": "6+1+1"
     }
   },
   "gigabyte/h610ms2hv3ddr4/10": {
@@ -21210,7 +21758,8 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "H610M S2H V3 DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "4+1+1"
     }
   },
   "gigabyte/q670md3h/10": {
@@ -21275,7 +21824,9 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "Q670M D3H (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+1+1",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "gigabyte/q670md3hddr4/10": {
@@ -21340,7 +21891,9 @@
       "vga": "1x VGA",
       "brand": "Gigabyte",
       "model": "Q670M D3H DDR4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6+1+1",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "gigabyte/z690aoruselite/1x": {
@@ -21389,7 +21942,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -21522,7 +22075,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -21590,7 +22143,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -21638,7 +22191,9 @@
       "": 818
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "厂商标称 Twin Hybrid 联动供电设计"
+      }
     },
     "values": {
       "chipset": "Z690",
@@ -21659,7 +22214,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1220",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -21678,7 +22233,10 @@
       "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4_1 PCIe 3.0 x16（x4）\nPCIEX4_2 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS ELITE STEALTH (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "actual_phases": "16+1+2"
     }
   },
   "gigabyte/z690aorusxtremewaterforce/10": {
@@ -21791,7 +22349,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "3x",
@@ -21809,7 +22367,10 @@
       "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+2",
+      "vcore_mosfet": "60A 功率级",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "gigabyte/z690udac/10": {
@@ -21857,7 +22418,7 @@
       "rear_usb_a_10g": 1,
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "3x",
@@ -21875,7 +22436,10 @@
       "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD AC (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+2",
+      "vcore_mosfet": "60A 功率级",
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "gigabyte/z690udddr4/1x": {
@@ -21903,7 +22467,9 @@
       "": 822
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "厂商标称 Twin Hybrid 联动供电设计"
+      }
     },
     "values": {
       "chipset": "Z690",
@@ -21922,7 +22488,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "3x",
@@ -21941,7 +22507,10 @@
       "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD DDR4 (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A 功率级",
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "16+1+2"
     }
   },
   "gigabyte/z690udddr4v2/10": {
@@ -21969,7 +22538,9 @@
       "": 823
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "厂商标称 Twin Hybrid 联动供电设计"
+      }
     },
     "values": {
       "chipset": "Z690",
@@ -21988,7 +22559,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "3x",
@@ -22007,7 +22578,10 @@
       "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD DDR4 V2 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "90A 功率级",
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "16+1+2"
     }
   },
   "gigabyte/z690maoruseliteddr4/10": {
@@ -22055,7 +22629,7 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -22703,7 +23277,9 @@
       "": 834
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "16相为8+8并联"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -22741,7 +23317,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280\nM.2 PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "Z790 UD (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+1"
     }
   },
   "gigabyte/z790udac/1x": {
@@ -22769,7 +23346,9 @@
       "": 835
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "16相为8+8并联"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -22807,7 +23386,8 @@
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280\nM.2 PCIe 4.0 x4/x2 · 2280",
       "brand": "Gigabyte",
       "model": "Z790 UD AC (Rev. 1.x)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "16+1+1"
     }
   },
   "gigabyte/z790maoruselite/10": {
@@ -22859,7 +23439,7 @@
       "rear_usb_a_480m": 4,
       "wifi": "NONE",
       "audio_codec_dac": "Realtek ALC1200",
-      "cpu_power_connectors": "1x 8-pin",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "audio_jacks": "2x",
@@ -23504,7 +24084,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PRO-W (Rev. 2.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760w4/30": {
@@ -23668,7 +24250,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PRO-B (Rev. 2.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b760prob5/10": {
@@ -23723,7 +24307,9 @@
       "model": "魔固B760PRO-B5 (Rev. 1.0)",
       "notes": {
         "sata_count": "官网规格栏写 4 个，产品特色写 3 个；官方图片上是 4 个。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b760prow5/10": {
@@ -23778,7 +24364,9 @@
       "model": "魔固B760PRO-W5 (Rev. 1.0)",
       "notes": {
         "sata_count": "官网规格栏写 4 个，产品特色写 3 个；官方图片上是 4 个。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760itxb4/20": {
@@ -23889,7 +24477,8 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "Z790PRO WiFi B5 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A DrMOS"
     }
   },
   "onda/z790prowifib4/10": {
@@ -23942,7 +24531,8 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "Z790PRO WiFi B4 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "60A DrMOS"
     }
   },
   "onda/h610vh4w/10": {
@@ -24787,7 +25377,8 @@
       "model": "魔剑B660 (Rev. 1.0)",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。13 代未确认"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b660m/20": {
@@ -24901,7 +25492,8 @@
       "model": "B660SD4-W (Rev. 1.0)",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "onda/b660sd4b/10": {
@@ -24957,7 +25549,8 @@
       "model": "B660SD4-B (Rev. 1.0)",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "onda/b660vhw/10": {
@@ -25128,7 +25721,9 @@
       "model": "B660PLUS-W (Rev. 1.0)",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b660plusb/10": {
@@ -25185,7 +25780,9 @@
       "model": "B660PLUS-B (Rev. 1.0)",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b660vh4w/10": {
@@ -25464,7 +26061,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760WiFi-B (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760itxb4/10": {
@@ -26240,7 +26839,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PRO-B (Rev. 3.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760b5/10": {
@@ -26628,7 +27229,9 @@
       "vga": "1x VGA",
       "brand": "Onda",
       "model": "B760PLUS-B (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760plusw/10": {
@@ -26683,7 +27286,9 @@
       "vga": "1x VGA",
       "brand": "Onda",
       "model": "B760PLUS-W (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/b760mwifi5gb4/10": {
@@ -26789,7 +27394,8 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PLUS-B5 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b760pluswifi6gb5/10": {
@@ -26844,7 +27450,8 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PLUS WiFi 6G-B5 (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b760mb4/30": {
@@ -26953,7 +27560,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PRO-B (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/魔固b760prow/10": {
@@ -27007,7 +27616,9 @@
       "rear_usb_a_10g": 0,
       "brand": "Onda",
       "model": "魔固B760PRO-W (Rev. 1.0)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "DrMOS",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "onda/h610vh5b/10": {
@@ -28626,7 +29237,8 @@
       "model": "H610M-HD",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "actual_phases": "8"
     }
   },
   "jingyue/h610mdplus": {
@@ -28679,7 +29291,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-D PLUS",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/h610mvdh": {
@@ -28788,7 +29401,8 @@
       "vga": "1x VGA",
       "brand": "Jingyue",
       "model": "B660M-GAMING",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/h610igaming": {
@@ -28843,7 +29457,8 @@
       "model": "H610I GAMING",
       "notes": {
         "cpu_support": "13 代 BIOS 发布于 2022-12-30。正式版处理器勿刷 ES 专用 BIOS。14 代未确认。"
-      }
+      },
+      "actual_phases": "8"
     }
   },
   "jingyue/h610mk": {
@@ -28895,7 +29510,8 @@
       "displayport": "1x DP",
       "brand": "Jingyue",
       "model": "H610M-K",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8"
     }
   },
   "jingyue/h610mgaming": {
@@ -28997,7 +29613,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-D PLUS WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/b760igaming": {
@@ -29105,7 +29722,8 @@
       "displayport": "1x DP",
       "brand": "Jingyue",
       "model": "H610M-D",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/b760isnowdream/v13": {
@@ -29157,7 +29775,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760I Snow Dream (Rev. V1.3)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mkwifib": {
@@ -29209,7 +29828,8 @@
       "displayport": "2x DP",
       "brand": "Jingyue",
       "model": "B760M-K WIFI/B",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760msnowdreamwifiw": {
@@ -29376,7 +29996,11 @@
       "model": "B760M STAR D5",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "sources": [
+        "https://jginyue.com.cn/index/Article/show/cat_id/22/id/185"
+      ]
     }
   },
   "jingyue/b760mkwifi": {
@@ -29429,7 +30053,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760M-K WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760isnowdreamd5v13": {
@@ -29543,7 +30168,8 @@
       "model": "H610I GAMING (Rev. V1.4)",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "actual_phases": "8"
     }
   },
   "jingyue/h610igaming/v12": {
@@ -29599,7 +30225,8 @@
       "model": "H610I GAMING (Rev. V1.2)",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "actual_phases": "8"
     }
   },
   "jingyue/h610mgamingd4": {
@@ -29713,7 +30340,8 @@
       "model": "Z790M Snow Dream D5 (Rev. V1.42)",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/h610mgamingwifi": {
@@ -29824,7 +30452,9 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream D5 (Rev. V1.11)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/z790msnowdreamd5": {
@@ -29881,7 +30511,8 @@
       "model": "Z790M Snow Dream D5",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/z790msnowdreamd4": {
@@ -29909,7 +30540,9 @@
       "": 962
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -29938,7 +30571,8 @@
       "model": "Z790M Snow Dream D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/z790msnowdreamd4/v111": {
@@ -29966,7 +30600,9 @@
       "": 963
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -29995,7 +30631,8 @@
       "model": "Z790M Snow Dream D4 (Rev. V1.11)",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/b760msnowdreamd5": {
@@ -30132,7 +30769,9 @@
       "": 966
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -30161,7 +30800,8 @@
       "model": "B760M Snow Dream D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/b760isnowdreamd5": {
@@ -30190,7 +30830,9 @@
       "": 967
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -30219,7 +30861,8 @@
       "model": "B760I Snow Dream D5",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/z790emsnowdreamw": {
@@ -30277,7 +30920,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "jingyue/b760emhdb": {
@@ -30331,7 +30975,9 @@
       "model": "B760EM HD-B",
       "notes": {
         "ethernet": "主板规格明确 Realtek 8111H；瑞昱官网 RTL8111H(S)-CG 规格为 10/100/1000M。https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391"
-      }
+      },
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760emaurorawwifi": {
@@ -30385,7 +31031,8 @@
       "model": "B760EM AURORA-W WIFI",
       "notes": {
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。"
-      }
+      },
+      "actual_phases": "10"
     }
   },
   "jingyue/z690emsnowdreamb": {
@@ -30443,7 +31090,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "jingyue/b760mgaming": {
@@ -30493,7 +31141,12 @@
       "displayport": "2x DP",
       "brand": "Jingyue",
       "model": "B760M GAMING",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "55A DrMOS",
+      "sources": [
+        "https://www.jginyue.com.cn/index/Article/show/cat_id/22/id/295"
+      ],
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/z790emsnowdreamb": {
@@ -30551,7 +31204,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "jingyue/z690emsnowdreamw": {
@@ -30609,7 +31263,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "jingyue/b760emaurorabwifi": {
@@ -30665,7 +31320,9 @@
       "model": "B760EM AURORA-B WIFI",
       "notes": {
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。"
-      }
+      },
+      "actual_phases": "10",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760emsnowdreamwifib": {
@@ -30721,7 +31378,9 @@
       "notes": {
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。",
         "pcie_x16_count": "下方全长槽电气带宽为 x4。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b760emsnowdreamwifiw": {
@@ -30777,7 +31436,9 @@
       "notes": {
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。",
         "pcie_x16_count": "下方全长槽电气带宽为 x4。"
-      }
+      },
+      "vcore_mosfet": "DrMOS",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "jingyue/b760msnowdream/v129": {
@@ -30805,7 +31466,9 @@
       "": 978
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -30831,7 +31494,8 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream (Rev. V1.29)",
-      "notes": {}
+      "notes": {},
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/b760mhdd5": {
@@ -30884,7 +31548,9 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "brand": "Jingyue",
       "model": "B760M-HD D5",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760evn": {
@@ -30939,7 +31605,9 @@
       "notes": {
         "ethernet": "主板规格明确 Realtek 8111H；瑞昱官网 RTL8111H(S)-CG 规格为 10/100/1000M。https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391",
         "chipset": "产品名为 B760，官网规格写 Intel Q670 芯片组，按规格页记录。"
-      }
+      },
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b660mhd": {
@@ -30994,7 +31662,9 @@
       "model": "B660M-HD",
       "notes": {
         "ethernet": "官方规格明示网卡型号 Realtek 8111H；速率按瑞昱官网芯片规格 https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391。"
-      }
+      },
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mhd/v21": {
@@ -31044,7 +31714,9 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760M-HD (Rev. V2.1)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mhdw/v211": {
@@ -31094,7 +31766,9 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760M-HD/W (Rev. V2.11)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/h610me": {
@@ -31146,7 +31820,8 @@
       "displayport": "1x DP",
       "brand": "Jingyue",
       "model": "H610M-E",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/b760mhdwifi": {
@@ -31196,7 +31871,9 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760M-HD WIFI",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/h610mgaming/v112": {
@@ -31295,7 +31972,8 @@
       "displayport": "2x DP",
       "brand": "Jingyue",
       "model": "B760M GAMING WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mgaming/v201": {
@@ -31346,7 +32024,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "B760M GAMING (Rev. V2.01)",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/h610mgamingwifi/v111": {
@@ -31451,7 +32130,9 @@
       "model": "B760M-HD/W",
       "notes": {
         "ethernet": "官方规格明示网卡型号 Realtek 8111H；速率按瑞昱官网芯片规格 https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391。"
-      }
+      },
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/h610mdpluswifi/v112": {
@@ -31504,7 +32185,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-D PLUS WIFI (Rev. V1.12)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/z690msnowdream": {
@@ -31562,7 +32244,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125BG 以太网芯片；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/z790msnowdreamd4/v12": {
@@ -31620,7 +32303,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125BG 以太网芯片；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
-      }
+      },
+      "vcore_mosfet": "DrMOS"
     }
   },
   "jingyue/h610mdplus/v111": {
@@ -31673,7 +32357,8 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-D PLUS (Rev. V1.11)",
-      "notes": {}
+      "notes": {},
+      "actual_phases": "6"
     }
   },
   "jingyue/b760isnowdreamd4": {
@@ -31702,7 +32387,9 @@
       "": 995
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "vcore_mosfet": "原文注明可能升级为同级或更高规格 DrMOS"
+      }
     },
     "values": {
       "chipset": "B760",
@@ -31727,7 +32414,9 @@
       "model": "B760I Snow Dream D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "vcore_mosfet": "50A SIC631"
     }
   },
   "jingyue/b760mgamingd4": {
@@ -31781,7 +32470,8 @@
       "model": "B760M GAMING D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mvdh": {
@@ -31834,7 +32524,9 @@
       "model": "B760M-VDH",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "actual_phases": "8+1",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mhd": {
@@ -31886,7 +32578,9 @@
       "model": "B760M-HD",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "actual_phases": "8",
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b760mhd/withoutwifiinterfaceversion": {
@@ -31938,7 +32632,9 @@
       "model": "B760M-HD version without WiFi interface",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "8"
     }
   },
   "jingyue/b660isnowdream": {
@@ -32050,7 +32746,8 @@
       "model": "B660M-VDH (Rev. V1.02)",
       "notes": {
         "cpu_support": "13 代支持见 2022-12-23 BIOS。14 代未确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "jingyue/b660mvdh": {
@@ -32107,7 +32804,8 @@
       "model": "B660M-VDH",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/h610mev2": {
@@ -32161,7 +32859,11 @@
       "model": "H610M-E V2",
       "notes": {
         "cpu_support": "官方产品详情自身CPU支持列表逐代确认；具体SKU及BIOS版本见厂商列表。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3759534565D2ED936904DA7368E55310F513844074F1912E03D90C4DDBE04D3782AC8BFDC62C82418/-1"
+      ]
     }
   },
   "galaxy/h610mkv2": {
@@ -32213,7 +32915,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "H610M-K V2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760mkd5": {
@@ -32264,7 +32967,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "B760M-K D5",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/联盟b760md5wifi白幽灵": {
@@ -32320,7 +33024,8 @@
       "model": "联盟 B760M D5 Wi-Fi白幽灵",
       "notes": {
         "cpu_support": "官方产品详情自身CPU支持列表逐代确认；具体SKU及BIOS版本见厂商列表。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/联盟b760md4wifi白幽灵": {
@@ -32376,7 +33081,8 @@
       "model": "联盟 B760M D4 Wi-Fi白幽灵",
       "notes": {
         "cpu_support": "官网规格只列 12、13 代，14 代由官方 BIOS 更新说明确认。处理器功率上限 125W。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/联盟b760md4wifi黑武士v2": {
@@ -32430,7 +33136,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "联盟 B760M D4 Wi-Fi 黑武士 V2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/联盟b760md4wifi黑武士": {
@@ -32486,7 +33193,8 @@
       "model": "联盟 B760M D4 Wi-Fi黑武士",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760mhd5": {
@@ -32540,7 +33248,8 @@
       "model": "B760M-H D5",
       "notes": {
         "cpu_support": "官方产品详情自身CPU支持列表逐代确认；具体SKU及BIOS版本见厂商列表。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760金属大师d5wifi白金版": {
@@ -32595,7 +33304,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。",
         "m2_count": "官网规格列 3 个，手册接口表只列 2 个，按规格页记录。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "galaxy/b760金属大师d4wifi白金版": {
@@ -32649,7 +33359,8 @@
       "model": "B760金属大师D4  Wi-Fi白金版",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760金属大师d4wifi黑金版": {
@@ -32704,7 +33415,8 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。",
         "m2_count": "官网规格列 3 个，手册接口表只列 2 个，按规格页记录。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760m光影d4": {
@@ -32758,7 +33470,8 @@
       "model": "B760M光影 D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b760mgd4v2": {
@@ -32812,7 +33525,8 @@
       "model": "B760M-G D4 V2",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660金属大师d4wifi白金版": {
@@ -32866,7 +33580,8 @@
       "model": "B660金属大师D4 Wi-Fi白金版",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660m光影b660mg": {
@@ -32920,7 +33635,8 @@
       "model": "B660M光影/B660M-G",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660金属大师d4": {
@@ -32974,7 +33690,8 @@
       "model": "B660金属大师D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660mgv3": {
@@ -33028,7 +33745,8 @@
       "model": "B660M-G V3",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660mgv2": {
@@ -33083,7 +33801,8 @@
       "model": "B660M-G V2",
       "notes": {
         "cpu_support": "官方产品详情自身CPU支持列表逐代确认；具体SKU及BIOS版本见厂商列表。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/b660mgv325g": {
@@ -33137,7 +33856,8 @@
       "model": "B660M-G V3 2.5G",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/h610mkwifi": {
@@ -33189,7 +33909,8 @@
       "displayport": "1x DP",
       "brand": "Galaxy",
       "model": "H610M-K Wi-Fi",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/h610mv": {
@@ -33239,7 +33960,11 @@
       "wifi": "NONE",
       "brand": "Galaxy",
       "model": "H610M-V",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC34202B5A199A4B524B03C758AB326418F51F3AAC7EA1292458C367A1374DD762B16F53F13B720F44B/-1"
+      ]
     }
   },
   "galaxy/h610ma": {
@@ -33293,7 +34018,8 @@
       "model": "H610M-A",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "galaxy/h610mav2": {
@@ -33347,7 +34073,11 @@
       "model": "H610M-A V2",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC366AD8305BD916276E5261D87DA86C85DB56F6667B4614FEB3A0A05DC469503B7388F32E2EC1BDB63/-1"
+      ]
     }
   },
   "galaxy/h610mg": {
@@ -33402,7 +34132,11 @@
       "model": "H610M-G",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3F19F430EA9CCA6ECD5CC361E919F787D9CABDE121BF962C2901D1994C31F6095DE9752D8A8F59FC2/-1"
+      ]
     }
   },
   "galaxy/h610mc": {
@@ -33456,7 +34190,11 @@
       "model": "H610M-C",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3F6099F456EA140E7BF4D354FFB3C59C2C637121AADEFB9BEAE987381454C98C469F4556DF71755A5/-1"
+      ]
     }
   },
   "galaxy/h610me": {
@@ -33510,7 +34248,11 @@
       "model": "H610M-E",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://file2.szgalaxy.com/GetFile/E59D0E3FC350F2A4485230AA2ECC5482D53D0E007FC57DC3FE15D16C3B4EF044BF932DB426F1623E845E0E45F81395FB0B93A75729E194B63DF039C64593722B/-1"
+      ]
     }
   },
   "soyo/sy焱龙b760md4wifi": {
@@ -33565,7 +34307,8 @@
       "notes": {
         "memory_type": "型号名和主板丝印都是 D4，官网规格写 DDR5，两处矛盾，未填。",
         "rear_usb_total": "规格列 3 个 USB 3.2 Gen 1、2 个 USB 2.0 和 Type-C，背板图为 7A1C，数量暂留空。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy焱龙b760md5wifi": {
@@ -33620,7 +34363,8 @@
       "model": "SY-焱龙 B760M D5 WIFI",
       "notes": {
         "rear_usb_total": "规格列 3 个 USB 3.2 Gen 1、2 个 USB 2.0 和 Type-C，背板图为 7A1C，数量暂留空。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy狂龙b760mhd": {
@@ -33670,7 +34414,8 @@
       "model": "SY-狂龙B760M-HD",
       "notes": {
         "rear_usb_total": "官网规格写后置 4 个 USB 3.2 Gen1 和 2 个 USB 2.0，官方图片上只有 5 个 USB-A，数量待核。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy经典b760m25g": {
@@ -33724,7 +34469,8 @@
       "model": "SY-经典 B760M 2.5G",
       "notes": {
         "cpu_support": "依据本型号 BIOS 更新说明；新增代际需升级相应 BIOS。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy狂龙h610mhd": {
@@ -33775,7 +34521,8 @@
       "model": "SY-狂龙H610M-HD",
       "notes": {
         "rear_usb_total": "官网规格写后置 2 个 USB 3.2 Gen1 和 4 个 USB 2.0，官方图片上只有 5 个 USB-A，数量待核。"
-      }
+      },
+      "cpu_power_connectors": "1x 4-pin"
     }
   },
   "soyo/syclassich610mr": {
@@ -33824,7 +34571,8 @@
       "vga": "1x VGA",
       "brand": "Soyo",
       "model": "SY-Classic H610M-R",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 4-pin"
     }
   },
   "soyo/sy经典h610md": {
@@ -34042,7 +34790,8 @@
       "model": "SY-经典 B660M 2.5G",
       "notes": {
         "cpu_support": "依据本型号 BIOS 更新说明；新增代际需升级相应 BIOS。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy传承b660m": {
@@ -34094,7 +34843,8 @@
       "model": "SY-传承 B660M",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "soyo/sy经典b660m": {
@@ -34148,7 +34898,8 @@
       "model": "SY-经典 B660M",
       "notes": {
         "cpu_support": "依据本型号 BIOS 更新说明；新增代际需升级相应 BIOS。"
-      }
+      },
+      "vcore_mosfet": "50A DrMOS"
     }
   },
   "asus/prowsw680ace": {
@@ -34229,7 +34980,9 @@
       "model": "Pro WS W680-ACE",
       "notes": {
         "sata_count": "另有 SlimSAS，可通过另购转接线连接最多四个 SATA 设备。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/primeh610mfwifid4": {
@@ -34455,7 +35208,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_B760M-A_II/C27068_PRIME_B760M-A_II_UM_WEB.pdf",
       "brand": "ASUS",
       "model": "PRIME B760M-A II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/z790maxgamingwifi7": {
@@ -34531,7 +35285,9 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Z790_MAX_GAMING_WIFI7/C26205_Z790_MAX_GAMING_WIFI7_EM_WEB.pdf",
       "brand": "ASUS",
       "model": "Z790 MAX GAMING WIFI7",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/prowsw680aceipmi": {
@@ -34612,7 +35368,9 @@
       "model": "Pro WS W680-ACE IPMI",
       "notes": {
         "sata_count": "另有 SlimSAS，可通过另购转接线连接最多四个 SATA 设备。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/proq670mccsm": {
@@ -34912,7 +35670,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_B760M-A_WIFI_II/C26977_PRIME_B760M-A_WIFI_II_UM_WEB.pdf",
       "brand": "ASUS",
       "model": "PRIME B760M-A WIFI II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeh610mfwifi": {
@@ -35136,7 +35895,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-AYW_WIFI_D4_II/C26099_B760M_AYW_WIFI_D4_II_EM_WEB.pdf",
       "brand": "ASUS",
       "model": "B760M-AYW WIFI D4 II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/exb760mv7ii": {
@@ -35210,7 +35970,12 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/EX-B760M-V7_II/C26172_EX_B760M-V7_II_UM_2P_WEB.pdf",
       "brand": "ASUS",
       "model": "EX-B760M-V7 II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "10",
+      "sources": [
+        "https://www.asus.com/uk/motherboards-components/motherboards/expedition/ex-b760m-v7-ii/"
+      ]
     }
   },
   "asus/b760maywprowifi": {
@@ -35285,7 +36050,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-AYW_PRO_WIFI/C24150_B760M-AYW_PRO_WIFI_EM_WEB.pdf",
       "brand": "ASUS",
       "model": "B760M-AYW PRO WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/b760maywwifiii": {
@@ -35359,7 +36125,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA170/B760M-AYW_WIFI_II/C26090_B760M_AYW_WIFI_II_EM_WEB.pdf",
       "brand": "ASUS",
       "model": "B760M-AYW WIFI II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/b760mmaxgamingwifi": {
@@ -35434,7 +36201,8 @@
       "manual_en": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M_MAX_GAMING_WIFI/E26020_B760M_MAX_GAMING_WIFI_EM_WEB.pdf",
       "brand": "ASUS",
       "model": "B760M MAX GAMING WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb760maax": {
@@ -35511,7 +36279,8 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "PRIME B760M-A AX",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/prob660mccsm": {
@@ -35743,7 +36512,12 @@
       "model": "Z790-AYW WIFI W II",
       "notes": {
         "actual_phases": "官网详细供电介绍与摘要的标称相数不同，详细标称见证据。"
-      }
+      },
+      "vcore_mosfet": "60A 功率级",
+      "sources": [
+        "https://www.asus.com/us/motherboards-components/motherboards/others/z790-ayw-wifi-w-ii/"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "asus/z790gamingwifi7": {
@@ -35774,7 +36548,8 @@
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。\nM2_3 为 Key M 接口。",
         "audio_codec_dac": "支持 7.1 声道高清环绕声。",
-        "thunderbolt_header": "厂商同时标注 USB4。"
+        "thunderbolt_header": "厂商同时标注 USB4。",
+        "actual_phases": "同页简写为 14+1"
       }
     },
     "values": {
@@ -35822,7 +36597,13 @@
       "model": "Z790 GAMING WIFI7",
       "notes": {
         "pcie_layout": "规格列一个 PCIe 3.0 x1，官方本型号正面图仅见四条长槽，短槽暂不采。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://www.asus.com/us/motherboards-components/motherboards/others/z790-gaming-wifi7/"
+      ]
     }
   },
   "asus/proh610td4csm": {
@@ -35961,7 +36742,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_H610M-A_WIFI_D4/C19884_PRIME_H610M-A_WIFI_D4_UM_12P_WEB_updated.pdf",
       "brand": "ASUS",
       "model": "PRIME H610M-A WIFI D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primez690pd4": {
@@ -36040,7 +36822,9 @@
       "actual_phases": "14+1",
       "brand": "ASUS",
       "model": "PRIME Z690-P D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/proh610mctd4csm": {
@@ -36194,7 +36978,9 @@
       "notes": {
         "sata_count": "另有 SlimSAS，可通过另购转接线连接最多四个 SATA 设备。",
         "ethernet": "1GbE 网口专用于 AST2600 管理。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/tufgamingb760mplus": {
@@ -36224,7 +37010,8 @@
     "displayNotes": {
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。",
-        "audio_codec_dac": "支持 7.1 声道高清环绕声。"
+        "audio_codec_dac": "支持 7.1 声道高清环绕声。",
+        "actual_phases": "同页简写为 12+1"
       }
     },
     "values": {
@@ -36273,7 +37060,13 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "TUF GAMING B760M-PLUS",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "12+1+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus/"
+      ]
     }
   },
   "asus/tufgamingb760mplusd4": {
@@ -36304,7 +37097,8 @@
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。",
         "audio_codec_dac": "支持 7.1 声道高清环绕声。",
-        "thunderbolt_header": "厂商同时标注 USB4。"
+        "thunderbolt_header": "厂商同时标注 USB4。",
+        "actual_phases": "同页简写为 12+1"
       }
     },
     "values": {
@@ -36354,7 +37148,13 @@
       "model": "TUF GAMING B760M-PLUS D4",
       "notes": {
         "wifi": "官网背板规格写有 Wi-Fi 模块，官方背板图却没有天线接口，未填。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "12+1+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-d4/"
+      ]
     }
   },
   "asus/z790aywwifiw": {
@@ -36433,7 +37233,9 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Z790-AYW_WIFI_W/C23269_Z790-AYW_WIFI_W_UM_WEB.pdf",
       "brand": "ASUS",
       "model": "Z790-AYW WIFI W",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/primeh610ma": {
@@ -36509,7 +37311,8 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_H610M-A/C22033_PRIME_H610M-A_WEB_0619.pdf",
       "brand": "ASUS",
       "model": "PRIME H610M-A",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeh610mkd4argb": {
@@ -36661,7 +37464,13 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_Z690-P/C18811_PRIME_Z690-P_UM_PRINT_updated.pdf",
       "brand": "ASUS",
       "model": "PRIME Z690-P",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "14+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z690-p/"
+      ]
     }
   },
   "asus/primez790p": {
@@ -36692,7 +37501,8 @@
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。\nM2_3 为 Key M 接口。",
         "audio_codec_dac": "支持 7.1 声道高清环绕声。",
-        "thunderbolt_header": "厂商同时标注 USB4。"
+        "thunderbolt_header": "厂商同时标注 USB4。",
+        "actual_phases": "同页简写为 14+1"
       }
     },
     "values": {
@@ -36740,7 +37550,13 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_Z790-P/C20426_PRIME_Z790-P_UM_WEB_0916.pdf",
       "brand": "ASUS",
       "model": "PRIME Z790-P",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-p/"
+      ]
     }
   },
   "asus/primez790pd4": {
@@ -36771,7 +37587,8 @@
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。\nM2_3 为 Key M 接口。",
         "audio_codec_dac": "支持 7.1 声道高清环绕声。",
-        "thunderbolt_header": "厂商同时标注 USB4。"
+        "thunderbolt_header": "厂商同时标注 USB4。",
+        "actual_phases": "同页简写为 14+1"
       }
     },
     "values": {
@@ -36819,7 +37636,13 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME%20Z790-P%20D4/C20551_PRIME_Z790-P_D4_UM_WEB_0916.pdf",
       "brand": "ASUS",
       "model": "PRIME Z790-P D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-p-d4/"
+      ]
     }
   },
   "asus/tufgamingz690plusd4": {
@@ -36901,7 +37724,8 @@
       "vcore_mosfet": "80A DrMOS",
       "brand": "ASUS",
       "model": "TUF GAMING Z690-PLUS D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb760maaxd4": {
@@ -36978,7 +37802,8 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "PRIME B760M-A AX D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb760mfd4": {
@@ -37201,7 +38026,11 @@
       "manual_en": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_B760M-A_AX6_II/E23604_PRIME_B760M-A_AX6_II_UM_WEB.pdf",
       "brand": "ASUS",
       "model": "PRIME B760M-A AX6 II",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片、导热垫",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-ax6-ii/"
+      ]
     }
   },
   "asus/primeb760mf": {
@@ -37356,7 +38185,8 @@
       "vcore_mosfet": "80A DrMOS",
       "brand": "ASUS",
       "model": "TUF GAMING Z690-PLUS",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeb760mplus": {
@@ -37434,7 +38264,9 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "PRIME B760M-PLUS",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/primeb760macsm": {
@@ -37513,7 +38345,8 @@
       "model": "PRIME B760M-A-CSM",
       "notes": {
         "wifi": "官网背板规格写有 Wi-Fi 模块，官方背板图却没有天线接口，未填。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/tufgamingb660mplusd4": {
@@ -37591,7 +38424,12 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "TUF GAMING B660M-PLUS D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b660m-plus-d4/"
+      ],
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/primeh610mcsd4": {
@@ -37844,7 +38682,8 @@
       "": {
         "m2_layout": "M2_1 为 Key M 接口。\nM2_2 为 Key M 接口。\nM2_3 为 Key M 接口。",
         "audio_codec_dac": "支持 7.1 声道高清环绕声。",
-        "thunderbolt_header": "厂商同时标注 USB4。"
+        "thunderbolt_header": "厂商同时标注 USB4。",
+        "actual_phases": "同页简写为 14+1"
       }
     },
     "values": {
@@ -37892,7 +38731,13 @@
       "model": "PRIME Z790-V AX",
       "notes": {
         "pcie_layout": "规格列一个 PCIe 3.0 x1，官方本型号正面图仅见四条长槽，短槽暂不采。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS",
+      "actual_phases": "14+1+1",
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-v-ax/"
+      ]
     }
   },
   "asus/tufgamingz790plusd4": {
@@ -37973,7 +38818,9 @@
       "pcb_layers": 6,
       "brand": "ASUS",
       "model": "TUF GAMING Z790-PLUS D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/rogmaximusz690heroevaedition": {
@@ -38050,7 +38897,8 @@
         "sata_count": "SATA6G_E1-2 不支持 RAID 与启动。",
         "pcie_layout": "ROG Hyper M.2 卡装入任一 G5 长槽时，另一 G5 长槽只以 x8 运行。\n将 ROG Hyper M.2 扩展卡装入 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，另一个插槽只能以 x8 运行。",
         "m2_layout": "ROG Hyper M.2 扩展卡装在 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，Hyper M2_1 分别支持 PCIe 4.0 x4 或 PCIe 5.0 x4，Hyper M2_2 均停用。装在 PCIEX16(G4) 时，Hyper M2_1 和 Hyper M2_2 均支持 PCIe 4.0 x4。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/rogmaximusz790herobtf": {
@@ -38130,7 +38978,12 @@
       "notes": {
         "m2_layout": "启用 M2_1 时，PCIEX16(G5)_1 只能以 x8 运行。",
         "pcie_layout": "启用 M2_1 时，PCIEX16(G5)_1 只能以 x8 运行。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "actual_phases": "20+1+2",
+      "sources": [
+        "https://rog.asus.com/cz/motherboards/rog-maximus/rog-maximus-z790-hero-btf/"
+      ]
     }
   },
   "asus/rogmaximusz790heroeva02edition": {
@@ -38210,7 +39063,8 @@
         "m2_count": "另有 ROG Hyper M.2 扩展卡可增加两个插槽，使用 CPU 长槽会切换 x8/x8；PCIe 5.0 卡仅支持其中一个。",
         "m2_layout": "ROG Hyper M.2 扩展卡装在 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，Hyper M2_1 分别支持 PCIe 4.0 x4 或 PCIe 5.0 x4，Hyper M2_2 均停用。装在 PCIEX16(G4) 时，Hyper M2_1 和 Hyper M2_2 均支持 PCIe 4.0 x4。",
         "pcie_layout": "将 ROG Hyper M.2 扩展卡装入 PCIEX16(G5)_1 或 PCIEX16(G5)_2 时，另一个插槽只能以 x8 运行。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/rogstrixz790agamingwifiii": {
@@ -38288,7 +39142,8 @@
       "model": "ROG STRIX Z790-A GAMING WIFI II",
       "notes": {
         "actual_phases": "官网详细供电介绍与摘要的标称相数不同，详细标称见证据。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/primeh610mf": {
@@ -38359,7 +39214,11 @@
       "model": "PRIME H610M-F",
       "notes": {
         "cpu_support": "仅支持最高 65W 的处理器。"
-      }
+      },
+      "actual_phases": "3+1+1",
+      "sources": [
+        "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-h610m-f/"
+      ]
     }
   },
   "asus/proh610mct2d4csm": {
@@ -38502,7 +39361,8 @@
       "cpu_power_connectors": "1x 8-pin",
       "brand": "ASUS",
       "model": "PRIME B660M-A AC D4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "asus/z790aywocwifi": {
@@ -38581,7 +39441,9 @@
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/Z790-AYW_OC_WIFI/C23776_Z790-AYW_OC_WIFI_UM_WEB.pdf",
       "brand": "ASUS",
       "model": "Z790-AYW OC WIFI",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片",
+      "vcore_mosfet": "DrMOS"
     }
   },
   "asus/primeb760majd4": {
@@ -38655,7 +39517,11 @@
       "model": "PRIME B760M-AJ D4",
       "notes": {
         "cpu_support": "14 代支持由官方 BIOS 更新确认。"
-      }
+      },
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/PRIME_B760M-AJ_D4/E21187_PRIME_B760M-AJ_D4_UM_WEB.pdf"
+      ]
     }
   },
   "asus/primeh610mar20": {
@@ -38725,7 +39591,8 @@
       "vga": "1x VGA",
       "brand": "ASUS",
       "model": "PRIME H610M-A R2.0",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "VRM 散热片"
     }
   },
   "msi/prob760ma": {
@@ -38753,7 +39620,9 @@
       "": 1101
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "actual_phases": "中国官网原文写12+1+1路智能供电"
+      }
     },
     "values": {
       "cpu_support": "12 代、13 代、14 代",
@@ -38797,7 +39666,13 @@
       "model": "PRO B760M-A",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "actual_phases": "12+1+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B760M-A/Overview"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "VRM 散热片、导热垫"
     }
   },
   "msi/proh610me": {
@@ -38866,7 +39741,8 @@
       "model": "PRO H610M-E",
       "notes": {
         "m2_layout": "在 M2_1 插槽安装 M.2 SATA SSD 时，SATA5 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/magz790tomahawkwifi": {
@@ -38942,7 +39818,8 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG Z790 TOMAHAWK WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/prob660maddr4": {
@@ -39098,7 +39975,11 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "PRO Z690-A DDR4",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-Z690-A-DDR4.pdf"
+      ]
     }
   },
   "msi/b760mgamingwifi": {
@@ -39164,7 +40045,8 @@
       "model": "B760M GAMING WIFI",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/magb760mmortar": {
@@ -39235,7 +40117,12 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG B760M MORTAR",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B760M-MORTAR/Overview"
+      ]
     }
   },
   "msi/magb760mmortarddr4": {
@@ -39306,7 +40193,12 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG B760M MORTAR DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B760M-MORTAR-DDR4/Overview"
+      ]
     }
   },
   "msi/magb760tomahawkwifi": {
@@ -39377,7 +40269,8 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG B760 TOMAHAWK WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/magb760tomahawkwifiddr4": {
@@ -39448,7 +40341,8 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG B760 TOMAHAWK WIFI DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/magz790tomahawkwifiddr4": {
@@ -39522,7 +40416,8 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "MAG Z790 TOMAHAWK WIFI DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/mpgb760iedgewifi": {
@@ -39591,7 +40486,12 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "MPG B760I EDGE WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片、热管、导热垫",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MPG-B760I-EDGE-WIFI/Overview"
+      ]
     }
   },
   "msi/prob660ma": {
@@ -39735,7 +40635,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760M-A-DDR4.pdf"
+      ]
     }
   },
   "msi/prob760mawifiddr4": {
@@ -39807,7 +40712,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760M-A-WIFI-DDR4.pdf"
+      ]
     }
   },
   "msi/prob760pddr4": {
@@ -39878,7 +40788,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760-P-DDR4.pdf"
+      ]
     }
   },
   "msi/prob760pddr4ii": {
@@ -39949,7 +40864,12 @@
       "model": "PRO B760-P DDR4 II",
       "notes": {
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760-P-DDR4-II.pdf"
+      ]
     }
   },
   "msi/prob760pwifi": {
@@ -40020,7 +40940,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760-P-WIFI.pdf"
+      ]
     }
   },
   "msi/prob760pwifiddr4": {
@@ -40091,7 +41016,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760-P-WIFI-DDR4.pdf"
+      ]
     }
   },
   "msi/prob760vc": {
@@ -40158,7 +41088,8 @@
       "model": "PRO B760-VC",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob760vcwifi": {
@@ -40226,7 +41157,8 @@
       "model": "PRO B760-VC WIFI",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/proh610mcex": {
@@ -40361,7 +41293,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO H610M-S DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proz690a": {
@@ -40436,7 +41369,11 @@
       "pcie_x16_bandwidth": "x16 / x4 / x1",
       "brand": "MSI",
       "model": "PRO Z690-A",
-      "notes": {}
+      "notes": {},
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-Z690-A.pdf"
+      ]
     }
   },
   "msi/proz790awifiii": {
@@ -40504,7 +41441,8 @@
       "spdif": "后置光纤",
       "brand": "MSI",
       "model": "PRO Z790-A WIFI II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/proz790p": {
@@ -40572,7 +41510,8 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "PRO Z790-P",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/b760mbomber": {
@@ -40634,7 +41573,8 @@
       "model": "B760M BOMBER",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob660mpddr4": {
@@ -40775,7 +41715,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B760-GAMING-PLUS-WIFI.pdf"
+      ]
     }
   },
   "msi/b760gamingpluswifiddr4": {
@@ -40845,7 +41790,12 @@
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。",
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B760-GAMING-PLUS-WIFI-DDR4.pdf"
+      ]
     }
   },
   "msi/b760mgamingpluswifiddr4": {
@@ -40917,7 +41867,12 @@
       "model": "B760M GAMING PLUS WIFI DDR4",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/B760M-GAMING-PLUS-WIFI-DDR4.pdf"
+      ]
     }
   },
   "msi/b760mgamingpluswifiddr4ii": {
@@ -40989,7 +41944,12 @@
       "model": "B760M GAMING PLUS WIFI DDR4 II",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片、导热垫",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B760M-GAMING-PLUS-WIFI-DDR4-II/Overview"
+      ]
     }
   },
   "msi/b760mgamingpluswifigen5": {
@@ -41058,7 +42018,13 @@
       "model": "B760M GAMING PLUS WIFI GEN5",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/B760M-GAMING-PLUS-WIFI-GEN5/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/B760M-GAMING-PLUS-WIFI-GEN5.pdf"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/b760mgamingpluswifigen5ii": {
@@ -41127,7 +42093,13 @@
       "model": "B760M GAMING PLUS WIFI GEN5 II",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/B760M-GAMING-PLUS-WIFI-GEN5-II/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/B760M-GAMING-PLUS-WIFI-GEN5-II.pdf"
+      ],
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/h610tis01": {
@@ -41257,7 +42229,12 @@
       "spdif": "后置光纤",
       "brand": "MSI",
       "model": "MAG B760M MORTAR II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vcore_mosfet": "75A SPS",
+      "sources": [
+        "https://www.msi.cn/Motherboard/MAG-B760M-MORTAR-II/Overview"
+      ]
     }
   },
   "msi/magz690mmortarwifi": {
@@ -41334,7 +42311,11 @@
       "model": "MAG Z690M MORTAR WIFI",
       "notes": {
         "m2_layout": "1. 在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/MAG-Z690M-MORTAR-WIFI.pdf"
+      ]
     }
   },
   "msi/mpgz690carbonekx": {
@@ -41486,7 +42467,8 @@
       "model": "MPG Z790 EDGE MONSTER HUNTER EDITION",
       "notes": {
         "m2_layout": "在 M2_3 插槽安装 M.2 SATA SSD 时，SATA_1 & SATA_2 不可用。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/prob660macecwifiddr4": {
@@ -41553,7 +42535,8 @@
       "model": "PRO B660M-A CEC WIFI DDR4",
       "notes": {
         "m2_layout": "1. 在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob660macecwifiddr4v2": {
@@ -41613,7 +42596,11 @@
       "pcb_layers": 6,
       "brand": "MSI",
       "model": "PRO B660M-A CEC WIFI DDR4 V2",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-B660M-A-CEC-WIFI-DDR4-V2/Gallery"
+      ]
     }
   },
   "msi/prob660mb": {
@@ -41743,7 +42730,8 @@
       "model": "PRO B660M-VC WIFI DDR4",
       "notes": {
         "m2_layout": "1. 在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob760mawifiddr4ii": {
@@ -41813,7 +42801,14 @@
       "model": "PRO B760M-A WIFI DDR4 II",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "actual_phases": "12+1",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B760M-A-WIFI-DDR4-II/Overview",
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760M-A-WIFI-DDR4-II.pdf"
+      ],
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片"
     }
   },
   "msi/prob760mp": {
@@ -41881,7 +42876,8 @@
       "model": "PRO B760M-P",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA5 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob760pii": {
@@ -41952,7 +42948,12 @@
       "model": "PRO B760-P II",
       "notes": {
         "actual_phases": "同页详细供电图文与营销摘要有不同的标称写法，记录详细供电设计标题，摘要原文亦见证据。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760-P-II.pdf"
+      ]
     }
   },
   "msi/proh610mb": {
@@ -42022,7 +43023,8 @@
       "notes": {
         "m2_layout": "在 M2_1 插槽安装 M.2 SATA SSD 时，SATA5 不可用。",
         "wifi": "规格页未列无线，本型号手册列有无线网卡专用 M.2 插槽（E-key）。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proh610mgwifiddr4": {
@@ -42089,7 +43091,8 @@
       "model": "PRO H610M-G WIFI DDR4",
       "notes": {
         "m2_layout": "1. 在 M2_1 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proh610ms": {
@@ -42150,7 +43153,11 @@
       "pcie3_x1": "1x",
       "brand": "MSI",
       "model": "PRO H610M-S",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-H610M-S/Gallery"
+      ]
     }
   },
   "msi/proh610mswifiddr4": {
@@ -42214,7 +43221,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO H610M-S WIFI DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proz790pddr4": {
@@ -42281,7 +43289,8 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "PRO Z790-P DDR4",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin"
     }
   },
   "msi/proz790vcwifi": {
@@ -42347,7 +43356,12 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "PRO Z790-VC WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/PRO-Z790-VC-WIFI.pdf"
+      ]
     }
   },
   "msi/z790gamingprowifi": {
@@ -42419,7 +43433,12 @@
       "audio_jacks": "5x",
       "brand": "MSI",
       "model": "Z790 GAMING PRO WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/Z790-GAMING-PRO-WIFI.pdf"
+      ]
     }
   },
   "msi/z790projectzero": {
@@ -42486,7 +43505,13 @@
       "model": "Z790 PROJECT ZERO",
       "notes": {
         "form_factor": "背置接口 ATX。"
-      }
+      },
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "VRM 散热片",
+      "sources": [
+        "https://www.msi.cn/Motherboard/Z790-PROJECT-ZERO/Overview"
+      ],
+      "vcore_mosfet": "55A DrMOS"
     }
   },
   "msi/z790s01": {
@@ -42553,7 +43578,12 @@
       "spdif": "后置光纤",
       "brand": "MSI",
       "model": "Z790-S01",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/Z790-S01.pdf"
+      ]
     }
   },
   "msi/prob760mvcwifiddr4": {
@@ -42614,7 +43644,11 @@
       "model": "PRO B760M-VC WIFI DDR4",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "sources": [
+        "https://us.msi.com/Motherboard/PRO-B760M-VC-WIFI-DDR4/Gallery"
+      ]
     }
   },
   "msi/prob760vcwifiii": {
@@ -42681,7 +43715,8 @@
       "model": "PRO B760-VC WIFI II",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA8 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/proh610m12vo": {
@@ -42818,7 +43853,11 @@
       "model": "PRO H610M-A DDR4",
       "notes": {
         "m2_layout": "在 M2_1 插槽安装 M.2 SATA SSD 时，SATA5 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-H610M-A-DDR4/Gallery"
+      ]
     }
   },
   "msi/proh610mcexddr4": {
@@ -42953,7 +43992,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO H610M-G II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proh610mgwifi": {
@@ -43021,7 +44061,8 @@
       "model": "PRO H610M-G WIFI",
       "notes": {
         "m2_layout": "在 M2_2 插槽安装 M.2 SATA SSD 时，SATA7 不可用。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/proh610mswifi": {
@@ -43082,7 +44123,11 @@
       "pcie3_x1": "1x",
       "brand": "MSI",
       "model": "PRO H610M-S WIFI",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-H610M-S-WIFI/Gallery"
+      ]
     }
   },
   "msi/proh610mswifiddr4ii": {
@@ -43146,7 +44191,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO H610M-S WIFI DDR4 II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/z790gamingpluswifi7": {
@@ -43213,7 +44259,12 @@
       "audio_jacks": "6x",
       "brand": "MSI",
       "model": "Z790 GAMING PLUS WIFI7",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "2x 8-pin",
+      "vrm_cooling": "加大型 VRM 散热片",
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/mb/global/Z790-GAMING-PLUS-WIFI7.pdf"
+      ]
     }
   },
   "msi/magz690torpedoekx": {
@@ -43350,7 +44401,8 @@
       "notes": {
         "cpu_support": "共享英文手册仅列 12 代；已查 https://www.msi.com/Motherboard/PRO-B660M-E/support 与 /Specification，未取得本 DDR5 型号新支持表，13、14 代保留为未知。",
         "m2_layout": "M.2 SATA 占用 SATA7。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/b660mbomber": {
@@ -43412,7 +44464,8 @@
       "notes": {
         "cpu_support": "共享英文手册仅列 12 代；已查 https://www.msi.com/Motherboard/B660M-BOMBER/support 与 /Specification，未取得本 DDR5 型号新支持表，13、14 代保留为未知。",
         "m2_layout": "M.2 SATA 占用 SATA7。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin"
     }
   },
   "msi/prob760mvcwifi": {
@@ -43467,7 +44520,8 @@
       "notes": {
         "pcie_layout": "规格书电气带宽为 PCIe 4.0 x16、三条 PCIe 3.0 x1；槽外形待裁定。",
         "pcie_x16_bandwidth": "1 条 PCIe 4.0 x16，其余 3 条为全长插槽，实际只有 PCIe 3.0 x1。"
-      }
+      },
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
     }
   },
   "msi/prob760vcwifigen5bulk": {
@@ -43644,7 +44698,8 @@
       "manual_zh_cn": "https://download.msi.cn/archive/mnu_exe/mb/PROH610M-SWIFIDDR4II_PROH610M-SDDR4II_SChinese.pdf",
       "brand": "MSI",
       "model": "PRO H610M-S DDR4 II",
-      "notes": {}
+      "notes": {},
+      "cpu_power_connectors": "1x 8-pin"
     }
   }
 }

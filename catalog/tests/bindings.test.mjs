@@ -3,7 +3,7 @@ import test from 'node:test'
 import { originalBindings } from './original-bindings.mjs'
 import { buildData, sha } from '../tools/data.mjs'
 import { evidence, identityDigest, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
-import { bindings, candidateBinding, checkLocal, checkPlatform, localPlan, localReceipt } from '../tools/media-bindings.mjs'
+import { bindings, candidateBinding, checkLocal, checkPlatform, keepOverrides, localPlan, localReceipt } from '../tools/media-bindings.mjs'
 import { mediaTargets } from '../tools/media-publish.mjs'
 import { isMediaAdapter } from '../tools/site-snapshot.mjs'
 import { directory, shortcut, tableRow, timelineStop } from '../tools/directory.mjs'
@@ -86,6 +86,22 @@ test('补录参数可单独更正，换图、改编号或改型号仍须重新�
     assert.throws(() => check(text,next,proof,true),/输入不符/)
     assert.throws(() => check(swap(records,d => { delete d[Object.keys(d)[0]] }),next,proof),/输入不符/)
   }
+})
+
+test('凭证之后追加的参数校订沿用现有凭证，旧条目和缺日期的条目仍被拦截', () => {
+  const day = {id:'am4-000001', key:'actual_phases', before:null, after:'6', reviewed:'2026-12-27'}
+  const bytes = edits => JSON.stringify({sha256:'0'.repeat(64),edits},null,2) + '\n'
+  const item = data => ({path:'platforms/am4/overrides.json', bytes:Buffer.byteLength(data), sha256:sha(data)})
+  const keep = (edits,was) => { const data = bytes(edits); return keepOverrides(item(data),was,'2026-12-26',data) }
+  const old = [{...day,reviewed:'2026-12-20'},{...day,key:'hdmi',reviewed:undefined}]
+  const was = item(bytes(old))
+  assert.equal(keep(old,was),was)
+  assert.equal(keep([...old,day],was),was)
+  for (const edits of [[day],[old[1],old[0],day],[{...old[0],after:'8'},old[1],day],[...old,{...day,reviewed:undefined}]])
+    assert.notEqual(keep(edits,was),was)
+  // 四个老平台的凭证早于校订文件，文件里只能有凭证之后的条目。
+  assert.deepEqual(keep([day],undefined),[])
+  assert.notDeepEqual(keep([day,old[0]],undefined),[])
 })
 
 test('增补的文字校订不影响图片收据，改动原有条目仍被拦截', () => {

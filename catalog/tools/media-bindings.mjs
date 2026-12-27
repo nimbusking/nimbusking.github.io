@@ -84,6 +84,15 @@ function keepText({identitySha256, ...item}, was) {
   return was?.identitySha256 ? {...item, identitySha256} : item
 }
 
+// 校订只改参数，不涉及图片。去掉凭证当天及之后的条目，余下部分须与当时的文件逐字节一致。
+// 凭证早于校订文件时，文件中只能有这类条目。
+export function keepOverrides(item, was, issued, bytes = regular(item.path)) {
+  const data = JSON.parse(bytes)
+  const edits = data.edits.filter(e => !(/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed) && e.reviewed >= issued))
+  if (!was) return edits.length ? item : []
+  return sha(JSON.stringify({...data, edits}, null, 2) + '\n') === was.sha256 ? was : item
+}
+
 export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
   const current = localPlan(reg, slug, parent, fresh ? toolDigest() : plan.toolSha256)
   if (!fresh && digest(plan) === preAudit[slug]) {
@@ -91,6 +100,8 @@ export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
     if (slug === 'lga1851') current.inputs = current.inputs.filter(i => i.path !== path)
     else current.inputs = current.inputs.map(i => i.path === path ? originalOverrideInput(i) : i)
   }
+  if (!fresh) current.inputs = current.inputs.flatMap(item => item.path === 'platforms/' + slug + '/overrides.json'
+    ? keepOverrides(item, plan.inputs.find(i => i.path === item.path), receipt.verifiedAtUtc.slice(0,10)) : item)
   if (!fresh) current.inputs = current.inputs.map(item => keepText(item, plan.inputs.find(i => i.path === item.path)))
   assert.deepEqual(plan, current, '本机图集计划与输入不符')
   const { times, verifiedAtUtc } = receipt

@@ -3,6 +3,7 @@
     "asrock": [
       "asrock.com",
       "download.asrock.com",
+      "pg.asrock.com",
       "www.asrock.com",
       "www.asrockchina.com.cn"
     ],
@@ -22,6 +23,7 @@
       "campaign.ecs.com.tw"
     ],
     "galaxy": [
+      "file2.szgalaxy.com",
       "www.szgalaxy.com"
     ],
     "gigabyte": [
@@ -29,21 +31,25 @@
       "www.gigabyte.com"
     ],
     "jingyue": [
+      "jginyue.com",
       "www.jginyue.com.cn"
     ],
     "maxsun": [
+      "download.maxsun.com.cn:8443",
       "www.maxsun.com",
       "www.maxsun.com.cn"
     ],
     "msi": [
       "download-2.msi.com",
       "download.msi.cn",
+      "storage-asset.msi.com",
       "us.msi.com",
       "www.msi.cn",
       "www.msi.com"
     ],
     "nzxt": [
       "cdn-g.nzxt.com",
+      "nzxt.com",
       "support.nzxt.com"
     ],
     "onda": [
@@ -78,17 +84,20 @@
       "www.biostar-europe.com"
     ],
     "colorful": [
+      "test.colorful.cn",
       "www.colorful.cn",
       "www.colorfulgroup.com"
     ],
     "ecs": [
-      "campaign.ecs.com.tw"
+      "campaign.ecs.com.tw",
+      "www.ecs.com.tw"
     ],
     "erying": [
       "33095899.s21i.faiusr.com",
       "www.erying.cc"
     ],
     "galaxy": [
+      "file2.szgalaxy.com",
       "www.szgalaxy.com"
     ],
     "gigabyte": [
@@ -98,9 +107,11 @@
     "jingyue": [
       "jginyue.com",
       "jginyue.com.cn",
-      "www.jginyue.com"
+      "www.jginyue.com",
+      "www.jginyue.com.cn"
     ],
     "maxsun": [
+      "www.maxsun.com",
       "www.maxsun.com.cn"
     ],
     "msi": [

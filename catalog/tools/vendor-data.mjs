@@ -13,7 +13,7 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
   const aliases = { brands: {}, forms, series }
   const boards = [], seen = new Set(), inputs = {}
   const references = { product_page: '厂商资料', manual_en: '英文手册', manual_zh_cn: '简体中文手册' }
-  const overrides = processors ? {edits:[]} : get('overrides')
+  const overrides = get('overrides')
   const edits = Map.groupBy(overrides.edits, e => e.id)
   const keys = new Map(fields.map(f => [f.key, f]))
   assert.equal(keys.size, processors ? 69 : 64)
@@ -72,8 +72,8 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
       const board = { id, row: serial, raw, notes: annotations, links, issues: {}, ...(sources.length && { sources }) }
       const effective = { ...raw }
       for (const e of edits.get(id) ?? []) {
-        safe(e.evidence, [...vendor.hosts, ...evidenceHosts[slug]])
-        applyReviewed(board, keys.get(e.key), e, verify)
+        safe(e.evidence, [...vendor.hosts, ...(evidenceHosts[slug] ?? [])])
+        applyReviewed(board, keys.get(e.key), e, verify, false, http)
         if (!links[e.key]) effective[e.key] = e.after
       }
       edits.delete(id)
@@ -115,6 +115,6 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
   const source = { attribution: '厂商公开规格与手册', asOf, kind: 'vendor',
     sha256: sha(JSON.stringify({ inputs, identities, catalog, fields })) }
   assert.equal(edits.size, 0, '校订身份不符')
-  if (!processors) assert.equal(overrides.sha256, source.sha256, '校订与品牌资料版本不匹配')
+  assert.equal(overrides.sha256, source.sha256, '校订与品牌资料版本不匹配')
   return { schemaVersion: 1, platform: slug, name, source, aliases, fields, hosts, boards }
 }

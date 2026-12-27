@@ -35,6 +35,7 @@
     "model": "H810 Gaming",
     "notes": {
       "actual_phases": "厂商评测默认 PL1 100W、PL2 150W。"
-    }
+    },
+    "vrm_cooling": "VRM 散热片"
   }
 ]

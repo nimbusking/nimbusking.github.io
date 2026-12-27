@@ -80,7 +80,7 @@ const hits = {A:[250,139], R1000:[353,129], R2000:[450,99], R2000G:[422,131],
 
 test('AM4 九个系列按固定顺序筛选和分享，未确认单独计数',()=>{
   assert.equal(boards.boards.length,795)
-  assert.equal(ryzen.displayFields.length,60)
+  assert.equal(ryzen.displayFields.length,63)
   assert(gzipSync(am4).length <= 400000 && !ryzen.hasMedia)
   assert.deepEqual(ryzen.options.processor,Object.keys(hits))
   for (const [key,[hit,extra]] of Object.entries(hits)) {
@@ -141,13 +141,13 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
 })
 
 const pinned = {
-  lga1151:'3593411b51a3a4f5b8c44119399ba9ff2924c5c9603d69be02d9004e81e5932d',
-  am4:'b5912cbb1918e91dd1ea6aa9105e90ca2b816a9194be1c4600ba11f2c9762fd2',
-  lga1200:'ed83897ffefe176773cf2ccc4354f03a543f33ba132873490b70c49baf9806b5',
-  'lga1151-300':'baab058a800213ad5e84322404804c79a185719f47541fd6bcc89ba855fa8fc3',
+  lga1151:'a1b1f464a5a262c13fcaeb24f10af43c3cc9ce792e034a63d6db68c29e908358',
+  am4:'efd7a324a60f667edfde747157135b3f6de2d0b0ec4d9188c877f8794e5e7f99',
+  lga1200:'b169d303ed4c04bfcb3b8afa3b6bbdb4bbbeb798a9839a977ff2cb25986063a3',
+  'lga1151-300':'955873f151f224a1211f69626fc55059572fd50520dd492b30a79bfc1cf341d0',
   lga1700:'156c9bbf9e3fdb7f4286b24184dd522124492fb958b339318e0cdb426195bc61',
   am5:'ecd292a782c304008b1a8aa427b4c7eb4692acbd847c0724df921f454ee52c5e',
-  lga1851:'42d9b797e59f29d5050c3f88d73e7b838d7788c90fefc17a7a99718d73eef44c'
+  lga1851:'c645b1ea28ddf1c5c7cbd28fceab51ad090af94221e7dcbaf050b82e9ba755ea'
 }
 test('七个平台公开数据哈希与三平台收据输入',()=>{
   const inputs = []
@@ -165,7 +165,7 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     const binding = originalBindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
-  assert.equal(sha(JSON.stringify(inputs)),'9890bceffe0671022d62394f250b0b84ee296d25d01fb33a739a23b0ac552aa8')
+  assert.equal(sha(JSON.stringify(inputs)),'cb5b9980d3bc59b66bdaa1c2fe8077bfa9282c1626ec176162f7056a46294346')
 })
 
 test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {
@@ -183,18 +183,29 @@ test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {
 })
 
 test('300 系按全平台资料隐藏空字段，忽略旧分享列，保留零值、链接和批注', () => {
-  const keys = ['tier','pwm_controller','actual_phases','virtual_phases','vcore_phases',
-    'vccgt_phases','vcore_mosfet','vccgt_mosfet','usb_19pin_right_angle','bclk_generator']
+  const keys = ['tier','pwm_controller','virtual_phases','vcore_phases','vccgt_phases','vccgt_mosfet','usb_19pin_right_angle','bclk_generator']
   assert.deepEqual(api.omitted.map(f => f.key), keys)
   assert.equal(data.fields.length, 69)
-  assert.equal(api.displayFields.length, 59)
+  assert.equal(api.displayFields.length, 61)
   assert.deepEqual(decode('cols=chipset,' + keys.join(',')).cols, ['brand','model','chipset'])
   const boards = structuredClone(data.boards.slice(0, 2))
-  boards[1].raw.actual_phases = 0
+  boards[1].raw.virtual_phases = 0
   boards[1].links.tier = {url:'https://example.org/', source:'厂商'}
   boards[1].notes.pwm_controller = [{text:'待核对', cell:'L6'}]
   for (const b of boards) b.raw.pcb_layers = null
   const sample = engine({...data, boards})
   for (const key of keys.slice(0, 3)) assert(sample.fields.has(key))
   assert(!sample.fields.has('pcb_layers') && !sample.options.pcbMin)
+})
+
+test('老平台补录的供电参数会显示，不列入未提供的参数', () => {
+  for (const key of ['lga1151','lga1151-300','lga1200','am4']) {
+    const d = JSON.parse(buildData(key)), api = engine(d)
+    for (const b of d.boards) for (const k of Object.keys(b.edits ?? {}))
+      assert(api.fields.has(k) && !api.omitted.some(f => f.key === k), key + ' ' + k)
+    assert.equal(api.fields.get('actual_phases').label, '供电相数（厂商标称）')
+    assert(d.boards.filter(b => val(b,'actual_phases') !== null).length > 200)
+  }
+  const d = JSON.parse(buildData('lga1151'))
+  assert.equal(val(d.boards.find(b => b.id === 'lga1151-000093'),'actual_phases'),'10')
 })

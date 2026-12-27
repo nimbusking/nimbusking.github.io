@@ -43,7 +43,8 @@
       "rear_usb_c": "雷电 4 Type-C 40Gbps，与 USB4 共用。",
       "m2_layout": "另有 SlimSAS 8i 接口，可接两路 U.2。",
       "vga": "官方明确此接口仅限 X14SAE-F，本款为 X14SAE。"
-    }
+    },
+    "actual_phases": "5"
   },
   {
     "product_page": "https://www.supermicro.com/en/products/motherboard/C9Z890-MW",
@@ -89,7 +90,8 @@
     "notes": {
       "cpu_support": "支持最高 125W TDP 的处理器。",
       "rear_usb_c": "雷电 4 Type-C 40Gbps，与 USB4 共用。"
-    }
+    },
+    "actual_phases": "5"
   },
   {
     "product_page": "https://www.supermicro.com/en/products/motherboard/C9B860-MW",
@@ -135,7 +137,8 @@
     "notes": {
       "cpu_support": "支持最高 125W TDP 的处理器。",
       "rear_usb_c": "雷电 4 Type-C 40Gbps，与 USB4 共用。"
-    }
+    },
+    "actual_phases": "5"
   },
   {
     "product_page": "https://www.supermicro.com/en/products/motherboard/C9Q870-M",
@@ -182,6 +185,7 @@
       "cpu_support": "支持最高 125W TDP 的处理器。",
       "rear_usb_c": "雷电 4 Type-C 40Gbps，与 USB4 共用。",
       "wifi": "手册标注本款无无线模块（N/A）。板上可见 M.2-E1 空插槽，官方未说明可用。"
-    }
+    },
+    "actual_phases": "5"
   }
 ]

@@ -29,7 +29,8 @@
     "model": "星曜Z890星辉 Wi-Fi",
     "notes": {
       "rear_usb_c": "后置 Type-C 20Gbps。"
-    }
+    },
+    "cpu_power_connectors": "2x 8-pin"
   },
   {
     "product_page": "https://www.szgalaxy.com/goods/detail?id=659337569951158272",
@@ -61,7 +62,8 @@
     "model": "星曜Z890曜夜 Wi-Fi",
     "notes": {
       "rear_usb_c": "后置 Type-C 20Gbps。"
-    }
+    },
+    "cpu_power_connectors": "2x 8-pin"
   },
   {
     "product_page": "https://www.szgalaxy.com/goods/detail?id=700672245781106688",
@@ -92,7 +94,8 @@
     "model": "联盟B860M Wi-Fi 黑武士",
     "notes": {
       "rear_usb_c": "后置 Type-C 10Gbps。"
-    }
+    },
+    "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
   },
   {
     "product_page": "https://www.szgalaxy.com/goods/detail?id=832559655589908480",
@@ -123,6 +126,7 @@
     "model": "联盟B860M Wi-Fi 黑武士 V2",
     "notes": {
       "rear_usb_c": "后置 Type-C 10Gbps。"
-    }
+    },
+    "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
   }
 ]

@@ -2,11 +2,11 @@ import assert from 'node:assert/strict'
 
 // Keep the source value and the link label separate from the destination.
 // Evidence can point to a different copy of a manual than the public link.
-export function applyReviewed(b, field, e, checkLink, supersedes = false) {
+export function applyReviewed(b, field, e, checkLink, supersedes = false, http = []) {
   const { key, before, after, reason, evidence } = e
   assert(field && field.key === key && b.id === e.id)
   assert(/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed) && e.confidence === 'confirmed')
-  assert(reason.trim() && evidence.startsWith('https://'))
+  assert(reason.trim() && (evidence.startsWith('https://') || http.includes(new URL(evidence).hostname)))
   const replacesLink = Object.hasOwn(e, 'link')
   if (replacesLink) {
     assert(field.role === 'reference' && b.links[key] && e.type === 'error', '只能替换已有资料链接')
