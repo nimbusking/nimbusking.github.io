@@ -1,3 +1,8 @@
+// 厂商自己起的芯片组名称。数据、筛选和分享链接仍用原名，只在显示时注明。
+const vendorChips = ['H311', 'H100']
+export const vendorChip = (x: unknown) => vendorChips.includes(x as string)
+export const chipName = (x: string) => vendorChip(x) ? x + '（厂商命名）' : x
+
 type Platform = {
   vendor:string; socket:string; released:string; cpu:string; memory:string; unit:string
   tiers:string[][]; profile?:string; workbook?:boolean; local?:boolean
@@ -8,8 +13,8 @@ export const info: Record<string,Platform> = {
     vendor:'Intel', socket:'LGA1151（100 / 200 系）', released:'2015-08', cpu:'酷睿 6 / 7 代', memory:'DDR3 / DDR3L / DDR4', unit:'款',
     tiers:[['Z170','Z270'],['B150','B250','H170','H270'],['H110','H100'],['Q170','Q270','C232','C236']],
     processors:{6:'6 代',7:'7 代',8:'8 代',9:'9 代'}, asOf:'2026-12-26', http:['www.onda.cn'],
-    notice:'本页是 100/200 系，主要适用 6、7 代。8、9 代主板见 ',
-    related:{slug:'lga1151-300',label:'300 系页面',suffix:'两组主板的处理器通常不通用。少数厂商标明本板扩展支持 8、9 代，以单板处理器一栏为准。'}
+    notice:'这里主要是 6、7 代酷睿的主板。用 8、9 代请看 ',
+    related:{slug:'lga1151-300',label:'300 系那一页',suffix:'；本页也有少数主板，厂商标明支持 8、9 代，以“处理器”一栏为准。'}
   },
   am4: {
     vendor:'AMD', socket:'AM4', released:'2017-03', cpu:'锐龙 1000 至 5000 / A 系列', memory:'DDR4', unit:'款',
@@ -23,8 +28,8 @@ export const info: Record<string,Platform> = {
     vendor:'Intel', socket:'LGA1151（300 系）', released:'2017-10', cpu:'酷睿 8 / 9 代', memory:'DDR3 / DDR3L / DDR4', unit:'款',
     tiers:[['Z370','Z390'],['B360','B365','H370'],['H310','H310C','H311'],['C242','C246','Q370']],
     processors:{6:'6 代',7:'7 代',8:'8 代',9:'9 代'}, asOf:'2026-12-25', http:['www.onda.cn'],
-    related:{slug:'lga1151',label:'100/200 系页面'},
-    notice:'本页是 300 系，适用 8、9 代，与 100/200 系主板的处理器通常不通用，以单板支持列表为准。6、7 代主板见 '
+    notice:'这里主要是 8、9 代酷睿的主板。有些主板厂商标明 6 到 9 代都支持，用 6、7 代的也可以在这页找，以“处理器”一栏为准。另见 ',
+    related:{slug:'lga1151',label:'100/200 系页面',suffix:'。'}
   },
   lga1200: {
     vendor:'Intel', socket:'LGA1200', released:'2020-05', cpu:'酷睿 10 / 11 代', memory:'DDR4', unit:'款',

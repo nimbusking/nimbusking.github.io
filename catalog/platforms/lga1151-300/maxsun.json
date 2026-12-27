@@ -1202,7 +1202,7 @@
     "usb2_9pin": "1x",
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。"
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [],
     "core": {
@@ -1261,7 +1261,7 @@
     "usb_19pin": "1x",
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "支持 6、7 代及部分 8 代处理器，暂不支持 8 代 i7，不支持 9 代。"
     },
     "sources": [],
@@ -1322,7 +1322,7 @@
     "usb_19pin": "1x",
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "rear_usb_total": "另有一个 COM 接口。"
     },
     "sources": [],
@@ -1383,7 +1383,7 @@
     "board_size": "220 × 185 mm",
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "8 代暂不支持 i7；厂商写明支持 9 代 R0 步进，需 BIOS G1.2L。"
     },
     "sources": [
@@ -1442,7 +1442,7 @@
     "audio_jacks": "3x",
     "pcie_x16_generations": "1× PCIe 3.0",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "支持 6、7 代和部分 8 代处理器，暂不支持 8 代 i7。"
     },
     "sources": [],
@@ -1507,7 +1507,7 @@
     "audio_jacks": "3x",
     "pcie_x16_generations": "1× PCIe 3.0",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "8 代暂不支持 i7；厂商写明支持 9 代 R0 步进，需 BIOS G1.5L。"
     },
     "sources": [

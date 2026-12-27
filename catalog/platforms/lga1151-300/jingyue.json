@@ -187,7 +187,7 @@
     "rear_usb_a_480m": 2,
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "rear_usb_total": "另有 PS/2 键鼠接口。"
     },
     "sources": [],
@@ -253,7 +253,7 @@
     "rear_usb_a_480m": 4,
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 和 E-2XXX 需使用专用 BIOS。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。"
     },
@@ -312,7 +312,8 @@
     "usb_19pin": "1x",
     "notes": {
       "cpu_support": "支持 6 至 9 代。E3-V5/V6、E21XX 和 E22XX 需使用对应的专用 BIOS。",
-      "fan_headers": "4 针和 3 针各一个。"
+      "fan_headers": "4 针和 3 针各一个。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [],
     "core": {
@@ -366,7 +367,7 @@
     "usb2_9pin": "1x",
     "usb_19pin": "1x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 和 E-2XXX 需使用专用 BIOS。",
       "m2_layout": "厂商标为 NVMe 协议 2.0，未注明 PCIe 带宽。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
@@ -429,7 +430,7 @@
     "usb2_9pin": "1x",
     "usb_19pin": "1x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
     },
@@ -491,7 +492,7 @@
     "usb2_9pin": "1x",
     "usb_19pin": "1x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
     },
@@ -550,7 +551,7 @@
     "usb2_9pin": "1x",
     "usb_19pin": "1x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
     },
@@ -614,7 +615,7 @@
     "rear_usb_a_480m": 4,
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 和 E-2XXX 需使用专用 BIOS。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
@@ -670,7 +671,7 @@
     "usb_c_video": 0,
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 和 E-2XXX 需使用专用 BIOS。"
     },
     "sources": [],
@@ -727,7 +728,7 @@
     "usb_19pin": "1x",
     "rear_usb_total": "2× USB 3.0 + 4× USB 2.0（形态未注明）",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "fan_headers": "1 个 4 针，2 个 3 针。"
     },
     "sources": [],
@@ -785,7 +786,7 @@
     "rear_usb_a_480m": 4,
     "rear_usb_c": "X",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 需使用专用 BIOS。",
       "fan_headers": "1 个 4 针，2 个 3 针。",
       "rear_usb_total": "另有 PS/2 键鼠接口。"
@@ -850,7 +851,7 @@
     "rear_usb_a_480m": 4,
     "audio_jacks": "3x",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E-2XXX 需使用专用 BIOS。",
       "fan_headers": "1 个 4 针，1 个 3 针。",
       "rear_usb_total": "另有 PS/2 键鼠接口。"
@@ -909,7 +910,7 @@
     "usb_19pin": "1x",
     "rear_usb_total": "2× USB 3.0 + 4× USB 2.0（形态未注明）",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "m2_layout": "NVMe 和 SATA 模式自动切换。",
       "fan_headers": "1 个 4 针，1 个 3 针。"
     },
@@ -965,7 +966,7 @@
     "audio_jacks": "3x",
     "form_factor": "M-ATX",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5 需使用专用 BIOS。修复时间问题的 BIOS 不支持至强 E3。",
       "rear_usb_total": "另有 1 个后置 COM 接口。"
     },
@@ -1026,7 +1027,7 @@
     "rear_usb_c": "X",
     "rear_usb_total": "6A0C",
     "notes": {
-      "chipset": "H311 为厂商标称。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。",
       "cpu_support": "至强 E3 V5/V6 和 E-2XXX 需使用专用 BIOS。",
       "pcie_x16_bandwidth": "物理 x16 插槽仅提供 x8 带宽。",
       "m2_layout": "NVMe 和 SATA 模式通过跳帽切换。",

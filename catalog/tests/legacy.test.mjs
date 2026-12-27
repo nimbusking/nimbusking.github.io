@@ -141,10 +141,10 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
 })
 
 const pinned = {
-  lga1151:'95a98e7f8e5b4d800054a3de11cc7304db0ed3deab4aa005fcf7186a3959f304',
+  lga1151:'26866384768895ec9b734c30194bb637c5cb383bbac419143bebcb75c92059ed',
   am4:'7543bb5bdf27c7124fcc13cedeeb5bfad0905935bf0757d842d38eb278c18046',
   lga1200:'5e8c652f50a6b78f1e9560a145a62de9d738ff9fc5e4b92eaeec1c9221025fb1',
-  'lga1151-300':'ea998a6ae91e13f7a170921eb60f99b58c0fea4cf959ed2fee21f3d2f065e031',
+  'lga1151-300':'1b8d00de1b8fab51216064b610a4b41099b7913f9cb5ec8bdee4b404f8647284',
   lga1700:'d08b9c6b23367d4e6f796380d8dbbee9d5e2d9a42505c7240d2fc6ec92770199',
   am5:'177887cbb07c5bee1d3b56bd7fcf6095d9b709395da2224dd747dd697a1d4f8d',
   lga1851:'2e5ee1f313205b28e06b0be340b55f450b693ac458e75f1e28db4395c5921a71'
@@ -166,6 +166,24 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
   assert.equal(sha(JSON.stringify(inputs)),'dce7762a999644edd88d30c2e3893eb6d5e34dd94479b35d5c111b0c439697b5')
+})
+
+test('H311、H100 注明是厂商命名，旧链接、搜索和 H310C 不受影响', () => {
+  for (const [key, chip, count] of [['lga1151-300','H311',21],['lga1151','H100',4]]) {
+    const d = JSON.parse(buildData(key)), api = engine(d), name = chip + '（厂商命名）'
+    const {result} = api.query(api.decode(new URLSearchParams('chipset=' + chip),'',assert.fail))
+    assert.equal(result.length, count)
+    assert.equal(api.label('chipset',chip), name)
+    for (const b of result) {
+      assert.equal(b.raw.chipset, chip)
+      assert.equal(show(b,'chipset'), name)
+      assert.deepEqual(b.notes.chipset.map(n => n.text), ['厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。'])
+    }
+    assert(csv(result, [api.fields.get('chipset')], d.source).includes(name))
+    const found = api.query(api.decode(new URLSearchParams('q=' + chip),'',assert.fail)).result
+    assert(result.every(b => found.includes(b)))
+  }
+  assert.equal(api.label('chipset','H310C'), 'H310C')
 })
 
 test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {

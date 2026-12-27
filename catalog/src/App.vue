@@ -310,7 +310,7 @@ function download() {
     </button>
   </header>
   <p v-if="config.notice && state.view === 'list'" class="mb-hint">
-    {{ config.notice }}<template v-if="config.related"><a :href="`/motherboard/${config.related.slug}/`">{{ config.related.label }}</a>。{{ config.related.suffix }}</template>
+    {{ config.notice }}<template v-if="config.related"><a :href="`/motherboard/${config.related.slug}/`">{{ config.related.label }}</a>{{ config.related.suffix }}</template>
   </p>
   <slot name="profiles" :state="state" />
   <div v-if="mediaIssue" role="status" class="mb-alert">

@@ -1,5 +1,5 @@
 import {validateAdded} from "./added.ts"
-import { info } from './platforms.ts'
+import { chipName, info, vendorChip } from './platforms.ts'
 import backConnectIds from './back-connect.json' with { type: 'json' }
 import { evidenceHosts, lga1700LinkHosts } from './review-hosts.ts'
 import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
@@ -262,6 +262,7 @@ export function val(b: Board, k: string) {
     return b.raw[k] ?? (k === 'manual_en' ? '英文手册' : k === 'manual_zh_cn' ? '简体中文手册' : '查看资料')
   if (edit) return edit.value
   const parts = b.runs?.[k]
+  if (k === 'chipset' && vendorChip(b.raw[k])) return chipName(String(b.raw[k]))
   return parts ? effectiveText(parts) : b.raw[k]
 }
 export const supplements = (b: Board, key: string | null) =>
@@ -507,6 +508,7 @@ export function engine(data: Data) {
     if (!['lan', 'pcie5'].includes(k) && (processors || ['form','memory','slots'].includes(k)) && x === 'unknown') return '未确认'
     switch (k) {
       case 'processor': return processors![x]
+      case 'chipset': return chipName(x)
       case 'brand':
         return data.aliases.brands[x]
       case 'wifi':

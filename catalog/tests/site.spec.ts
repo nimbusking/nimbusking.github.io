@@ -778,7 +778,7 @@ for (const slug of ['lga1151-300','lga1200','am4'].filter(k => modes[k] === 'app
 test('300 系处理器多选、未确认、分享、对比和导出', async ({page}) => {
   await page.goto(legacy+'?v=1&gallery=1')
   const app = page.locator('#mb-catalog')
-  await expect(app).toContainText('与 100/200 系主板的处理器通常不通用')
+  await expect(app).toContainText('用 6、7 代的也可以在这页找，以“处理器”一栏为准。')
   await entry(app,'lga1151-300')
   const processor = (n:number) => app.locator('[data-filter="processor-'+n+'"]')
   await processor(9).click()
@@ -882,7 +882,7 @@ test('两组 LGA1151 提示互链', async ({page})=>{
   const app = page.locator('#mb-catalog')
   await app.getByRole('link',{name:'100/200 系页面'}).click()
   await expect(page).toHaveURL('/motherboard/lga1151/')
-  await app.getByRole('link',{name:'300 系页面'}).click()
+  await app.getByRole('link',{name:'300 系那一页'}).click()
   await expect(page).toHaveURL(legacy)
 })
 
@@ -891,7 +891,7 @@ for (const width of [360,768,1440]) test('100 / 200 系列表与详情 '+width, 
   const app = page.locator('#mb-catalog')
   await page.goto('/motherboard/lga1151/?v=1&gallery=1')
   await expect(app).toContainText('收录 834 款')
-  await expect(app).toContainText('少数厂商标明本板扩展支持 8、9 代')
+  await expect(app).toContainText('本页也有少数主板，厂商标明支持 8、9 代，以“处理器”一栏为准。')
   await entry(app,'lga1151')
   const expand = app.locator('.mb-collapse')
   // 主题淡入期间按钮仍是隐藏状态，先等搜索框可见再判断。

@@ -1,4 +1,4 @@
-import { info } from '../src/platforms.ts'
+import { chipName, info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import { engine, project } from '../src/catalog.ts'
 import { platforms } from './data.mjs'
@@ -57,7 +57,7 @@ function parts(data) {
   return {
     ...p,
     title:'<div class="mb-name" role="heading" aria-level="2"><a href="/motherboard/' + slug + '/">' + p.vendor + ' ' + p.socket + '</a></div>',
-    tiers:p.tiers.map(list => list.map(chipset => shortcut(data, { ...cpu, chipset }, chipset))),
+    tiers:p.tiers.map(list => list.map(chipset => shortcut(data, { ...cpu, chipset }, chipName(chipset)))),
     count:'<b>' + boards.length + '</b> ' + p.unit,
     gallery:data.boards.some(b => b.media) ? shortcut(data, { ...cpu, gallery:'1', ...pictured(data) }, '看图片') : '',
     cpus:extra.length ? '<div class="mb-cpus"><span>接线因处理器而异，按型号看</span>' + extra.join('') + '</div>' : '',

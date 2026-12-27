@@ -29,7 +29,8 @@
     "rear_usb_a_10g": 0,
     "notes": {
       "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
-      "m2_layout": "PCIe 与 SATA 模式通过开关切换。"
+      "m2_layout": "PCIe 与 SATA 模式通过开关切换。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [
       "http://www.onda.cn/MotherBoard_Supports.aspx?id=491"
@@ -85,7 +86,8 @@
     "rear_usb_a_480m": 4,
     "rear_usb_a_10g": 0,
     "notes": {
-      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。"
+      "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [
       "http://www.onda.cn/MotherBoard_Supports.aspx?id=542"
@@ -141,7 +143,8 @@
     "rear_usb_a_10g": 0,
     "notes": {
       "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
-      "m2_layout": "PCIe 与 SATA 模式通过开关切换。"
+      "m2_layout": "PCIe 与 SATA 模式通过开关切换。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [
       "http://www.onda.cn/MotherBoard_Supports.aspx?id=782"
@@ -258,7 +261,8 @@
     "rear_usb_a_10g": 0,
     "notes": {
       "cpu_support": "第 8、9 代为昂达针对本板标明的扩展支持。",
-      "m2_layout": "随板上芯片组不同可能为 PCIe 2.0 x4，SATA 模式支持自动识别或跳线选择。"
+      "m2_layout": "随板上芯片组不同可能为 PCIe 2.0 x4，SATA 模式支持自动识别或跳线选择。",
+      "chipset": "厂商自己的叫法，不是英特尔官方型号。实际用的芯片组以实物为准。"
     },
     "sources": [
       "http://www.onda.cn/MotherBoard_Supports.aspx?id=496"
