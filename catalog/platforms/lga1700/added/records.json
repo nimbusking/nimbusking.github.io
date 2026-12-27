@@ -1365,6 +1365,9 @@
       "manual_en": "https://download.asrock.com/Manual/Q670M%20vPro.pdf",
       "displayport": "1x DP",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16\nPCIEX1_1 [芯片组] PCIe 4.0 x1\nPCIEX1_2 [芯片组] PCIe 4.0 x1",
       "brand": "ASRock",
       "model": "Q670M vPro",
       "notes": {}
@@ -1730,7 +1733,9 @@
       "": 504
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4"
+      }
     },
     "values": {
       "form_factor": "E-ATX",
@@ -1763,6 +1768,9 @@
       "product_page": "https://www.asrockchina.com.cn/mb/Intel/Z690%20AQUA/index.cn.asp",
       "hdmi": "1x HDMI",
       "audio_jacks": "5x",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE3 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE4 PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "Z690 AQUA",
       "notes": {
@@ -1796,7 +1804,9 @@
       "": 505
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4"
+      }
     },
     "values": {
       "form_factor": "ATX",
@@ -1825,6 +1835,9 @@
       "product_page": "https://asrock.com/mb/intel/Z690%20Taichi%20Razer%20Edition/Specification.asp",
       "hdmi": "1x HDMI",
       "audio_jacks": "5x",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE4 PCIe 4.0 x16（x4）\nPCIe 3.0 x1",
       "brand": "ASRock",
       "model": "Z690 Taichi Razer Edition",
       "notes": {
@@ -1858,7 +1871,9 @@
       "": 506
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
+      }
     },
     "values": {
       "form_factor": "E-ATX",
@@ -1894,6 +1909,9 @@
       "manual_en": "https://download.asrock.com/Manual/Z790%20Taichi.pdf",
       "product_page": "https://www.asrock.com/mb/Intel/Z790%20Taichi/",
       "hdmi": "1x HDMI",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x0 / x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE3 [芯片组] PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "Z790 Taichi",
       "notes": {
@@ -1927,7 +1945,9 @@
       "": 507
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
+      }
     },
     "values": {
       "form_factor": "E-ATX",
@@ -1963,6 +1983,9 @@
       "manual_en": "https://download.asrock.com/Manual/Z790%20Taichi%20Lite.pdf",
       "product_page": "https://asrock.com/mb/overview.asp?Model=Z790+Taichi+Lite",
       "hdmi": "1x HDMI",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x0 / x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE3 [芯片组] PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "Z790 Taichi Lite",
       "notes": {
@@ -1996,7 +2019,9 @@
       "": 508
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4"
+      }
     },
     "values": {
       "form_factor": "E-ATX",
@@ -2029,6 +2054,9 @@
       "product_page": "https://asrock.com/mb/Intel/Z690%20AQUA%20OC/Specification.asp",
       "hdmi": "1x HDMI",
       "audio_jacks": "5x",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16/x0/x0 或 x8/x8/x0 或 x8/x8/x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE3 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE4 PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "Z690 AQUA OC",
       "notes": {
@@ -3920,7 +3948,9 @@
       "": 537
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
+      }
     },
     "values": {
       "cpu_support": "12 代、13 代、14 代",
@@ -3944,6 +3974,9 @@
       "actual_phases": "18+1",
       "product_page": "https://www.colorfulgroup.com/en/home/product?mid=84&id=955",
       "pcie_x16_count": "2x",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x0",
+      "pcie_layout": "PCIe 4.0 x16（x16 或 x8/x8）\nPCIe 4.0 x16（x16 或 x8/x8）\nPCIe 3.0 x4\nPCIe 3.0 x1\nPCIe 3.0 x1",
       "brand": "Colorful",
       "model": "iGame Z690D5 ULTRA V20",
       "notes": {
@@ -4001,6 +4034,9 @@
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 2,
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Colorful",
       "model": "BATTLE-AX B660M-D V20",
       "notes": {}
@@ -4295,6 +4331,9 @@
       "pcie_x16_count": "1x",
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Colorful",
       "model": "BATTLE-AX B660M-D PRO V20",
       "notes": {
@@ -4345,6 +4384,9 @@
       "pcie_x16_count": "1x",
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Colorful",
       "model": "BATTLE-AX B660M-HD DELUXE V20",
       "notes": {
@@ -11438,7 +11480,9 @@
       "": 656
     },
     "displayNotes": {
-      "": {}
+      "": {
+        "pcie_x16_bandwidth": "插槽规格：PCIe 5.0 x16（x16） / PCIe 4.0 x16（实际带宽未注明）"
+      }
     },
     "values": {
       "chipset": "Z790",
@@ -11460,10 +11504,11 @@
       "rear_usb_a_10g": 0,
       "rear_usb_a_5g": 4,
       "rear_usb_a_480m": 4,
-      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x4\nPCIe 3.0 x1\nPCIe 3.0 x1",
       "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
       "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "displayport": "1x DP",
+      "pcie_x16_bandwidth": "x16 / 未注明",
       "brand": "Maxsun",
       "model": "MS-Terminator Z790-A",
       "notes": {
@@ -11507,8 +11552,8 @@
       "form_factor": "M-ATX",
       "sata_count": "4x",
       "pcie_x16_count": "1x",
-      "pcie_x16_bandwidth": "x4",
-      "pcie_layout": "PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4",
       "pcie_x16_generations": "1x PCIe 4.0",
       "rear_usb_total": "8A0C",
       "rear_usb_c": "X",
@@ -11732,8 +11777,8 @@
       "sata_count": "4x",
       "m2_count": "3x",
       "pcie_x16_count": "1x",
-      "pcie_x16_bandwidth": "x1",
-      "pcie_layout": "PCIe 5.0 x16（x1）",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4\nPCIe 3.0 x1",
       "pcie_x16_generations": "1x PCIe 5.0",
       "audio_codec_dac": "Realtek ALC897",
       "ethernet": "1x 2.5GbE",
@@ -12291,8 +12336,8 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_x16_bandwidth": "x4",
-      "pcie_layout": "PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4",
       "pcie_x16_generations": "1x PCIe 4.0",
       "ethernet": "1x 2.5GbE",
       "wifi": "Wi-Fi 6E AX211",
@@ -12347,8 +12392,8 @@
       "sata_count": "4x",
       "m2_count": "3x",
       "pcie_x16_count": "1x",
-      "pcie_x16_bandwidth": "x1",
-      "pcie_layout": "PCIe 4.0 x16（x1）",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4\nPCIe 3.0 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "audio_codec_dac": "Realtek ALC897",
       "actual_phases": "8+1+1",
@@ -13416,8 +13461,10 @@
       "rear_usb_a_10g": 0,
       "rear_usb_a_5g": 2,
       "rear_usb_a_480m": 3,
-      "pcie_layout": "PCIe x16（代际及电气带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "Maxsun",
       "model": "MS-H610M 666 WiFi6",
       "notes": {
@@ -13474,8 +13521,10 @@
       "rear_usb_a_10g": 0,
       "rear_usb_a_5g": 2,
       "rear_usb_a_480m": 4,
-      "pcie_layout": "PCIe x16（代际及电气带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "Maxsun",
       "model": "MS-H610M 666 WIFI6 D5",
       "notes": {
@@ -13587,8 +13636,10 @@
       "m2_count": "1x",
       "rear_usb_c": "X",
       "ethernet": "1x 1GbE",
-      "pcie_layout": "PCIe x16（代际及电气带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "Maxsun",
       "model": "MS-H610M 666 WiFi6 ARGB",
       "notes": {
@@ -13636,6 +13687,9 @@
       "form_factor": "M-ATX",
       "sata_count": "4x",
       "wifi": "NONE",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Maxsun",
       "model": "MS-Milestone H610M 2.5G V3",
       "notes": {
@@ -13751,9 +13805,11 @@
       "rear_usb_a_10g": 0,
       "rear_usb_a_5g": 2,
       "rear_usb_a_480m": 4,
-      "pcie_layout": "PCIe x16（代际及电气带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "m2_layout": "M.2 PCIe 3.0 x4",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "Maxsun",
       "model": "MS-挑战者 H610M-F",
       "notes": {}
@@ -16467,6 +16523,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 3.0 x4/x2 · 2260/2280/22110",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX1_1 PCIe 3.0 x16（x1）\nPCIEX1_2 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "B660 GAMING X DDR4 (Rev. 1.0)",
       "notes": {}
@@ -16531,6 +16590,9 @@
       "clear_cmos": "跳线",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M AORUS ELITE DDR4 (Rev. 1.x)",
       "notes": {}
@@ -16595,6 +16657,9 @@
       "clear_cmos": "跳线",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M AORUS PRO (Rev. 1.0)",
       "notes": {}
@@ -16659,6 +16724,9 @@
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M AORUS PRO DDR4 (Rev. 1.0)",
       "notes": {}
@@ -16723,6 +16791,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX1 PCIe 3.0 x1",
       "brand": "Gigabyte",
       "model": "B660M GAMING DDR4 (Rev. 1.0)",
       "notes": {}
@@ -16786,6 +16857,9 @@
       "flash_bios": "Q-Flash Plus",
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M GAMING X (Rev. 1.0)",
       "notes": {}
@@ -16849,6 +16923,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "B660M GAMING X DDR4 (Rev. 1.x)",
       "notes": {}
@@ -20105,6 +20182,9 @@
       "m2_layout": "M.2 PCIe 3.0 x4/x2 · 2280",
       "dimm_slots": 2,
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16",
       "brand": "Gigabyte",
       "model": "H610I (Rev. 1.0)",
       "notes": {}
@@ -20167,6 +20247,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M.2 PCIe 3.0 x4/x2 · 2280",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_layout": "PCIEX16 PCIe 4.0 x16",
       "brand": "Gigabyte",
       "model": "H610I DDR4 (Rev. 1.0)",
       "notes": {}
@@ -21320,6 +21403,9 @@
       "clear_cmos": "跳线",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4_1 PCIe 3.0 x16（x4）\nPCIEX4_2 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS ELITE (Rev. 1.x)",
       "notes": {}
@@ -21451,6 +21537,9 @@
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4_1 PCIe 3.0 x16（x4）\nPCIEX4_2 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS ELITE DDR4 (Rev. 1.x)",
       "notes": {}
@@ -21516,6 +21605,9 @@
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4_1 PCIe 3.0 x16（x4）\nPCIEX4_2 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS ELITE DDR4 V2 (Rev. 1.0)",
       "notes": {}
@@ -21581,6 +21673,9 @@
       "clear_cmos": "跳线",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4_1 PCIe 3.0 x16（x4）\nPCIEX4_2 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS ELITE STEALTH (Rev. 1.0)",
       "notes": {}
@@ -21641,6 +21736,9 @@
       "flash_bios": "Q-Flash Plus",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM.2 PCIe 4.0 x4/x2 · 2260/2280/22110\nM2M_SB PCIe 4.0 x4/x2 / SATA · 2260/2280/22110",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x8 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX8 PCIe 5.0 x16（x8）\nPCIEX4_1 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690 AORUS XTREME WATERFORCE (Rev. 1.0)",
       "notes": {
@@ -21706,6 +21804,9 @@
       "flash_bios": "Q-Flash Plus",
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 4.0 x4/x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD (Rev. 1.x)",
       "notes": {}
@@ -21769,6 +21870,9 @@
       "flash_bios": "Q-Flash Plus",
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 4.0 x4/x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD AC (Rev. 1.0)",
       "notes": {}
@@ -21832,6 +21936,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 4.0 x4/x2 · 2260/2280",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD DDR4 (Rev. 1.x)",
       "notes": {}
@@ -21895,6 +22002,9 @@
       "clear_cmos": "跳线",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280/22110\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 4.0 x4/x2 · 2260/2280",
       "dimm_slots": 4,
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_4 PCIe 3.0 x16（x1）",
       "brand": "Gigabyte",
       "model": "Z690 UD DDR4 V2 (Rev. 1.0)",
       "notes": {}
@@ -21959,6 +22069,9 @@
       "clear_cmos": "跳线",
       "spdif": "后置光纤",
       "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2260/2280\nM2Q_SB PCIe 4.0 x4/x2 · 2260/2280\nM2P_SB PCIe 4.0 x4/x2 · 2260/2280/22110",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_layout": "PCIEX16 PCIe 5.0 x16\nPCIEX4 PCIe 3.0 x16（x4）",
       "brand": "Gigabyte",
       "model": "Z690M AORUS ELITE DDR4 (Rev. 1.0)",
       "notes": {}
@@ -28617,6 +28730,9 @@
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "brand": "Jingyue",
       "model": "H610M-VDH",
       "notes": {
@@ -28931,6 +29047,9 @@
       "m2_count": "2x",
       "ethernet": "1x 2.5GbE",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "B760I GAMING",
       "notes": {
@@ -29140,6 +29259,9 @@
       "displayport": "1x DP",
       "ethernet": "1x 2.5GbE",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream WiFi/W",
       "notes": {}
@@ -29192,6 +29314,9 @@
       "displayport": "1x DP",
       "ethernet": "1x 2.5GbE",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream WiFi/B",
       "notes": {}
@@ -29244,6 +29369,9 @@
       "hdmi": "3x HDMI",
       "displayport": "1x DP",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "B760M STAR D5",
       "notes": {
@@ -29352,6 +29480,9 @@
       "m2_count": "2x",
       "rear_usb_total": "5A0C",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "B760I Snow Dream D5 (Rev. V1.3)",
       "notes": {
@@ -29405,6 +29536,9 @@
       "m2_count": "2x",
       "rear_usb_total": "5A0C",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "H610I GAMING (Rev. V1.4)",
       "notes": {
@@ -29458,6 +29592,9 @@
       "rear_usb_total": "5A0C",
       "rear_usb_c": "X",
       "displayport": "2x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "H610I GAMING (Rev. V1.2)",
       "notes": {
@@ -29569,6 +29706,9 @@
       "ethernet": "1x 2.5GbE",
       "rear_usb_total": "6A1C",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790M Snow Dream D5 (Rev. V1.42)",
       "notes": {
@@ -29679,6 +29819,9 @@
       "rear_usb_total": "5A1C",
       "rear_usb_c": "1x 速率未注明",
       "wifi": "OPT · M.2 Key E",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream D5 (Rev. V1.11)",
       "notes": {}
@@ -29731,6 +29874,9 @@
       "ethernet": "1x 2.5GbE",
       "rear_usb_total": "6A1C",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790M Snow Dream D5",
       "notes": {
@@ -29785,6 +29931,9 @@
       "rear_usb_total": "6A1C",
       "rear_usb_c": "1x 速率未注明",
       "ethernet": "1x 2.5GbE",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790M Snow Dream D4",
       "notes": {
@@ -29839,6 +29988,9 @@
       "rear_usb_total": "6A1C",
       "rear_usb_c": "1x 速率未注明",
       "ethernet": "1x 2.5GbE",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790M Snow Dream D4 (Rev. V1.11)",
       "notes": {
@@ -29892,6 +30044,9 @@
       "ethernet": "1x 2.5GbE",
       "rear_usb_c": "1x 速率未注明",
       "wifi": "OPT · M.2 Key E",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream D5",
       "notes": {}
@@ -29999,6 +30154,9 @@
       "displayport": "1x DP",
       "ethernet": "1x 2.5GbE",
       "rear_usb_c": "1x 速率未注明",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream D4",
       "notes": {
@@ -30054,6 +30212,9 @@
       "m2_count": "2x",
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "B760I Snow Dream D5",
       "notes": {
@@ -30108,6 +30269,9 @@
       "ethernet": "1x 2.5GbE",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790EM Snow Dream-W",
       "notes": {
@@ -30160,6 +30324,9 @@
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "ethernet": "1x 1GbE",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "brand": "Jingyue",
       "model": "B760EM HD-B",
       "notes": {
@@ -30268,6 +30435,9 @@
       "ethernet": "1x 2.5GbE",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z690EM Snow Dream-B",
       "notes": {
@@ -30373,6 +30543,9 @@
       "ethernet": "1x 2.5GbE",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790EM Snow Dream-B",
       "notes": {
@@ -30428,6 +30601,9 @@
       "ethernet": "1x 2.5GbE",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z690EM Snow Dream-W",
       "notes": {
@@ -30650,6 +30826,9 @@
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "ethernet": "1x 2.5GbE",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream (Rev. V1.29)",
       "notes": {}
@@ -30700,6 +30879,9 @@
       "displayport": "1x DP",
       "dimm_slots": 2,
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "brand": "Jingyue",
       "model": "B760M-HD D5",
       "notes": {}
@@ -30749,6 +30931,9 @@
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
       "ethernet": "1x 1GbE",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x1",
       "brand": "Jingyue",
       "model": "B760E-VN",
       "notes": {
@@ -30802,6 +30987,9 @@
       "displayport": "1x DP",
       "rear_usb_c": "X",
       "ethernet": "1x 1GbE",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "brand": "Jingyue",
       "model": "B660M-HD",
       "notes": {
@@ -31366,6 +31554,9 @@
       "displayport": "1x DP",
       "rear_usb_c": "1x 速率未注明",
       "ethernet": "1x 2.5GbE",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z690M Snow Dream",
       "notes": {
@@ -31421,6 +31612,9 @@
       "displayport": "1x DP",
       "rear_usb_c": "1x 速率未注明",
       "ethernet": "1x 2.5GbE",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明 / x4",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "Z790M Snow Dream D4 (Rev. V1.2)",
       "notes": {
@@ -31795,6 +31989,9 @@
       "hdmi": "1x HDMI",
       "displayport": "2x DP",
       "rear_usb_c": "X",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "brand": "Jingyue",
       "model": "B660I Snow Dream",
       "notes": {
@@ -31903,6 +32100,9 @@
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
       "vga": "1x VGA",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4",
       "brand": "Jingyue",
       "model": "B660M-VDH",
       "notes": {
@@ -32876,6 +33076,9 @@
       "vga": "1x VGA",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "brand": "Galaxy",
       "model": "B660M-G V2",
       "notes": {
@@ -39417,7 +39620,6 @@
     },
     "displayNotes": {
       "": {
-        "pcie_layout": "对应 PCIe x16：支持 PCIe 4.0 x16\n对应 PCIe x16：支持 PCIe 3.0 x4\n芯片组型号为 B660。",
         "m2_layout": "芯片组型号为 B660。"
       }
     },
@@ -39445,7 +39647,7 @@
       "rgb_5v": "2x",
       "rgb_12v": "1x",
       "debug_indicators": "EZ Debug LED",
-      "pcie_layout": "PCIe x16\nPCIe x16\n[芯片组] PCIe 3.0 x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCI_E3 [芯片组] PCIe 3.0 x16（x4）\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4",
       "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
       "fan_headers": "4x",
@@ -39453,6 +39655,8 @@
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-AWIFI_PROB660M-A.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-AWIFI_PROB660M-A.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
       "brand": "MSI",
       "model": "PRO B660M-A",
       "notes": {
@@ -40050,9 +40254,7 @@
       "": 1122
     },
     "displayNotes": {
-      "": {
-        "pcie_layout": "对应 PCIe x16：最高支持 PCIe 4.0（第 12 代 Intel 处理器）\n芯片组型号为 H610。\n对应 [芯片组] PCIe x1：最高支持 PCIe 3.0"
-      }
+      "": {}
     },
     "values": {
       "cpu_support": "12、13、14 代",
@@ -40081,11 +40283,13 @@
       "cpu_power_connectors": "1x 8-pin",
       "usb_19pin": "1x",
       "usb2_9pin": "2x",
-      "pcie_layout": "PCIe x16\n[芯片组] PCIe x1\n[芯片组] PCIe x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（实际带宽未注明）\n[芯片组] PCIe 3.0 x1\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 PCIe 3.0 x4",
       "manual_en": "https://download.msi.cn/archive/mnu_exe/mb/PROH610M-CEX.pdf",
       "manual_zh_cn": "https://download.msi.cn/archive/mnu_exe/mb/PROH610M-CEX.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "MSI",
       "model": "PRO H610M-C EX",
       "notes": {
@@ -40187,7 +40391,6 @@
     "displayNotes": {
       "": {
         "thunderbolt_header": "支持 RTD3。",
-        "pcie_layout": "对应 PCIe x16：最高支持 PCIe 5.0 x16\n对应 PCIe x16：最高支持 PCIe 3.0 x4 和 3.0 x1\n芯片组型号为 Z690。",
         "m2_layout": "芯片组型号为 Z690。"
       }
     },
@@ -40223,12 +40426,14 @@
       "thunderbolt_header": "1x 雷电接针",
       "usb_19pin": "2x",
       "usb2_9pin": "2x",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\n[芯片组] PCIe 3.0 x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 5.0 x16\nPCI_E3 [芯片组] PCIe 3.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4\nM2_3 [芯片组] PCIe 3.0 x4 / SATA\nM2_4 [芯片组] PCIe 4.0 x4 / SATA",
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROZ690-AWIFI_PROZ690-A100x150.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROZ690-AWIFI_PROZ690-A100x150.pdf",
       "pcb_layers": 6,
       "audio_jacks": "6x",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
       "brand": "MSI",
       "model": "PRO Z690-A",
       "notes": {}
@@ -40458,7 +40663,6 @@
     },
     "displayNotes": {
       "": {
-        "pcie_layout": "对应 PCIe x16：最高支持 PCIe 4.0 x16\n对应 PCIe x1：最高支持 PCIe 3.0",
         "m2_layout": "芯片组型号为 B660。"
       }
     },
@@ -40485,7 +40689,7 @@
       "vga": "1x VGA",
       "audio_codec_dac": "Realtek ALC897",
       "debug_indicators": "EZ Debug LED",
-      "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCI_E2 [芯片组] PCIe 3.0 x1\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 [芯片组] PCIe 4.0 x4",
       "cpu_power_connectors": "1x 8-pin",
       "fan_headers": "2x",
@@ -40493,6 +40697,8 @@
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-PWIFIDDR4_PROB660M-PDDR4.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-PWIFIDDR4_PROB660M-PDDR4.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
       "brand": "MSI",
       "model": "PRO B660M-P DDR4",
       "notes": {
@@ -41081,7 +41287,6 @@
     "displayNotes": {
       "": {
         "thunderbolt_header": "支持 RTD3。",
-        "pcie_layout": "对应 PCIe x16：支持 PCIe 4.0 x16\n对应 PCIe x16：支持 PCIe 3.0 x4",
         "m2_layout": "芯片组型号为 Z690。"
       }
     },
@@ -41116,13 +41321,15 @@
       "cpu_power_connectors": "2x 8-pin",
       "thunderbolt_header": "1x 雷电接针",
       "usb_19pin": "1x",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe 3.0 x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCI_E3 [芯片组] PCIe 3.0 x16（x4）\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4 / SATA",
       "front_usb_c": "1x 10G",
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/MAGB660MMORTARWIFI_MAGB660MMORTAR_MAGZ690MMORTARWIFI.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/MAGB660MMORTARWIFI_MAGB660MMORTAR_MAGZ690MMORTARWIFI.pdf",
       "pcb_layers": 6,
       "audio_jacks": "5x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4",
       "brand": "MSI",
       "model": "MAG Z690M MORTAR WIFI",
       "notes": {
@@ -41157,8 +41364,8 @@
     "displayNotes": {
       "": {
         "thunderbolt_header": "支持 RTD3。",
-        "pcie_layout": "对应 PCIe x16：支持 PCIe 5.0\n对应 PCIe x16：支持 PCIe 3.0 x4",
-        "m2_layout": "芯片组型号为 Z690。"
+        "m2_layout": "芯片组型号为 Z690。",
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
       }
     },
     "values": {
@@ -41193,12 +41400,14 @@
       "cpu_power_connectors": "2x 8-pin",
       "thunderbolt_header": "1x 雷电接针",
       "usb_19pin": "1x",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCI_E2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCI_E3 [芯片组] PCIe 3.0 x16（x4）",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4\nM2_3 [芯片组] PCIe 4.0 x4\nM2_4 [芯片组] PCIe 3.0 x4 / SATA\nM2_5 [芯片组] PCIe 4.0 x4 / SATA",
       "actual_phases": "18+1+1",
       "pcb_layers": 8,
       "vcore_mosfet": "75A SPS",
       "audio_jacks": "5x",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x0 / x4",
       "brand": "MSI",
       "model": "MPG Z690 CARBON EK X",
       "notes": {
@@ -41306,7 +41515,6 @@
     },
     "displayNotes": {
       "": {
-        "pcie_layout": "对应 PCIe x16：支持 PCIe 4.0 x16\n对应 PCIe x16：支持 PCIe 3.0 x1",
         "m2_layout": "芯片组型号为 B660。"
       }
     },
@@ -41334,11 +41542,13 @@
       "rgb_5v": "2x",
       "rgb_12v": "1x",
       "debug_indicators": "EZ Debug LED",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\nPCIe x16",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCI_E2 [芯片组] PCIe 3.0 x16（x1）\nPCI_E3 [芯片组] PCIe 3.0 x16（x1）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4 / SATA",
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-ACECWIFIDDR4100x150.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROB660M-ACECWIFIDDR4100x150.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x1",
       "brand": "MSI",
       "model": "PRO B660M-A CEC WIFI DDR4",
       "notes": {
@@ -41498,7 +41708,6 @@
     },
     "displayNotes": {
       "": {
-        "pcie_layout": "对应 PCIe x16：支持 PCIe 4.0 x16\n对应 PCIe x16：支持 PCIe 3.0 x1",
         "m2_layout": "芯片组型号为 B660。"
       }
     },
@@ -41526,8 +41735,10 @@
       "rgb_5v": "2x",
       "rgb_12v": "1x",
       "debug_indicators": "EZ Debug LED",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\nPCIe x16",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCI_E2 [芯片组] PCIe 3.0 x16（x1）\nPCI_E3 [芯片组] PCIe 3.0 x16（x1）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4 / SATA",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x1",
       "brand": "MSI",
       "model": "PRO B660M-VC WIFI DDR4",
       "notes": {
@@ -41839,9 +42050,7 @@
       "": 1148
     },
     "displayNotes": {
-      "": {
-        "pcie_layout": "对应 [CPU] PCIe x16：最高支持 PCIe 4.0 x16\n对应 PCIe x1：支持 PCIe 3.0 x1"
-      }
+      "": {}
     },
     "values": {
       "cpu_support": "12 代、13 代、14 代",
@@ -41867,13 +42076,15 @@
       "rgb_5v": "2x",
       "rgb_12v": "1x",
       "debug_indicators": "EZ Debug LED",
-      "pcie_layout": "[CPU] PCIe x16\nPCIe x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16\nPCIe 3.0 x1",
       "m2_layout": "M2_1 PCIe 3.0 x4 / SATA",
       "fan_headers": "2x",
       "clear_cmos": "跳线",
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROH610M-GWIFIDDR4.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROH610M-GWIFIDDR4.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
       "brand": "MSI",
       "model": "PRO H610M-G WIFI DDR4",
       "notes": {
@@ -42635,9 +42846,7 @@
       "": 1160
     },
     "displayNotes": {
-      "": {
-        "pcie_layout": "对应 PCIe x16：最高支持 PCIe 4.0（第 12 代 Intel 处理器）\n芯片组型号为 H610。\n对应 [芯片组] PCIe x1：最高支持 PCIe 3.0"
-      }
+      "": {}
     },
     "values": {
       "cpu_support": "12 代、13 代、14 代",
@@ -42666,11 +42875,13 @@
       "cpu_power_connectors": "1x 8-pin",
       "usb_19pin": "1x",
       "usb2_9pin": "2x",
-      "pcie_layout": "PCIe x16\n[芯片组] PCIe x1\n[芯片组] PCIe x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（实际带宽未注明）\n[芯片组] PCIe 3.0 x1\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 PCIe 3.0 x4",
       "manual_en": "https://download.msi.com/archive/mnu_exe/mb/PROH610M-CEXDDR4.pdf",
       "manual_zh_cn": "https://download.msi.com/archive/mnu_exe/mb/PROH610M-CEXDDR4.pdf",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
       "brand": "MSI",
       "model": "PRO H610M-C EX DDR4",
       "notes": {
@@ -43032,7 +43243,6 @@
     "displayNotes": {
       "": {
         "thunderbolt_header": "支持 RTD3。",
-        "pcie_layout": "对应 PCIe x16：最高支持 PCIe 5.0 x16\n对应 PCIe x16：最高支持 PCIe 3.0 x4\n对应 PCIe x16：最高支持 PCIe 3.0 x1\n芯片组型号为 Z690。",
         "m2_layout": "芯片组型号为 Z690。"
       }
     },
@@ -43068,12 +43278,14 @@
       "cpu_power_connectors": "2x 8-pin",
       "thunderbolt_header": "1x 雷电接针",
       "usb_19pin": "1x",
-      "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\n[芯片组] PCIe 3.0 x1",
+      "pcie_layout": "PCI_E1 [CPU] PCIe 5.0 x16\nPCI_E3 [芯片组] PCIe 3.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）\n[芯片组] PCIe 3.0 x1",
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4\nM2_2 [芯片组] PCIe 4.0 x4\nM2_3 [芯片组] PCIe 3.0 x4\nM2_4 [芯片组] PCIe 4.0 x4",
       "actual_phases": "16+1+1",
       "pcb_layers": 6,
       "vcore_mosfet": "70A SPS",
       "audio_jacks": "5x",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
       "brand": "MSI",
       "model": "MAG Z690 TORPEDO EK X",
       "notes": {}
@@ -43247,6 +43459,9 @@
       "product_page": "https://storage-asset.msi.com/datasheet/mb/global/PRO-B760M-VC-WIFI.pdf",
       "form_factor": "M-ATX",
       "pcie_x16_count": "4x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "未注明 / x1 / x1 / x1",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x16（x1）\nPCIe 3.0 x16（x1）\nPCIe 3.0 x16（x1）",
       "brand": "MSI",
       "model": "PRO B760M-VC WIFI",
       "notes": {

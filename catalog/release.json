@@ -79,7 +79,7 @@
     },
     "am5/index.md": {
       "bytes": 824,
-      "sha256": "2e8c2d627a2b53f8dc824762d6671d6271d953812245466be2edc4d5ae8a12e8"
+      "sha256": "44fd4a6fdcb696061d77e053f155183ca67c653e82a5d5dab59f9f0dc27d275b"
     },
     "index.md": {
       "bytes": 24123,
@@ -99,7 +99,7 @@
     },
     "lga1700/index.md": {
       "bytes": 826,
-      "sha256": "60ae7be1c1ea8c3b0ff310ca1bdd0d8bf1267c041a34fd2a3ca1990daeb15af7"
+      "sha256": "6340818d81fbeec5c749dbc6f8b4694a10be9f605a964aad196c5cf96cec7ddd"
     },
     "lga1851/index.md": {
       "bytes": 826,
@@ -121,9 +121,9 @@
       "bytes": 2509313,
       "sha256": "1ceb52bc0c8d298ddfed24af955b1ba7645603dfaad655128a7db492a8448c65"
     },
-    "static/data/am5.11de0a2be2246a35.json": {
-      "bytes": 6993443,
-      "sha256": "11de0a2be2246a353b589ea454a9702064f4e4a910b2f5cd0e2f444c3ec65c5b"
+    "static/data/am5.439bb996f8742e1c.json": {
+      "bytes": 6995622,
+      "sha256": "439bb996f8742e1cd956eef1fde192e5e3592f673cc0e6c1ab1e00ebfd51aadc"
     },
     "static/data/lga1151-300.dfe2345a380ce38d.json": {
       "bytes": 1950882,
@@ -137,9 +137,9 @@
       "bytes": 1968375,
       "sha256": "14b78e34968e94c2772c0130c848cade22d8c5c569284f969a92ea71e11cb946"
     },
-    "static/data/lga1700.d912139210cf7d96.json": {
-      "bytes": 3625219,
-      "sha256": "d912139210cf7d969cd10ecf04dd3ac0fe5926e5a879c8ac46e88e0237de2a51"
+    "static/data/lga1700.5735761a46f06095.json": {
+      "bytes": 3630904,
+      "sha256": "5735761a46f06095a0ae143b4e9ab810cdf4a35c2ea5e32dc0d297ee5af97416"
     },
     "static/data/lga1851.773d33b39dd754fa.json": {
       "bytes": 1567997,
@@ -24947,6 +24947,14 @@
     "static/assets/main-CH4-6Vjq.js": {
       "bytes": 164260,
       "sha256": "0f3aae876e843a8fa3fd264dd6e0a986fd61aa5de394a6ae30cf9c09df951df1"
+    },
+    "static/data/am5.11de0a2be2246a35.json": {
+      "bytes": 6993443,
+      "sha256": "11de0a2be2246a353b589ea454a9702064f4e4a910b2f5cd0e2f444c3ec65c5b"
+    },
+    "static/data/lga1700.d912139210cf7d96.json": {
+      "bytes": 3625219,
+      "sha256": "d912139210cf7d969cd10ecf04dd3ac0fe5926e5a879c8ac46e88e0237de2a51"
     }
   },
   "legacy": {},

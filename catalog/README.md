@@ -96,6 +96,8 @@ CHROME_BIN=/usr/bin/google-chrome npm run test:e2e
 npm --prefix catalog run release -- --platform am5,lga1700,lga1851 --media approved --delivery remote --receipt "$K1,$K2,$K3"
 ```
 
+只更正 LGA1700、AM5、LGA1851 补录主板的参数时，沿用现有凭证，不必重新核对图床大图，直接运行 release。凭证仍锁定图片、挂靠关系、永久编号，以及品牌、型号、芯片组和内存类型。其中任何一项变化，都须重新规划、核对并取得新收据。
+
 补录前的凭证保留在 `media/`，测试继续用它们核对原有数据和图片。
 
 ## Intel LGA1700 校订与更新原表

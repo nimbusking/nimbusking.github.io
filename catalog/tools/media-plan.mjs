@@ -78,6 +78,16 @@ export function inspectVariant(bytes, pic, large) {
   assert(w === pic.w && h === pic.h, '图片宽高不符 ' + pic.file)
 }
 
+// 补录参数可以单独更正。图片只取决于编号对应哪款主板，所以只锁定型号身份。
+// 图片清单、编号表和排除名单不在此列，仍按整个文件锁定。
+const addedText = /^platforms\/[a-z0-9-]+\/added\/(?!(?:media|identities|excluded)\.json$)[a-z0-9-]+\.json$/
+export function identityDigest(bytes) {
+  const data = JSON.parse(bytes)
+  const pick = r => ['brand','model','chipset','memory_type'].map(k => r?.[k] ?? null)
+  return digest(Array.isArray(data) ? data.map(pick)
+    : Object.entries(data).map(([key,r]) => [key,r.ids,r.vendorIndex ?? null,pick(r.values)]))
+}
+
 // Build from reviewed target IDs, never from loose files or workbook anchor order.
 export function registry(slugs, remoteReceiptSha256, { staged = false, added = false } = {}) {
   const rules = policy(), hashes = new Map(), pictures = new Map(), refs = [], routes = new Map()
@@ -144,7 +154,8 @@ export function registry(slugs, remoteReceiptSha256, { staged = false, added = f
   const objects = [...pictures.values()].sort(byHash)
   const inputs = [...files].sort().map(path => {
     const b = regular(path)
-    return { path, bytes:b.length, sha256:sha(b) }
+    return { path, bytes:b.length, sha256:sha(b),
+      ...(addedText.test(path) && {identitySha256:identityDigest(b)}) }
   })
   const original = [...slugs].find(slug => info[slug].local)
   const initial = inputs.find(i => i.path === 'platforms/' + original + '/media.json')

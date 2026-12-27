@@ -14538,7 +14538,7 @@
       "m2_count": "1x",
       "pcie_x16_count": "1x",
       "actual_phases": "6+2+1",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 代际未注明 · 带宽未注明",
       "rear_usb_total": "6A0C",
       "cpu_power_connectors": "1x 4-pin",
@@ -14556,6 +14556,7 @@
       "usb2_9pin": "1x",
       "usb_19pin": "1x",
       "board_size": "245 × 210 mm",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Maxsun",
       "model": "MS-Challenger B650M",
       "notes": {
@@ -14961,7 +14962,7 @@
       "m2_count": "1x",
       "pcie_x16_count": "1x",
       "actual_phases": "6+2+1",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 代际未注明 · 带宽未注明",
       "rear_usb_total": "6A0C",
       "cpu_power_connectors": "1x 4-pin",
@@ -14979,6 +14980,7 @@
       "usb2_9pin": "1x",
       "usb_19pin": "1x",
       "board_size": "245 × 210 mm",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Maxsun",
       "model": "MS-Challenger B650M WIFI ICE",
       "notes": {
@@ -15031,7 +15033,7 @@
       "m2_count": "1x",
       "pcie_x16_count": "1x",
       "actual_phases": "6+2+1",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 代际未注明 · 带宽未注明",
       "rear_usb_total": "6A0C",
       "cpu_power_connectors": "1x 4-pin",
@@ -15045,6 +15047,7 @@
       "usb_19pin": "1x",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Maxsun",
       "model": "MS-Challenger B650M WIFI ICE V2",
       "notes": {
@@ -15615,7 +15618,7 @@
       "pcie_x16_count": "1x",
       "actual_phases": "6+2+1",
       "audio_codec_dac": "Realtek ALC897",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
       "m2_count": "2x",
       "rear_usb_total": "6A0C",
       "rear_usb_c": "X",
@@ -15633,6 +15636,7 @@
       "usb2_9pin": "1x",
       "displayport": "1x DP",
       "hdmi": "1x HDMI",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B650ITX WIFI ICE (Ver.V1) (Rev. V1)",
       "notes": {}
@@ -15687,7 +15691,7 @@
       "pcie_x16_count": "1x",
       "actual_phases": "6+2+1",
       "audio_codec_dac": "Realtek ALC897",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "m2_layout": "M.2 PCIe 4.0 x4/x2\nM.2 PCIe 4.0 x4/x2",
       "rear_usb_total": "6A0C",
       "clear_cmos": "按钮（位置未注明）",
@@ -15708,6 +15712,7 @@
       "displayport": "1x DP",
       "hdmi": "1x HDMI",
       "fan_headers": "3x",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B650M WIFI ICE",
       "notes": {}
@@ -15836,7 +15841,7 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 5.0 x4/x2 · 2280\nM.2 PCIe 4.0 x4/x2 · 2280",
       "rear_usb_total": "6A0C",
       "clear_cmos": "按钮（位置未注明）",
@@ -15853,6 +15858,7 @@
       "rear_usb_c": "X",
       "displayport": "1x DP",
       "rear_usb_a_10g": 0,
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B850ITX WIFI ICE (Ver.V1) (Rev. V1)",
       "notes": {}
@@ -16050,7 +16056,7 @@
       "pcie_x16_count": "1x",
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 3.0 x1",
       "m2_layout": "M.2 PCIe 5.0 x4/x2\nM.2 PCIe 4.0 x4/x2",
       "rear_usb_total": "6A0C",
       "actual_phases": "6+2+1",
@@ -16070,6 +16076,7 @@
       "rgb_5v": "2x",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-eSport B850M WIFI ICE",
       "notes": {}
@@ -16538,7 +16545,7 @@
       "actual_phases": "8+2+1",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 4,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4\nPCIe 3.0 x1",
       "m2_layout": "M.2 PCIe 代际未注明 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
       "rear_usb_total": "8A1C",
       "rear_usb_c": "1x 10G",
@@ -16558,6 +16565,7 @@
       "hdmi": "1x HDMI",
       "fan_headers": "4x",
       "pcie3_x1": "1x",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-Terminator B650M",
       "notes": {
@@ -16612,7 +16620,7 @@
       "actual_phases": "8+2+1",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 4,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4\nPCIe 3.0 x1",
       "m2_layout": "M.2 PCIe 代际未注明 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
       "rear_usb_total": "8A1C",
       "rear_usb_c": "1x 10G",
@@ -16632,6 +16640,7 @@
       "displayport": "1x DP",
       "hdmi": "1x HDMI",
       "pcie3_x1": "1x",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-Terminator B650M WIFI ICE",
       "notes": {
@@ -16770,7 +16779,7 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
       "dimm_slots": 4,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4\nPCIe 代际未注明 x1",
       "m2_layout": "M.2 PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280",
       "rear_usb_total": "8A1C",
       "rear_usb_c": "1x 10G",
@@ -16790,6 +16799,7 @@
       "fan_headers": "4x",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-Terminator B850M DARK WIFI",
       "notes": {
@@ -17065,7 +17075,7 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
       "dimm_slots": 4,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4\nPCIe 代际未注明 x1",
       "m2_layout": "M.2 PCIe 4.0 x4/x2 · 2280/22110\nM.2 PCIe 4.0 x4/x2 · 2280",
       "rear_usb_total": "8A1C",
       "rear_usb_c": "1x 10G",
@@ -17087,6 +17097,7 @@
       "fan_headers": "4x",
       "hdmi": "1x HDMI",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "brand": "Maxsun",
       "model": "MS-Terminator B850M WIFI",
       "notes": {
@@ -17439,7 +17450,7 @@
       "memory_frequency": "7200",
       "cpu_power_connectors": "1x 8-pin",
       "rgb_5v": "2x",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "hdmi": "1x HDMI",
       "pcie_x16_bandwidth": "未注明",
@@ -17450,6 +17461,7 @@
       "usb2_9pin": "2x",
       "fan_headers": "2x",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Jingyue",
       "model": "B650I NIGHT DEVIL",
       "notes": {}
@@ -17502,7 +17514,7 @@
       "memory_frequency": "7200",
       "cpu_power_connectors": "1x 8-pin",
       "rgb_5v": "2x",
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "hdmi": "1x HDMI",
       "debug_indicators": "诊断灯",
@@ -17514,6 +17526,7 @@
       "usb2_9pin": "2x",
       "fan_headers": "2x",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Jingyue",
       "model": "B650I Night Devil (Rev. V2.3)",
       "notes": {
@@ -17571,17 +17584,18 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "6400",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（x4）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x4",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "rear_usb_total": "8A，Type-C 数量未确认",
       "hdmi": "1x HDMI",
       "flash_bios": "BIOS 恢复按钮",
-      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_bandwidth": "未注明",
       "actual_phases": "9",
       "rgb_5v": "4x",
       "rear_usb_a_480m": 4,
       "fan_headers": "4x",
       "displayport": "1x DP",
+      "pcie_x16_generations": "1x PCIe 4.0",
       "brand": "Jingyue",
       "model": "B650M-D",
       "notes": {}
@@ -18285,18 +18299,18 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
       "rgb_5v": "2x",
-      "pcie_layout": "PCIe 3.0 x16（x4）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "rear_usb_c": "1x 速率未注明",
       "rear_usb_total": "7A1C",
       "hdmi": "1x HDMI",
       "fan_headers": "2x",
       "flash_bios": "BIOS 恢复按钮",
-      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_bandwidth": "未注明",
       "rear_usb_a_480m": 4,
       "usb2_9pin": "2x",
       "usb_19pin": "1x",
-      "pcie_x16_generations": "1x PCIe 3.0",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "front_usb_c": "1x 速率未注明",
       "cpu_power_connectors": "1x 8-pin",
       "displayport": "1x DP",
@@ -18364,7 +18378,7 @@
       "audio_codec_dac": "Realtek ALC897",
       "memory_frequency": "8000",
       "rgb_5v": "2x",
-      "pcie_layout": "PCIe 3.0 x16（x4）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
       "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
       "rear_usb_c": "1x 速率未注明",
       "rear_usb_total": "7A1C",
@@ -18372,11 +18386,11 @@
       "debug_indicators": "诊断灯",
       "fan_headers": "2x",
       "flash_bios": "BIOS 恢复按钮",
-      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_bandwidth": "未注明",
       "rear_usb_a_480m": 4,
       "usb2_9pin": "2x",
       "usb_19pin": "1x",
-      "pcie_x16_generations": "1x PCIe 3.0",
+      "pcie_x16_generations": "1x PCIe 5.0",
       "front_usb_c": "1x 速率未注明",
       "cpu_power_connectors": "1x 8-pin",
       "displayport": "1x DP",
@@ -26056,7 +26070,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8200+"
+        "memory_frequency": "超频频率 8200+",
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -26100,6 +26115,9 @@
       "audio_jacks": "2x",
       "usb_c_video": "2x USB4",
       "manual_en": "https://download.asrock.com/Manual/X870E%20Taichi%20Lite.pdf",
+      "pcie_x16_generations": "2x PCIe 5.0",
+      "pcie_x16_bandwidth": "x16 / x0",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）",
       "brand": "ASRock",
       "model": "X870E Taichi Lite",
       "notes": {}
@@ -26146,7 +26164,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8400+"
+        "memory_frequency": "超频频率 8400+",
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -26190,6 +26209,9 @@
       "audio_jacks": "2x",
       "usb_c_video": "2x USB4",
       "manual_en": "https://download.asrock.com/Manual/X870E%20Taichi%20OCF.pdf",
+      "pcie_x16_generations": "2x PCIe 5.0",
+      "pcie_x16_bandwidth": "x16 / x0",
+      "pcie_layout": "PCIE2 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE3 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE1 [芯片组] PCIe 4.0 x4",
       "brand": "ASRock",
       "model": "X870E Taichi OCF",
       "notes": {
@@ -26424,7 +26446,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8000+"
+        "memory_frequency": "超频频率 8000+",
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -26468,6 +26491,9 @@
       "audio_jacks": "2x",
       "usb_c_video": "2x USB4",
       "manual_en": "https://download.asrock.com/Manual/X870%20Taichi%20Creator.pdf",
+      "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x0 / x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）\nPCIE3 [芯片组] PCIe 3.0 x16（x4）",
       "brand": "ASRock",
       "model": "X870 Taichi Creator",
       "notes": {}
@@ -26632,6 +26658,9 @@
       "rear_usb_a_480m": 4,
       "hdmi": "1x HDMI",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x2",
+      "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [CPU] PCIe 3.0 x16（x1）\nPCIE3 [CPU] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 3.0 x16（x2）",
       "brand": "ASRock",
       "model": "A620M-C",
       "notes": {}
@@ -26709,6 +26738,9 @@
       "rear_usb_a_480m": 4,
       "hdmi": "1x HDMI",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x2",
+      "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [CPU] PCIe 3.0 x16（x1）\nPCIE3 [CPU] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 3.0 x16（x2）",
       "brand": "ASRock",
       "model": "A620M-C R2.0",
       "notes": {}
@@ -27115,6 +27147,9 @@
       "rear_usb_a_480m": 4,
       "hdmi": "1x HDMI",
       "audio_jacks": "3x",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 4.0 x16\nPCIE2 [芯片组] PCIe 3.0 x16（x1）\nPCIE3 [芯片组] PCIe 3.0 x16（x1）\nPCIE4 [CPU] PCIe 4.0 x16（x4）",
       "brand": "ASRock",
       "model": "B650M-C",
       "notes": {}
@@ -28385,7 +28420,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8200+"
+        "memory_frequency": "超频频率 8200+",
+        "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -28418,6 +28454,9 @@
       "hdmi": "1x HDMI",
       "spdif": "后置光纤",
       "audio_jacks": "2x",
+      "pcie_x16_generations": "2x PCIe 5.0",
+      "pcie_x16_bandwidth": "x16 / x0",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16（x16 或 x8）\nPCIE2 [CPU] PCIe 5.0 x16（x0 或 x8）",
       "brand": "ASRock",
       "model": "X870E Taichi White",
       "notes": {}
@@ -28498,6 +28537,9 @@
       "hdmi": "1x HDMI",
       "spdif": "后置光纤",
       "audio_jacks": "2x",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_layout": "PCIE1 [CPU] PCIe 5.0 x16\nPCIE2 [芯片组] PCIe 3.0 x16（x4）\nPCIE3 [芯片组] PCIe 3.0 x16（x4）",
       "brand": "ASRock",
       "model": "X870 LiveMixer WiFi",
       "notes": {}
@@ -43481,7 +43523,8 @@
     "phoenix2": {},
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8400+"
+        "memory_frequency": "超频频率 8400+",
+        "pcie_x16_bandwidth": "插槽规格：PCIe 5.0 x16（x16 或 x8/x8） / PCIe 5.0 x16（x16 或 x8/x8） / PCIe 4.0 x16（x4）"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -43494,7 +43537,7 @@
       "form_factor": "ATX",
       "board_size": "305 × 244 mm",
       "pcie_x16_count": "3x",
-      "pcie_layout": "PCIe 5.0 x16（x8）\nPCIe 5.0 x16（x8）\nPCIe 4.0 x16（x4）\nPCIe 4.0 x1",
+      "pcie_layout": "PCIe 5.0 x16（x16 或 x8/x8）\nPCIe 5.0 x16（x16 或 x8/x8）\nPCIe 4.0 x16（x4）\nPCIe 4.0 x1",
       "pcie_x16_generations": "2x PCIe 5.0 + 1x PCIe 4.0",
       "pcie_x16_bandwidth": "x8 / x8 / x4",
       "pcie3_x1": "0x",
@@ -43760,7 +43803,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8600+MT/s"
+        "memory_frequency": "超频频率 8600+MT/s",
+        "pcie_x16_bandwidth": "插槽规格：PCIe 5.0 x16（x16 或 x8/x8） / PCIe 5.0 x16（x16 或 x8/x8）"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -43773,7 +43817,7 @@
       "form_factor": "ATX",
       "board_size": "305 × 244 mm",
       "pcie_x16_count": "2x",
-      "pcie_layout": "PCIe 5.0 x16（x8）\nPCIe 5.0 x16（x8）",
+      "pcie_layout": "PCIe 5.0 x16（x16 或 x8/x8）\nPCIe 5.0 x16（x16 或 x8/x8）",
       "pcie_x16_generations": "2x PCIe 5.0",
       "pcie_x16_bandwidth": "x8 / x8",
       "pcie3_x1": "0x",
@@ -43946,7 +43990,8 @@
     },
     "displayNotes": {
       "raphael": {
-        "memory_frequency": "超频频率 8600+MT/s"
+        "memory_frequency": "超频频率 8600+MT/s",
+        "pcie_x16_bandwidth": "插槽规格：PCIe 5.0 x16（x16 或 x8/x8） / PCIe 5.0 x16（x16 或 x8/x8）"
       },
       "phoenix1": {},
       "phoenix2": {}
@@ -43959,7 +44004,7 @@
       "form_factor": "ATX",
       "board_size": "305 × 244 mm",
       "pcie_x16_count": "2x",
-      "pcie_layout": "PCIe 5.0 x16（x8）\nPCIe 5.0 x16（x8）",
+      "pcie_layout": "PCIe 5.0 x16（x16 或 x8/x8）\nPCIe 5.0 x16（x16 或 x8/x8）",
       "pcie_x16_generations": "2x PCIe 5.0",
       "pcie_x16_bandwidth": "x8 / x8",
       "pcie3_x1": "0x",

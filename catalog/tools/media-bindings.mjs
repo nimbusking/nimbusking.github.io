@@ -53,6 +53,37 @@ const preAudit = {
   lga1851: 'ed62cf5cecdef853d5f3eda4f801424497451306074c8ae0479af2f14f327cab'
 }
 
+// 2026-12-26 的三份凭证没有单列型号身份。这里按当时的原文件补记，左边是原文件摘要。
+const identityLocks = {
+  // lga1700/added/records.json
+  '2b57b0ea59ced9f759bdb8c34581e5135df0bc8114eb19a8f425ec00a0a125af': '2d15efcf6f9fe54efb6cfeb0d42e5cb4df8cb896e1ec2ff2c29ea8c762a746b0',
+  // am5/added/records.json
+  '47cbe26af0f2f44a5d3a457a1b9b4830271479d8ebe9a296f38d98f38a2de1c1': 'd55406038a0b5dc1816ecb555b974b84e4d64d036a0fdfa054c1f22d6081cfce',
+  // lga1851/added/erying.json
+  '1095541c6de5c5b24f85c4a65842579f8731afb3d1d37d27139cf129caa6fe74': '40f3a99c86dccd7963dc78e3f0a5e5fba89816aee2c2827764ea247df514bca0',
+  // lga1851/added/galaxy.json
+  '6435e67df550be922d5db52acde10c4ab25b1a8465b8270d503d4305ceb02d28': '9aaae3f87e51b782d3fad0fe4b80a14aba7f2c0d36d86eb8a2dcf95106c33b80',
+  // lga1851/added/gigabyte.json
+  '4aee5f364d5747b2d0e3aad5148181899617dc38603c702fee0c94991fa1311c': '65448faec8ade070f89d08ac2b51fbf304ec362681c22e74a15d11e8778cfa13',
+  // lga1851/added/maxsun.json
+  '8cbd8aeb41a9e9231e568a09a4619777199afc2d52541304c28aebce56de3729': '6fccaaadebdb7484b098510b42ca96d7d3d0d403c9290a848e8f310cbca1c54e',
+  // lga1851/added/msi.json
+  '763b51470bd2cf9acba029d31137bf5635cddf0e2af6761dbb6be18cf3776d43': '9ed8851d0d0073cc7881a5b90e257fa49f2b6ab0dbe8e8b9180cc0277d9b59d8',
+  // lga1851/added/onda.json
+  'd5cb54b1826aefc881b898f7c4752b463a49b64509a710464dda38af17be1b1d': '908b78e60d9129f3c9df9e2a07edf093adf8efb8b31e7a5d56b2560141935fec',
+  // lga1851/added/records.json
+  '3fdc771cd8caef5266c00958640fbff52d2fc26a03d74f0eb48281c5ed45743a': '2a2dafcc8114c245cd7dcbc4d13c9a997eda6b8a199b5272fce8fa519a452504',
+  // lga1851/added/supermicro.json
+  '3e618f27734bd5dce5ef896cd8dec084d469485460ec5af64621a45c837bd8e9': '1aa6823cba8a6c0f145ebc8ea94d6b346faf420eeb77fe3df2a940d3ebef17be'
+}
+
+// 已启用的凭证只允许补录参数变化。型号身份一致时沿用原摘要，不必重新核对图片。
+function keepText({identitySha256, ...item}, was) {
+  const locked = was?.identitySha256 ?? identityLocks[was?.sha256]
+  if (identitySha256 && identitySha256 === locked) return was
+  return was?.identitySha256 ? {...item, identitySha256} : item
+}
+
 export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
   const current = localPlan(reg, slug, parent, fresh ? toolDigest() : plan.toolSha256)
   if (!fresh && digest(plan) === preAudit[slug]) {
@@ -60,6 +91,7 @@ export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
     if (slug === 'lga1851') current.inputs = current.inputs.filter(i => i.path !== path)
     else current.inputs = current.inputs.map(i => i.path === path ? originalOverrideInput(i) : i)
   }
+  if (!fresh) current.inputs = current.inputs.map(item => keepText(item, plan.inputs.find(i => i.path === item.path)))
   assert.deepEqual(plan, current, '本机图集计划与输入不符')
   const { times, verifiedAtUtc } = receipt
   const finish = utc(verifiedAtUtc)

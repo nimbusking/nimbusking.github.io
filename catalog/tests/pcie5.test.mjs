@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { buildData } from '../tools/data.mjs'
-import { engine, initial, encode, pcie5, project } from '../src/catalog.ts'
+import { engine, initial, encode, pcie5, project, val } from '../src/catalog.ts'
 
 const load = (slug, cpu) => project(JSON.parse(slug === 'lga1151' ? buildData(slug) : buildData(slug, true, new Map(), 'remote')), cpu)
 const kind = (pcie_x16_generations, pcie_x16_bandwidth, pcie_layout, pcie_x16_count = null) =>
@@ -23,8 +23,8 @@ test('PCIe 5.0 只算显卡长槽，区分单槽、双槽、通道不明和资�
 })
 
 for (const [slug, cpu, want] of [
-  ['lga1700', , { x16: 412, dual: 46, unsure: 10, none: 523, unknown: 181 }],
-  ['am5', 'raphael', { x16: 340, dual: 41, unsure: 15, none: 312, unknown: 26 }],
+  ['lga1700', , { x16: 424, dual: 53, unsure: 15, none: 575, unknown: 105 }],
+  ['am5', 'raphael', { x16: 341, dual: 45, unsure: 25, none: 319, unknown: 4 }],
   ['lga1851', , { x16: 299, dual: 29, none: 44, unknown: 2 }],
 ]) test([slug, cpu].filter(Boolean).join(' ') + ' PCIe 5.0 筛选、计数和分享链接', () => {
   const api = engine(load(slug, cpu))
@@ -39,4 +39,24 @@ for (const [slug, cpu, want] of [
 test('没有 5.0 长槽的平台和锐龙 8000G 视图不显示 PCIe 5.0 条件', () => {
   for (const [slug, cpu] of [['lga1151'], ['lga1151-300'], ['am4'], ['lga1200'], ['am5', 'phoenix1'], ['am5', 'phoenix2']])
     assert.deepEqual(engine(load(slug, cpu)).options.pcie5, [])
+})
+
+test('补录资料里的 PCIe 代数和通道与官方原文一致', () => {
+  const boards = Object.fromEntries(['lga1700', 'am5'].map(slug => [slug, load(slug, slug === 'am5' ? 'raphael' : undefined).boards]))
+  for (const [slug, model, want, width] of [
+    ['lga1700', 'MS-iCraft B760M CROSS', 'x16', 'x16'],
+    ['lga1700', 'MS-Terminator Z790M Gaming', 'none', 'x16'],
+    ['lga1700', 'PRO Z690-A', 'x16', 'x16 / x4 / x1'],
+    ['lga1700', 'Z690 UD (Rev. 1.x)', 'x16', 'x16 / x4 / x1'],
+    ['lga1700', 'Z790 Taichi', 'dual', 'x16 / x0 / x4'],
+    ['am5', 'X870E Taichi Lite', 'dual', 'x16 / x0'],
+    ['am5', 'ROG CROSSHAIR 2006', 'dual', 'x8 / x8'],
+    // 曾把 OCuLink 的 PCIe 3.0 x4 误当显卡槽。
+    ['am5', 'B850I NIGHT DEVIL WIFI', 'unsure', '未注明'],
+  ]) {
+    const found = boards[slug].filter(b => b.added && b.raw.model.toLowerCase() === model.toLowerCase())
+    assert.equal(found.length, 1, model)
+    assert.equal(pcie5(found[0]), want, model)
+    assert.equal(val(found[0], 'pcie_x16_bandwidth'), width, model)
+  }
 })

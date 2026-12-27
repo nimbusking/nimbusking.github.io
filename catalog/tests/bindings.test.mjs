@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { originalBindings } from './original-bindings.mjs'
 import { buildData, sha } from '../tools/data.mjs'
-import { evidence, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
+import { evidence, identityDigest, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
 import { bindings, candidateBinding, checkLocal, checkPlatform, localPlan, localReceipt } from '../tools/media-bindings.mjs'
 import { mediaTargets } from '../tools/media-publish.mjs'
 import { isMediaAdapter } from '../tools/site-snapshot.mjs'
@@ -40,6 +40,51 @@ test('三个平台的现行凭证同时覆盖原有图片和补录图片，撤�
     const receipt = evidence('receipts',binding.receiptSha256), plan = evidence('plans',binding.planSha256)
     assert.throws(() => checkLocal(receipt,plan,{...reg,objects:reg.objects.slice(1)},slug,binding.parentReleaseSha256,false))
     assert.throws(() => checkLocal(receipt,plan,before,slug,binding.parentReleaseSha256,false))
+  }
+})
+
+test('补录参数可单独更正，换图、改编号或改型号仍须重新核对图片', () => {
+  const active = bindings(JSON.parse(regular('release.json')))
+  for (const slug of ['lga1700','am5','lga1851']) {
+    const binding = active[slug], parent = binding.parentReleaseSha256
+    const plan = evidence('plans',binding.planSha256), receipt = evidence('receipts',binding.receiptSha256)
+    const reg = registry([slug],binding.receiptSha256,{added:true})
+    const dir = 'platforms/' + slug + '/added/', records = dir + 'records.json'
+    // identity 为 false 时模拟不参与文字更正的文件。
+    const swap = (path,change,identity=true) => {
+      const data = JSON.parse(regular(path))
+      const bytes = JSON.stringify(change(data) ?? data)
+      return {...reg, inputs:reg.inputs.map(i => i.path !== path ? i
+        : {path, bytes:Buffer.byteLength(bytes), sha256:sha(bytes), ...(identity && {identitySha256:identityDigest(bytes)})})}
+    }
+    const check = (r,p=plan,e=receipt,fresh=false) => checkLocal(e,p,r,slug,parent,fresh)
+    const first = d => Object.values(d)[0]
+    check(reg)
+    const text = swap(records,d => { first(d).displayNotes = {'':{hdmi:'X'}} })
+    check(text)
+    for (const change of [
+      d => { const ids = first(d).ids; ids[Object.keys(ids)[0]]++ },
+      d => { delete d[Object.keys(d)[0]] },
+      d => { const [[key,row],...rest] = Object.entries(d); return Object.fromEntries([[key + 'x',row],...rest]) },
+      d => { if (slug === 'lga1851') first(d).vendorIndex++; else first(d).values.model += ' II' },
+      d => { if (slug === 'lga1851') first(d).vendorIndex++; else first(d).values.memory_type = 'DDR3' },
+    ]) assert.throws(() => check(swap(records,change)),/输入不符/)
+    if (slug === 'lga1851') {
+      check(swap(dir+'onda.json',d => { d[0].hdmi = 'X' }))
+      assert.throws(() => check(swap(dir+'onda.json',d => { d[0].model += ' II' })),/输入不符/)
+    }
+    for (const name of ['media','identities','excluded'])
+      assert.throws(() => check(swap(dir+name+'.json',d => Array.isArray(d) ? d.slice(1) : {...d,x:1},false)),/输入不符/)
+    // 图片、挂靠关系另有摘要，与文件是否允许更正无关。
+    assert.throws(() => check({...text,objects:text.objects.slice(1)}),/输入不符/)
+    assert.throws(() => check({...text,refs:text.refs.map((r,i) => i ? r : {...r,target:text.refs.at(-1).target})}),/输入不符/)
+    // 新凭证自带型号身份，启用时仍须与核对过的文件完全一致。
+    const now = new Date().toISOString(), next = localPlan(reg,slug,parent)
+    const proof = localReceipt(next,reg.objects,reg.objects.map(() => now),now)
+    check(reg,next,proof,true)
+    check(text,next,proof)
+    assert.throws(() => check(text,next,proof,true),/输入不符/)
+    assert.throws(() => check(swap(records,d => { delete d[Object.keys(d)[0]] }),next,proof),/输入不符/)
   }
 })
 
