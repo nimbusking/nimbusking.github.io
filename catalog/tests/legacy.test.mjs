@@ -145,7 +145,7 @@ const pinned = {
   am4:'45506c065005901fa906c55105987a475ce58c880b65530cdb26611e02642009',
   lga1200:'5e8c652f50a6b78f1e9560a145a62de9d738ff9fc5e4b92eaeec1c9221025fb1',
   'lga1151-300':'ea998a6ae91e13f7a170921eb60f99b58c0fea4cf959ed2fee21f3d2f065e031',
-  lga1700:'0483ff9bdc7974939afd1c54b0ae128f384c3c5981718d080def19d3592825ae',
+  lga1700:'d08b9c6b23367d4e6f796380d8dbbee9d5e2d9a42505c7240d2fc6ec92770199',
   am5:'177887cbb07c5bee1d3b56bd7fcf6095d9b709395da2224dd747dd697a1d4f8d',
   lga1851:'2e5ee1f313205b28e06b0be340b55f450b693ac458e75f1e28db4395c5921a71'
 }
@@ -165,7 +165,7 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     const binding = originalBindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
-  assert.equal(sha(JSON.stringify(inputs)),'d961351946b55fec474bf6e390e27cf6d48764524101a0e59f0a0e03fbe5f239')
+  assert.equal(sha(JSON.stringify(inputs)),'dce7762a999644edd88d30c2e3893eb6d5e34dd94479b35d5c111b0c439697b5')
 })
 
 test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {

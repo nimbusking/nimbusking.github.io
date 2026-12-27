@@ -99,6 +99,14 @@ test('凭证之后追加的参数校订沿用现有凭证，旧条目和缺日�
   assert.equal(keep([...old,day],was),was)
   for (const edits of [[day],[old[1],old[0],day],[{...old[0],after:'8'},old[1],day],[...old,{...day,reviewed:undefined}]])
     assert.notEqual(keep(edits,was),was)
+  // 签发当天已录入的条目属于原文件，同日再追加可以沿用，改动或删除它则不行。
+  const sameDay = {...day,key:'vga',reviewed:'2026-12-26'}
+  const signed = item(bytes([...old,sameDay]))
+  assert.equal(keep([...old,sameDay,{...day,reviewed:'2026-12-26'}],signed),signed)
+  assert.equal(keep([...old,sameDay,day],signed),signed)
+  for (const edits of [[...old,day],[...old,{...sameDay,after:'8'},day],[...old,day,sameDay],
+    [{...old[0],after:'8'},old[1],sameDay,day],[...old,sameDay,{...day,reviewed:'2026-12-25'}]])
+    assert.notEqual(keep(edits,signed),signed)
   // 四个老平台的凭证早于校订文件，文件里只能有凭证之后的条目。
   assert.deepEqual(keep([day],undefined),[])
   assert.notDeepEqual(keep([day,old[0]],undefined),[])

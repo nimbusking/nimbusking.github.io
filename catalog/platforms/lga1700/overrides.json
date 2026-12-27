@@ -6929,6 +6929,18 @@
       "evidence": "https://www.asus.com.cn/motherboards-components/motherboards/proart/proart-z790-creator-wifi/",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1700-000075",
+      "cell": "AR86",
+      "key": "m2_layout",
+      "type": "error",
+      "before": "M2_1 [by CPU]: PCIe5.0 x4 (128Gb)*\nM2_2 [by CPU]: PCIe4.0 x4 (64Gb)\nM2_3 [by PCH]: PCIe4.0 x4 (64Gb)\nM2_4 [by PCH]: PCIe4.0 x4 (64Gb)\nM2_5 [by PCH]: PCIe4.0 x4 (64Gb) or SATA (6Gb)\nBandwidth Shared:\n*使用M2_2会导致PCIEX16插槽降为x8模式",
+      "after": "M2_1 [by CPU]: PCIe4.0 x4 (64Gb)\nM2_2 [by CPU]: PCIe5.0 x4 (128Gb)*\nM2_3 [by PCH]: PCIe4.0 x4 (64Gb)\nM2_4 [by PCH]: PCIe4.0 x4 (64Gb)\nM2_5 [by PCH]: PCIe4.0 x4 (64Gb) or SATA (6Gb)\nBandwidth Shared:\n*使用M2_2会导致PCIEX16插槽降为x8模式",
+      "reason": "手册规格页和架构图均为 M2_1 走 PCIe 4.0 x4、M2_2 走 PCIe 5.0 x4，原表把两槽的代数写反。占用 M2_2 时显卡插槽降为 x8，这条共享说明不变。",
+      "evidence": "https://download.msi.com/archive/mnu_exe/mb/MPGZ790CARBONMAXWIFIII_SC.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
     }
   ]
 }

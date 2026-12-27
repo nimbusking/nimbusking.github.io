@@ -82,7 +82,7 @@ for(const b of data.boards)for(const [key,reason] of Object.entries(b.issues)){
 }
 const {items,omitted}=read('platforms/'+slug+'/media')
 const boardCount=items.filter(m=>m.role==='board').length
-const both=data.boards.filter(b=>b.media?.board && b.media?.rear_io).length
+const both=[...Map.groupBy(items,m=>m.target).values()].filter(g=>new Set(g.map(m=>m.role)).size===2).length
 const files=new Set(items.map(m=>m.large.file)).size
 const total=new Set(items.map(m=>m.target)).size
 const anchor=m=>m.ref+' · '+m.file.split('/').pop()

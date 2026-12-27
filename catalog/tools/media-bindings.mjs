@@ -111,12 +111,18 @@ function keepText({identitySha256, ...item}, was) {
 }
 
 // 校订只改参数，不涉及图片。去掉凭证当天及之后的条目，余下部分须与当时的文件逐字节一致。
+// 凭证当天的条目可能在签发前就已录入，所以再从末尾逐条去掉这类条目，找出当时的文件。
 // 凭证早于校订文件时，文件中只能有这类条目。
 export function keepOverrides(item, was, issued, bytes = regular(item.path)) {
   const data = JSON.parse(bytes)
-  const edits = data.edits.filter(e => !(/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed) && e.reviewed >= issued))
+  const later = e => /^\d{4}-\d{2}-\d{2}$/.test(e.reviewed) && e.reviewed >= issued
+  const edits = data.edits.filter(e => !later(e))
   if (!was) return edits.length ? item : []
-  return sha(JSON.stringify({...data, edits}, null, 2) + '\n') === was.sha256 ? was : item
+  const matches = edits => sha(JSON.stringify({...data, edits}, null, 2) + '\n') === was.sha256
+  if (item.sha256 === was.sha256 || matches(edits)) return was
+  for (let n = data.edits.length; n > 0 && later(data.edits[n - 1]); n--)
+    if (matches(data.edits.slice(0, n - 1))) return was
+  return item
 }
 
 export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
