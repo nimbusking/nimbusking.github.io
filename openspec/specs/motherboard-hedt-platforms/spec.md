@@ -1,7 +1,7 @@
 # motherboard-hedt-platforms Specification
 
 ## Purpose
-发烧 / 工作站平台主板的收录、查询和发布规则。
+规定发烧 / 工作站平台（X99、X299、线程撕裂者、至强 W）主板的收录范围、官方资料要求、专用参数、图片来源，以及如何独立于主流平台构建和发布。
 
 ## Requirements
 
