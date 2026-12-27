@@ -946,7 +946,7 @@ test('列表单行显示并固定品牌、型号和表头，默认列对旧访�
   expect((await heads()).join()).toContain('总相数,长槽代数')
   const box = (row: number, col: number) => list.locator('tr').nth(row).locator('th,td').nth(col).boundingBox()
   const before = await Promise.all([box(1, 1), box(0, 1), box(0, 2)])
-  expect(await list.locator('tbody td:not(:nth-child(2), :last-child)').evaluateAll(cells =>
+  expect(await list.locator('tbody td:not(:nth-child(-n + 2), :last-child)').evaluateAll(cells =>
     cells.every(cell => getComputedStyle(cell).whiteSpace === 'nowrap'))).toBe(true)
   await list.evaluate(el => { el.scrollLeft = 60; el.scrollTop = 200 })
   expect(await list.evaluate(el => el.scrollLeft)).toBeGreaterThan(0)
@@ -962,6 +962,14 @@ test('列表单行显示并固定品牌、型号和表头，默认列对旧访�
   await expect.poll(() => list.evaluate(el => el.scrollTop)).toBe(200)
   await page.getByRole('button', { name: '下一页' }).click()
   await expect.poll(() => list.evaluate(el => el.scrollTop)).toBe(0)
+
+  // 连续翻页时，品牌和型号两列宽度不变
+  for (let i = 0; i < 8; i++) {
+    const widths = await list.locator('thead th').evaluateAll(cells =>
+      cells.slice(0, 2).map(cell => Math.round(cell.getBoundingClientRect().width)))
+    expect(widths).toEqual([64, 296])
+    await page.getByRole('button', { name: '下一页' }).click()
+  }
 
   const old = 'v=1&size=20&page=1&view=list&cols=brand,model,chipset,form_factor,memory_type,dimm_slots,m2_count,wifi'
   const visit = async (saved?: string) => {

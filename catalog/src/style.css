@@ -444,10 +444,6 @@
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .mb-list td:nth-child(2) {
-    min-width: 150px;
-    max-width: none;
-  }
   .mb-list td:last-child {
     max-width: none;
   }
@@ -456,21 +452,30 @@
     align-items: center;
     gap: 6px;
   }
+  .mb-name small {
+    flex: none;
+  }
   .mb-name .mb-model {
     width: max-content;
-    max-width: 300px;
+    min-width: 0;
     white-space: normal;
   }
   .mb-list :is(td, th):first-child {
     position: sticky;
     left: 0;
-    min-width: 64px;
     width: 64px;
+    min-width: 64px;
+    max-width: 64px;
+    white-space: normal;
     z-index: 1;
   }
   .mb-list :is(td, th):nth-child(2) {
+    /* 宽度固定，翻页时不随内容变化。约 98% 的型号一行放得下 */
     position: sticky;
     left: 64px;
+    width: 296px;
+    min-width: 296px;
+    max-width: 296px;
     box-shadow: 1px 0 var(--line);
     z-index: 1;
   }
