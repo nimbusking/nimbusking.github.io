@@ -63,3 +63,22 @@ test('无 DecompressionStream 时三个平台均可加载补录行', async ({ pa
     await expect(page.locator('#mb-catalog')).toContainText('厂商资料补录')
   }
 })
+
+test('背插筛选只在有背插型号的平台出现，可叠加、可分享', async ({ page }) => {
+  await page.route('**/*', (route) =>
+    new URL(route.request().url()).hostname === '127.0.0.1' ? route.continue() : route.abort())
+  for (const [path, total] of [['am5/?v=1&cpu=raphael', 17], ['lga1700/?v=1', 8], ['lga1851/?v=1', 2]] as const) {
+    await page.goto('/motherboard/' + path)
+    const button = page.locator('[data-filter="btf-yes"]')
+    await expect(button).toHaveText('背插 ' + total)
+    await button.click()
+    await expect(page.locator('[data-count]')).toContainText('共 ' + total + ' ')
+    await expect(page).toHaveURL(/btf=yes/)
+    await page.reload()
+    await expect(button).toHaveAttribute('aria-pressed', 'true')
+    await expect(page.locator('[data-count]')).toContainText('共 ' + total + ' ')
+  }
+  await page.goto('/motherboard/am4/?v=1')
+  await expect(page.locator('[data-count]')).toBeVisible()
+  await expect(page.locator('[data-filter^="btf"]')).toHaveCount(0)
+})

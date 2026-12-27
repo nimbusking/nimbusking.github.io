@@ -824,6 +824,8 @@ for (const width of [360,768,1440]) test('LGA1200 列表与详情 '+width, async
   await expect(app).toContainText('11 代请以单板处理器一栏为准')
   await entry(app,'lga1200')
   const expand = app.locator('.mb-collapse')
+  // 主题淡入期间按钮仍是隐藏状态，先等搜索框可见再判断。
+  await expect(app.locator('.mb-search')).toBeVisible()
   if (await expand.isVisible()) await expand.click()
   const chip = app.locator('[data-filter="chipset-unknown"]')
   await expect(chip).toContainText('未确认')
@@ -855,6 +857,8 @@ for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({p
   await expect(app).toContainText('新处理器常需更新 BIOS')
   await entry(app,'am4')
   const expand = app.locator('.mb-collapse')
+  // 主题淡入期间按钮仍是隐藏状态，先等搜索框可见再判断。
+  await expect(app.locator('.mb-search')).toBeVisible()
   if (await expand.isVisible()) await expand.click()
   await expect(app.locator('[data-filter="processor-R5000"]')).toContainText('锐龙 5000')
   await app.locator('[data-filter="processor-R5000"]').click()
@@ -890,6 +894,8 @@ for (const width of [360,768,1440]) test('100 / 200 系列表与详情 '+width, 
   await expect(app).toContainText('少数厂商标明本板扩展支持 8、9 代')
   await entry(app,'lga1151')
   const expand = app.locator('.mb-collapse')
+  // 主题淡入期间按钮仍是隐藏状态，先等搜索框可见再判断。
+  await expect(app.locator('.mb-search')).toBeVisible()
   if (await expand.isVisible()) await expand.click()
   await expect(app.locator('[data-filter="processor-7"]')).toContainText('7 代')
   await app.locator('[data-filter="processor-7"]').click()

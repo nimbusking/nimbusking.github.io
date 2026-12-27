@@ -1,5 +1,6 @@
 import {validateAdded} from "./added.ts"
 import { info } from './platforms.ts'
+import backConnectIds from './back-connect.json' with { type: 'json' }
 import { evidenceHosts, lga1700LinkHosts } from './review-hosts.ts'
 import { validateAM5, effectiveText, type Am5Catalog, type CpuProfile, type ProfileInfo } from './am5.ts'
 
@@ -112,6 +113,7 @@ export const labels: Record<string, string> = {
   slots: '内存槽',
   brand: '品牌',
   wifi: '无线',
+  btf: '接线',
   images: '图片',
   usb4: '后置 USB4',
   bclk: '外置时钟',
@@ -144,12 +146,16 @@ export const mins: Record<string, string> = {
   pcbMin: 'pcb_layers',
   x16Min: 'pcie_x16_count',
 }
-export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'review']
+export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'btf', 'review']
+// 供电、SATA 和机箱接线都在主板背面的型号，按官方图片和说明逐款确认。
+// 名单独立于平台数据，增补时无需重验图片。只把显卡插槽移到背面的主板不算。
+const backConnect: Record<string, number[]> = backConnectIds
+const hiddenPorts = (b: Board) => !!backConnect[b.id.slice(0, -7)]?.includes(+b.id.slice(-6))
 export function publicQuery(params: URLSearchParams) {
   return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
     'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
 }
-const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'usb4', 'bclk', 'review']
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'btf', 'usb4', 'bclk', 'review']
 const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
 const states: Record<string, string> = {
   listed: '列有',
@@ -410,6 +416,7 @@ export function engine(data: Data) {
         .map((f) => compact(String(val(b, f.key) ?? '')))
       if (b.notes.model && processors) terms.push(...b.notes.model.map(n=>compact(n.text)))
       if (data.profile) terms.push(String(b.normalized.form))
+      if (hiddenPorts(b)) terms.push('背插')
       const model = compact(String(val(b, 'model')))
       for (const [key, name] of Object.entries(data.aliases.series))
         if (model.includes(compact(key))) terms.push(compact(name))
@@ -418,6 +425,7 @@ export function engine(data: Data) {
   )
   function choice(b: Board, k: string) {
     if (k === 'review') return Object.keys(b.issues).length ? 'pending' : 'clear'
+    if (k === 'btf') return hiddenPorts(b) ? 'yes' : 'no'
     if (k === 'images') {
       if (b.media?.board) return b.media.rear_io ? 'both' : 'board'
       return b.media?.rear_io ? 'rear_io' : 'none'
@@ -432,6 +440,7 @@ export function engine(data: Data) {
     options.chipset.sort((a,b)=>chips.indexOf(a)-chips.indexOf(b))
   }
   if (processors) options.processor = Object.keys(processors)
+  options.btf = options.btf.includes('yes') ? ['yes'] : []
   options.review = options.review.includes('pending') ? ['pending'] : []
   for (const [k, key] of minimums) {
     const max = Math.max(...data.boards.map((b) => numeric(b, key) ?? 0))
@@ -447,6 +456,8 @@ export function engine(data: Data) {
         return wireless[x]
       case 'images':
         return imageLabels[x]
+      case 'btf':
+        return '背插'
       case 'usb4':
       case 'bclk':
         return compact ? states[x] : labels[k] + ' ' + states[x]

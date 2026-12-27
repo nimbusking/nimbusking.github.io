@@ -53,6 +53,11 @@ async function directory(page: Page) {
   await expect(page.locator('#mb-catalog')).toHaveCount(0)
   await expect(area.locator('.mb-table')).toBeVisible()
   await expect(area.locator('.mb-time')).toBeHidden()
+  // 合计须等于各平台行内数量之和，AM5 不按处理器视图重复计数。
+  const counts = await area.locator('.mb-table th b').allTextContents()
+  expect(counts).toHaveLength(7)
+  await expect(area.locator('[data-total]')).toHaveText(String(counts.reduce((n, x) => n + Number(x), 0)))
+  await expect(area.locator('p').first()).toContainText('共收录 7 个平台、5193 款主板。')
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual(list.map(h=>home+h))
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')

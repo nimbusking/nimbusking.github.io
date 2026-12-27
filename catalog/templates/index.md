@@ -59,7 +59,7 @@ toc: false
 }
 </style>
 <div class="mb-directory">
-  <p>点平台看全部主板，点芯片组直接筛选，数字是收录数量。进去后可以对比 2 至 4 款，也能导出结果。</p>
+  <p>{{total}}点平台看全部主板，点芯片组直接筛选，数字是收录数量。进去后可以对比 2 至 4 款，也能导出结果。</p>
   <input type="radio" name="mb-view" id="mb-view-table" checked><label for="mb-view-table">按芯片组</label>
   <input type="radio" name="mb-view" id="mb-view-time"><label for="mb-view-time">按时间轴</label>
   <div class="mb-table"><table>

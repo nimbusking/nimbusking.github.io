@@ -80,7 +80,10 @@ export function timelineStop(data) {
 
 export function directory(list) {
   const order = [...list].sort((a,b) => info[a.platform].released.localeCompare(info[b.platform].released))
+  // AM5 的三份处理器视图是同一批主板，只按主视图计数。
+  const total = list.reduce((n,data) => n + project(data, info[data.platform].profile).boards.length, 0)
   return {
+    total:'共收录 ' + list.length + ' 个平台、<b data-total>' + total + '</b> 款主板。',
     head:tierNames.map(name => '<th scope="col">' + name + '</th>').join(''),
     rows:order.map(tableRow).join('\n'),
     stops:order.map(timelineStop).join('\n'),
