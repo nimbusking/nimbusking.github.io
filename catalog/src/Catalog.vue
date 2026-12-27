@@ -2,7 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watchEffect } from 'vue'
 import App from './App.vue'
 import { cpus, isCpu, type CpuProfile } from './am5.ts'
-import { encode, engine, initial, labels, project, publicQuery, type Payload, type State } from './catalog.ts'
+import { encode, engine, initial, labels, mins, project, publicQuery, type Payload, type State } from './catalog.ts'
 import { preferences } from './preferences.ts'
 
 const { data, rev, mediaIssue } = defineProps<{ data: Payload; rev: string; mediaIssue: boolean }>()
@@ -41,8 +41,9 @@ function choose(target: CpuProfile, previous?: State) {
   if (previous && view.value) {
     const carry = { ...previous, cpu: target, page: 1, view: 'list', gallery: false }
     next = engine(project(data, target)).decode(new URLSearchParams(encode(carry, rev)), rev, () => {})
+    const { label } = engine(view.value)
     const removed = Object.entries(previous.filters).flatMap(([key, values]) =>
-      values.filter(v => !next.filters[key]?.includes(v)).map(v => labels[key] + ' ' + v))
+      values.filter(v => !next.filters[key]?.includes(v)).map(v => labels[key] + ' ' + (Object.hasOwn(mins, key) ? v : label(key, v, true))))
     for (const f of view.value.fields) {
       if (previous.cols.includes(f.key) && !next.cols.includes(f.key)) removed.push(f.label)
       if (previous.sort === f.key && !next.sort) removed.push(f.label + '排序')

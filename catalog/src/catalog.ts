@@ -113,6 +113,8 @@ export const labels: Record<string, string> = {
   slots: '内存槽',
   brand: '品牌',
   wifi: '无线',
+  lan: '网口',
+  pcie5: 'PCIe 5.0',
   btf: '接线',
   images: '图片',
   usb4: '后置 USB4',
@@ -146,16 +148,47 @@ export const mins: Record<string, string> = {
   pcbMin: 'pcb_layers',
   x16Min: 'pcie_x16_count',
 }
-export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'btf', 'review']
+export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'review']
 // 供电、SATA 和机箱接线都在主板背面的型号，按官方图片和说明逐款确认。
 // 名单独立于平台数据，增补时无需重验图片。只把显卡插槽移到背面的主板不算。
 const backConnect: Record<string, number[]> = backConnectIds
 const hiddenPorts = (b: Board) => !!backConnect[b.id.slice(0, -7)]?.includes(+b.id.slice(-6))
+// 有线网口按最快的一个归类，单位 Gbps。没写速率时才按网卡型号判断。选配网卡不算。
+const lanSpeeds = ['25', '10', '5', '2.5', '1', '0.1', 'unknown']
+const lanChips: [RegExp, string][] = [[/RTL8126/i, '5'], [/RTL8125/i, '2.5'], [/RTL8111|I219/i, '1']]
+export function lanSpeed(b: Board) {
+  const text = String(val(b, 'ethernet') ?? '').replace(/（可选[^）]*）/g, '')
+  const found = [...text.matchAll(/(?<![\w.])(25|10|5|2\.5|1)\s*G(?:bE|bps|bit)?(?!\w)/gi)].map(m => +m[1])
+  if (/千兆|(?<![\w.]|\d\s)GbE/i.test(text)) found.push(1)
+  if (/(?<!\w)100\s*MbE/i.test(text)) found.push(.1)
+  if (found.length) return String(Math.max(...found))
+  return lanChips.find(([chip]) => chip.test(text))?.[1] ?? 'unknown'
+}
+// 只看显卡用的长槽，不含 M.2 和 x4 短槽。双槽指两条以上 5.0 长槽，同时使用时通常各 x8。
+export const pcie5Names: Record<string, string> = {
+  x16: '单槽 x16', dual: '双槽', unsure: '通道待确认', none: '不支持', unknown: '未确认',
+}
+export function pcie5(b: Board) {
+  const text = (k: string) => String(val(b, k) ?? '')
+  const speeds = text('pcie_x16_generations'), widths = text('pcie_x16_bandwidth')
+  const slots = text('pcie_layout').split('\n').filter(x => /x16|长槽/i.test(x) && !/MCIO|M\.?2[^|]*PCIe/i.test(x))
+  const lines = slots.filter(x => x.includes('5.0'))
+  const sum = (all: Iterable<RegExpMatchArray>) => [...all].reduce((n, m) => n + +(m[1] ?? 1), 0)
+  const count = speeds ? sum(speeds.matchAll(/(?:(\d)\s*[:×x]\s*)?PCIe\s*5\.0/gi))
+    : sum(lines.map(x => x.match(/(\d)\s*[×x]\s*PCIe/) ?? ['']))
+  if (count > 1) return 'dual'
+  if (count) {
+    if (lines.some(x => x.includes('未注明'))) return 'unsure'
+    return (widths ? /x16/i.test(widths) : lines.length) ? 'x16' : 'unsure'
+  }
+  if (slots[0] && /未注明/.test(slots[0].replace(/（.*/, ''))) return 'unknown'
+  return speeds || slots.some(x => /\d\.0/.test(x)) || /^0/.test(text('pcie_x16_count')) ? 'none' : 'unknown'
+}
 export function publicQuery(params: URLSearchParams) {
   return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
     'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
 }
-const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'btf', 'usb4', 'bclk', 'review']
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'usb4', 'bclk', 'review']
 const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
 const states: Record<string, string> = {
   listed: '列有',
@@ -426,6 +459,8 @@ export function engine(data: Data) {
   function choice(b: Board, k: string) {
     if (k === 'review') return Object.keys(b.issues).length ? 'pending' : 'clear'
     if (k === 'btf') return hiddenPorts(b) ? 'yes' : 'no'
+    if (k === 'lan') return lanSpeed(b)
+    if (k === 'pcie5') return pcie5(b)
     if (k === 'images') {
       if (b.media?.board) return b.media.rear_io ? 'both' : 'board'
       return b.media?.rear_io ? 'rear_io' : 'none'
@@ -440,6 +475,10 @@ export function engine(data: Data) {
     options.chipset.sort((a,b)=>chips.indexOf(a)-chips.indexOf(b))
   }
   if (processors) options.processor = Object.keys(processors)
+  options.lan.sort((a, b) => lanSpeeds.indexOf(a) - lanSpeeds.indexOf(b))
+  // 平台没有 5.0 长槽时不显示。锐龙 8000G 只到 PCIe 4.0，这两个视图也不显示。
+  options.pcie5 = data.profile?.startsWith('phoenix') || !options.pcie5.some(x => ['x16', 'dual', 'unsure'].includes(x))
+    ? [] : Object.keys(pcie5Names).filter(x => options.pcie5.includes(x))
   options.btf = options.btf.includes('yes') ? ['yes'] : []
   options.review = options.review.includes('pending') ? ['pending'] : []
   for (const [k, key] of minimums) {
@@ -447,7 +486,7 @@ export function engine(data: Data) {
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
   }
   function label(k: string, x: string, compact = false) {
-    if ((processors || ['form','memory','slots'].includes(k)) && x === 'unknown') return '未确认'
+    if (!['lan', 'pcie5'].includes(k) && (processors || ['form','memory','slots'].includes(k)) && x === 'unknown') return '未确认'
     switch (k) {
       case 'processor': return processors![x]
       case 'brand':
@@ -458,6 +497,12 @@ export function engine(data: Data) {
         return imageLabels[x]
       case 'btf':
         return '背插'
+      case 'pcie5':
+        return compact ? pcie5Names[x] : 'PCIe 5.0 ' + pcie5Names[x]
+      case 'lan': {
+        const speed = x === 'unknown' ? '未确认' : x === '0.1' ? '百兆' : x === '1' ? '千兆' : x + 'G'
+        return compact ? speed : '网口 ' + speed
+      }
       case 'usb4':
       case 'bclk':
         return compact ? states[x] : labels[k] + ' ' + states[x]
