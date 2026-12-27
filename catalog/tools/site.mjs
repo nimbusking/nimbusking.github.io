@@ -15,7 +15,7 @@ const sourceRef = commit(process.env.CATALOG_BASE || 'HEAD')
 const changed = git('diff', '--name-only', '-z', sourceRef, '--').split('\0').filter(Boolean)
 const config = '_config.yml', about = 'source/about/index.md', theme = '_config.next.yml'
 const catalogPath = (k) =>
-  /^(?:catalog\/|source\/motherboard\/|\.github\/workflows\/catalog-check\.yml$|openspec\/changes\/add-motherboard-catalog\/)/.test(k)
+  /^(?:catalog\/|source\/(?:motherboard|hedt)\/|\.github\/workflows\/catalog-check\.yml$|openspec\/changes\/add-motherboard-catalog\/)/.test(k)
 // The initial local dry run may only have untracked catalog files. After integration,
 // ordinary edits to shared files should still run the paired builds.
 const initial = !git('ls-tree', '--name-only', sourceRef, '--', 'source/motherboard').trim()
@@ -47,7 +47,8 @@ for (const [p, re] of Object.entries(replacements)) {
   stripped[p] = full.replace(re, '')
   if (catalogChange) {
     const before = git('show', sourceRef + ':' + p)
-    assert(before === full || before === stripped[p], '存在额外修改 ' + p)
+    const former = full.replace("  - 'hedt/static/**/*'\r\n", '')
+    assert([full, stripped[p], former].includes(before), '存在额外修改 ' + p)
   }
 }
 // During the move, the only allowed About edit is deleting the old trailing link.
@@ -148,6 +149,14 @@ export function checkSite(media) {
   else assert(!Object.keys(a.files).some(k => k.startsWith('motherboard/')))
   const b = generate(temp + (media ? 'D/' : 'B/'), preview ? release.dir : repo + 'source/motherboard', stage)
   const capacity = checkSnapshot(b.output, b.files, release)
+  // HEDT 两次构建都带着，这里只核对静态文件原样输出、入口页齐全。
+  const hedt = repo + 'source/hedt/'
+  for (const k of fs.readdirSync(hedt, { recursive: true })) {
+    if (fs.statSync(hedt + k).isDirectory()) continue
+    const out = b.files['hedt/' + k.replace(/\.md$/, '.html')]
+    assert(out && (k.endsWith('.md') ? txt(b.output + 'hedt/' + k.replace(/\.md$/, '.html')).includes(k === 'index.md' ? '/hedt/x99/' : 'id="mb-catalog"')
+      : out.sha === sha(fs.readFileSync(hedt + k))), 'HEDT 输出不符 ' + k)
+  }
   const comparison = compareBlog(a, b, Boolean(media))
   assert.deepEqual(a.articles, b.articles)
   if (!media) negatives(a, b)

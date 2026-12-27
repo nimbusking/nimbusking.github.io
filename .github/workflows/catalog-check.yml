@@ -10,6 +10,7 @@ on:
     paths:
       - 'catalog/**'
       - 'source/motherboard/**'
+      - 'source/hedt/**'
       - 'source/about/index.md'
       - '_config.yml'
       - '_config.next.yml'
@@ -41,6 +42,7 @@ jobs:
           npm --prefix catalog test
           npm --prefix catalog run check:media
           npm --prefix catalog run check:release
+          node catalog/hedt/build.mjs --check
           npm --prefix catalog run test:release
       - name: 安装隔离的博客依赖
         run: |

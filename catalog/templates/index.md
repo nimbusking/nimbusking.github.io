@@ -9,6 +9,9 @@ toc: false
 <style>
 .mb-directory { --mb-link: #0a58a8; --mb-line: color-mix(in srgb, currentColor 20%, transparent); --mb-dim: color-mix(in srgb, currentColor 78%, transparent); text-align: left; font-size: 15px; line-height: 1.55; overflow-wrap: anywhere; }
 @media (prefers-color-scheme: dark) { .mb-directory { --mb-link: #7db8f5; } }
+.mb-directory .mb-section { font-weight: 700; margin: 0 0 .9em; font-size: 22px; line-height: 1.4; scroll-margin-top: 80px; }
+.mb-directory .mb-section small { margin-left: .5em; font-size: 14px; font-weight: 400; color: var(--mb-dim); }
+.mb-directory #hedt { margin-top: 2.2em; }
 .mb-directory p { margin: 0 0 1.1em; }
 .mb-directory ul, .mb-directory ol { list-style: none; margin: 0; padding: 0; }
 .mb-directory a { border: 0; color: var(--mb-link); text-decoration: none; }
@@ -54,6 +57,7 @@ toc: false
   .mb-directory th:first-child, .mb-directory td { border: 0; padding: .15em 0; }
   .mb-directory td { display: flex; flex-wrap: wrap; gap: 0 1em; position: relative; padding-left: 7em; }
   .mb-directory td::before { content: attr(data-tier); position: absolute; left: 0; color: var(--mb-dim); font-size: 14px; line-height: 1.9; }
+  .mb-directory .mb-hedt td > div { display: contents; }
   .mb-directory .mb-none, .mb-directory .mb-lanes { display: none; }
   .mb-directory .mb-time li { grid-template-columns: 3.4em 1fr; }
   .mb-directory .mb-time ol::before { left: 1.2em; }
@@ -66,6 +70,7 @@ toc: false
   <p>{{total}}点平台看全部主板，点芯片组直接筛选，数字是收录数量。进去后可以对比 2 至 4 款，也能导出结果。</p>
   <input type="radio" name="mb-view" id="mb-view-table" checked><label for="mb-view-table">按芯片组</label>
   <input type="radio" name="mb-view" id="mb-view-time"><label for="mb-view-time">按时间轴</label>
+  <div class="mb-section" role="heading" aria-level="2">主流平台 <small>家用、游戏、办公</small></div>
   <div class="mb-table"><table>
 <thead><tr><th scope="col">平台与处理器</th>{{head}}</tr></thead>
 <tbody>
@@ -73,6 +78,15 @@ toc: false
 </tbody></table></div>
   <div class="mb-time"><div class="mb-lanes" aria-hidden="true"><span>Intel</span><span>AMD</span></div><ol>
 {{stops}}
+</ol></div>
+  <div class="mb-section" id="hedt" role="heading" aria-level="2">发烧 / 工作站平台 <small>HEDT，处理器更大，能插更多内存和显卡</small></div>
+  <div class="mb-table mb-hedt"><table>
+<thead><tr><th scope="col">平台与处理器</th><th scope="col">芯片组</th><th scope="col">内存通道</th><th scope="col">处理器 PCIe 通道</th></tr></thead>
+<tbody>
+{{hedtRows}}
+</tbody></table></div>
+  <div class="mb-time mb-hedt"><div class="mb-lanes" aria-hidden="true"><span>Intel</span><span>AMD</span></div><ol>
+{{hedtStops}}
 </ol></div>
   <ul class="mb-sources">
 {{sources}}

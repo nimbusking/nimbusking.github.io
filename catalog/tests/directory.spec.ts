@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test'
 import fs from 'node:fs'
 import { info } from '../src/platforms'
 import path from 'node:path'
+import { entries } from '../hedt/data.mjs'
 
 const home = '/motherboard/'
 const modes = JSON.parse(fs.readFileSync('release.json', 'utf8')).modes
@@ -23,6 +24,10 @@ const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
   info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...pictured(k), ...chips(k,'',info[k].tiers.flat())])
 const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851]
 const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851]
+const hedt = [...entries()].sort((a,b) => a.released.localeCompare(b.released))
+const link = (html: string) => /href="([^"]+)"/.exec(html)![1].replace(/&#38;/g,'&')
+// 平台名、看图片在前，芯片组在后，与首页的键盘顺序一致。
+const hedtHrefs = hedt.flatMap(p => ['/hedt/'+p.slug+'/', ...(p.gallery ? [link(p.gallery)] : []), ...p.chipLinks.map(link)])
 async function directory(page: Page, script = true) {
   const requests: string[] = []
   await page.addInitScript(() => {
@@ -51,17 +56,20 @@ async function directory(page: Page, script = true) {
   const area = page.locator('.mb-directory')
   await expect(area).toBeVisible()
   await expect(page.locator('#mb-catalog')).toHaveCount(0)
-  await expect(area.locator('.mb-table')).toBeVisible()
-  await expect(area.locator('.mb-time')).toBeHidden()
+  await expect(area.locator('.mb-table').first()).toBeVisible()
+  await expect(area.locator('.mb-time').first()).toBeHidden()
   // 合计须等于各平台行内数量之和，AM5 不按处理器视图重复计数。
-  const counts = await area.locator('.mb-table th b').allTextContents()
+  const counts = await area.locator('.mb-table:not(.mb-hedt) th b').allTextContents()
   expect(counts).toHaveLength(7)
   await expect(area.locator('[data-total]')).toHaveText(String(counts.reduce((n, x) => n + Number(x), 0)))
-  await expect(area.locator('p').first()).toContainText('共收录 7 个平台、5215 款主板。')
+  await expect(area.locator('p').first()).toContainText('共收录 7 个主流平台、5215 款主板，另有 发烧 / 工作站平台 4 个')
+  const extra = await area.locator('.mb-table.mb-hedt th b').allTextContents()
+  expect(extra.map(Number)).toEqual(hedt.map(p => p.count))
+  await expect(area.locator('[data-hedt-total]')).toHaveText(String(hedt.reduce((n, p) => n + p.count, 0)))
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
-    expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual(list.map(h=>home+h))
+    expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual([...list.map(h=>home+h), ...hedtHrefs])
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
-    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1176 款','B760 447','744 款','374 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
+    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1176 款','B760 447','744 款','374 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。
@@ -77,17 +85,19 @@ test('平台和快捷链接禁用脚本也能键盘访问', async ({browser}) =>
   const links = area.locator('.mb-table a')
   await area.getByLabel('按芯片组').focus()
   await page.keyboard.press('ArrowRight')
-  await expect(area.locator('.mb-time')).toBeVisible()
-  await expect(area.locator('.mb-table')).toBeHidden()
+  await expect(area.locator('.mb-time')).toHaveCount(2)
+  for (const el of await area.locator('.mb-time').all()) await expect(el).toBeVisible()
+  for (const el of await area.locator('.mb-table').all()) await expect(el).toBeHidden()
   await page.keyboard.press('ArrowLeft')
-  await expect(area.locator('.mb-table')).toBeVisible()
+  await expect(area.locator('.mb-table').first()).toBeVisible()
   await page.keyboard.press('Tab')
-  for (let i=0;i<hrefs.length;i++) {
+  const all = [...hrefs.map(h => home + h), ...hedtHrefs]
+  for (let i=0;i<all.length;i++) {
     await expect(links.nth(i)).toBeFocused()
-    if(i < hrefs.length - 1) await page.keyboard.press('Tab')
+    if(i < all.length - 1) await page.keyboard.press('Tab')
   }
   await page.keyboard.press('Enter')
-  await expect(page).toHaveURL(home + hrefs.at(-1))
+  await expect(page).toHaveURL(all.at(-1)!)
   await expect(page.locator('#mb-catalog')).toContainText('需要启用 JavaScript')
   await expect(page.locator('#mb-catalog')).not.toContainText('停更')
   await page.locator('#mb-catalog a').click()
@@ -104,7 +114,7 @@ for (const width of [360,768,1440]) {
       await page.emulateMedia({colorScheme})
       for (const [label, view] of [['按芯片组','table'],['按时间轴','time']]) {
         await area.getByText(label, {exact:true}).click()
-        await expect(area.locator('.mb-' + view)).toBeVisible()
+        await expect(area.locator('.mb-' + view).first()).toBeVisible()
         await page.waitForTimeout(450)
         expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
         expect(await area.locator('.mb-' + view + ' :is(a,div,td,th)').evaluateAll(ls =>
@@ -146,7 +156,7 @@ test('赞赏码默认收起，展开后才加载，不撑宽页面', async ({pag
 test('各平台的直达链接使用真实筛选条件，返回后保留所选视图',async ({page}) => {
   test.setTimeout(90000)
   const area = await directory(page)
-  const links = await area.locator('.mb-table a').evaluateAll(ls => ls.map(a =>
+  const links = await area.locator('.mb-table:not(.mb-hedt) a').evaluateAll(ls => ls.map(a =>
     [a.getAttribute('href')!, a.querySelector('i')?.textContent]))
   for (const [href, count] of links) {
     if (!href!.includes('?')) continue
@@ -160,5 +170,5 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
   await area.locator('.mb-time a').first().click()
   await expect(page.locator('[data-count]')).toContainText('共 834 ')
   await page.goBack()
-  await expect(area.locator('.mb-time')).toBeVisible()
+  await expect(area.locator('.mb-time').first()).toBeVisible()
 })

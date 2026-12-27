@@ -9,6 +9,9 @@ toc: false
 <style>
 .mb-directory { --mb-link: #0a58a8; --mb-line: color-mix(in srgb, currentColor 20%, transparent); --mb-dim: color-mix(in srgb, currentColor 78%, transparent); text-align: left; font-size: 15px; line-height: 1.55; overflow-wrap: anywhere; }
 @media (prefers-color-scheme: dark) { .mb-directory { --mb-link: #7db8f5; } }
+.mb-directory .mb-section { font-weight: 700; margin: 0 0 .9em; font-size: 22px; line-height: 1.4; scroll-margin-top: 80px; }
+.mb-directory .mb-section small { margin-left: .5em; font-size: 14px; font-weight: 400; color: var(--mb-dim); }
+.mb-directory #hedt { margin-top: 2.2em; }
 .mb-directory p { margin: 0 0 1.1em; }
 .mb-directory ul, .mb-directory ol { list-style: none; margin: 0; padding: 0; }
 .mb-directory a { border: 0; color: var(--mb-link); text-decoration: none; }
@@ -54,6 +57,7 @@ toc: false
   .mb-directory th:first-child, .mb-directory td { border: 0; padding: .15em 0; }
   .mb-directory td { display: flex; flex-wrap: wrap; gap: 0 1em; position: relative; padding-left: 7em; }
   .mb-directory td::before { content: attr(data-tier); position: absolute; left: 0; color: var(--mb-dim); font-size: 14px; line-height: 1.9; }
+  .mb-directory .mb-hedt td > div { display: contents; }
   .mb-directory .mb-none, .mb-directory .mb-lanes { display: none; }
   .mb-directory .mb-time li { grid-template-columns: 3.4em 1fr; }
   .mb-directory .mb-time ol::before { left: 1.2em; }
@@ -63,9 +67,10 @@ toc: false
 }
 </style>
 <div class="mb-directory">
-  <p>共收录 7 个平台、<b data-total>5215</b> 款主板。点平台看全部主板，点芯片组直接筛选，数字是收录数量。进去后可以对比 2 至 4 款，也能导出结果。</p>
+  <p>共收录 7 个主流平台、<b data-total>5215</b> 款主板，另有 <a href="#hedt">发烧 / 工作站平台</a> 4 个、<b data-hedt-total>253</b> 款。点平台看全部主板，点芯片组直接筛选，数字是收录数量。进去后可以对比 2 至 4 款，也能导出结果。</p>
   <input type="radio" name="mb-view" id="mb-view-table" checked><label for="mb-view-table">按芯片组</label>
   <input type="radio" name="mb-view" id="mb-view-time"><label for="mb-view-time">按时间轴</label>
+  <div class="mb-section" role="heading" aria-level="2">主流平台 <small>家用、游戏、办公</small></div>
   <div class="mb-table"><table>
 <thead><tr><th scope="col">平台与处理器</th><th scope="col">高端</th><th scope="col">主流</th><th scope="col">入门</th><th scope="col">商用 / 工作站</th></tr></thead>
 <tbody>
@@ -86,6 +91,21 @@ toc: false
 <li class="mb-amd"><time datetime="2022-09">2022</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="2"><a href="/motherboard/am5/">AMD AM5</a></div><div>锐龙 7000 / 8000G / 9000，DDR5</div><div><b>744</b> 款 <a class="mb-pics" href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;gallery=1">看图片</a></div><div class="mb-chips"><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=X870E">X870E <i>68</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=X870">X870 <i>45</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=X670E">X670E <i>24</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=X670">X670 <i>7</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=B850">B850 <i>226</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=B650E">B650E <i>34</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=B650">B650 <i>219</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=B840">B840 <i>40</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=A620A">A620A <i>38</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=A620">A620 <i>39</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=X600">X600 <i>2</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=PRO600">PRO600 <i>1</i></a><a href="/motherboard/am5/?v=1&amp;cpu=raphael&amp;chipset=PRO665">PRO665 <i>1</i></a></div><div class="mb-cpus"><span>接线因处理器而异，按型号看</span><a href="/motherboard/am5/?v=1&amp;cpu=raphael">7000 / 9000 系列 <i>744</i></a><a href="/motherboard/am5/?v=1&amp;cpu=phoenix1">8700G、8600G、8700F、8400F <i>685</i></a><a href="/motherboard/am5/?v=1&amp;cpu=phoenix2">8500G、8300G <i>685</i></a></div></div></li>
 <li class="mb-intel"><time datetime="2024-10">2024</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="2"><a href="/motherboard/lga1851/">Intel LGA1851</a></div><div>酷睿 Ultra 200S，DDR5</div><div><b>374</b> 条 <a class="mb-pics" href="/motherboard/lga1851/?v=1&amp;gallery=1">看图片</a></div><div class="mb-chips"><a href="/motherboard/lga1851/?v=1&amp;chipset=Z890">Z890 <i>131</i></a><a href="/motherboard/lga1851/?v=1&amp;chipset=B860">B860 <i>164</i></a><a href="/motherboard/lga1851/?v=1&amp;chipset=H810">H810 <i>62</i></a><a href="/motherboard/lga1851/?v=1&amp;chipset=Q870">Q870 <i>7</i></a><a href="/motherboard/lga1851/?v=1&amp;chipset=W880">W880 <i>10</i></a></div></div></li>
 </ol></div>
+  <div class="mb-section" id="hedt" role="heading" aria-level="2">发烧 / 工作站平台 <small>HEDT，处理器更大，能插更多内存和显卡</small></div>
+  <div class="mb-table mb-hedt"><table>
+<thead><tr><th scope="col">平台与处理器</th><th scope="col">芯片组</th><th scope="col">内存通道</th><th scope="col">处理器 PCIe 通道</th></tr></thead>
+<tbody>
+<tr><th scope="row"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/x99/">Intel X99</a></div><div>酷睿 5000 / 6000 至尊系列，至强 E5 v3 / v4</div><div class="mb-dim">2014 年 · DDR4，部分国产板用 DDR3</div><div><b>126</b> 款 <a class="mb-pics" href="/hedt/x99/?v=1&#38;gallery=1">看图片</a></div></th><td data-tier="芯片组"><div><a href="/hedt/x99/?v=1&#38;chipset=X99">X99 <i>80</i></a><a href="/hedt/x99/?v=1&#38;chipset=C612">C612 <i>16</i></a><a href="/hedt/x99/?v=1&#38;chipset=8+%E7%B3%BB%E5%88%97">8 系列 <i>14</i></a><a href="/hedt/x99/?v=1&#38;chipset=5+%E7%B3%BB%E5%88%97">5 系列 <i>14</i></a><a href="/hedt/x99/?v=1&#38;chipset=%E6%9C%AA%E5%86%99%E6%98%8E">未写明 <i>2</i></a></div></td><td data-tier="内存通道"><div>4 通道，部分国产板 2 通道</div></td><td data-tier="PCIe 通道"><div>最多 40 条</div></td></tr>
+<tr><th scope="row"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/x299/">Intel X299</a></div><div>酷睿 7000 至 10000 X 系列</div><div class="mb-dim">2017 年 · DDR4</div><div><b>67</b> 款 <a class="mb-pics" href="/hedt/x299/?v=1&#38;gallery=1">看图片</a></div></th><td data-tier="芯片组"><div><a href="/hedt/x299/?v=1&#38;chipset=X299">X299 <i>67</i></a></div></td><td data-tier="内存通道"><div>4 通道</div></td><td data-tier="PCIe 通道"><div>最多 48 条</div></td></tr>
+<tr><th scope="row"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/threadripper/">AMD 线程撕裂者</a></div><div>线程撕裂者 1000 至 9000 系列，含 PRO</div><div class="mb-dim">2017 年 · DDR4 / DDR5</div><div><b>47</b> 款 <a class="mb-pics" href="/hedt/threadripper/?v=1&#38;gallery=1">看图片</a></div></th><td data-tier="芯片组"><div><a href="/hedt/threadripper/?v=1&#38;chipset=WRX90">WRX90 <i>3</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=TRX50">TRX50 <i>6</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=WRX80">WRX80 <i>7</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=TRX40">TRX40 <i>15</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=X399">X399 <i>16</i></a></div></td><td data-tier="内存通道"><div>4 或 8 通道</div></td><td data-tier="PCIe 通道"><div>64 至 128 条</div></td></tr>
+<tr><th scope="row"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/xeon-w/">Intel 至强 W</a></div><div>至强 W-2400 / 3400 起，至强 600</div><div class="mb-dim">2023 年 · DDR5</div><div><b>13</b> 款 <a class="mb-pics" href="/hedt/xeon-w/?v=1&#38;gallery=1">看图片</a></div></th><td data-tier="芯片组"><div><a href="/hedt/xeon-w/?v=1&#38;chipset=W890">W890 <i>4</i></a><a href="/hedt/xeon-w/?v=1&#38;chipset=W790">W790 <i>9</i></a></div></td><td data-tier="内存通道"><div>4 或 8 通道</div></td><td data-tier="PCIe 通道"><div>64 至 128 条</div></td></tr>
+</tbody></table></div>
+  <div class="mb-time mb-hedt"><div class="mb-lanes" aria-hidden="true"><span>Intel</span><span>AMD</span></div><ol>
+<li class="mb-intel"><time datetime="2014-08">2014</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/x99/">Intel X99</a></div><div>酷睿 5000 / 6000 至尊系列，至强 E5 v3 / v4，DDR4，部分国产板用 DDR3</div><div><b>126</b> 款 <a class="mb-pics" href="/hedt/x99/?v=1&#38;gallery=1">看图片</a></div><div class="mb-chips"><a href="/hedt/x99/?v=1&#38;chipset=X99">X99 <i>80</i></a><a href="/hedt/x99/?v=1&#38;chipset=C612">C612 <i>16</i></a><a href="/hedt/x99/?v=1&#38;chipset=8+%E7%B3%BB%E5%88%97">8 系列 <i>14</i></a><a href="/hedt/x99/?v=1&#38;chipset=5+%E7%B3%BB%E5%88%97">5 系列 <i>14</i></a><a href="/hedt/x99/?v=1&#38;chipset=%E6%9C%AA%E5%86%99%E6%98%8E">未写明 <i>2</i></a></div></div></li>
+<li class="mb-intel"><time datetime="2017-06">2017</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/x299/">Intel X299</a></div><div>酷睿 7000 至 10000 X 系列，DDR4</div><div><b>67</b> 款 <a class="mb-pics" href="/hedt/x299/?v=1&#38;gallery=1">看图片</a></div><div class="mb-chips"><a href="/hedt/x299/?v=1&#38;chipset=X299">X299 <i>67</i></a></div></div></li>
+<li class="mb-amd"><time datetime="2017-08">2017</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/threadripper/">AMD 线程撕裂者</a></div><div>线程撕裂者 1000 至 9000 系列，含 PRO，DDR4 / DDR5</div><div><b>47</b> 款 <a class="mb-pics" href="/hedt/threadripper/?v=1&#38;gallery=1">看图片</a></div><div class="mb-chips"><a href="/hedt/threadripper/?v=1&#38;chipset=WRX90">WRX90 <i>3</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=TRX50">TRX50 <i>6</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=WRX80">WRX80 <i>7</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=TRX40">TRX40 <i>15</i></a><a href="/hedt/threadripper/?v=1&#38;chipset=X399">X399 <i>16</i></a></div></div></li>
+<li class="mb-intel"><time datetime="2023-02">2023</time><div class="mb-stop"><div class="mb-name" role="heading" aria-level="3"><a href="/hedt/xeon-w/">Intel 至强 W</a></div><div>至强 W-2400 / 3400 起，至强 600，DDR5</div><div><b>13</b> 款 <a class="mb-pics" href="/hedt/xeon-w/?v=1&#38;gallery=1">看图片</a></div><div class="mb-chips"><a href="/hedt/xeon-w/?v=1&#38;chipset=W890">W890 <i>4</i></a><a href="/hedt/xeon-w/?v=1&#38;chipset=W790">W790 <i>9</i></a></div></div></li>
+</ol></div>
   <ul class="mb-sources">
 <li><b>LGA1151（100 / 200 系）</b> 厂商公开规格与手册 整理于 2026-12-26。</li>
 <li><b>AM4</b> 厂商公开规格与手册 整理于 2026-12-26。</li>
@@ -94,6 +114,7 @@ toc: false
 <li><b>LGA1700</b> Andyskiwis 整理。 原表于 2024-10-09 停更。 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。</li>
 <li><b>AM5</b> Andyskiwis 整理。 Raphael 2024-09-16，Phoenix 1 / 2 2024-03-08。 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。</li>
 <li><b>LGA1851</b> 厂商公开规格与手册 整理于 2026-12-14。 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。</li>
+<li><b>发烧 / 工作站平台</b> 参数和图片取自各厂商官网与手册，整理于 2026-12-27。官网查不到规格的型号没有收录。</li>
 <li>下单前请核对主板修订号和插槽共享说明，以厂商手册为准。收藏和偏好仅保存在本机浏览器。</li>
   </ul>
   <details class="mb-sponsor">

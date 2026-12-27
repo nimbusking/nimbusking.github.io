@@ -1,0 +1,412 @@
+[
+ {
+  "key": "chipset",
+  "label": "芯片组",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "form_factor",
+  "label": "板型",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "brand",
+  "label": "品牌",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "model",
+  "label": "主板型号",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "socket",
+  "label": "处理器插槽",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "cpu_support",
+  "label": "支持的处理器",
+  "group": "基本信息",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "board_size",
+  "label": "尺寸",
+  "group": "物理特征",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "pcb_layers",
+  "label": "PCB 层数",
+  "group": "物理特征",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "cpu_power_connectors",
+  "label": "CPU 供电接口",
+  "group": "供电",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "aux_power",
+  "label": "显卡槽辅助供电接口",
+  "group": "供电",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "actual_phases",
+  "label": "供电相数（厂商标称）",
+  "group": "供电",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "vcore_mosfet",
+  "label": "供电芯片",
+  "group": "供电",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "memory_channels",
+  "label": "内存通道数",
+  "group": "内存",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "dimm_slots",
+  "label": "内存插槽数量",
+  "group": "内存",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "memory_type",
+  "label": "内存类型",
+  "group": "内存",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "memory_module",
+  "label": "内存条种类",
+  "group": "内存",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "ecc",
+  "label": "ECC 纠错",
+  "group": "内存",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "memory_max",
+  "label": "最大内存容量",
+  "group": "内存",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "memory_speed",
+  "label": "标称最高内存频率",
+  "group": "内存",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "pcie_x16_count",
+  "label": "PCIe x16 长槽数量",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "pcie_x16_full",
+  "label": "接满 x16 的长槽",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "pcie_x16_generations",
+  "label": "长槽各代数量",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "pcie_multi",
+  "label": "多卡同时使用时的带宽",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "multi_gpu",
+  "label": "多卡互联认证",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "pcie_layout",
+  "label": "PCIe 槽位明细",
+  "group": "PCIe 扩展",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "m2_count",
+  "label": "M.2 Key-M 插槽数量",
+  "group": "存储",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "m2_layout",
+  "label": "M.2 槽位明细",
+  "group": "存储",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "sata_count",
+  "label": "SATA III 接口数量",
+  "group": "存储",
+  "role": "value",
+  "from": "core",
+  "sortable": true
+ },
+ {
+  "key": "u2_ports",
+  "label": "U.2 接口",
+  "group": "存储",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "pcie_cable",
+  "label": "SlimSAS / MCIO / OCuLink",
+  "group": "存储",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "raid",
+  "label": "NVMe RAID",
+  "group": "存储",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "ethernet",
+  "label": "有线网络",
+  "group": "网络",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "wifi",
+  "label": "无线网络",
+  "group": "网络",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "bmc",
+  "label": "远程管理（IPMI / BMC）",
+  "group": "远程管理",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "mgmt_lan",
+  "label": "专用管理网口",
+  "group": "远程管理",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "video_out",
+  "label": "板载显示输出",
+  "group": "远程管理",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_usb_total",
+  "label": "后置 USB 汇总",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "core"
+ },
+ {
+  "key": "rear_usb_c",
+  "label": "后置 Type-C",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_usb_a_10g",
+  "label": "后置 Type-A 10G",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_usb_a_5g",
+  "label": "后置 Type-A 5G",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_usb_a_480m",
+  "label": "后置 Type-A 480M",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "usb4",
+  "label": "后置雷电 / USB4",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "audio_jacks",
+  "label": "3.5 mm 音频接口数",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "spdif",
+  "label": "S/PDIF",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_buttons",
+  "label": "背板按钮",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "rear_other",
+  "label": "其他后置接口",
+  "group": "后置 I/O",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "front_usb_c",
+  "label": "前置 Type-C 接针",
+  "group": "内部接针",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "usb_19pin",
+  "label": "USB 19-pin 接针",
+  "group": "内部接针",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "usb2_9pin",
+  "label": "USB 2.0 9-pin 接针",
+  "group": "内部接针",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "fan_headers",
+  "label": "风扇接针",
+  "group": "内部接针",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "thunderbolt_header",
+  "label": "雷电扩展卡接针",
+  "group": "内部接针",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "debug_indicators",
+  "label": "诊断灯与数码显示",
+  "group": "诊断与 BIOS",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "bios_count",
+  "label": "BIOS 数量",
+  "group": "诊断与 BIOS",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "flash_bios",
+  "label": "免 CPU 刷 BIOS",
+  "group": "诊断与 BIOS",
+  "role": "value",
+  "from": "text"
+ },
+ {
+  "key": "product_page",
+  "label": "产品主页",
+  "group": "参考链接",
+  "role": "reference",
+  "from": "ref"
+ },
+ {
+  "key": "manual_en",
+  "label": "英文手册",
+  "group": "参考链接",
+  "role": "reference",
+  "from": "ref"
+ },
+ {
+  "key": "manual_zh_cn",
+  "label": "简体中文手册",
+  "group": "参考链接",
+  "role": "reference",
+  "from": "ref"
+ }
+]

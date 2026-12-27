@@ -31,7 +31,7 @@ export function inventory(dir) {
     if (stat.isDirectory()) continue
     assert(stat.isFile() && stat.nlink === 1 && !/(?:\.xlsx?|\.pem|\.key|(?:^|\/)\.env(?:\..*)?)$/i.test(rel), rel)
     const data = fs.readFileSync(file)
-    if (rel.endsWith('.html') && !rel.startsWith(prefix)) {
+    if (rel.endsWith('.html') && !rel.startsWith(prefix) && !rel.startsWith('hedt/')) {
       const html = data.toString()
       assert(!/\bid\s*=\s*["']mb-catalog["']|\/motherboard\/static\//i.test(html), rel)
       // Include lazy-loading attributes and excerpts on the home page and pagination.

@@ -82,8 +82,8 @@
       "sha256": "269c7b34c1364a2266a3053965e10c2511561c867cadfbda8bf1f458a2f69a8a"
     },
     "index.md": {
-      "bytes": 24829,
-      "sha256": "3bf886f7590493d2c0c9c7c0463a3aa70fe35d987b84eb319d1b63fdacdc7b26"
+      "bytes": 31352,
+      "sha256": "6ac64fa751988ce6fdee1e0fa489b4889ac55c1d021f98a3a725d5cfb5a8e3ca"
     },
     "lga1151-300/index.md": {
       "bytes": 785,
@@ -25098,31 +25098,18 @@
       "sha256": "ffeca59e3362c933e2680e7baef4aa778a10dd35cf212e53cb8c5f94f8e3888f"
     }
   },
-  "parentReleaseSha256": "de6a9f34040b72edbb947b78afc1f1a72dde81cda96927df381117ff120ba8a2",
-  "previous": {
-    "static/assets/main-VP324-jf.js": {
-      "bytes": 167262,
-      "sha256": "c31478864fef4361ae7b6d24a37b30cf41a469ba61ac227037706c40408e8496"
-    },
-    "static/data/lga1151-300.b09859569a60d390.json": {
-      "bytes": 2045159,
-      "sha256": "b09859569a60d390a324f0473a2332a4e8d929b9af9b8c5cf0f515ffc985d293"
-    },
-    "static/data/lga1151.95a98e7f8e5b4d80.json": {
-      "bytes": 2287615,
-      "sha256": "95a98e7f8e5b4d800054a3de11cc7304db0ed3deab4aa005fcf7186a3959f304"
-    }
-  },
+  "parentReleaseSha256": "bc03610c245ee83cfc5db8f2ec1cec0374b5f60da766c214746170eaa7edf26d",
+  "previous": {},
   "legacy": {},
   "previousDependencies": {
     "files": [
-      "static/assets/main-VP324-jf.js",
+      "static/assets/main-DAsU__Dc.js",
       "static/assets/main-yEeiPJHk.css",
       "static/assets/vue-license.txt",
       "static/data/am4.ee4e1891898ef9b4.json",
       "static/data/am5.bc9ebc97d5a19693.json",
-      "static/data/lga1151-300.b09859569a60d390.json",
-      "static/data/lga1151.95a98e7f8e5b4d80.json",
+      "static/data/lga1151-300.d464a30b5f640748.json",
+      "static/data/lga1151.26866384768895ec.json",
       "static/data/lga1200.936bedb11a834e56.json",
       "static/data/lga1700.7d713eb4262b7267.json",
       "static/data/lga1851.ccb18173f68ef06d.json"
@@ -25145,9 +25132,9 @@
       "lga1151-300": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "1a63a69616fcc640db90904e4af8ec9df63a6c57bb72f4e30a76fd4c6b7fd904",
-        "planSha256": "929b8fd7da4885188c6f542a136467586c2d22e83457da048ba04dd7aaf3894c",
-        "parentReleaseSha256": "198068e7285a99fb6a5663b5f225a8319a960ecc6a64ed3c41e4a8f2e606fa89"
+        "receiptSha256": "098a950f4e33721bd676c7e993b701a78892a154d008cd482f92af381f8e57c2",
+        "planSha256": "1d9c7410cb2609807f32987d28494910564030c7ae77f8b84e3d553ab8f39cdb",
+        "parentReleaseSha256": "de6a9f34040b72edbb947b78afc1f1a72dde81cda96927df381117ff120ba8a2"
       },
       "lga1200": {
         "issuer": "local-r2",

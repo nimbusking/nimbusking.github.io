@@ -2,6 +2,7 @@ import { chipName, info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import { engine, project } from '../src/catalog.ts'
 import { platforms } from './data.mjs'
+import { entries } from '../hedt/data.mjs'
 
 const entities = { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;', '{':'&#123;', '}':'&#125;' }
 export const escapeHTML = text => String(text).replace(/[&<>"'{}]/g, c => entities[c])
@@ -78,15 +79,28 @@ export function timelineStop(data) {
     p.tiers.flat().join('') + '</div>' + p.cpus + '</div></li>'
 }
 
+// 发烧 / 工作站平台单独一区，数据、字段和查询页都在 catalog/hedt/。
+const count = p => '<div><b>' + p.count + '</b> ' + p.unit + ' ' + p.gallery + '</div>'
+const hedtRow = p => '<tr><th scope="row">' + p.title + '<div>' + p.cpu + '</div><div class="mb-dim">' + p.released.slice(0,4) + ' 年 · ' + p.memory +
+  '</div>' + count(p) + '</th>' + [['芯片组',p.chipLinks.join('')],['内存通道',p.channels],['PCIe 通道',p.lanes]]
+  .map(([name,text]) => '<td data-tier="' + name + '"><div>' + text + '</div></td>').join('') + '</tr>'
+const hedtStop = p => '<li class="mb-' + p.vendor.toLowerCase() + '"><time datetime="' + p.released + '">' + p.released.slice(0,4) + '</time><div class="mb-stop">' +
+  p.title + '<div>' + p.cpu + '，' + p.memory + '</div>' + count(p) + '<div class="mb-chips">' + p.chipLinks.join('') + '</div></div></li>'
+
 export function directory(list) {
+  const hedt = entries().sort((a,b) => a.released.localeCompare(b.released))
   const order = [...list].sort((a,b) => info[a.platform].released.localeCompare(info[b.platform].released))
   // AM5 的三份处理器视图是同一批主板，只按主视图计数。
   const total = list.reduce((n,data) => n + project(data, info[data.platform].profile).boards.length, 0)
   return {
-    total:'共收录 ' + list.length + ' 个平台、<b data-total>' + total + '</b> 款主板。',
+    total:'共收录 ' + list.length + ' 个主流平台、<b data-total>' + total + '</b> 款主板，另有 <a href="#hedt">发烧 / 工作站平台</a> ' +
+      hedt.length + ' 个、<b data-hedt-total>' + hedt.reduce((n,p) => n + p.count, 0) + '</b> 款。',
+    hedtRows:hedt.map(hedtRow).join('\n'),
+    hedtStops:hedt.map(hedtStop).join('\n'),
     head:tierNames.map(name => '<th scope="col">' + name + '</th>').join(''),
     rows:order.map(tableRow).join('\n'),
     stops:order.map(timelineStop).join('\n'),
-    sources:order.map(data => '<li><b>' + info[data.platform].socket + '</b> ' + sourceNote(data).replace('<br>',' ') + '</li>').join('\n'),
+    sources:order.map(data => '<li><b>' + info[data.platform].socket + '</b> ' + sourceNote(data).replace('<br>',' ') + '</li>').join('\n') +
+      '\n<li><b>发烧 / 工作站平台</b> 参数和图片取自各厂商官网与手册，整理于 ' + hedt[0].asOf + '。官网查不到规格的型号没有收录。</li>',
   }
 }
