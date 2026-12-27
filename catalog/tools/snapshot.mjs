@@ -96,7 +96,10 @@ export async function snapshot(modes, delivery) {
       }),
     )
   }
-  save(dir + '/index.md', template('index', directory(entries)))
+  const code = regular('templates/sponsor.webp')
+  const sponsor = sha(code).slice(0, 24) + '.webp'
+  save(output + '/images/' + sponsor, code)
+  save(dir + '/index.md', template('index', { ...directory(entries), sponsor }))
   const current = scan(dir)
 
   return { current, inputs, dir, tmp }

@@ -23,7 +23,7 @@ const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
   info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...pictured(k), ...chips(k,'',info[k].tiers.flat())])
 const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851]
 const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851]
-async function directory(page: Page) {
+async function directory(page: Page, script = true) {
   const requests: string[] = []
   await page.addInitScript(() => {
     for (const method of ['getItem','setItem','removeItem'] as const) {
@@ -64,14 +64,16 @@ async function directory(page: Page) {
     for (const phrase of ['LGA1151（100 / 200 系）','833 款','酷睿 6 / 7 代','795 款','锐龙 1000 至 5000 / A 系列','627 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1172 款','B760 446','734 款','374 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
-  expect(requests).toEqual([])
+  // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。
+  const code = await area.locator('.mb-sponsor img').getAttribute('src')
+  expect(requests.filter(p => script || p !== code)).toEqual([])
   expect(await page.locator('html').getAttribute('data-mb-storage')).toBeNull()
   return area
 }
 
 test('平台和快捷链接禁用脚本也能键盘访问', async ({browser}) => {
   const page = await browser.newPage({javaScriptEnabled:false})
-  const area = await directory(page)
+  const area = await directory(page, false)
   const links = area.locator('.mb-table a')
   await area.getByLabel('按芯片组').focus()
   await page.keyboard.press('ArrowRight')
@@ -125,6 +127,22 @@ for (const width of [360,768,1440]) {
     }
   })
 }
+test('赞赏码默认收起，展开后才加载，不撑宽页面', async ({page}) => {
+  await page.setViewportSize({width:360,height:800})
+  // directory 已核对打开页面时不请求任何主板静态资源。
+  const box = (await directory(page)).locator('.mb-sponsor')
+  const code = box.locator('img')
+  await expect(code).toBeHidden()
+  await box.locator('summary').focus()
+  await page.keyboard.press('Enter')
+  await expect(code).toBeVisible()
+  await code.scrollIntoViewIfNeeded()
+  await expect.poll(() => code.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBe(1152)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await box.locator('summary').click()
+  await expect(code).toBeHidden()
+})
+
 test('各平台的直达链接使用真实筛选条件，返回后保留所选视图',async ({page}) => {
   test.setTimeout(90000)
   const area = await directory(page)

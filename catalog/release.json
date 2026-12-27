@@ -82,8 +82,8 @@
       "sha256": "44fd4a6fdcb696061d77e053f155183ca67c653e82a5d5dab59f9f0dc27d275b"
     },
     "index.md": {
-      "bytes": 24123,
-      "sha256": "87ceb873f9450754a45f5092bc7cfd1da0806b32a13a7c119fef41c5023957e8"
+      "bytes": 24949,
+      "sha256": "384240386f39e3e447722b004bc39c3a8c1103f00aacc327be4c110e1ebbfa2f"
     },
     "lga1151-300/index.md": {
       "bytes": 785,
@@ -13845,6 +13845,10 @@
       "bytes": 8080,
       "sha256": "8ee1e75fd3d29d6f758341702452a8cb0ce43b095f639eefdedba0d1ce2a8b46"
     },
+    "static/images/8ee5eee267d7310bc265a525.webp": {
+      "bytes": 133746,
+      "sha256": "8ee5eee267d7310bc265a525d94a141db9b353a431b04b1413bd99b4c0c02aeb"
+    },
     "static/images/8efdec67b361cf31506bde8b.webp": {
       "bytes": 18198,
       "sha256": "8efdec67b361cf31506bde8bb6e4033945a2f0247cc09b5422036858150fe09f"
@@ -24942,33 +24946,20 @@
       "sha256": "ffeca59e3362c933e2680e7baef4aa778a10dd35cf212e53cb8c5f94f8e3888f"
     }
   },
-  "parentReleaseSha256": "247d38d650b7374c49c04399e44939102c5e6a321cad3f77a351863a71b3e7a8",
-  "previous": {
-    "static/assets/main-CH4-6Vjq.js": {
-      "bytes": 164260,
-      "sha256": "0f3aae876e843a8fa3fd264dd6e0a986fd61aa5de394a6ae30cf9c09df951df1"
-    },
-    "static/data/am5.11de0a2be2246a35.json": {
-      "bytes": 6993443,
-      "sha256": "11de0a2be2246a353b589ea454a9702064f4e4a910b2f5cd0e2f444c3ec65c5b"
-    },
-    "static/data/lga1700.d912139210cf7d96.json": {
-      "bytes": 3625219,
-      "sha256": "d912139210cf7d969cd10ecf04dd3ac0fe5926e5a879c8ac46e88e0237de2a51"
-    }
-  },
+  "parentReleaseSha256": "a54ff097ea3a27a0e881af4fdc1f6e04110335e95d999bcda97ffe4616a7f6ae",
+  "previous": {},
   "legacy": {},
   "previousDependencies": {
     "files": [
       "static/assets/main-1xMCxjdR.css",
-      "static/assets/main-CH4-6Vjq.js",
+      "static/assets/main-ktKc_VpZ.js",
       "static/assets/vue-license.txt",
       "static/data/am4.1ceb52bc0c8d298d.json",
-      "static/data/am5.11de0a2be2246a35.json",
+      "static/data/am5.439bb996f8742e1c.json",
       "static/data/lga1151-300.dfe2345a380ce38d.json",
       "static/data/lga1151.3593411b51a3a4f5.json",
       "static/data/lga1200.14b78e34968e94c2.json",
-      "static/data/lga1700.d912139210cf7d96.json",
+      "static/data/lga1700.5735761a46f06095.json",
       "static/data/lga1851.773d33b39dd754fa.json"
     ],
     "bindings": {

@@ -43,6 +43,10 @@ toc: false
 .mb-directory .mb-chips { display: flex; flex-wrap: wrap; gap: .1em 1em; margin-top: .3em; }
 .mb-directory .mb-intel .mb-chips { justify-content: flex-end; }
 .mb-directory .mb-sources { margin-top: 1.5em; }
+.mb-directory .mb-sponsor { margin-top: 2em; text-align: center; }
+.mb-directory .mb-sponsor summary { width: fit-content; margin: 0 auto; list-style-position: inside; padding: .35em 1em; border: 1px solid var(--mb-line); border-radius: 4px; font-size: 1.15em; cursor: pointer; }
+.mb-directory .mb-sponsor p { margin: 1em 0; }
+.mb-directory .mb-sponsor img { display: block; width: 320px; opacity: 1; max-width: 100%; height: auto; margin: 0 auto; }
 @media (max-width: 767px) {
   .mb-directory thead { display: none; }
   .mb-directory table, .mb-directory tbody, .mb-directory tr, .mb-directory th:first-child, .mb-directory td { display: block; width: auto; }
@@ -92,5 +96,10 @@ toc: false
 <li><b>LGA1851</b> 厂商公开规格与手册 整理于 2026-12-14。 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。</li>
 <li>下单前请核对主板修订号和插槽共享说明，以厂商手册为准。收藏和偏好仅保存在本机浏览器。</li>
   </ul>
+  <details class="mb-sponsor">
+    <summary>赞赏支持</summary>
+    <p>如果这些资料帮到了你，欢迎用微信扫码赞赏，金额随意。手机上可以先保存图片，再用微信从相册识别。</p>
+    <img src="/motherboard/static/images/8ee5eee267d7310bc265a525.webp" width="320" height="320" loading="lazy" alt="Kemi 的微信赞赏码">
+  </details>
 </div>
 {% endraw %}
