@@ -13,7 +13,8 @@ export function applyReviewed(b, field, e, checkLink, supersedes = false, http =
     assert.equal(e.link, evidence, '替代链接应以新地址本身为依据')
     assert.notEqual(e.link, b.links[key].url, '跳转未变化')
     assert(typeof after === 'string' && !/^https?:/i.test(after.trim()), '替换链接时 after 须为文字标签')
-  } else assert.notEqual(before, after, '校订值未变化')
+  } else if (e.type === 'verified') assert.equal(before, after, '核实无误的条目不能改值')
+  else assert.notEqual(before, after, '校订值未变化')
   assert(Number.isFinite(after) || (typeof after === 'string' && after.trim()))
   const previous = b.edits?.[key]
   assert(!previous || supersedes, '重复校订 ' + b.id + ' ' + key)
@@ -29,8 +30,10 @@ export function applyReviewed(b, field, e, checkLink, supersedes = false, http =
       b.links[key] = { url, source: 'review' }
     } else assert(b.links[key], '更正标签时缺少原链接')
   }
-  const edit = { value: after, reason, evidence, changed: true }
-  if (previous) edit.reason = '上次校订值为「' + before + '」。' + reason
+  if (Object.hasOwn(e, 'label')) assert(b.links[key]?.url === after && e.label.trim(), '只有替换链接时才能另写文字标签')
+  const edit = { value: e.label ?? after, reason, evidence, changed: e.type !== 'verified' }
+  // 推定值被取代后不再写进说明，以免仍被当作数据引用
+  if (previous && !b.issues[key]) edit.reason = '上次校订值为「' + before + '」。' + reason
   if (e.type === 'fill' && before !== null) edit.fill = true
   if (e.note) edit.note = e.note
   b.edits ??= {}

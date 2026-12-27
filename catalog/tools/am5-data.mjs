@@ -1,5 +1,5 @@
 import { applyReviewed } from './reviewed.mjs'
-import { am5ManualHosts, evidenceHosts } from '../src/review-hosts.ts'
+import { am5ManualHosts, am5ProductHosts, evidenceHosts } from '../src/review-hosts.ts'
 import assert from 'node:assert/strict'
 import { validateAM5, cpus, effectiveText } from '../src/am5.ts'
 
@@ -65,7 +65,7 @@ function approved(url, hosts, kind) {
 }
 
 export function applyEdits(edits, boards, fields, profiles, hosts, held) {
-  const reviewedHosts = { ...hosts, manual: [...hosts.manual, ...am5ManualHosts],
+  const reviewedHosts = { ...hosts, product: [...hosts.product, ...am5ProductHosts], manual: [...hosts.manual, ...am5ManualHosts],
     evidence: [...hosts.evidence, ...evidenceHosts.am5] }
   for (const e of edits) {
     const b = boards.get(e.id)

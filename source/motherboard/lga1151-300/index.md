@@ -8,10 +8,10 @@ description: 筛选主板型号，查看接口、供电、扩展槽和规格说�
 ---
 
 {% raw %}
-<link rel="stylesheet" href="/motherboard/static/assets/main-1xMCxjdR.css">
-<div id="mb-catalog" data-platform="lga1151-300" data-src="/motherboard/static/data/lga1151-300.6f792bc52c66d38e.json">
+<link rel="stylesheet" href="/motherboard/static/assets/main-wPzBa-dQ.css">
+<div id="mb-catalog" data-platform="lga1151-300" data-src="/motherboard/static/data/lga1151-300.727699b58c33a39d.json">
   Intel LGA1151（300 系） 主板参数查询 · 厂商公开规格与手册<br>整理于 2026-12-25。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/motherboard/static/assets/main-Djpj8xlk.js"></script>
+<script type="module" src="/motherboard/static/assets/main-B0h8QS9f.js"></script>
 {% endraw %}

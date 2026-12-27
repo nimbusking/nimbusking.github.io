@@ -59,3 +59,5 @@ npm --prefix catalog test
 5. **有证校订。** 同版修正写入 [overrides.json](platforms/am5/overrides.json)，按工作簿摘要、profile、id、cell、key、before、after、reason、evidence、confidence 逐项登记。只有 confirmed 可更新筛选依据，inferred 保留提示。隔离链接从 [held-links.json](platforms/am5/held-links.json) 核对 beforeSha256，禁写原网址，须有已确认的替代地址和依据。重建报告并运行测试，不直接编辑 source.json 或站点快照。
 
 图层另行审核。换版时重新核图并核对计划和验真凭据，不能用同名或同一行号重新绑定旧图。上述数据命令不上传图片，也不生成正式快照。
+
+2026-12-27 逐项复核原表的存疑项。能用官方资料核实的已改正或更换链接，核实后与原表相同的以 `type: "verified"` 登记，只去掉疑点，不改数值。仍无法核实的不提供数据，也不进入列表和筛选，只在详情页写明“存疑，仅供参考”和原因。没有表头的辅助列不展示。

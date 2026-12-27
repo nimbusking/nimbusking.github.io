@@ -64,7 +64,7 @@ for (const data of [raphael, phoenix1, phoenix2]) {
     assert.equal(new Set(data.fields.map(f => f.group)).size, 13)
     assert(!options.memory && !fields.has('memory_type'))
     assert(base.cols.every(key => fields.has(key)))
-    assert.equal(base.cols[5], 'pcie_x16_bandwidth')
+    assert.deepEqual(base.cols.slice(5, 8), ['actual_phases', 'pcie_x16_generations', 'pcie_x16_bandwidth'])
     const selected = {}
     const counts = [rows().length]
     for (const [k, v] of [['chipset', 'B650'], ['form', 'matx'], ['slots', '4'], ['brand', 'asus']]) {
@@ -73,11 +73,11 @@ for (const data of [raphael, phoenix1, phoenix2]) {
       counts.push(rows(selected).length)
       assert.equal(counts.at(-1), count)
     }
-    assert.deepEqual(counts, first ? [149, 61, 41, 22, 3] : [95, 44, 27, 19, 3])
+    assert.deepEqual(counts, first ? [149, 67, 45, 26, 3] : [95, 46, 29, 21, 3])
     assert.deepEqual(rows(selected), first ? [75, 76, 117] : [44, 45, 79])
     assert.deepEqual(rows({}, '华硕 B650'), rows({}, 'ＡＳＵＳ b650'))
     assert(rows({}, '华硕 B650').length > 0)
-    assert.equal(rows({ chipset: ['B650', 'X670E'] }).length, first ? 84 : 67)
+    assert.equal(rows({ chipset: ['B650', 'X670E'] }).length, first ? 90 : 69)
     assert.equal(rows({ usb4: ['listed'] }).length, first ? 37 : 7)
     assert.deepEqual(['yes', 'no', 'unknown'].map(v => rows({ bclk: [v] }).length), first ? [18, 128, 3] : [12, 83, 0])
     for (const desc of [true, false]) {
@@ -147,17 +147,19 @@ test('长槽按 CPU 展示，已划除内容不入索引、有效值或 CSV', ()
     const { query, fields } = engine(d)
     assert(!query({ ...initial(d.profile), q: '当使用M2_3时' }).result.includes(b))
     assert(!csv([b], [fields.get(key)], d.source).includes('当使用M2_3时'))
-    assert.equal(supplements(at(d, 88), null)[0].cell, 'BJ88')
+    assert.equal(at(d, 88).supplements[0].cell, 'BJ88')
+    assert.deepEqual(supplements(at(d, 88), null), [])
   }
   const { query } = engine(raphael)
   const rows = filters => query({ ...initial('raphael'), filters }).result.map(b => b.row)
-  assert.deepEqual(rows({chipset:['B650E/X870']}), [79])
+  assert(rows({chipset:['B650']}).includes(79))
   assert(rows({m2Min:['5']}).includes(12))
   assert(!rows({m2Min:['6']}).includes(12))
   assert(!rows({pcbMin:['0']}).includes(137))
   const b = at(raphael, 64)
   assert.match(b.notes.rear_usb_c[0].text, /M2_2.*BIOS/)
-  assert.equal(supplements(b, 'audio_codec_dac')[0].cell, 'AZ64')
+  assert.equal(b.supplements[0].cell, 'AZ64')
+  assert.deepEqual(supplements(b, 'audio_codec_dac'), [])
   const c = structuredClone(b)
   c.notes.rear_usb_c[0].cell = 'BG132'
   assert(equal([b,c], 'rear_usb_c'))

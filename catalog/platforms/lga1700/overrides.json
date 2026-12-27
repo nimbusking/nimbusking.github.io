@@ -6916,6 +6916,19 @@
       "evidence": "https://cdn-g.nzxt.com/dl/1702633502-motherboards_n7-z790_digital-manual_231129-v5.pdf",
       "confidence": "confirmed",
       "reviewed": "2026-12-25"
+    },
+    {
+      "id": "lga1700-000479",
+      "cell": "O490",
+      "key": "vcore_phases",
+      "type": "error",
+      "before": "[8x2]",
+      "after": "16 组供电模组",
+      "note": "按厂商标注的供电模组数量记录，未推算实际相数。",
+      "reason": "华硕官网标明 16(70A)+1(70A)+2 供电模组。",
+      "evidence": "https://www.asus.com.cn/motherboards-components/motherboards/proart/proart-z790-creator-wifi/",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
     }
   ]
 }

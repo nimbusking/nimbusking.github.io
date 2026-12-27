@@ -30,7 +30,7 @@ for (const slug of ['am5', 'lga1700', 'lga1851']) {
     const home = '/motherboard/' + slug + '/?v=1' + (cpu ? '&cpu=' + cpu : '')
     await page.goto(home + '&page=' + (1 + Math.floor(data.boards.indexOf(board) / 20)))
     const row = page.locator('[data-row="' + board.row + '"]')
-    await expect(row).toContainText('厂商资料补录')
+    await expect(row.getByTitle('厂商资料补录')).toHaveText('补录')
     await row.locator('[aria-label^="收藏"]').click()
     await page.reload()
     await expect(row.locator('[aria-label^="收藏"]')).toHaveAttribute('aria-pressed', 'true')

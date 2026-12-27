@@ -16,7 +16,7 @@ const pictured = (slug: string) => {
 const cpus = ['raphael','phoenix1','phoenix2'].map(cpu => 'am5/?v=1&cpu=' + cpu)
 const chips = (slug: string, q: string, list: string[]) => list.map(c => slug + '/?v=1' + q + '&chipset=' + encodeURIComponent(c))
 const intel1700 = chips('lga1700','',['Z790','Z690','B760','B660','H770','H670','H610','Q670','W680'])
-const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B850','B650E','B650E/X870','B650','B840','A620A','A620','X600','PRO600','PRO665'])
+const am5 = chips('am5','&cpu=raphael',['X870E','X870','X670E','X670','B850','B650E','B650','B840','A620A','A620','X600','PRO600','PRO665'])
 const intel1851 = chips('lga1851','',['Z890','B860','H810','Q870','W880'])
 const pics = { lga1700:gallery('lga1700',''), am5:gallery('am5','&cpu=raphael'), lga1851:gallery('lga1851','') }
 const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>

@@ -141,12 +141,12 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
 })
 
 const pinned = {
-  lga1151:'a1b1f464a5a262c13fcaeb24f10af43c3cc9ce792e034a63d6db68c29e908358',
-  am4:'efd7a324a60f667edfde747157135b3f6de2d0b0ec4d9188c877f8794e5e7f99',
-  lga1200:'b169d303ed4c04bfcb3b8afa3b6bbdb4bbbeb798a9839a977ff2cb25986063a3',
-  'lga1151-300':'955873f151f224a1211f69626fc55059572fd50520dd492b30a79bfc1cf341d0',
-  lga1700:'156c9bbf9e3fdb7f4286b24184dd522124492fb958b339318e0cdb426195bc61',
-  am5:'ecd292a782c304008b1a8aa427b4c7eb4692acbd847c0724df921f454ee52c5e',
+  lga1151:'82db6ec5be8c1101f756ed27d6c9c0d38adb6677dce3aeae8f6a9bba7d0a69b7',
+  am4:'c56ea6dea67ae160b71454cdff3308b15569a486649e210ce3d398edd5bb4029',
+  lga1200:'1e37d41c8ff857a99a23401f4e7abb085b524f06ccba6c49ad3ca6471cde220a',
+  'lga1151-300':'e5a2e9f13b7d27e07c8201d35dcb841b7ab3ad110001c6a25a180c5364850f8d',
+  lga1700:'0483ff9bdc7974939afd1c54b0ae128f384c3c5981718d080def19d3592825ae',
+  am5:'177887cbb07c5bee1d3b56bd7fcf6095d9b709395da2224dd747dd697a1d4f8d',
   lga1851:'c645b1ea28ddf1c5c7cbd28fceab51ad090af94221e7dcbaf050b82e9ba755ea'
 }
 test('七个平台公开数据哈希与三平台收据输入',()=>{
@@ -165,7 +165,7 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     const binding = originalBindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
-  assert.equal(sha(JSON.stringify(inputs)),'cb5b9980d3bc59b66bdaa1c2fe8077bfa9282c1626ec176162f7056a46294346')
+  assert.equal(sha(JSON.stringify(inputs)),'d9bcba0ac6b3cf7117e0cb458051862fa95cee981127dea25e7990eacd622e8c')
 })
 
 test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {

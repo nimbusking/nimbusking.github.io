@@ -1,5 +1,5 @@
 import {validateAdded,extraBrands} from "./added.ts"
-import { am5ManualHosts, evidenceHosts } from './review-hosts.ts'
+import { am5ManualHosts, am5ProductHosts, evidenceHosts } from './review-hosts.ts'
 import baseline from '../platforms/am5/baseline.json' with { type: 'json' }
 import definitions from '../platforms/am5/fields.json' with { type: 'json' }
 import aliases from '../platforms/am5/aliases.json' with { type: 'json' }
@@ -49,7 +49,7 @@ const fields = (layout: ProfileInfo['layout']) =>
 
 // The workbook cannot grant a host access by including it in the downloaded payload.
 function link(url: string, purpose: keyof typeof baseline.hosts, reviewed = false) {
-  const extra = purpose === 'evidence' ? evidenceHosts.am5 : purpose === 'manual' && reviewed ? am5ManualHosts : []
+  const extra = purpose === 'evidence' ? evidenceHosts.am5 : !reviewed ? [] : purpose === 'manual' ? am5ManualHosts : purpose === 'product' ? am5ProductHosts : []
   const u = new URL(url)
   check(/^https:\/\//.test(url) && !/[\s\\<>"\x00-\x1f\x7f]/.test(url) &&
     !/%(?:0[0-9a-f]|1[0-9a-f]|7f)/i.test(url) &&

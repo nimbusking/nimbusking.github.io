@@ -934,3 +934,48 @@ test('AM4 和 AM5 各自还原处理器筛选与本地收藏',async ({page})=>{
   await page.goto(am5)
   await expect(app.getByText('★ 收藏 1')).toBeVisible()
 })
+
+test('列表单行显示并固定品牌、型号和表头，默认列对旧访客只升级一次', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const list = page.locator('.mb-list')
+  const heads = async () => {
+    await expect(list.locator('thead')).toBeVisible() // 等主题的入场动画结束
+    return (await list.locator('thead th').allInnerTexts()).map(text => text.trim())
+  }
+  await go(page)
+  expect((await heads()).join()).toContain('总相数,长槽代数')
+  const box = (row: number, col: number) => list.locator('tr').nth(row).locator('th,td').nth(col).boundingBox()
+  const before = await Promise.all([box(1, 1), box(0, 1), box(0, 2)])
+  expect(await list.locator('tbody td:not(:nth-child(2), :last-child)').evaluateAll(cells =>
+    cells.every(cell => getComputedStyle(cell).whiteSpace === 'nowrap'))).toBe(true)
+  await list.evaluate(el => { el.scrollLeft = 60; el.scrollTop = 200 })
+  expect(await list.evaluate(el => el.scrollLeft)).toBeGreaterThan(0)
+  const after = await Promise.all([box(1, 1), box(0, 1), box(0, 2)])
+  expect(after[0]!.x).toBeCloseTo(before[0]!.x, 0)
+  expect(after[1]).toEqual(before[1])
+  expect(after[2]!.x).toBeLessThan(before[2]!.x)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+
+  // 从详情返回停在原处，翻页回到第一行
+  await list.locator('.mb-model').nth(6).click()
+  await page.getByText('← 返回').click()
+  await expect.poll(() => list.evaluate(el => el.scrollTop)).toBe(200)
+  await page.getByRole('button', { name: '下一页' }).click()
+  await expect.poll(() => list.evaluate(el => el.scrollTop)).toBe(0)
+
+  const old = 'v=1&size=20&page=1&view=list&cols=brand,model,chipset,form_factor,memory_type,dimm_slots,m2_count,wifi'
+  const visit = async (saved?: string) => {
+    if (saved) await page.evaluate(value => {
+      localStorage.clear()
+      localStorage.setItem('nimbusk:mb:v1:lga1700:preferences', JSON.stringify(value))
+    }, saved)
+    await go(page)
+    return (await heads()).join()
+  }
+  expect(await visit(old)).toContain('总相数,长槽代数')
+  await page.getByRole('button', { name: '显示列' }).click()
+  for (const name of ['实际总相数', '长槽各代数量'])
+    await page.locator('.mb-select label', { hasText: name }).locator('input').uncheck()
+  expect(await visit()).not.toContain('总相数')
+  expect(await visit(old + ',sata_count')).not.toContain('总相数')
+})

@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { buildData } from '../tools/data.mjs'
-import { engine, initial, encode, pcie5, project, val } from '../src/catalog.ts'
+import { show, engine, initial, encode, pcie5, project, val } from '../src/catalog.ts'
 
 const load = (slug, cpu) => project(JSON.parse(slug === 'lga1151' ? buildData(slug) : buildData(slug, true, new Map(), 'remote')), cpu)
 const kind = (pcie_x16_generations, pcie_x16_bandwidth, pcie_layout, pcie_x16_count = null) =>
@@ -23,7 +23,7 @@ test('PCIe 5.0 只算显卡长槽，区分单槽、双槽、通道不明和资�
 })
 
 for (const [slug, cpu, want] of [
-  ['lga1700', , { x16: 424, dual: 53, unsure: 15, none: 575, unknown: 105 }],
+  ['lga1700', , { x16: 424, dual: 53, unsure: 16, none: 575, unknown: 104 }],
   ['am5', 'raphael', { x16: 341, dual: 45, unsure: 25, none: 319, unknown: 4 }],
   ['lga1851', , { x16: 299, dual: 29, none: 44, unknown: 2 }],
 ]) test([slug, cpu].filter(Boolean).join(' ') + ' PCIe 5.0 筛选、计数和分享链接', () => {
@@ -59,4 +59,14 @@ test('补录资料里的 PCIe 代数和通道与官方原文一致', () => {
     assert.equal(pcie5(found[0]), want, model)
     assert.equal(val(found[0], 'pcie_x16_bandwidth'), width, model)
   }
+})
+
+test('长槽代数的各种写法在列表里统一，没有长槽的写无', () => {
+  const board = (text, count) => ({ raw: { pcie_x16_generations: text, pcie_x16_count: count }, notes: {}, links: {}, issues: {}, normalized: {} })
+  for (const [text, count, want] of [
+    ['1:PCIe 5.0\n1:PCIe 4.0', '2x', '1×5.0 + 1×4.0'],
+    ['PCIe 5.0 / PCIe 3.0 / PCIe 4.0 / PCIe 4.0', '4x', '1×5.0 + 2×4.0 + 1×3.0'],
+    ['2× PCIe 3.0', '2x', '2×3.0'],
+    ['X', '0x', '无'], [null, '0x', '无'], [null, '1x', '未提供'],
+  ]) assert.equal(show(board(text, count), 'pcie_x16_generations'), want)
 })

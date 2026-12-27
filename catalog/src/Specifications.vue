@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
-import { equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
@@ -303,7 +303,7 @@ function shortcuts(e: KeyboardEvent) {
             <div v-for="s in supplements(b, f.key)" :key="s.cell" class="mb-alert mb-value">
               {{ s.cell }} 原表附注，待核对 · {{ s.text }}
             </div>
-            <div v-if="b.issues[f.key]" class="mb-alert">{{ f.col }}{{ b.row }} · {{ b.issues[f.key] }}</div>
+            <div v-if="b.issues[f.key]" class="mb-alert">{{ doubt(b, f.key) }}</div>
             <details v-for="n in b.notes[f.key]" :key="n.cell" :open="b.added || source.kind === 'vendor'">
               <summary>{{ n.cell }} 批注</summary>
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>

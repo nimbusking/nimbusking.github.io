@@ -8,9 +8,9 @@
 
 | 工作表 | 原表版本 | 记录 | 待确认 | 公开资料 | 隔离地址 | 校订 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Raphael | 2024-09-16 | 149 | 23 | 452 | 20 | 98 |
-| Phoenix 1 | 2024-03-08 | 95 | 13 | 271 | 11 | 70 |
-| Phoenix 2 | 2024-03-08 | 95 | 13 | 271 | 11 | 80 |
+| Raphael | 2024-09-16 | 149 | 7 | 464 | 20 | 120 |
+| Phoenix 1 | 2024-03-08 | 95 | 7 | 274 | 11 | 79 |
+| Phoenix 2 | 2024-03-08 | 95 | 7 | 274 | 11 | 89 |
 
 ## 按当前查询规则统计
 
@@ -274,6 +274,46 @@
 | Raphael!BX157 | am5-000146 | 英文手册 | 24.02.05 | [25.09.16](https://www.biostar-europe.com/upload/Manual/AA62A-M5S(A620MP-E%20PRO)_(EN+RU+KR+TC)_250916.pdf) | 原地址已失效，改用映泰官网列有本型号英文规格的合订手册。 |
 | Phoenix 1!BW105 | am5-000243 | 英文手册 | 24.02.05 | [25.09.16](https://www.biostar-europe.com/upload/Manual/AA62A-M5S(A620MP-E%20PRO)_(EN+RU+KR+TC)_250916.pdf) | 原地址已失效，改用映泰官网列有本型号英文规格的合订手册。 |
 | Phoenix 2!BW105 | am5-000338 | 英文手册 | 24.02.05 | [25.09.16](https://www.biostar-europe.com/upload/Manual/AA62A-M5S(A620MP-E%20PRO)_(EN+RU+KR+TC)_250916.pdf) | 原地址已失效，改用映泰官网列有本型号英文规格的合订手册。 |
+| Raphael!BX18 | am5-000007 | 英文手册 | Rev. 1001 Sep 2024 | https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-pro-ice_1004_e.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1004。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-pro-ice_1004_e.pdf) |
+| Raphael!BY18 | am5-000007 | 简体中文手册 | Rev. 1001 2024年9月 | https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-pro-ice_1004_sc.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1004。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x870e-aorus-pro-ice_1004_sc.pdf) |
+| Raphael!BW20 | am5-000009 | 产品主页 | Gigabyte X870E Elite WiFi7 | https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-WIFI7-rev-10-11/sp | 留存技嘉官方产品规格页标题完整列出本型号及修订范围。[依据](https://www.gigabyte.com/Motherboard/X870E-AORUS-ELITE-WIFI7-rev-10-11/sp) |
+| Raphael!BA30 | am5-000019 | DP 输出 | X | X | 后置接口清单只有 HDMI 和 USB4 Type-C 视频输出，没有独立 DisplayPort。[依据](https://download.asrock.com/Manual/X670E%20Taichi_English.pdf) |
+| Raphael!BX46 | am5-000035 | 英文手册 | Rev. 1302 Jan 2024 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf) |
+| Raphael!BY46 | am5-000035 | 简体中文手册 | Rev. 1302 2024年1月 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf) |
+| Phoenix 1!BW32 | am5-000170 | 英文手册 | Rev. 1302 Jan 2024 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf) |
+| Phoenix 1!BX32 | am5-000170 | 简体中文手册 | Rev. 1302 2024年1月 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf) |
+| Phoenix 2!BW32 | am5-000265 | 英文手册 | Rev. 1302 Jan 2024 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_e.pdf) |
+| Phoenix 2!BX32 | am5-000265 | 简体中文手册 | Rev. 1302 2024年1月 | https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1304。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x670-aorus-elite-ax-v2_1304_sc.pdf) |
+| Raphael!BW58 | am5-000047 | 产品主页 | ASUS Prime X870-P | https://www.asus.com/motherboards-components/motherboards/prime/prime-x870-p/ | 官方产品页标题明确为非 WiFi 的 PRIME X870-P。[依据](https://www.asus.com/motherboards-components/motherboards/prime/prime-x870-p/) |
+| Raphael!BW60 | am5-000049 | 产品主页 | Gigabyte X870 Aorus Elite WiFi7 | https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-rev-10-11/sp | 留存技嘉官方产品规格页标题完整列出本型号及修订范围。[依据](https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-WIFI7-rev-10-11/sp) |
+| Raphael!BX60 | am5-000049 | 英文手册 | Rev. 1004 Sep 2024 | https://download.gigabyte.com/FileList/Manual/mb_manual_x870-aorus-elite-wifi7_1203_e.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1203。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x870-aorus-elite-wifi7_1203_e.pdf) |
+| Raphael!BY60 | am5-000049 | 简体中文手册 | Rev. 1004 2024年9月 | https://download.gigabyte.com/FileList/Manual/mb_manual_x870-aorus-elite-wifi7_1203_sc.pdf | 官方手册封面同时列出适用型号，修订号为 Rev. 1203。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_x870-aorus-elite-wifi7_1203_sc.pdf) |
+| Raphael!AY64 | am5-000053 | 音频编解码器及 DAC | Realtek / ALC4080 | Realtek / ALC4080 | 微星官方规格明确标注 ALC4080。[依据](https://www.msi.cn/Motherboard/MAG-X870-TOMAHAWK-WIFI/Specification) |
+| Raphael!A79 | am5-000068 | 芯片组 | B650E/X870 | B650 | 技嘉官网规格的芯片组一栏写 AMD B650。[依据](https://www.gigabyte.com/Motherboard/B650E-AORUS-PRO-X-USB4-rev-10/sp) |
+| Raphael!BG80 | am5-000069 | 后置 Type-C | 1x10G | 1x10G | 官方手册按 CPU 系列区分速率，7000/9000 为 10Gbps，8000 为 40Gbps。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_b650e-aorus-elite-x-ax-ice_1202_e.pdf) |
+| Phoenix 1!BF48 | am5-000186 | 后置 Type-C | 1xUSB4 | 1xUSB4 | 官方手册按 CPU 系列区分速率，7000/9000 为 10Gbps，8000 为 40Gbps。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_b650e-aorus-elite-x-ax-ice_1202_e.pdf) |
+| Phoenix 2!BF48 | am5-000281 | 后置 Type-C | 1xUSB4 | 1xUSB4 | 官方手册按 CPU 系列区分速率，7000/9000 为 10Gbps，8000 为 40Gbps。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_b650e-aorus-elite-x-ax-ice_1202_e.pdf) |
+| Phoenix 1!D52 | am5-000190 | 主板型号 | Gigabyte B650 Gaming X Ax(Rev 1.0/1.1/1.2)     (非Wi-Fi板型略) | Gigabyte B650 Gaming X Ax(Rev 1.0/1.1/1.2)     (非Wi-Fi板型略) | 官方手册确认本型号有 PCB Rev 1.0 至 1.5，各修订版的无线模块不同。本行按原表的修订范围列出。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_b650-gaming-x-series_1502_e.pdf) |
+| Raphael!BW86 | am5-000075 | 产品主页 | GIGABYTE B650M AORUS ELITE AX(Rev 1.0/1.1) | https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp | 留存技嘉官方产品规格页标题完整列出本型号及修订范围。[依据](https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp) |
+| Phoenix 1!BV54 | am5-000192 | 产品主页 | GIGABYTE B650M AORUS ELITE AX(Rev 1.0/1.1) | https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp | 留存技嘉官方产品规格页标题完整列出本型号及修订范围。[依据](https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp) |
+| Phoenix 2!BV54 | am5-000287 | 产品主页 | GIGABYTE B650M AORUS ELITE AX(Rev 1.0/1.1) | https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp | 留存技嘉官方产品规格页标题完整列出本型号及修订范围。[依据](https://www.gigabyte.com/Motherboard/B650M-AORUS-ELITE-AX-rev-13/sp) |
+| Raphael!A110 | am5-000099 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=930) |
+| Phoenix 1!A75 | am5-000213 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=930) |
+| Phoenix 2!A75 | am5-000308 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=930) |
+| Raphael!A111 | am5-000100 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=040eff36-32dd-4a26-8f63-7c9498db4fef) |
+| Phoenix 1!A76 | am5-000214 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=040eff36-32dd-4a26-8f63-7c9498db4fef) |
+| Phoenix 2!A76 | am5-000309 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=040eff36-32dd-4a26-8f63-7c9498db4fef) |
+| Raphael!A112 | am5-000101 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=2c3d05ad-d9c7-4a22-86a1-bb2be05d7c81) |
+| Raphael!A113 | am5-000102 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=16361e24-8d05-467d-b1db-5a28b60fa4b9) |
+| Phoenix 1!A77 | am5-000215 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=16361e24-8d05-467d-b1db-5a28b60fa4b9) |
+| Phoenix 2!A77 | am5-000310 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=16361e24-8d05-467d-b1db-5a28b60fa4b9) |
+| Raphael!A114 | am5-000103 | 芯片组 | B650E | B650 | 七彩虹官方产品规格芯片组栏明确写 AMD B650。[依据](https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=e34bed14-37e7-4932-b4d8-d7ec31e77262) |
+| Raphael!A115 | am5-000104 | 芯片组 | B650E | B650E | NZXT 官网 Key Specs 与详细 Chipset 栏均明确写 AMD B650E。[依据](https://nzxt.com/products/n7-b650e-motherboard) |
+| Phoenix 1!A78 | am5-000216 | 芯片组 | B650 | B650E | NZXT 官网 Key Specs 与详细 Chipset 栏均明确写 AMD B650E。[依据](https://nzxt.com/products/n7-b650e-motherboard) |
+| Phoenix 2!A78 | am5-000311 | 芯片组 | B650 | B650E | NZXT 官网 Key Specs 与详细 Chipset 栏均明确写 AMD B650E。[依据](https://nzxt.com/products/n7-b650e-motherboard) |
+| Raphael!BX126 | am5-000115 | 英文手册 | Version 1.4 Feb 2024 | https://download.msi.cn/archive/mnu_exe/mb/PROA620M-EII.pdf | 微星多语言合订手册封面列 PRO A620M-E II 与 PRO B650M-E，目录含简体中文，修订记录写 Version 1.5a。[依据](https://download.msi.cn/archive/mnu_exe/mb/PROA620M-EII.pdf) |
+| Raphael!BY126 | am5-000115 | 简体中文手册 | 第五版 2024年2月 | https://download.msi.cn/archive/mnu_exe/mb/PROA620M-EII.pdf | 微星多语言合订手册封面列 PRO A620M-E II 与 PRO B650M-E，目录含简体中文，修订记录写 Version 1.5a。[依据](https://download.msi.cn/archive/mnu_exe/mb/PROA620M-EII.pdf) |
+| Phoenix 2!D52 | am5-000285 | 主板型号 | Gigabyte B650 Gaming X Ax(Rev 1.0-1.5) / (非Wi-Fi板型略) | Gigabyte B650 Gaming X Ax(Rev 1.0-1.5) / (非Wi-Fi板型略) | 官方手册确认本型号有 PCB Rev 1.0 至 1.5，各修订版的无线模块不同。本行按原表的修订范围列出。[依据](https://download.gigabyte.com/FileList/Manual/mb_manual_b650-gaming-x-series_1502_e.pdf) |
 
 ## Raphael 原表审核决定
 

@@ -413,8 +413,15 @@
     background: var(--soft);
     font-size: 13px;
   }
+  /* 限高后，横向滚动条和表头始终在屏幕内 */
+  .mb-list {
+    max-height: 82vh;
+  }
   .mb-list th {
     white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 2;
   }
   .mb-list th button,
   .mb-model {
@@ -433,10 +440,26 @@
   .mb-list td {
     min-width: 56px;
     max-width: 260px;
-    overflow-wrap: anywhere;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .mb-list td:nth-child(2) {
     min-width: 150px;
+    max-width: none;
+  }
+  .mb-list td:last-child {
+    max-width: none;
+  }
+  .mb-name {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .mb-name .mb-model {
+    width: max-content;
+    max-width: 300px;
+    white-space: normal;
   }
   .mb-list :is(td, th):first-child {
     position: sticky;
@@ -450,6 +473,9 @@
     left: 64px;
     box-shadow: 1px 0 var(--line);
     z-index: 1;
+  }
+  .mb-list th:nth-child(-n + 2) {
+    z-index: 3;
   }
   .mb-list tr:hover td {
     background: var(--soft);
@@ -771,6 +797,7 @@
     .mb-list tbody {
       display: block;
       border: 0;
+      max-height: none;
     }
     .mb-list thead {
       display: none;
@@ -792,6 +819,8 @@
       min-width: 0;
       width: auto;
       max-width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
       box-shadow: none;
       padding: 0;
       border: 0;

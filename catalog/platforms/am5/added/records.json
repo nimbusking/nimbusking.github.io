@@ -2932,8 +2932,12 @@
       "phoenix1": 440,
       "phoenix2": 441
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800 MT/s"
@@ -3014,8 +3018,12 @@
       "phoenix1": 443,
       "phoenix2": 444
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800/4400 MT/s"
@@ -3710,14 +3718,22 @@
       "phoenix1": 467,
       "phoenix2": 468
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800 MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU PCIe 4.0；芯片组三条长槽 PCIe 3.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU PCIe 4.0；芯片组三条长槽 PCIe 3.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -3787,14 +3803,22 @@
       "phoenix1": 470,
       "phoenix2": 471
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800 MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU PCIe 4.0；芯片组三条长槽 PCIe 3.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU PCIe 4.0；芯片组三条长槽 PCIe 3.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -3951,14 +3975,22 @@
       "phoenix1": 476,
       "phoenix2": 477
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800 MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -6145,14 +6177,17 @@
       "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280\nM2C_SB [芯片组] PCIe 3.0 x2 · 2280\nM2D_SB [芯片组] PCIe 3.0 x1 · 2280"
     },
     "phoenix2": {
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280\nM2C_SB [芯片组] PCIe 3.0 x2 · 2280\nM2D_SB [芯片组] PCIe 3.0 x1 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280\nM2C_SB [芯片组] PCIe 3.0 x2 · 2280\nM2D_SB [芯片组] PCIe 3.0 x1 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 DDR5 8200(OC)/8000(OC)/7950(OC)/7900(OC)/7800(OC)/7600(OC)/7400(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400/6200/6000/5800/5600MT/s"
       },
       "phoenix1": {},
-      "phoenix2": {}
+      "phoenix2": {
+        "pcie_x16_generations": "PCIEX16 PCIe 4.0；PCIEX1_1、PCIEX1_2 停用；PCIEX1_3 PCIe 3.0。"
+      }
     },
     "values": {
       "chipset": "B840",
@@ -7358,12 +7393,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -7448,12 +7485,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -7538,12 +7577,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX2 [芯片组] PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / 停用 / x2",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU [CPU] PCIe 4.0 x2 · 2280/2580/22110/25110\nM2C_SB [芯片组] PCIe 4.0 x2 · 2280/2580/22110/25110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -12205,12 +12246,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用",
       "pcie_x16_bandwidth": "x8 / 停用",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU 停用\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU 停用\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用",
       "pcie_x16_bandwidth": "x4 / 停用",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU 停用\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2B_CPU 停用\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -12567,12 +12610,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用",
       "pcie_x16_bandwidth": "x8 / 停用",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2D_SB [芯片组] PCIe 4.0 x2 · 2280/22110\nM2B_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2D_SB [芯片组] PCIe 4.0 x2 · 2280/22110\nM2B_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用",
       "pcie_x16_bandwidth": "x4 / 停用",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2D_SB [芯片组] PCIe 4.0 x2 · 2280/22110\nM2B_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580/22110/25110\nM2D_SB [芯片组] PCIe 4.0 x2 · 2280/22110\nM2B_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -12656,12 +12701,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -12746,12 +12793,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -13196,12 +13245,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -13286,12 +13337,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -13556,12 +13609,14 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x8）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16 [CPU] PCIe 4.0 x16（x4）\nPCIEX8 停用\nPCIEX4 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / 停用 / x4",
-      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2A_CPU [CPU] PCIe 4.0 x4/x2 · 2280/2580\nM2B_CPU 停用\nM2C_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2D_SB [芯片组] PCIe 4.0 x4/x2 · 2280/22110\nM2E_SB [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -14172,14 +14227,22 @@
       "phoenix1": 824,
       "phoenix2": 825
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2x DDR5 DIMM 插槽，最高 96GB，双通道，最高 DDR5-8000 (OC)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14240,14 +14303,22 @@
       "phoenix1": 827,
       "phoenix2": 828
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽，最高支持共128GB，支持双通道内存技术，支持内存超频，支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/7800(OC)/8000(OC)MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -14316,14 +14387,22 @@
       "phoenix1": 830,
       "phoenix2": 831
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽，最高支持共128GB，支持双通道内存技术，支持内存超频，支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/7800(OC)/8000(OC)MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -14392,14 +14471,22 @@
       "phoenix1": 833,
       "phoenix2": 834
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 x DIMM DDR5,最大容量192GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -14533,12 +14620,20 @@
       "phoenix1": 837,
       "phoenix2": 838
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14603,14 +14698,22 @@
       "phoenix1": 840,
       "phoenix2": 841
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14676,14 +14779,22 @@
       "phoenix1": 843,
       "phoenix2": 844
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽,最高支持共96GB,支持双通道内存技术,支持内存超频,支持6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14746,14 +14857,22 @@
       "phoenix1": 846,
       "phoenix2": 847
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持频率为 6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14815,14 +14934,22 @@
       "phoenix1": 849,
       "phoenix2": 850
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持 4800MHZ/5200MHZ/OC 内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14885,14 +15012,22 @@
       "phoenix1": 852,
       "phoenix2": 853
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -14958,12 +15093,20 @@
       "phoenix1": 855,
       "phoenix2": 856
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15029,12 +15172,20 @@
       "phoenix1": 858,
       "phoenix2": 859
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15096,14 +15247,22 @@
       "phoenix1": 861,
       "phoenix2": 862
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 4800/5200 MHz/OC+ 内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15166,14 +15325,22 @@
       "phoenix1": 864,
       "phoenix2": 865
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽,最高支持共96GB,支持双通道内存技术,支持内存超频,支持6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15319,14 +15486,22 @@
       "phoenix1": 870,
       "phoenix2": 871
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽,最高支持共96GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/OC+ MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15392,14 +15567,22 @@
       "phoenix1": 873,
       "phoenix2": 874
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 DIMM DDR5 内存槽,最高支持共96GB,支持双通道内存技术,支持内存超频,支持6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15462,14 +15645,22 @@
       "phoenix1": 876,
       "phoenix2": 877
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 x DIMM DDR5,最大容量96GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)//7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15619,12 +15810,20 @@
       "phoenix1": 882,
       "phoenix2": 883
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15690,14 +15889,22 @@
       "phoenix1": 885,
       "phoenix2": 886
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4800/5200/5600(OC)/6000(OC)/6200(OC)/6400(OC)/6600(OC)/6800(OC)/7000(OC)/7200(OC)/7400(OC)/7600(OC)/7800(OC)/8000(OC) MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -15767,14 +15974,22 @@
       "phoenix1": 888,
       "phoenix2": 889
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 U-DIMM DDR5 内存槽，最高支持共96GB，支持双通道内存技术，支持4800/5200/5600(OC)/6000(OC)/6200(OC)/6400(OC)/6600(OC)/6800(OC)/7000(OC)/7200(OC)/7400(OC)/7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15841,14 +16056,22 @@
       "phoenix1": 891,
       "phoenix2": 892
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 U-DIMM DDR5 内存槽，最高支持共128GB，支持双通道内存技术，支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15913,14 +16136,22 @@
       "phoenix1": 894,
       "phoenix2": 895
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 x DIMM DDR5,最大容量256GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/7800(OC)/8000(OC)MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -15987,14 +16218,22 @@
       "phoenix1": 897,
       "phoenix2": 898
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 x DIMM DDR5,最大容量128GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)/7600(OC)/8000(OC)MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -16059,14 +16298,22 @@
       "phoenix1": 900,
       "phoenix2": 901
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 个 U-DIMM DDR5 内存槽，最高支持共96GB，支持双通道内存技术，支持4800/5200/5600(OC)/6000(OC)/6200(OC)/6400(OC)/6600(OC)/6800(OC)/7000(OC)/7200(OC)/7400(OC)/7600(OC)/7800(OC)/8000(OC)/Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -16138,12 +16385,14 @@
     "phoenix1": {
       "pcie_layout": "PCIe #1 [CPU] PCIe 4.0 x16（x8）\nPCIe #2 停用",
       "pcie_x16_bandwidth": "x8 / 停用",
-      "m2_layout": "M.2_A PCIe 4.0 x4 · 2242/2280\nM.2_B PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_C PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_D PCIe 4.0 x4/x2 · 2242/2280/22110"
+      "m2_layout": "M.2_A PCIe 4.0 x4 · 2242/2280\nM.2_B PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_C PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_D PCIe 4.0 x4/x2 · 2242/2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIe #1 [CPU] PCIe 4.0 x16（x4）\nPCIe #2 停用",
       "pcie_x16_bandwidth": "x4 / 停用",
-      "m2_layout": "M.2_A PCIe 4.0 x4 · 2242/2280\nM.2_B PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_C PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_D PCIe 4.0 x4/x2 · 2242/2280/22110"
+      "m2_layout": "M.2_A PCIe 4.0 x4 · 2242/2280\nM.2_B PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_C PCIe 4.0 x4/x2 · 2242/2280/22110\nM.2_D PCIe 4.0 x4/x2 · 2242/2280/22110",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -16478,14 +16727,22 @@
       "phoenix1": 915,
       "phoenix2": 916
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 个 DIMM DDR5 内存槽,最高支持共192GB,支持双通道内存技术,支持内存超频,支持8400(OC)/8200(OC)/8000(OC)/7600(OC)/7200(OC)/6800(OC)/6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5200/4800MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "X870",
@@ -16552,12 +16809,20 @@
       "phoenix1": 918,
       "phoenix2": 919
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -16631,12 +16896,20 @@
       "phoenix1": 921,
       "phoenix2": 922
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -16795,14 +17068,22 @@
       "phoenix1": 927,
       "phoenix2": 928
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 个 DIMM DDR5 内存槽(请优先插第二、第四两条插槽),最高支持共192GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)//7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -16872,14 +17153,22 @@
       "phoenix1": 930,
       "phoenix2": 931
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -16946,14 +17235,22 @@
       "phoenix1": 933,
       "phoenix2": 934
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 x DIMM DDR5,最大容量192GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)//7600(OC)/7800(OC)/8000(OC)MHz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -17019,14 +17316,22 @@
       "phoenix1": 936,
       "phoenix2": 937
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -17093,14 +17398,22 @@
       "phoenix1": 939,
       "phoenix2": 940
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4 个 DIMM DDR5 内存槽(请优先插第二、第四两条插槽),最高支持共192GB,支持双通道内存技术,支持内存超频,支持4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)/7000(OC)/7200(OC)//7600(OC)/7800(OC)/8000(OC)Mhz内存频率"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -17172,14 +17485,22 @@
       "phoenix1": 942,
       "phoenix2": 943
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650E",
@@ -17244,14 +17565,22 @@
       "phoenix1": 945,
       "phoenix2": 946
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650E",
@@ -17319,14 +17648,22 @@
       "phoenix1": 948,
       "phoenix2": 949
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650E",
@@ -17394,14 +17731,22 @@
       "phoenix1": 951,
       "phoenix2": 952
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4x DDR5 UDIMM，最大内存容量192GB，支持 DDR5 4800-7000+（OC）MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650E",
@@ -17468,14 +17813,22 @@
       "phoenix1": 954,
       "phoenix2": 955
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2条DDR5插槽支持DDR5 7000+(OC)/6800(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5800(OC)/5600(OC)/5400(OC)/5200(OC)/5000(OC)/4800MHz支持EXPO/XMP超频最大值超频频率:同步频率最大速度高达6400MHz(同步频率性能最佳，推荐使用) 高频分频最大速度高达7200+ MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -17607,14 +17960,22 @@
       "phoenix1": 958,
       "phoenix2": 959
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 双通道6400（OC）/6000（OC）/5800（OC）/5600（OC）/5200（OC）/5000（OC）/4800MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -17739,14 +18100,22 @@
       "phoenix1": 962,
       "phoenix2": 963
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "内存频率：4800至6000+MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -17812,14 +18181,22 @@
       "phoenix1": 965,
       "phoenix2": 966
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "内存频率：4800至6000+MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -17885,14 +18262,22 @@
       "phoenix1": 968,
       "phoenix2": 969
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 容量最高可扩展96G 双通道 4800~9000+(O.C)MHz(采用锐龙8000系CPU测试)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -17956,14 +18341,22 @@
       "phoenix1": 971,
       "phoenix2": 972
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 容量最高可扩展96G 双通道 4800~9000+(O.C)MHz(采用锐龙8000系CPU测试)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18030,14 +18423,22 @@
       "phoenix1": 974,
       "phoenix2": 975
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "内存频率：4800至6000+MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18100,14 +18501,22 @@
       "phoenix1": 977,
       "phoenix2": 978
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "双通道 DDR5 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18172,14 +18581,22 @@
       "phoenix1": 980,
       "phoenix2": 981
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 容量最高可扩展96G 双通道 4800~9000+(O.C)MHz(采用锐龙8000系CPU测试)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18246,14 +18663,22 @@
       "phoenix1": 983,
       "phoenix2": 984
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 容量最高可扩展96G 双通道 4800~9000+(O.C)MHz(采用锐龙8000系CPU测试)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18320,18 +18745,24 @@
       "phoenix1": 986,
       "phoenix2": 987
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
         "memory_frequency": "2x DDR5 双通道 4800～8000+(o.c)MHz"
       },
       "phoenix1": {
-        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)"
+        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
       },
       "phoenix2": {
-        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)"
+        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
       }
     },
     "values": {
@@ -18399,18 +18830,24 @@
       "phoenix1": 989,
       "phoenix2": 990
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
         "memory_frequency": "2x DDR5 双通道 4800～8000+(o.c)MHz"
       },
       "phoenix1": {
-        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)"
+        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
       },
       "phoenix2": {
-        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)"
+        "wifi": "1x WiFi(PCIe协议，搭载MT7902模块和天线)",
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
       }
     },
     "values": {
@@ -18479,14 +18916,22 @@
       "phoenix1": 992,
       "phoenix2": 993
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18553,14 +18998,22 @@
       "phoenix1": 995,
       "phoenix2": 996
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~8000+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18627,14 +19080,22 @@
       "phoenix1": 998,
       "phoenix2": 999
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~7200+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18702,14 +19163,22 @@
       "phoenix1": 1001,
       "phoenix2": 1002
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2xDDR5 双通道 4800~7200+(O.C)MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18773,14 +19242,22 @@
       "phoenix1": 1004,
       "phoenix2": 1005
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4x DDR5 UDIMM，最大内存容量192GB，支持 DDR5 4800-7000+（OC）MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18847,14 +19324,22 @@
       "phoenix1": 1007,
       "phoenix2": 1008
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4x DDR5 UDIMM，最大内存容量192GB，支持 DDR5 4800-8000+(1DPC OC)MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -18921,14 +19406,22 @@
       "phoenix1": 1010,
       "phoenix2": 1011
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -18994,14 +19487,22 @@
       "phoenix1": 1013,
       "phoenix2": 1014
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19066,14 +19567,22 @@
       "phoenix1": 1016,
       "phoenix2": 1017
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC)/6400(OC)MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19136,14 +19645,22 @@
       "phoenix1": 1019,
       "phoenix2": 1020
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19209,14 +19726,22 @@
       "phoenix1": 1022,
       "phoenix2": 1023
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19280,14 +19805,22 @@
       "phoenix1": 1025,
       "phoenix2": 1026
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC)/6400(OC)MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19350,14 +19883,22 @@
       "phoenix1": 1028,
       "phoenix2": 1029
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19650,14 +20191,22 @@
       "phoenix1": 1040,
       "phoenix2": 1041
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)MHz内存,支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19723,14 +20272,22 @@
       "phoenix1": 1043,
       "phoenix2": 1044
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC) MHz内存，支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19797,14 +20354,22 @@
       "phoenix1": 1046,
       "phoenix2": 1047
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持DDR5 4800/5200/5600(OC)/6000(OC)/6400(OC)/6800(OC)MHz内存,支持EXPO超频"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19870,12 +20435,20 @@
       "phoenix1": 1049,
       "phoenix2": 1050
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -19932,12 +20505,20 @@
       "phoenix1": 1052,
       "phoenix2": 1053
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -19994,12 +20575,20 @@
       "phoenix1": 1055,
       "phoenix2": 1056
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -20055,14 +20644,22 @@
       "phoenix1": 1058,
       "phoenix2": 1059
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 5600+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -20134,14 +20731,22 @@
       "phoenix1": 1061,
       "phoenix2": 1062
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 8000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -20211,14 +20816,22 @@
       "phoenix1": 1064,
       "phoenix2": 1065
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620",
@@ -20287,14 +20900,22 @@
       "phoenix1": 1067,
       "phoenix2": 1068
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 8000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -20364,14 +20985,22 @@
       "phoenix1": 1070,
       "phoenix2": 1071
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620",
@@ -20441,14 +21070,22 @@
       "phoenix1": 1073,
       "phoenix2": 1074
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -20517,14 +21154,22 @@
       "phoenix1": 1076,
       "phoenix2": 1077
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -20594,14 +21239,22 @@
       "phoenix1": 1079,
       "phoenix2": 1080
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -20672,14 +21325,22 @@
       "phoenix1": 1082,
       "phoenix2": 1083
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 6000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -20750,14 +21411,22 @@
       "phoenix1": 1085,
       "phoenix2": 1086
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 8000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B840",
@@ -20830,12 +21499,14 @@
     "phoenix1": {
       "pcie_layout": "PCIe 4.0 x16（x8）\nPCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x4 · 2280\nM2M_SB PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x4 · 2280\nM2M_SB PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIe 4.0 x16（x4）\nPCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x2 · 2280\nM2M_SB PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x2 · 2280\nM2M_SB PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -20911,14 +21582,22 @@
       "phoenix1": 1091,
       "phoenix2": 1092
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "支持双通道 DDR5 - 8000+(OC) MT/s, 非 ECC 无缓冲内存"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -20991,12 +21670,14 @@
     "phoenix1": {
       "pcie_layout": "PCIe 4.0 x16（x8）\nPCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x4 · 2280\nM2M_SB PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x4 · 2280\nM2M_SB PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIe 4.0 x16（x4）\nPCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x2 · 2280\nM2M_SB PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2M_CPU1 PCIe 4.0 x4 · 2280\nM2M_CPU2 PCIe 4.0 x2 · 2280\nM2M_SB PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -21133,14 +21814,22 @@
       "phoenix1": 1098,
       "phoenix2": 1099
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "4DDR5 支持XMP EXPO 7600+MT/s"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -21200,12 +21889,20 @@
       "phoenix1": 1101,
       "phoenix2": 1102
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -21264,14 +21961,22 @@
       "phoenix1": 1104,
       "phoenix2": 1105
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 x DIMM，双通道 DDR5 5200MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -21334,14 +22039,22 @@
       "phoenix1": 1107,
       "phoenix2": 1108
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 x DIMM，双通道 DDR5 4800/5600MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "PRO600",
@@ -21407,14 +22120,22 @@
       "phoenix1": 1110,
       "phoenix2": 1111
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "2 x DIMM，双通道 DDR5 5200MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "PRO665",
@@ -21918,11 +22639,13 @@
     },
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
-      "pcie_x16_bandwidth": "x8"
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
-      "pcie_x16_bandwidth": "x4"
+      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22005,12 +22728,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22096,12 +22821,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22185,12 +22912,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22278,12 +23007,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22370,11 +23101,13 @@
     },
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x8"
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x4"
+      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22452,11 +23185,13 @@
     },
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x8"
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x4"
+      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22540,12 +23275,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x4（x2）",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x4（x2）",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22627,12 +23364,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x4（x2）",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x4（x2）",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -22897,11 +23636,13 @@
     },
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x8"
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x4"
+      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -23075,12 +23816,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -23332,14 +24075,22 @@
       "phoenix1": 1176,
       "phoenix2": 1177
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -23518,8 +24269,12 @@
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -23604,8 +24359,12 @@
       "raphael": {
         "memory_frequency": "超频频率 8200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -23677,14 +24436,22 @@
       "phoenix1": 1188,
       "phoenix2": 1189
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 6400+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -23940,12 +24707,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24029,12 +24798,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24116,11 +24887,13 @@
     },
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x8"
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
-      "pcie_x16_bandwidth": "x4"
+      "pcie_x16_bandwidth": "x4",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24199,12 +24972,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24284,12 +25059,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280",
+      "pcie_x16_generations": "3x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280",
+      "pcie_x16_generations": "3x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24377,12 +25154,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 3.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 3.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24463,12 +25242,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24550,12 +25331,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24637,12 +25420,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -24911,12 +25696,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x4",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x2 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25289,12 +26076,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25470,12 +26259,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25556,12 +26347,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25642,12 +26435,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25728,12 +26523,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25814,12 +26611,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25905,12 +26704,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -25996,12 +26797,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -26087,12 +26890,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2280\nM2_3 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_4 PCIe 3.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -26178,12 +26983,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -26284,8 +27091,12 @@
         "memory_frequency": "超频频率 8200+",
         "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -26468,20 +27279,22 @@
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 3.0 x2 / SATA · 2280\nM2_3 PCIe 4.0 x4 · 2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE3 PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2",
-      "pcie_x16_generations": "2x PCIe 4.0"
+      "pcie_x16_generations": "4x PCIe 4.0"
     },
     "phoenix2": {
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 3.0 x2 / SATA · 2280\nM2_3 PCIe 4.0 x4 · 2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE3 停用",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "3x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000+"
       },
       "phoenix1": {},
-      "phoenix2": {}
+      "phoenix2": {
+        "pcie_x16_generations": "PCIE1、PCIE2、PCIE4 均 PCIe 4.0；PCIE3 停用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -26561,12 +27374,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_3 PCIe 3.0 x4 / SATA · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_3 PCIe 3.0 x4 / SATA · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_3 PCIe 3.0 x4 / SATA · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2230/2242/2260/2280\nM2_3 PCIe 3.0 x4 / SATA · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -26669,8 +27484,12 @@
         "memory_frequency": "超频频率 8000+",
         "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -26858,10 +27677,12 @@
         "cpu_power_connectors": "4-pin 接口可选"
       },
       "phoenix1": {
-        "cpu_power_connectors": "4-pin 接口可选"
+        "cpu_power_connectors": "4-pin 接口可选",
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
       },
       "phoenix2": {
-        "cpu_power_connectors": "4-pin 接口可选"
+        "cpu_power_connectors": "4-pin 接口可选",
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
       }
     },
     "values": {
@@ -26931,13 +27752,13 @@
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 3.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x2 · 2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
     },
     "phoenix2": {
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 3.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x2 · 2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 停用\nPCIE3 停用",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -26948,7 +27769,8 @@
         "cpu_power_connectors": "4-pin 接口可选"
       },
       "phoenix2": {
-        "cpu_power_connectors": "4-pin 接口可选"
+        "cpu_power_connectors": "4-pin 接口可选",
+        "pcie_x16_generations": "PCIE1 PCIe 4.0；PCIE2、PCIE3 停用；PCIE4 PCIe 3.0。"
       }
     },
     "values": {
@@ -27099,21 +27921,25 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2230/2242/2260/2280/22110"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x2 · 2230/2242/2260/2280/22110"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 4.0（芯片组，M2_3 占用时停用）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 4.0（芯片组，M2_3 占用时停用）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27183,21 +28009,25 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2230/2242/2260/2280/22110"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x2 · 2230/2242/2260/2280/22110"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 4.0（芯片组，M2_3 占用时停用）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 4.0（芯片组，M2_3 占用时停用）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27375,10 +28205,12 @@
         "cpu_power_connectors": "4-pin 接口可选"
       },
       "phoenix1": {
-        "cpu_power_connectors": "4-pin 接口可选"
+        "cpu_power_connectors": "4-pin 接口可选",
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
       },
       "phoenix2": {
-        "cpu_power_connectors": "4-pin 接口可选"
+        "cpu_power_connectors": "4-pin 接口可选",
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
       }
     },
     "values": {
@@ -27460,8 +28292,12 @@
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "form_factor": "M-ATX",
@@ -27553,8 +28389,12 @@
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "form_factor": "M-ATX",
@@ -27735,8 +28575,12 @@
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27817,8 +28661,12 @@
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -27884,14 +28732,22 @@
       "phoenix1": 1329,
       "phoenix2": 1330
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE3 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE3 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "form_factor": "ATX",
@@ -28050,21 +28906,25 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x2 · 2260/2280"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 3.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIE1 PCIe 4.0；PCIE2 PCIe 3.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -28135,12 +28995,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28309,12 +29171,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28396,12 +29260,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x1\nPCIE4 PCIe 4.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28477,12 +29343,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2230/2260/2280\nM2_4 PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28629,12 +29497,14 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2",
-      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28725,8 +29595,12 @@
         "memory_frequency": "超频频率 8200+",
         "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "只列厂商写明的长槽。其余长槽在锐龙 8000 系列下的情况厂商没有写明。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -28797,13 +29671,13 @@
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2230/2242/2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
     },
     "phoenix2": {
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 停用\nM2_3 PCIe 4.0 x4 · 2280\nM2_4 PCIe 4.0 x4 · 2230/2242/2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -28881,13 +29755,13 @@
     "phoenix1": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280"
     },
     "phoenix2": {
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_generations": "2x PCIe 4.0",
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2280"
     },
     "displayNotes": {
@@ -28971,14 +29845,22 @@
       "phoenix1": 1368,
       "phoenix2": 1369
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；M.2_3占用时第二长槽停用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；M.2_3占用时第二长槽停用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29054,14 +29936,22 @@
       "phoenix1": 1371,
       "phoenix2": 1372
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29132,14 +30022,22 @@
       "phoenix1": 1374,
       "phoenix2": 1375
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29210,14 +30108,22 @@
       "phoenix1": 1377,
       "phoenix2": 1378
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 6800"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29292,14 +30198,22 @@
       "phoenix1": 1380,
       "phoenix2": 1381
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29372,14 +30286,22 @@
       "phoenix1": 1383,
       "phoenix2": 1384
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29452,14 +30374,22 @@
       "phoenix1": 1386,
       "phoenix2": 1387
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 6800"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29534,14 +30464,22 @@
       "phoenix1": 1389,
       "phoenix2": 1390
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29612,14 +30550,22 @@
       "phoenix1": 1392,
       "phoenix2": 1393
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29692,14 +30638,22 @@
       "phoenix1": 1395,
       "phoenix2": 1396
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29772,14 +30726,22 @@
       "phoenix1": 1398,
       "phoenix2": 1399
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29852,14 +30814,22 @@
       "phoenix1": 1401,
       "phoenix2": 1402
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -29933,14 +30903,22 @@
       "phoenix1": 1404,
       "phoenix2": 1405
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30013,14 +30991,22 @@
       "phoenix1": 1407,
       "phoenix2": 1408
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30093,14 +31079,22 @@
       "phoenix1": 1410,
       "phoenix2": 1411
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30173,14 +31167,22 @@
       "phoenix1": 1413,
       "phoenix2": 1414
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30253,14 +31255,22 @@
       "phoenix1": 1416,
       "phoenix2": 1417
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30333,14 +31343,22 @@
       "phoenix1": 1419,
       "phoenix2": 1420
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；M.2_3占用时第二长槽停用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；M.2_3占用时第二长槽停用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30415,14 +31433,22 @@
       "phoenix1": 1422,
       "phoenix2": 1423
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30495,14 +31521,22 @@
       "phoenix1": 1425,
       "phoenix2": 1426
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30575,14 +31609,22 @@
       "phoenix1": 1428,
       "phoenix2": 1429
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30655,14 +31697,22 @@
       "phoenix1": 1431,
       "phoenix2": 1432
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30737,14 +31787,22 @@
       "phoenix1": 1434,
       "phoenix2": 1435
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30816,14 +31874,22 @@
       "phoenix1": 1437,
       "phoenix2": 1438
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30897,14 +31963,22 @@
       "phoenix1": 1440,
       "phoenix2": 1441
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -30979,14 +32053,22 @@
       "phoenix1": 1443,
       "phoenix2": 1444
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31061,14 +32143,22 @@
       "phoenix1": 1446,
       "phoenix2": 1447
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；第二长槽使用时M.2_3停用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；第二长槽使用时M.2_3停用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31144,14 +32234,22 @@
       "phoenix1": 1449,
       "phoenix2": 1450
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31224,14 +32322,22 @@
       "phoenix1": 1452,
       "phoenix2": 1453
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31306,12 +32412,20 @@
       "phoenix1": 1455,
       "phoenix2": 1456
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31383,12 +32497,20 @@
       "phoenix1": 1458,
       "phoenix2": 1459
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31460,14 +32582,22 @@
       "phoenix1": 1461,
       "phoenix2": 1462
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31539,14 +32669,22 @@
       "phoenix1": 1464,
       "phoenix2": 1465
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31620,14 +32758,22 @@
       "phoenix1": 1467,
       "phoenix2": 1468
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31700,14 +32846,22 @@
       "phoenix1": 1470,
       "phoenix2": 1471
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31780,12 +32934,20 @@
       "phoenix1": 1473,
       "phoenix2": 1474
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31856,12 +33018,20 @@
       "phoenix1": 1476,
       "phoenix2": 1477
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -31932,12 +33102,20 @@
       "phoenix1": 1479,
       "phoenix2": 1480
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32008,14 +33186,22 @@
       "phoenix1": 1482,
       "phoenix2": 1483
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；第二长槽使用时M.2_3停用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽PCIe 4.0（标称5.0 x16，8000系列上限4.0）；第二长槽PCIe 4.0 x4；第二长槽使用时M.2_3停用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32091,14 +33277,22 @@
       "phoenix1": 1485,
       "phoenix2": 1486
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32169,14 +33363,22 @@
       "phoenix1": 1488,
       "phoenix2": 1489
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32250,14 +33452,22 @@
       "phoenix1": 1491,
       "phoenix2": 1492
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32328,14 +33538,22 @@
       "phoenix1": 1494,
       "phoenix2": 1495
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -32508,16 +33726,23 @@
       "phoenix1": 1500,
       "phoenix2": 1501
     },
-    "phoenix1": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "phoenix2": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 停用"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 停用",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "B650",
@@ -35759,12 +36984,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -36239,12 +37466,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -36333,14 +37562,22 @@
       "phoenix1": 1617,
       "phoenix2": 1618
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 6800+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620",
@@ -36594,9 +37831,12 @@
       "phoenix1": 1626,
       "phoenix2": 1627
     },
-    "phoenix1": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "phoenix2": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 停用"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 停用",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -36680,8 +37920,12 @@
       "phoenix1": 1629,
       "phoenix2": 1630
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7800+"
@@ -36855,8 +38099,12 @@
       "phoenix1": 1635,
       "phoenix2": 1636
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7200+"
@@ -37027,10 +38275,12 @@
       "phoenix2": 1642
     },
     "phoenix1": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
     },
     "phoenix2": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 不可用\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] 不可用\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {},
@@ -37865,12 +39115,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x8",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -38233,12 +39485,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -38324,12 +39578,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -38981,12 +40237,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -39078,12 +40336,14 @@
     "phoenix1": {
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2260/2280\nM2_3 [芯片组] PCIe 4.0 x4 · 2280/22110",
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 3.0 x1\nPCI_E3 [芯片组] PCIe 4.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
-      "pcie_x16_bandwidth": "x8 / x4 / x1"
+      "pcie_x16_bandwidth": "x8 / x4 / x1",
+      "pcie_x16_generations": "2x PCIe 4.0 + 1x PCIe 3.0"
     },
     "phoenix2": {
       "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2260/2280\nM2_3 [芯片组] PCIe 4.0 x4 · 2280/22110",
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 3.0 x1\nPCI_E3 [芯片组] PCIe 4.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
-      "pcie_x16_bandwidth": "x4 / x4 / x1"
+      "pcie_x16_bandwidth": "x4 / x4 / x1",
+      "pcie_x16_generations": "2x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -39175,14 +40435,22 @@
       "phoenix1": 1710,
       "phoenix2": 1711
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39251,14 +40519,22 @@
       "phoenix1": 1713,
       "phoenix2": 1714
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39334,14 +40610,22 @@
       "phoenix1": 1716,
       "phoenix2": 1717
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39415,14 +40699,22 @@
       "phoenix1": 1719,
       "phoenix2": 1720
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39499,14 +40791,22 @@
       "phoenix1": 1722,
       "phoenix2": 1723
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39583,14 +40883,22 @@
       "phoenix1": 1725,
       "phoenix2": 1726
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39662,14 +40970,22 @@
       "phoenix1": 1728,
       "phoenix2": 1729
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39740,14 +41056,22 @@
       "phoenix1": 1731,
       "phoenix2": 1732
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二、第三长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39823,14 +41147,22 @@
       "phoenix1": 1734,
       "phoenix2": 1735
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39904,14 +41236,22 @@
       "phoenix1": 1737,
       "phoenix2": 1738
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400 MHz"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "锐龙 8000 系列的显卡槽最高 PCIe 4.0，其余长槽的代数取自官方规格。厂商没有写明其余长槽在 8000 系列下是否可用。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -39990,17 +41330,23 @@
     "phoenix1": {
       "pcie_layout": "PCIEX16_1 [CPU] PCIe 4.0 x16（x8）\nPCIEX16_2 [芯片组] PCIe 未注明 x16（x2）\nPCIEX16_3 [芯片组] PCIe 未注明 x16（x2）",
       "pcie_x16_bandwidth": "x8 / x2 / x2",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] PCIe 4.0 x4 · 2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] PCIe 4.0 x4 · 2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCIEX16_1 [CPU] PCIe 4.0 x16（x4）\nPCIEX16_2 [芯片组] PCIe 未注明 x16（x2）\nPCIEX16_3 [芯片组] PCIe 未注明 x16（x2）",
       "pcie_x16_bandwidth": "x4 / x2 / x2",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] PCIe 4.0 x2 · 2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] PCIe 4.0 x2 · 2280\nM2_3 [芯片组] PCIe 4.0 x2 · 2280",
+      "pcie_x16_generations": "1x PCIe 4.0 + 2x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIEX16_1 PCIe 4.0（CPU）；PCIEX16_2、PCIEX16_3 PCIe 3.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIEX16_1 PCIe 4.0（CPU）；PCIEX16_2、PCIEX16_3 PCIe 3.0（芯片组）。"
+      }
     },
     "values": {
       "chipset": "B850",
@@ -40044,7 +41390,8 @@
       "sources": [
         "https://nzxt.com/products/n7-b850"
       ],
-      "vcore_mosfet": "80A DrMOS"
+      "vcore_mosfet": "80A DrMOS",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 3.0"
     }
   },
   "nzxt/n9x870e": {
@@ -40074,12 +41421,20 @@
       "phoenix1": 1743,
       "phoenix2": 1744
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
+    },
     "displayNotes": {
       "raphael": {},
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIEX16_1 PCIe 4.0（CPU）；PCIEX16_2 PCIe 3.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：PCIEX16_1 PCIe 4.0（CPU）；PCIEX16_2 PCIe 3.0（芯片组）。"
+      }
     },
     "values": {
       "chipset": "X870E",
@@ -44459,15 +45814,23 @@
       "phoenix1": 1881,
       "phoenix2": 1882
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7600+",
         "pcie_x16_bandwidth": "带宽分配可选 x16/x0 或 x8/x8 / x4"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "PCIEX16_1 PCIe 4.0；PCIEX16_2 停用；PCIEX16_3 芯片组 PCIe 4.0（M.2_3 x4 时停用）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "PCIEX16_1 PCIe 4.0；PCIEX16_2 停用；PCIEX16_3 芯片组 PCIe 4.0（M.2_3 x4 时停用）。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -44542,15 +45905,23 @@
       "phoenix1": 1884,
       "phoenix2": 1885
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8400+",
         "pcie_x16_bandwidth": "插槽规格：PCIe 5.0 x16（x16 或 x8/x8） / PCIe 5.0 x16（x16 或 x8/x8） / PCIe 4.0 x16（x4）"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "CPU 第一长槽 PCIe 4.0，第二长槽停用；芯片组长槽 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "CPU 第一长槽 PCIe 4.0，第二长槽停用；芯片组长槽 PCIe 4.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -49005,18 +50376,24 @@
       "phoenix1": 2022,
       "phoenix2": 2023
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 8000+",
         "sata_count": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。"
       },
       "phoenix1": {
-        "sata_count": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。"
+        "sata_count": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。",
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU 长槽 PCIe 4.0；芯片组长槽 PCIe 4.0。"
       },
       "phoenix2": {
-        "sata_count": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。"
+        "sata_count": "M2_2 与 SATA6G_1、SATA6G_2 共享带宽，M2_2 以 PCIe x4 运行时，这两个端口停用。",
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：CPU 长槽 PCIe 4.0；芯片组长槽 PCIe 4.0。"
       }
     },
     "values": {
@@ -49607,20 +50984,22 @@
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 3.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x2 · 2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）",
       "pcie_x16_bandwidth": "x8",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0"
     },
     "phoenix2": {
       "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 3.0 x2 · 2260/2280\nM2_3 PCIe 3.0 x2 · 2260/2280",
       "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 停用\nPCIE3 停用",
       "pcie_x16_bandwidth": "x4",
-      "pcie_x16_generations": "1x PCIe 4.0"
+      "pcie_x16_generations": "1x PCIe 4.0 + 1x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 6400+"
       },
       "phoenix1": {},
-      "phoenix2": {}
+      "phoenix2": {
+        "pcie_x16_generations": "PCIE1 PCIe 4.0；PCIE2、PCIE3 停用；PCIE4 PCIe 3.0。"
+      }
     },
     "values": {
       "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
@@ -49689,16 +51068,23 @@
       "phoenix1": 2043,
       "phoenix2": 2044
     },
-    "phoenix1": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "phoenix2": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] 停用"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2280\nM2_2 [CPU] 停用",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "超频频率 7800+"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620",
@@ -49859,14 +51245,22 @@
       "phoenix1": 2049,
       "phoenix2": 2050
     },
-    "phoenix1": {},
-    "phoenix2": {},
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "7200 - 5600 (OC)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -50038,12 +51432,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
@@ -50301,17 +51697,23 @@
       "phoenix2": 2065
     },
     "phoenix1": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "phoenix2": {
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {
         "memory_frequency": "7200 - 5600 (OC)"
       },
-      "phoenix1": {},
-      "phoenix2": {}
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
     },
     "values": {
       "chipset": "A620A",
@@ -50563,12 +51965,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 3.0 x16（x1）\nPCI_E3 [芯片组] PCIe 4.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
       "pcie_x16_bandwidth": "x8 / x1 / x4 / x1",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 3.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 3.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 3.0 x16（x1）\nPCI_E3 [芯片组] PCIe 4.0 x16（x4）\nPCI_E4 [芯片组] PCIe 3.0 x16（x1）",
       "pcie_x16_bandwidth": "x4 / x1 / x4 / x1",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 3.0 x2 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [CPU] PCIe 3.0 x2 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0"
     },
     "displayNotes": {
       "raphael": {
@@ -50747,12 +52151,14 @@
     "phoenix1": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x8）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x8 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "phoenix2": {
       "pcie_layout": "PCI_E1 [CPU] PCIe 4.0 x16（x4）\nPCI_E2 [芯片组] PCIe 4.0 x16（x4）\nPCI_E3 [芯片组] PCIe 3.0 x1",
       "pcie_x16_bandwidth": "x4 / x4",
-      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280"
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2280/22110\nM2_3 [芯片组] PCIe 4.0 x4 · 2260/2280",
+      "pcie_x16_generations": "2x PCIe 4.0"
     },
     "displayNotes": {
       "raphael": {

@@ -2,9 +2,10 @@
 // inputs continue to use their own original host lists.
 const manualHosts = ['www.biostar-europe.com', 'cdn-g.nzxt.com']
 const productHosts = ['support.nzxt.com']
+export const am5ProductHosts = ['www.gigabyte.com']
 export const am5ManualHosts = [...manualHosts, 'download.msi.cn', 'dlcdnets.asus.com']
 export const evidenceHosts: Record<string,string[]> = {
-  am5: [...am5ManualHosts, ...productHosts, 'rog.asus.com', 'download.maxsun.com.cn:8443', '33095899.s21i.faiusr.com'],
+  am5: [...am5ManualHosts, ...am5ProductHosts, ...productHosts, 'rog.asus.com', 'download.maxsun.com.cn:8443', '33095899.s21i.faiusr.com'],
   lga1700: [...manualHosts, ...productHosts],
   lga1851: ['www.asrockchina.com.cn', 'download.asrockrack.com', 'www.ecs.com.tw', 'storage-asset.msi.com',
     'www.biostar-europe.com', 'www.msi.cn', 'www.jginyue.com'],

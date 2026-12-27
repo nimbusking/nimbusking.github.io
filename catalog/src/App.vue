@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { info } from "./platforms.ts"
-import { ref, computed, nextTick, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, nextTick, onMounted, onBeforeUnmount, watch } from 'vue'
 import {
   engine,
   encode,
   csv,
   mins,
+  oldCols,
   short,
   show,
   imageUrl,
@@ -61,6 +62,8 @@ function restore() {
   const warnings: string[] = []
   const s = decode(params, rev, text => warnings.push(text))
   if (!shared) Object.assign(s, { gallery: false, view: 'list', id: '', ids: [], page: 1 })
+  // 保存的仍是旧默认列时换成新默认，只做一次，之后访客取消勾选不会被改回。
+  if (prefs && read('columns') !== 2 && s.cols.join() === oldCols(defaults().cols).join()) s.cols = defaults().cols
   if (s.view !== 'compare' && !s.ids.length) s.ids = readIds('selection').slice(0, 4)
   if (warnings.length) warn(warnings.join('。'))
   return s
@@ -97,7 +100,10 @@ const active = computed(() =>
   Object.entries(state.value.filters).flatMap(([k, list]) => list.map((x) => ({ k, x }))),
 )
 const heading = ref<HTMLElement>(),
-  results = ref<HTMLElement>()
+  results = ref<HTMLElement>(),
+  table = ref<HTMLElement>()
+// 翻页、筛选、排序后从第一行看起
+watch(pageRows, () => table.value?.scrollTo({ top: 0 }), { flush: 'post' })
 let timer: number | undefined
 function url() {
   return location.origin + location.pathname + '?' + encode(state.value, rev)
@@ -107,7 +113,10 @@ function replace(persist = true) {
   fallback.value = ''
   history.replaceState({ ...history.state, only: only.value }, '', url())
   // A visit without a shared URL always starts with the image-free list.
-  if (persist) write('preferences', encode({ ...state.value, view: 'list', page: 1, gallery: false }, rev))
+  if (persist) {
+    write('preferences', encode({ ...state.value, view: 'list', page: 1, gallery: false }, rev))
+    write('columns', 2)
+  }
 }
 function update() {
   state.value.page = 1
@@ -152,7 +161,7 @@ function order(key: string) {
 }
 function push(patch: Partial<State>) {
   const focus = (document.activeElement as HTMLElement)?.id
-  history.replaceState({ ...history.state, focus, y: scrollY, only: only.value }, '')
+  history.replaceState({ ...history.state, focus, y: scrollY, top: table.value?.scrollTop, only: only.value }, '')
   Object.assign(state.value, patch)
   history.pushState({ parent: true, only: only.value }, '', url())
   fallback.value = ''
@@ -197,9 +206,10 @@ function pop() {
   nextTick(restoreFocus)
 }
 function restoreFocus() {
-  const { focus, y } = history.state || {}
+  const { focus, y, top } = history.state || {}
   const target = (focus && document.getElementById(focus)) || heading.value
   target?.focus({ preventScroll: true })
+  if (table.value && Number.isFinite(top)) table.value.scrollTop = top
   if (Number.isFinite(y)) window.scrollTo(0, y)
 }
 function focusHeading() {
@@ -237,9 +247,11 @@ function select(id?: string) {
   }
   replace(false)
 }
-const defaults = () => decode(new URLSearchParams(), rev, warn)
+function defaults() {
+  return decode(new URLSearchParams(), rev, warn)
+}
 function forget() {
-  for (const k of ['favorites', 'preferences', 'selection']) write(k, null)
+  for (const k of ['favorites', 'preferences', 'selection', 'columns']) write(k, null)
   if (data.profile && store.read('lastProfile') === data.profile) store.write('lastProfile', null)
   favorites.value.clear()
   clearTimeout(timer)
@@ -351,7 +363,7 @@ function download() {
         <div
           v-for="k in dimensions"
           :key="k"
-          v-show="options[k].length && (advanced || k !== 'review')"
+          v-show="options[k].length"
           class="mb-filter"
         >
           <div>{{ labels[k] }}</div>
@@ -511,7 +523,6 @@ function download() {
           </template>
         </template>
         <div class="mb-row">
-          <small v-if="Object.keys(b.issues).length" class="mb-alert">待确认</small>
           <small v-if="images.length === 1">{{ singleImage(b) }}</small>
           <button
             class="mb-end"
@@ -527,7 +538,7 @@ function download() {
         </div>
       </div>
     </div>
-    <div v-else-if="pageRows.length" class="mb-scroll mb-list" tabindex="0" aria-label="查询结果">
+    <div v-else-if="pageRows.length" ref="table" class="mb-scroll mb-list" tabindex="0" aria-label="查询结果">
       <table>
         <thead>
           <tr>
@@ -548,14 +559,15 @@ function download() {
         <tbody>
           <tr v-for="b in pageRows" :key="b.id" :data-row="b.row">
             <td v-for="f in visible" :key="f.key" :data-title="short[f.key] || f.label"
-              :style="config.processors && f.key === 'chipset' ? { whiteSpace: 'nowrap' } : undefined">
+              :title="['model', 'brand'].includes(f.key) ? undefined : String(show(b, f.key))">
               <template v-if="f.key === 'model'">
-                <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">
-                  {{ show(b, f.key) }}
-                </button>
-                <small v-if="b.added" class="mb-muted">厂商资料补录</small>
-                <small v-if="Object.keys(b.issues).length" class="mb-alert">{{ b.added ? " · " : " " }}待确认</small>
-                <small v-if="singleImage(b)" class="mb-muted">{{ b.added ? " · " : " " }}{{ singleImage(b) }}</small>
+                <div class="mb-name">
+                  <button :id="b.id" class="mb-model" @click="navigate('detail', b.id)">
+                    {{ show(b, f.key) }}
+                  </button>
+                  <small v-if="b.added" class="mb-muted" title="厂商资料补录">补录</small>
+                  <small v-if="singleImage(b)" class="mb-muted">{{ singleImage(b) }}</small>
+                </div>
               </template>
               <template v-else-if="f.key === 'brand'">{{
                 label('brand', String(b.normalized.brand))

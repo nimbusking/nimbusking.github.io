@@ -49,7 +49,7 @@ test('手册和产品页的校订分别控制标签与跳转，CSV 同步采用�
       if (e.type === 'fill') assert.equal(target, e.evidence)
       if (e.after.startsWith('https://')) {
         assert.equal(target, e.after)
-        assert.equal(val(b, e.key), e.before ?? (e.key === 'manual_en' ? '英文手册' : '简体中文手册'))
+        assert.equal(val(b, e.key), e.label ?? e.before ?? (e.key === 'manual_en' ? '英文手册' : '简体中文手册'))
       } else {
         assert.equal(val(b, e.key), e.after)
         assert(output.includes(e.after))
@@ -117,4 +117,40 @@ test('LGA1851 厂商记录的补充进入检索、筛选、计数与导出，原
   assert.equal(noWifi.filter(b => b.raw.wifi === null).length, 39)
   assert.deepEqual(byId.get('lga1851-000296').normalized.rear_usb_total, { a: 9, c: 2 })
   assert.equal(byId.get('lga1851-000315').normalized.rear_usb_total, undefined)
+})
+
+test('存疑的值不对外提供，只写明原因，型号照常显示', () => {
+  let left = 0
+  for (const slug of ['am5','lga1700']) {
+    const data = JSON.parse(buildData(slug))
+    const views = data.profiles ? Object.keys(data.profiles).map(p => project(data, p)) : [data]
+    for (const d of views) for (const b of d.boards) for (const [key, reason] of Object.entries(b.issues)) {
+      const f = d.fields.find(f => f.key === key)
+      if (!f) continue // 没有表头的辅助列本来就不展示
+      left++
+      const output = csv([b], [f], d.source)
+      assert(output.includes(reason))
+      if (key === 'model') { assert.equal(val(b, key), b.raw.model); continue }
+      assert.equal(val(b, key), null)
+      if (b.raw[key] !== null) {
+        assert(output.includes('存疑，仅供参考'))
+        assert(!output.includes(String(b.raw[key])))
+      }
+      // 参与筛选的参数不能带着存疑的值
+      assert(f.role === 'reference' || b.raw[key] === null, b.id + ' ' + key)
+    }
+  }
+  assert(left > 0)
+})
+
+test('核实无误的条目去掉疑点，不改数值', () => {
+  const b = () => ({id:'am5-000001', raw:{displayport:'X'}, links:{}, issues:{displayport:'两表不同'}})
+  const e = {id:'am5-000001', key:'displayport', type:'verified', before:'X', after:'X', reason:'官方清单', evidence:'https://example.org/',
+    confidence:'confirmed', reviewed:'2026-12-27'}
+  const field = {key:'displayport', role:'value'}, one = b()
+  applyReviewed(one, field, e, () => {})
+  assert.deepEqual(one.issues, {})
+  assert.equal(one.edits.displayport.changed, false)
+  assert.throws(() => applyReviewed(b(), field, {...e, after:'1'}, () => {}), /不能改值/)
+  assert.throws(() => applyReviewed(b(), field, {...e, type:'error'}, () => {}), /未变化/)
 })

@@ -24765,7 +24765,8 @@
       "model": "H610M (Rev. 1.0)",
       "notes": {
         "cpu_support": "13 代、14 代未确认"
-      }
+      },
+      "pcie_x16_generations": "1x PCIe 5.0"
     }
   },
   "onda/h610w4/20": {
@@ -41442,7 +41443,8 @@
       "brand": "MSI",
       "model": "PRO Z790-A WIFI II",
       "notes": {},
-      "cpu_power_connectors": "2x 8-pin"
+      "cpu_power_connectors": "2x 8-pin",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 1x PCIe 3.0"
     }
   },
   "msi/proz790p": {
@@ -41511,7 +41513,8 @@
       "brand": "MSI",
       "model": "PRO Z790-P",
       "notes": {},
-      "cpu_power_connectors": "2x 8-pin"
+      "cpu_power_connectors": "2x 8-pin",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 1x PCIe 3.0"
     }
   },
   "msi/b760mbomber": {
@@ -42234,7 +42237,8 @@
       "vcore_mosfet": "75A SPS",
       "sources": [
         "https://www.msi.cn/Motherboard/MAG-B760M-MORTAR-II/Overview"
-      ]
+      ],
+      "pcie_x16_generations": "1x PCIe 5.0"
     }
   },
   "msi/magz690mmortarwifi": {
@@ -42666,7 +42670,8 @@
       "audio_jacks": "3x",
       "brand": "MSI",
       "model": "PRO B660M-B",
-      "notes": {}
+      "notes": {},
+      "pcie_x16_generations": "1x PCIe 4.0"
     }
   },
   "msi/prob660mvcwifiddr4": {
@@ -43290,7 +43295,8 @@
       "brand": "MSI",
       "model": "PRO Z790-P DDR4",
       "notes": {},
-      "cpu_power_connectors": "2x 8-pin"
+      "cpu_power_connectors": "2x 8-pin",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 1x PCIe 3.0"
     }
   },
   "msi/proz790vcwifi": {
@@ -43361,7 +43367,8 @@
       "vrm_cooling": "加大型 VRM 散热片",
       "sources": [
         "https://storage-asset.msi.com/datasheet/mb/global/PRO-Z790-VC-WIFI.pdf"
-      ]
+      ],
+      "pcie_x16_generations": "1x PCIe 5.0 + 3x PCIe 3.0"
     }
   },
   "msi/z790gamingprowifi": {
@@ -43511,7 +43518,8 @@
       "sources": [
         "https://www.msi.cn/Motherboard/Z790-PROJECT-ZERO/Overview"
       ],
-      "vcore_mosfet": "55A DrMOS"
+      "vcore_mosfet": "55A DrMOS",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 1x PCIe 3.0"
     }
   },
   "msi/z790s01": {
@@ -43786,7 +43794,8 @@
       "model": "PRO H610M 12VO",
       "notes": {
         "m2_layout": "1. 在 M2_1 插槽安装 M.2 SSD 时，SATA8 不可用。"
-      }
+      },
+      "pcie_x16_generations": "1x PCIe 4.0"
     }
   },
   "msi/proh610maddr4": {
@@ -44264,7 +44273,8 @@
       "vrm_cooling": "加大型 VRM 散热片",
       "sources": [
         "https://storage-asset.msi.com/datasheet/mb/global/Z790-GAMING-PLUS-WIFI7.pdf"
-      ]
+      ],
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 1x PCIe 3.0"
     }
   },
   "msi/magz690torpedoekx": {
@@ -44402,7 +44412,8 @@
         "cpu_support": "共享英文手册仅列 12 代；已查 https://www.msi.com/Motherboard/PRO-B660M-E/support 与 /Specification，未取得本 DDR5 型号新支持表，13、14 代保留为未知。",
         "m2_layout": "M.2 SATA 占用 SATA7。"
       },
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_generations": "1x PCIe 4.0"
     }
   },
   "msi/b660mbomber": {
@@ -44465,7 +44476,8 @@
         "cpu_support": "共享英文手册仅列 12 代；已查 https://www.msi.com/Motherboard/B660M-BOMBER/support 与 /Specification，未取得本 DDR5 型号新支持表，13、14 代保留为未知。",
         "m2_layout": "M.2 SATA 占用 SATA7。"
       },
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_generations": "1x PCIe 4.0"
     }
   },
   "msi/prob760mvcwifi": {
@@ -44576,7 +44588,8 @@
       "spdif": "后置光纤",
       "brand": "MSI",
       "model": "PRO B760-VC WIFI GEN5 BULK",
-      "notes": {}
+      "notes": {},
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 3x PCIe 3.0"
     }
   },
   "msi/prob760vcwifihsbulk": {
@@ -44635,7 +44648,8 @@
       "model": "PRO B760-VC WIFI HS BULK",
       "notes": {
         "vga": "规格表同时标明 DVI 为 N/A。"
-      }
+      },
+      "pcie_x16_generations": "2x PCIe 4.0 + 3x PCIe 3.0"
     }
   },
   "msi/proh610msddr4ii": {

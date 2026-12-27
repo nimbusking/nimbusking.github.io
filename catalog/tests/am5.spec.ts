@@ -122,8 +122,8 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
     await expect(page.getByText('导出 CSV')).toBeDisabled()
     await page.locator('.mb-empty button').click()
     for (const [key, n] of [
-      ['chipset-B650', first ? 206 : 186], ['form-matx', first ? 147 : 131],
-      ['slots-4', first ? 68 : 65], ['brand-asus', 13],
+      ['chipset-B650', first ? 212 : 188], ['form-matx', first ? 151 : 133],
+      ['slots-4', first ? 72 : 67], ['brand-asus', 13],
     ] as const) {
       await expect(filter(page,key).locator('small')).toHaveText(String(n))
       await filter(page,key).click()
@@ -173,11 +173,13 @@ test('AM5 资料和差异比较，跨设备分享不会覆盖候选', async ({ p
   await expect(page.locator('#mb-compare')).toBeDisabled()
   await expect(page.locator('.mb-hint')).toContainText('已返回列表')
   await start(page,'raphael','&view=detail&id=am5-000053')
-  await expect(page.locator('[data-field=audio_codec_dac]')).toContainText('AZ64')
+  await expect(page.locator('[data-field=audio_codec_dac]')).toContainText('微星官方规格')
+  await expect(page.locator('[data-field=audio_codec_dac]')).not.toContainText('待核对')
   await page.getByText('BG64 批注').click()
   await expect(page.locator('[data-field=rear_usb_c]')).toContainText('BIOS')
   await start(page,'phoenix2','&view=detail&id=am5-000321')
-  await expect(page.locator('.mb-specs')).toContainText('BJ88')
+  await expect(page.locator('[data-field=chipset]')).toContainText('B650')
+  await expect(page.locator('.mb-specs')).not.toContainText('BJ88')
 })
 
 test('AM5 无法确定 CPU、非法 ID、过期与超页分享', async ({ page }) => {
@@ -258,17 +260,17 @@ for (const blocked of [false,true]) {
 
 test('AM5 Phoenix 2 导出与当前列、全量顺序和版本一致', async ({ page }) => {
   await start(page,'phoenix2','&chipset=B650&sort=model&dir=desc&page=2&cols=model,wifi,product_page')
-  await count(page,186)
+  await count(page,188)
   await expect(page.getByLabel('页码')).toHaveValue('2')
   const model = await page.locator('[data-row] .mb-model').first().textContent()
   const download = page.waitForEvent('download')
   await page.getByText('导出 CSV').click()
   const file = await download
-  expect(file.suggestedFilename()).toBe('am5-phoenix2-186.csv')
+  expect(file.suggestedFilename()).toBe('am5-phoenix2-188.csv')
   const rows: string[][] = JSON.parse(execFileSync('python3', ['-c',
     'import csv,sys,json; print(json.dumps(list(csv.reader(open(sys.argv[1],encoding="utf-8-sig",newline="")))))',
     await file.path()],{encoding:'utf8'}))
-  expect(rows).toHaveLength(187)
+  expect(rows).toHaveLength(189)
   expect(rows[0].slice(0,5)).toEqual(['CPU 视图','原表版本','原行号','品牌','主板型号'])
   expect(rows[21][4]).toContain(model!)
   expect(rows.slice(1).every(r => r[0]==='Phoenix 2' && (r[2]?r[1]==='2024-03-08':r[1]==='厂商资料补录 2026-12-26') && r.length===7)).toBe(true)
@@ -349,8 +351,11 @@ for (const width of [360,768,1440]) {
       expect(await fit()).toBe(true)
     }
     if (await page.locator('.mb-collapse').isVisible()) await page.locator('.mb-collapse').click()
+    // 存疑项只在详情页说明，列表不标注，也不提供按核对状态筛选
+    await expect(page.locator('[data-row]').filter({ hasText:'待确认' })).toHaveCount(0)
+    await expect(page.locator('[data-filter^=review-]')).toHaveCount(0)
     await filter(page,'chipset-B650').click()
-    await count(page,186)
+    await count(page,188)
     await page.getByLabel('每页').selectOption('50')
     await expect(page.locator('[data-row]')).toHaveCount(50)
     await row(page,52).locator('.mb-model').click()

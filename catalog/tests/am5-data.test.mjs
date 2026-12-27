@@ -12,7 +12,7 @@ const r = row => at('raphael', row)
 
 test('工作簿审批和永久身份复核不依赖原件', () => {
   assert.equal(sha(buildData('lga1700',true,new Map(),'remote')),
-    '156c9bbf9e3fdb7f4286b24184dd522124492fb958b339318e0cdb426195bc61')
+    '0483ff9bdc7974939afd1c54b0ae128f384c3c5981718d080def19d3592825ae')
   const fingerprint = key => sha(readFileSync(root + folder + key + '.json'))
   for (const [file, patch] of [
     ['source', s => s.rows[0].raw.model = '更名'],
@@ -57,7 +57,7 @@ test('数量和阈值严格区分板载、背面、扩展卡和未知', () => {
   assert.equal(sample({ wifi:'-' }).wifi, 'unknown')
   assert.equal(r(64).normalized.usb4, 'listed')
   assert.match(r(64).notes.rear_usb_c[0].text, /M2_2/)
-  assert.equal(r(79).normalized.chipset, 'B650E/X870')
+  assert.equal(r(79).normalized.chipset, 'B650')
   assert.equal(at('phoenix1',52).raw.wifi, '2 versions')
   assert.equal(at('phoenix2',52).raw.wifi, '3 versions')
   assert.equal(data.profiles.phoenix2.headers.displayport, undefined)
@@ -66,7 +66,7 @@ test('数量和阈值严格区分板载、背面、扩展卡和未知', () => {
 test('审核决定可追溯到表、单元格、ID 和用途，外链校订检查旧目标摘要', () => {
   const held = get('held-links')
   assert.equal(Object.keys(held).length, 42)
-  assert.equal(data.boards.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 994)
+  assert.equal(data.boards.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 1012)
   const source = get('source').rows
   assert.equal(source.reduce((sum,b) => sum + Object.keys(b.links).length, 0), 979)
   const replaced = []
@@ -81,16 +81,17 @@ test('审核决定可追溯到表、单元格、ID 和用途，外链校订检�
     assert(!original.links[f.key])
     if (board.links[f.key]) {
       replaced.push(board.id)
-      assert.equal(f.key, 'manual_zh_cn')
+      const edit = get('overrides').edits.find(e => e.id === board.id && e.key === f.key)
       assert.equal(board.issues[f.key], undefined)
-      assert.equal(board.links[f.key].url, 'https://download.asrock.com/Manual/B650E%20PG%20Riptide%20WiFi_CN.pdf')
-      assert.equal(board.edits[f.key].value, board.links[f.key].url)
+      assert.equal(board.links[f.key].url, edit.after)
+      assert.equal(board.edits[f.key].value, edit.label ?? edit.after)
     } else assert.equal(board.issues[f.key], item.reason)
   }
-  assert.deepEqual(replaced.sort(), ['am5-000090','am5-000205','am5-000300'])
-  const one = r(20)
+  assert.equal(replaced.length, 21)
+  assert(['am5-000090','am5-000205','am5-000300'].every(id => replaced.includes(id)))
+  const one = r(84)
   const edit = {
-    profile:one.profile, id:one.id, cell:'BW20', key:'product_page', beforeSha256:held['raphael!BW20'].sha256,
+    profile:one.profile, id:one.id, cell:'BW84', key:'product_page', beforeSha256:held['raphael!BW84'].sha256,
     after:'https://www.gigabyte.cn/test', evidence:'https://www.gigabyte.cn/evidence',
     reason:'离线测试', confidence:'confirmed',
   }
@@ -102,9 +103,9 @@ test('审核决定可追溯到表、单元格、ID 和用途，外链校订检�
   assert.equal(check({}).links.product_page.url, edit.after)
   assert.equal(check({}).issues.product_page, undefined)
   for (const invalid of [
-    { beforeSha256:'0'.repeat(64) }, { cell:'BW21' }, { profile:'phoenix1' },
+    { beforeSha256:'0'.repeat(64) }, { cell:'BW85' }, { profile:'phoenix1' },
     { after:'http://www.gigabyte.cn/test' }, { after:'https://www.bilibili.com/video/BV12345/' },
-    { cell:'D20', key:'model', before:'原型号不符' },
+    { cell:'D84', key:'model', before:'原型号不符' },
   ]) assert.throws(() => check(invalid))
 })
 

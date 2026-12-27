@@ -123,7 +123,6 @@ export const labels: Record<string, string> = {
   sataMin: 'SATA',
   pcbMin: 'PCB 层数',
   x16Min: '长槽',
-  review: '核对状态',
 }
 export const wireless: Record<string, string> = {
   onboard: '自带',
@@ -139,16 +138,20 @@ export const defaultCols = [
   'form_factor',
   'memory_type',
   'dimm_slots',
+  'actual_phases',
+  'pcie_x16_generations',
   'm2_count',
   'wifi',
 ]
+const newCols = ['actual_phases', 'pcie_x16_generations']
+export const oldCols = (cols: string[]) => cols.filter(k => !newCols.includes(k))
 export const mins: Record<string, string> = {
   m2Min: 'm2_count',
   sataMin: 'sata_count',
   pcbMin: 'pcb_layers',
   x16Min: 'pcie_x16_count',
 }
-export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'review']
+export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf']
 // 供电、SATA 和机箱接线都在主板背面的型号，按官方图片和说明逐款确认。
 // 名单独立于平台数据，增补时无需重验图片。只把显卡插槽移到背面的主板不算。
 const backConnect: Record<string, number[]> = backConnectIds
@@ -188,8 +191,8 @@ export function publicQuery(params: URLSearchParams) {
   return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
     'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
 }
-const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'usb4', 'bclk', 'review']
-const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'usb4', 'bclk']
+const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'actual_phases', 'pcie_x16_generations', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
 const states: Record<string, string> = {
   listed: '列有',
   unlisted: '未列',
@@ -198,6 +201,8 @@ const states: Record<string, string> = {
   no: '无',
 }
 export const short: Record<string, string> = {
+  actual_phases: '总相数',
+  pcie_x16_generations: '长槽代数',
   cpu_support: '处理器',
   dimm_slots: '插槽',
   m2_count: 'M.2',
@@ -243,7 +248,11 @@ export function initial(cpu?: CpuProfile): State {
   }
 }
 const cpuStatus: Record<string,string> = { yes:'支持', partial:'有条件', no:'不支持', unknown:'未确认' }
+// 存疑的值不对外提供，详情页只写明原因。型号是身份，照常显示。
+export const doubt = (b: Board, k: string) =>
+  !b.issues?.[k] ? '' : (k === 'model' ? '存疑，本款参数仅供参考。' : b.raw[k] == null ? '' : '存疑，仅供参考。') + b.issues[k]
 export function val(b: Board, k: string) {
+  if (k !== 'model' && doubt(b, k)) return null
   if (b.cpu && k === 'cpu_support') {
     const series = info[b.id.slice(0,-7)].processors!
     return Object.keys(series).map(key => series[key] + cpuStatus[b.cpu![key]]).join('、')
@@ -256,7 +265,7 @@ export function val(b: Board, k: string) {
   return parts ? effectiveText(parts) : b.raw[k]
 }
 export const supplements = (b: Board, key: string | null) =>
-  b.supplements?.filter(s => s.key === key && s.status !== 'duplicate') ?? []
+  b.supplements?.filter(s => s.key === key && !['duplicate', 'unknown'].includes(s.status)) ?? []
 
 // The note on AZ5 / AY5 covers the merged display-output heading. Its
 // storage key is the first column, even when that column is hidden.
@@ -299,7 +308,16 @@ function processorSummary(cpu: Record<string,string>, series: Record<string,stri
   return parts.join('、') || '不支持'
 }
 
+// 各来源的写法不同，如“1:PCIe 5.0”“1x PCIe 5.0”“PCIe 5.0 / PCIe 4.0”，列表统一成“1×5.0 + 1×4.0”。
+export function generations(b: Board) {
+  if (/^0(\D|$)/.test(String(val(b, 'pcie_x16_count') ?? ''))) return '无'
+  const text = String(val(b, 'pcie_x16_generations') ?? '')
+  const sum: Record<string, number> = {}
+  for (const [, n, gen] of text.matchAll(/(?:(\d+)\s*[:×x]\s*)?PCIe\s*(\d\.0)/gi)) sum[gen] = (sum[gen] ?? 0) + +(n ?? 1)
+  return Object.keys(sum).sort().reverse().map(gen => sum[gen] + '×' + gen).join(' + ') || text
+}
 export function show(b: Board, k: string) {
+  if (k === 'pcie_x16_generations' && generations(b)) return generations(b)
   if (k === 'cpu_support' && b.cpu) {
     const series = info[b.id.slice(0,-7)].processors!
     if (Object.keys(series).length > 4) return processorSummary(b.cpu,series)
@@ -457,7 +475,6 @@ export function engine(data: Data) {
     }),
   )
   function choice(b: Board, k: string) {
-    if (k === 'review') return Object.keys(b.issues).length ? 'pending' : 'clear'
     if (k === 'btf') return hiddenPorts(b) ? 'yes' : 'no'
     if (k === 'lan') return lanSpeed(b)
     if (k === 'pcie5') return pcie5(b)
@@ -480,7 +497,6 @@ export function engine(data: Data) {
   options.pcie5 = data.profile?.startsWith('phoenix') || !options.pcie5.some(x => ['x16', 'dual', 'unsure'].includes(x))
     ? [] : Object.keys(pcie5Names).filter(x => options.pcie5.includes(x))
   options.btf = options.btf.includes('yes') ? ['yes'] : []
-  options.review = options.review.includes('pending') ? ['pending'] : []
   for (const [k, key] of minimums) {
     const max = Math.max(...data.boards.map((b) => numeric(b, key) ?? 0))
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
@@ -506,8 +522,6 @@ export function engine(data: Data) {
       case 'usb4':
       case 'bclk':
         return compact ? states[x] : labels[k] + ' ' + states[x]
-      case 'review':
-        return '待确认'
       case 'form':
         return Object.keys(data.aliases.forms).find((a) => data.aliases.forms[a] === x)!
       case 'slots':
@@ -670,9 +684,9 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     if (f.role === 'reference') {
       const links = [b.links[k]?.url, ...(k === 'product_page' ? b.sources ?? [] : [])].filter(Boolean)
       if (b.edits?.[k] && b.edits[k].value !== b.links[k]?.url) links.unshift(String(val(b, k)))
-      return links.join('\n') || b.issues[k] || '未提供'
+      return links.join('\n') || doubt(b, k) || '未提供'
     }
-    const details = [b.issues[k], quantityNote(b, k)]
+    const details = [doubt(b, k), quantityNote(b, k)]
     if (b.added || source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
       const edit = b.edits?.[k]
