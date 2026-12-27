@@ -9,7 +9,7 @@ description: 筛选主板型号，查看接口、供电、扩展槽和规格说�
 
 {% raw %}
 <link rel="stylesheet" href="/motherboard/static/assets/main-yEeiPJHk.css">
-<div id="mb-catalog" data-platform="lga1151" data-src="/motherboard/static/data/lga1151.82db6ec5be8c1101.json">
+<div id="mb-catalog" data-platform="lga1151" data-src="/motherboard/static/data/lga1151.95a98e7f8e5b4d80.json">
   Intel LGA1151（100 / 200 系） 主板参数查询 · 厂商公开规格与手册<br>整理于 2026-12-26。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>

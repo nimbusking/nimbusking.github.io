@@ -38,12 +38,38 @@ export function localPlan(reg, slug, parentReleaseSha256, toolSha256 = toolDiges
     objectsSha256:digest(reg.objects), expectedObjects:reg.objects.length, expectedReferences:reg.refs.length}
 }
 
-export function localReceipt(plan, objects, times, verifiedAtUtc = new Date().toISOString()) {
-  return {schema:2, issuer:'local-r2', slug:plan.slug, base, planSha256:digest(plan),
+export function localReceipt(plan, objects, times, verifiedAtUtc = new Date().toISOString(), reusedFrom) {
+  return {schema:2, ...(reusedFrom && {reusedFrom}), issuer:'local-r2', slug:plan.slug, base, planSha256:digest(plan),
     parentReleaseSha256:plan.parentReleaseSha256, status:'verified', verifiedAtUtc,
     verifiedObjects:objects.length, times,
     objects:objects.map(obj => ({...obj, https:true, redirects:0, status:200,
       cacheControl, publicVerified:true, storeVerified:true}))}
+}
+
+// 文件名就是内容摘要，图床对象不可覆盖。逐张核对过的旧图沿用原记录和原时间，
+// 每次只核对新增的图片，并随机抽查部分旧图。
+export const sampleSize = 30
+const evidenced = ({https,redirects,status,cacheControl:cache,publicVerified,storeVerified,...obj}) => {
+  assert(https === true && redirects === 0 && status === 200 && cache === cacheControl &&
+    publicVerified === true && storeVerified === true, '旧凭证中的图片未通过双端核验')
+  return obj
+}
+
+// 返回旧凭证中内容、尺寸和大小均一致的图片及其核对时间。
+export function reusable(key, slug, objects) {
+  const prior = evidence('receipts', key)
+  assert(prior.issuer === 'local-r2' && prior.schema === 2 && prior.status === 'verified' && prior.slug === slug &&
+    prior.base === base && prior.times?.length === prior.objects.length, '旧凭证不能沿用')
+  const known = new Map(prior.objects.map((obj,i) => [obj.sha256,{obj:digest(evidenced(obj)),time:prior.times[i]}]))
+  return new Map(objects.filter(obj => known.get(obj.sha256)?.obj === digest(obj))
+    .map(obj => [obj.sha256,known.get(obj.sha256).time]))
+}
+
+// 本次实际核对过的图片，即没有沿用旧时间的图片。
+export function freshObjects(receipt, objects) {
+  if (!receipt.reusedFrom) return objects
+  const old = reusable(receipt.reusedFrom,receipt.slug,objects)
+  return objects.filter((obj,i) => old.get(obj.sha256) !== receipt.times[i])
 }
 
 // Only the two pre-audit plans need their original text inputs reconstructed.
@@ -108,11 +134,17 @@ export function checkLocal(receipt, plan, reg, slug, parent, fresh) {
   const finish = utc(verifiedAtUtc)
   assert(Array.isArray(times) && times.length === reg.objects.length && times.length > 0)
   const now = Date.now()
-  for (const time of times) {
-    const verified = utc(time)
-    assert(verified <= finish && (!fresh || (finish <= now && now - verified <= 86400000)), '本机收据过期或时间异常')
+  const checked = new Set(freshObjects(receipt,reg.objects))
+  reg.objects.forEach((obj,i) => {
+    const verified = utc(times[i])
+    assert(verified <= finish && (!fresh || (finish <= now && (!checked.has(obj) || now - verified <= 86400000))), '本机收据过期或时间异常')
+  })
+  if (receipt.reusedFrom) {
+    const old = reusable(receipt.reusedFrom,slug,reg.objects)
+    const sampled = reg.objects.filter(obj => checked.has(obj) && old.has(obj.sha256)).length
+    assert(sampled >= Math.min(sampleSize,old.size), '旧图抽查数量不足')
   }
-  assert.deepEqual(receipt, localReceipt(plan,reg.objects,times,verifiedAtUtc), '未通过双端图像验真')
+  assert.deepEqual(receipt, localReceipt(plan,reg.objects,times,verifiedAtUtc,receipt.reusedFrom), '未通过双端图像验真')
 }
 
 export function candidateBinding(key, parent) {

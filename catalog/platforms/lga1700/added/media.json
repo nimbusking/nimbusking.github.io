@@ -34840,5 +34840,109 @@
     "height": 563,
     "crop": "1867x563+0+0",
     "rotate": 0
+  },
+  {
+    "target": "jingyue/b760mgamingd5/black",
+    "role": "board",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/251",
+    "evidence": "https://jginyue.com/public/upload/53/8e5c322828646695b4b0718c9a8cf3.png",
+    "reason": "官网黑色版页面首图，黑色散热片，双内存插槽。",
+    "file": "a399622d352cd0f50d32a82f810a1bcf12b98c32e5f65716595dc0e0921e34a3.png",
+    "original": "a399622d352cd0f50d32a82f810a1bcf12b98c32e5f65716595dc0e0921e34a3",
+    "rgba": "e749f4a27f22c6368a527ef5991077e36908873f1bdb2ec4fec0037f4bacae57",
+    "thumb": {
+      "file": "293cda79f2985e66f7a921c1.webp",
+      "w": 267,
+      "h": 320,
+      "sha256": "293cda79f2985e66f7a921c105e77a3db945ad242e796fa0e62d7c261c9dfe40"
+    },
+    "large": {
+      "file": "e4274eb06ab2c207ac4bef55.webp",
+      "w": 1707,
+      "h": 2048,
+      "sha256": "e4274eb06ab2c207ac4bef5586a09fe832e1204d0d3c3e1e75eb0b1fbcd59d7a"
+    },
+    "width": 2300,
+    "height": 2700,
+    "crop": "2167x2600+67+50",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/h610igaming/v14white",
+    "role": "board",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/17",
+    "evidence": "https://jginyue.com/public/upload/46/909000db8b6a10b1a7d5631ccfe2be.png",
+    "reason": "官网白色散热片版页面首图，板上有 H610I GAMING 字样。",
+    "file": "d2e308b99d6f254c9cb61329a6e0d509b13fd85755bf29bd8c32fb7518e93f35.png",
+    "original": "d2e308b99d6f254c9cb61329a6e0d509b13fd85755bf29bd8c32fb7518e93f35",
+    "rgba": "fdbb75021cb4910ee116edb6a3f33a4a879909eaa5e381bf08ebf6eed9020da6",
+    "thumb": {
+      "file": "434b6443f88cda8cbda41ec1.webp",
+      "w": 335,
+      "h": 320,
+      "sha256": "434b6443f88cda8cbda41ec1f8780ae7da7c3774400c0b8ad52d2471536b70a9"
+    },
+    "large": {
+      "file": "ab326d0c0944542be0ec1558.webp",
+      "w": 2048,
+      "h": 1957,
+      "sha256": "ab326d0c0944542be0ec155842f538365956c9e40d2bfaf1a38940fce30846e3"
+    },
+    "width": 2600,
+    "height": 2600,
+    "crop": "2412x2305+94+140",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/aioh610",
+    "role": "board",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/47/id/243",
+    "evidence": "https://jginyue.com/public/upload/2e/6095fa0bcd89d7bd454be10fcaeccd.png",
+    "reason": "官网本型号页面首图，笔记本内存插槽，无显卡插槽。",
+    "file": "fce3576bccef4ac5797ac54147d6a8e6e1108e1e3c46227bf2d7fd853020a1f2.png",
+    "original": "fce3576bccef4ac5797ac54147d6a8e6e1108e1e3c46227bf2d7fd853020a1f2",
+    "rgba": "8326ed62ebf4fd22fe40497feb9e6f1997d33b6a50e66223866fd163ab23ce26",
+    "thumb": {
+      "file": "dd37289b0f743619abd56931.webp",
+      "w": 331,
+      "h": 320,
+      "sha256": "dd37289b0f743619abd5693109bb238777695f91c8654038d64240ea538350b3"
+    },
+    "large": {
+      "file": "6a820db8f5c53bc3a4cc9189.webp",
+      "w": 2048,
+      "h": 1981,
+      "sha256": "6a820db8f5c53bc3a4cc91891c76121e0a71e2a1b55358b4b993252cf59181a0"
+    },
+    "width": 2678,
+    "height": 2590,
+    "crop": "2678x2590+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/aioh610",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/47/id/243",
+    "evidence": "https://jginyue.com/public/upload/98/f089cba34288bbf50cd1298f8ea40b.png",
+    "reason": "官网本型号页面后置接口图，电源、HDMI、COM、4 个 USB-A。",
+    "file": "1a1008dea58f58bc47f6a45af3f969453565235665b47718486bdbbf72ee66a3.png",
+    "original": "1a1008dea58f58bc47f6a45af3f969453565235665b47718486bdbbf72ee66a3",
+    "rgba": "c7e418d81b2aa23f1a1fea30c037e0e104f1ba13f620e8e0d661b75aa8249511",
+    "thumb": {
+      "file": "460bbe274cb5763cdec04446.webp",
+      "w": 360,
+      "h": 51,
+      "sha256": "460bbe274cb5763cdec04446f77a1b0953423b01287e4b44506ecc164fb7cb58"
+    },
+    "large": {
+      "file": "ac741008d327ec386d240625.webp",
+      "w": 793,
+      "h": 113,
+      "sha256": "ac741008d327ec386d2406252de3bdf3efd79ed4538fc378db4a9b5cb3b998b8"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "793x113+4+344",
+    "rotate": 0
   }
 ]

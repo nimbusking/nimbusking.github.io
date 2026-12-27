@@ -1,5 +1,5 @@
 {
-  "sha256": "f2f1256a9907686625fdea2f115adac1e4115f628bc2390475665c658edfdec0",
+  "sha256": "bc936fbbbc13525ac12c056fe7f005c6c9220bf6d5a8296a4960140cf7246d64",
   "items": [
     {
       "target": "am4-000120",
@@ -23318,6 +23318,32 @@
       "height": 800,
       "crop": "1000x264+0+268",
       "rotate": 0
+    },
+    {
+      "target": "am4-000824",
+      "role": "board",
+      "ref": "https://jginyue.com/index/Article/show/cat_id/43/id/118",
+      "evidence": "https://jginyue.com/public/upload/fe/8fd1623e59f32ec460ede75f1e5d30.jpg",
+      "reason": "官网本型号页面首图，板上有 AM4 TITANIUM 字样。",
+      "file": "2025f1fd2e177e1b531dd106ea34610b9fbe440ca2ec468466ea1e762a46e5e5.jpeg",
+      "original": "2025f1fd2e177e1b531dd106ea34610b9fbe440ca2ec468466ea1e762a46e5e5",
+      "rgba": "5d40d6106bd6e24013903b23bd69925febaed0632fcd55da79a5e6031a3042f6",
+      "thumb": {
+        "file": "bded76c3a43700eccfd23c33.webp",
+        "w": 300,
+        "h": 320,
+        "sha256": "bded76c3a43700eccfd23c3330b2598bb0fcc57258b9d9fc8a57ce4db277dcca"
+      },
+      "large": {
+        "file": "e9889c173f65a547aca019ef.webp",
+        "w": 712,
+        "h": 760,
+        "sha256": "e9889c173f65a547aca019efab0cff417f1ea1c37ec9c8a83d385d3c3a85e6b0"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "712x760+44+20",
+      "rotate": 0
     }
   ],
   "omitted": [
@@ -26835,6 +26861,11 @@
       "target": "am4-000823",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
+    },
+    {
+      "target": "am4-000824",
+      "role": "rear_io",
+      "reason": "官网没有本型号的后置接口正面图。"
     }
   ]
 }

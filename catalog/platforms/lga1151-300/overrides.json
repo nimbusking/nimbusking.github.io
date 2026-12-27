@@ -1,5 +1,5 @@
 {
-  "sha256": "b9e01d8545f096abdb0784da95b7d2576a7f4666be6bd0c670d7ac278a835a82",
+  "sha256": "3b179aa8e9cd59815d5addd66d6ec99c797568e0c463ad51e6b484afa9eaea7b",
   "edits": [
     {
       "id": "lga1151-300-000279",
@@ -4086,6 +4086,149 @@
       "reason": "按本型号官方规格填写长槽代数。",
       "note": "按官方插槽说明和平台规格推算：2 条显卡长槽均 PCIe 3.0。",
       "evidence": "https://www.maxsun.com.cn/2018/1009/5083.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000450",
+      "key": "pcie4_x1",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/199",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000450",
+      "key": "pcie4_x4",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/199",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000450",
+      "key": "displayport",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/199",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000457",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 4,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/284",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000457",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/284",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000457",
+      "key": "rear_usb_a_10g",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/284",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000458",
+      "key": "usb_19pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/161",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000458",
+      "key": "usb2_9pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/161",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000460",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 4,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/314",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000460",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/314",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000460",
+      "key": "rear_usb_a_10g",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/314",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000461",
+      "key": "usb_19pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/163",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000461",
+      "key": "usb2_9pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/163",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
     }

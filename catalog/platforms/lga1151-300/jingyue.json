@@ -1054,5 +1054,126 @@
       "usb_a": 6,
       "usb_c": 0
     }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "8-9TH D4",
+    "product_page": "https://jginyue.com/index/Article/show/cat_id/24/id/170",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "form_factor": "M-ATX",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_support": "8 代、9 代",
+    "board_size": "215 × 170 mm",
+    "m2_layout": "NVMe",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "pcie2_x4": "0x",
+    "pcie3_x4": "0x",
+    "pcie4_x4": "0x",
+    "ethernet": "1× Realtek 8111H 1GbE",
+    "audio_codec_dac": "Realtek ALC662",
+    "audio_jacks": "3x",
+    "actual_phases": "6",
+    "fan_headers": "2x",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "chipset": "官网未写芯片组。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": null,
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "yes",
+        "9": "yes"
+      },
+      "memory": "DDR4",
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "dimm": 2,
+      "m2": 1,
+      "form": "M-ATX",
+      "wifi": null,
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B360M-VH",
+    "product_page": "https://jginyue.com/index/Article/show/cat_id/24/id/35",
+    "chipset": "B360",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "form_factor": "M-ATX",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_support": "8 代、9 代",
+    "m2_layout": "M.2（协议未注明）",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "pcie2_x4": "0x",
+    "pcie3_x4": "0x",
+    "pcie4_x4": "0x",
+    "ethernet": "1× 1GbE",
+    "audio_jacks": "3x",
+    "actual_phases": "4",
+    "pcb_layers": 6,
+    "fan_headers": "2x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "rear_usb_a_5g": "4 个 USB 3.1（速率未注明）",
+    "rear_usb_a_480m": 0,
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "memory_type": "官网最大容量有 16GB 和 32GB 两种写法，以实物为准。",
+      "cpu_power_connectors": "官网文字写 8 针，实物图为 4 针，暂不填写。",
+      "m2_count": "按官网实物图数出。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B360",
+      "cpu": {
+        "6": "unknown",
+        "7": "unknown",
+        "8": "yes",
+        "9": "yes"
+      },
+      "memory": "DDR4",
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "dimm": 2,
+      "m2": 1,
+      "form": "M-ATX",
+      "wifi": null,
+      "usb_a": 4,
+      "usb_c": 0
+    }
   }
 ]

@@ -1872,5 +1872,68 @@
       "usb_a": 6,
       "usb_c": 0
     }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "AM4 TITANIUM",
+    "product_page": "https://jginyue.com/index/Article/show/cat_id/43/id/118",
+    "memory_type": "DDR4",
+    "dimm_slots": 4,
+    "form_factor": "M-ATX",
+    "sata_count": "4x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_support": "锐龙 1000、2000、3000",
+    "board_size": "235 × 215 mm",
+    "m2_layout": "M.2 PCIe（NVMe）",
+    "pcie_layout": "PCIe x1\nPCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "pcie2_x4": "0x",
+    "pcie3_x4": "0x",
+    "pcie4_x4": "0x",
+    "wifi": "OPT · M.2 无线接口",
+    "ethernet": "1× Realtek 8111 1GbE",
+    "cpu_power_connectors": "1×8-pin",
+    "actual_phases": "6",
+    "pcb_layers": 6,
+    "fan_headers": "2x",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "notes": {
+      "chipset": "官网未写芯片组。",
+      "cpu_support": "按官网 BIOS 说明“Support AM4 1,2,3 generations”。带核显的型号和 4000、5000 系列未确认。",
+      "rear_usb_total": "按官网实物图数出。官网文字与图片中的 USB 数量写法不一致，各速率数量未列出。另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": null,
+      "cpu": {
+        "A": "unknown",
+        "R1000": "yes",
+        "R2000": "yes",
+        "R2000G": "unknown",
+        "R3000": "yes",
+        "R3000G": "unknown",
+        "R4000": "unknown",
+        "R5000": "unknown",
+        "R5000G": "unknown"
+      },
+      "memory": "DDR4",
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "x16": 1,
+      "dimm": 4,
+      "m2": 1,
+      "form": "M-ATX",
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0
+    }
   }
 ]

@@ -57,11 +57,11 @@ async function directory(page: Page, script = true) {
   const counts = await area.locator('.mb-table th b').allTextContents()
   expect(counts).toHaveLength(7)
   await expect(area.locator('[data-total]')).toHaveText(String(counts.reduce((n, x) => n + Number(x), 0)))
-  await expect(area.locator('p').first()).toContainText('共收录 7 个平台、5193 款主板。')
+  await expect(area.locator('p').first()).toContainText('共收录 7 个平台、5201 款主板。')
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual(list.map(h=>home+h))
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
-    for (const phrase of ['LGA1151（100 / 200 系）','833 款','酷睿 6 / 7 代','795 款','锐龙 1000 至 5000 / A 系列','627 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1172 款','B760 446','734 款','374 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
+    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','796 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1176 款','B760 447','734 款','374 条','8500G']) await expect(area.locator(view)).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。
@@ -158,7 +158,7 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
   await page.goto(home)
   await area.getByText('按时间轴', {exact:true}).click()
   await area.locator('.mb-time a').first().click()
-  await expect(page.locator('[data-count]')).toContainText('共 833 ')
+  await expect(page.locator('[data-count]')).toContainText('共 834 ')
   await page.goBack()
   await expect(area.locator('.mb-time')).toBeVisible()
 })

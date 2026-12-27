@@ -197,5 +197,68 @@
       "usb_c": 0,
       "wifi": "none"
     }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "6-9TH-GK",
+    "product_page": "https://jginyue.com/index/Article/show/cat_id/24/id/175",
+    "memory_type": "DDR4",
+    "dimm_slots": 2,
+    "form_factor": "M-ATX",
+    "sata_count": "5x",
+    "m2_count": "1x",
+    "pcie_x16_count": "1x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_support": "6 代、7 代、8 代、9 代",
+    "board_size": "215 × 250 mm",
+    "m2_layout": "M.2 PCIe（NVMe）",
+    "pcie_layout": "PCIe x16\nPCIe x4\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie2_x1": "0x",
+    "pcie3_x1": "0x",
+    "pcie4_x1": "0x",
+    "ethernet": "1× Intel I219-V 1GbE + 1× Intel I211-AT 1GbE",
+    "audio_codec_dac": "Realtek ALC897",
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "3x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "usb_19pin": "1x",
+    "usb2_9pin": "3x",
+    "notes": {
+      "chipset": "官网只写“Intel 100 系列芯片”，未写具体型号。",
+      "cpu_support": "8 代、9 代为厂商标称支持，Intel 未将其列入 100 系芯片组。",
+      "sata_count": "另有 1 个 mSATA 插槽。",
+      "rear_usb_total": "另有 PS/2 接口和 2 个 COM 接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": null,
+      "cpu": {
+        "6": "yes",
+        "7": "yes",
+        "8": "yes",
+        "9": "yes"
+      },
+      "memory": "DDR4",
+      "sata": 5,
+      "lan": [
+        1,
+        1
+      ],
+      "x16": 1,
+      "dimm": 2,
+      "m2": 1,
+      "form": "M-ATX",
+      "wifi": null,
+      "usb_a": 6,
+      "usb_c": 0
+    }
   }
 ]

@@ -140,14 +140,6 @@
     ]
   },
   {
-    "key": "jingyue/B360M-VH",
-    "missing": [
-      "memory",
-      "m2",
-      "wifi"
-    ]
-  },
-  {
     "key": "maxsun/MS-终结者 B360W Gaming",
     "missing": [
       "cpu",

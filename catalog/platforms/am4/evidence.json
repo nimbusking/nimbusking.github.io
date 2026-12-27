@@ -2404,6 +2404,9 @@
     ],
     "am4-000823": [
       "soyo/sy狂龙a520m"
+    ],
+    "am4-000824": [
+      "jingyue/am4titanium"
     ]
   },
   "quotes": [
@@ -86370,6 +86373,18 @@
     [
       "https://www.soyocn.net/2020/1023/2794.html",
       "电源接口\n24针 + 8针"
+    ],
+    [
+      "https://jginyue.com/index/Article/show/cat_id/43/id/118",
+      "AM4 TITANIUM；支持AMD AM4系列处理器；DDR4*4；6层PCB，6相供电；SATA3.0*4；1*PCI Express x16、2*PCI Express x1；1*M.2 NVMe、1*WiFi NGFF；Realtek8111 千兆网卡；24pin+8pin；风扇 4pin x1、3pin x1；235mm*215mm M-ATX"
+    ],
+    [
+      "https://jginyue.com/index/Article/show/cat_id/43/id/118",
+      "Support AM4 1,2,3 generations"
+    ],
+    [
+      "https://jginyue.com/public/upload/06/4aea0856a7ea8ee780304d3c557917.jpg",
+      "后置接口可见 6 个矩形 Type-A、1 个 HDMI、VGA 与 DVI、3 个音频插孔，未见 Type-C 和 DP。"
     ]
   ],
   "proofs": {
@@ -259548,6 +259563,154 @@
       "cpu_power_connectors": [
         20990
       ]
+    },
+    "jingyue/am4titanium": {
+      "identity": [
+        20991
+      ],
+      "product_page": [
+        20991
+      ],
+      "core.cpu": [
+        20991,
+        20992
+      ],
+      "core.memory": [
+        20991,
+        20992
+      ],
+      "core.sata": [
+        20991,
+        20992
+      ],
+      "core.lan": [
+        20991,
+        20992
+      ],
+      "core.x16": [
+        20991,
+        20992
+      ],
+      "core.dimm": [
+        20991,
+        20992
+      ],
+      "core.m2": [
+        20991,
+        20992
+      ],
+      "core.form": [
+        20991,
+        20992
+      ],
+      "core.wifi": [
+        20991,
+        20992
+      ],
+      "core.usb_a": {
+        "image": 20993
+      },
+      "core.usb_c": {
+        "image": 20993
+      },
+      "memory_type": [
+        20991,
+        20992
+      ],
+      "dimm_slots": [
+        20991,
+        20992
+      ],
+      "form_factor": [
+        20991,
+        20992
+      ],
+      "sata_count": [
+        20991,
+        20992
+      ],
+      "m2_count": [
+        20991,
+        20992
+      ],
+      "pcie_x16_count": [
+        20991,
+        20992
+      ],
+      "rear_usb_total": {
+        "image": 20993
+      },
+      "rear_usb_c": {
+        "image": 20993
+      },
+      "cpu_support": [
+        20991,
+        20992
+      ],
+      "board_size": [
+        20991,
+        20992
+      ],
+      "m2_layout": [
+        20991,
+        20992
+      ],
+      "pcie_layout": [
+        20991,
+        20992
+      ],
+      "pci_slots": [
+        20991,
+        20992
+      ],
+      "pcie2_x4": [
+        20991,
+        20992
+      ],
+      "pcie3_x4": [
+        20991,
+        20992
+      ],
+      "pcie4_x4": [
+        20991,
+        20992
+      ],
+      "wifi": [
+        20991,
+        20992
+      ],
+      "ethernet": [
+        20991,
+        20992
+      ],
+      "cpu_power_connectors": [
+        20991,
+        20992
+      ],
+      "actual_phases": [
+        20991,
+        20992
+      ],
+      "pcb_layers": [
+        20991,
+        20992
+      ],
+      "fan_headers": [
+        20991,
+        20992
+      ],
+      "hdmi": {
+        "image": 20993
+      },
+      "vga": {
+        "image": 20993
+      },
+      "displayport": {
+        "image": 20993
+      },
+      "audio_jacks": {
+        "image": 20993
+      }
     }
   }
 }

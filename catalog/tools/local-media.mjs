@@ -3,11 +3,12 @@ import { info } from '../src/platforms.ts'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
+import { randomInt } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { parseArgs } from 'node:util'
 import { root, read, sha } from './data.mjs'
 import { canonical, digest, evidence, registry, regular } from './media-plan.mjs'
-import { localPlan, localReceipt, checkLocal } from './media-bindings.mjs'
+import { bindings, checkLocal, localPlan, localReceipt, reusable, sampleSize } from './media-bindings.mjs'
 import { inspectWebp } from './media-transfer.mjs'
 import { validate, readSite } from '../../tools/local-r2/config.cjs'
 import { batches, transferBoards } from '../../tools/local-r2/motherboard.cjs'
@@ -43,7 +44,14 @@ const reg = collect()
 const plan = localPlan(reg,slug,parent())
 const key = digest(plan)
 assert(offline || values.plan === key, '计划变动，请重新复核')
-const groups = batches(config,reg.objects)
+// complete 沿用现行凭证，只核对新图并抽查旧图。recheck 全量核对，用于更换图床或怀疑图片丢失时。
+const active = bindings(JSON.parse(regular('release.json')))[slug]
+const reusedFrom = operation !== 'recheck' && active?.issuer === 'local-r2' ? active.receiptSha256 : undefined
+const old = reusedFrom ? reusable(reusedFrom,slug,reg.objects) : new Map()
+const pool = [...old.keys()]
+for (let i = 0; i < sampleSize && pool.length; i++) old.delete(pool.splice(randomInt(pool.length),1)[0])
+const pending = reg.objects.filter(o => !old.has(o.sha256))
+const groups = batches(config,pending)
 const originals = new Map()
 for (const {file,original} of media.items) {
   if (!info[slug].profile && !info[slug].local) assert(/^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(file))
@@ -62,7 +70,7 @@ for (const obj of reg.objects) {
   await inspectWebp(bytes,obj)
 }
 console.log(slug, '计划',key,'引用',reg.refs.length,'对象',reg.objects.length,
-  '字节',reg.objects.reduce((n,o) => n + o.bytes,0),'分批',groups.map(g => g.length))
+  '本次核对',pending.length,'沿用',old.size,'字节',pending.reduce((n,o) => n + o.bytes,0),'分批',groups.map(g => g.length))
 function deposit(dir, value) {
   const hash = digest(value)
   const dest = root + 'media/' + dir + '/' + hash + '.json'
@@ -87,14 +95,14 @@ if (!offline) {
     }
     const unchanged = () => assert.equal(digest(localPlan(collect(),slug,parent())),key,'图集或父清单已变动')
     unchanged()
-    await transferBoards(repo,config,reg.objects,fromBackup,operation === 'recheck',record)
+    await transferBoards(repo,config,pending,fromBackup,operation === 'recheck',record)
     unchanged()
-    const times = reg.objects.map(o => progress[o.sha256].time)
-    const receipt = localReceipt(plan,reg.objects,times)
+    const times = reg.objects.map(o => progress[o.sha256]?.time ?? old.get(o.sha256))
+    const receipt = localReceipt(plan,reg.objects,times,undefined,reusedFrom)
     checkLocal(receipt,plan,reg,slug,parent(),true)
     deposit('plans',plan)
     const hash = deposit('receipts',receipt)
     save(log,{operation,plan:key,progress,receipt:hash})
-    console.log('双端核验通过',times.length,'确认新建',Object.values(progress).filter(p => p.created).length,'候选收据',hash)
+    console.log('双端核验通过',pending.length,'沿用',old.size,'确认新建',Object.values(progress).filter(p => p.created).length,'候选收据',hash)
   } finally { unlock() }
 }

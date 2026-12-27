@@ -29167,7 +29167,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -29183,7 +29183,19 @@
       "model": "H610M GAMING D5",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/h610mhd": {
@@ -29224,7 +29236,7 @@
       "sata_count": "4x",
       "m2_count": "1x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "ethernet": "1x 1GbE",
       "audio_codec_dac": "Realtek ALC897",
@@ -29239,7 +29251,17 @@
       "notes": {
         "cpu_support": "14 代未确认"
       },
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mdplus": {
@@ -29279,7 +29301,7 @@
       "board_size": "220 × 180 mm",
       "sata_count": "4x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -29293,7 +29315,17 @@
       "brand": "Jingyue",
       "model": "H610M-D PLUS",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mvdh": {
@@ -29351,7 +29383,15 @@
       "model": "H610M-VDH",
       "notes": {
         "cpu_support": "14 代未确认"
-      }
+      },
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "clear_cmos": "跳线",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x"
     }
   },
   "jingyue/b660mgaming": {
@@ -29403,7 +29443,21 @@
       "brand": "Jingyue",
       "model": "B660M-GAMING",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明"
     }
   },
   "jingyue/h610igaming": {
@@ -29459,7 +29513,17 @@
       "notes": {
         "cpu_support": "13 代 BIOS 发布于 2022-12-30。正式版处理器勿刷 ES 专用 BIOS。14 代未确认。"
       },
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "pcb_layers": 6,
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
     }
   },
   "jingyue/h610mk": {
@@ -29500,7 +29564,7 @@
       "sata_count": "3x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -29512,7 +29576,17 @@
       "brand": "Jingyue",
       "model": "H610M-K",
       "notes": {},
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "3x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2",
+      "vga": "X"
     }
   },
   "jingyue/h610mgaming": {
@@ -29548,7 +29622,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -29561,7 +29635,19 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-GAMING",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "3x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/h610mdpluswifi": {
@@ -29601,7 +29687,7 @@
       "board_size": "220 × 180 mm",
       "sata_count": "4x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi 9560NGW",
       "ethernet": "1x 1GbE",
@@ -29615,7 +29701,17 @@
       "brand": "Jingyue",
       "model": "H610M-D PLUS WIFI",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760igaming": {
@@ -29671,8 +29767,24 @@
       "brand": "Jingyue",
       "model": "B760I GAMING",
       "notes": {
-        "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+        "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。",
+        "front_usb_c": "官网只写有 1 个 Type-C 接口，后置接口里没有，因此记为前置接针。"
+      },
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "vga": "X"
     }
   },
   "jingyue/h610md": {
@@ -29713,7 +29825,7 @@
       "sata_count": "4x",
       "m2_count": "1x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -29724,7 +29836,18 @@
       "brand": "Jingyue",
       "model": "H610M-D",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "rear_usb_total": "5x USB（形态未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760isnowdream/v13": {
@@ -29777,7 +29900,23 @@
       "brand": "Jingyue",
       "model": "B760I Snow Dream (Rev. V1.3)",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mkwifib": {
@@ -29818,7 +29957,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi AX201",
       "ethernet": "1x 1GbE",
@@ -29830,7 +29969,21 @@
       "brand": "Jingyue",
       "model": "B760M-K WIFI/B",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760msnowdreamwifiw": {
@@ -29885,7 +30038,22 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream WiFi/W",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760msnowdreamwifib": {
@@ -29940,7 +30108,22 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream WiFi/B",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mstard5": {
@@ -30001,7 +30184,22 @@
       "vcore_mosfet": "DrMOS",
       "sources": [
         "https://jginyue.com.cn/index/Article/show/cat_id/22/id/185"
-      ]
+      ],
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 半速 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mkwifi": {
@@ -30042,7 +30240,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi AX201",
       "ethernet": "1x 1GbE",
@@ -30055,7 +30253,21 @@
       "brand": "Jingyue",
       "model": "B760M-K WIFI",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760isnowdreamd5v13": {
@@ -30113,7 +30325,23 @@
       "model": "B760I Snow Dream D5 (Rev. V1.3)",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
-      }
+      },
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610igaming/v14": {
@@ -30170,7 +30398,21 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4 · 正面\nM.2 PCIe 3.0 x2 · 背面",
+      "vga": "X"
     }
   },
   "jingyue/h610igaming/v12": {
@@ -30227,7 +30469,21 @@
       "notes": {
         "cpu_support": "14 代未确认"
       },
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "pcb_layers": 6,
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mgamingd4": {
@@ -30268,7 +30524,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -30284,7 +30540,19 @@
       "model": "H610M GAMING D4",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/z790msnowdreamd5/v142": {
@@ -30342,7 +30610,22 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "2 个 USB 3.0、2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "7x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mgamingwifi": {
@@ -30385,7 +30668,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi 9560NGW",
       "ethernet": "1x 1GbE",
@@ -30399,7 +30682,18 @@
       "vga": "1x VGA",
       "brand": "Jingyue",
       "model": "H610M-GAMING WIFI",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/b760msnowdreamd5/v111": {
@@ -30455,7 +30749,21 @@
       "model": "B760M Snow Dream D5 (Rev. V1.11)",
       "notes": {},
       "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790msnowdreamd5": {
@@ -30513,7 +30821,22 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "2 个 USB 3.0、2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "7x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790msnowdreamd4": {
@@ -30573,7 +30896,19 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790msnowdreamd4/v111": {
@@ -30633,7 +30968,18 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760msnowdreamd5": {
@@ -30687,7 +31033,22 @@
       "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x16（x4）",
       "brand": "Jingyue",
       "model": "B760M Snow Dream D5",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mgamingd5": {
@@ -30742,7 +31103,22 @@
       "model": "B760M GAMING D5",
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
-      }
+      },
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明"
     }
   },
   "jingyue/b760msnowdreamd4": {
@@ -30802,7 +31178,21 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "5x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760isnowdreamd5": {
@@ -30863,7 +31253,22 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790emsnowdreamw": {
@@ -30922,7 +31327,21 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "55A DrMOS"
+      "vcore_mosfet": "55A DrMOS",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 3.0 x4",
+      "vga": "X"
     }
   },
   "jingyue/b760emhdb": {
@@ -30978,7 +31397,17 @@
         "ethernet": "主板规格明确 Realtek 8111H；瑞昱官网 RTL8111H(S)-CG 规格为 10/100/1000M。https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391"
       },
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "vga": "X"
     }
   },
   "jingyue/b760emaurorawwifi": {
@@ -31019,7 +31448,7 @@
       "sata_count": "4x",
       "m2_count": "3x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4",
       "pcie_x16_generations": "1x PCIe 5.0",
       "ethernet": "1x 1GbE",
       "wifi": "Wi-Fi MT7902",
@@ -31033,7 +31462,21 @@
       "notes": {
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。"
       },
-      "actual_phases": "10"
+      "actual_phases": "10",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明"
     }
   },
   "jingyue/z690emsnowdreamb": {
@@ -31092,7 +31535,21 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "55A DrMOS"
+      "vcore_mosfet": "55A DrMOS",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mgaming": {
@@ -31147,7 +31604,22 @@
       "sources": [
         "https://www.jginyue.com.cn/index/Article/show/cat_id/22/id/295"
       ],
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790emsnowdreamb": {
@@ -31206,7 +31678,21 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "55A DrMOS"
+      "vcore_mosfet": "55A DrMOS",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 3.0 x4",
+      "vga": "X"
     }
   },
   "jingyue/z690emsnowdreamw": {
@@ -31265,7 +31751,21 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125 以太网接口；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "55A DrMOS"
+      "vcore_mosfet": "55A DrMOS",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760emaurorabwifi": {
@@ -31309,7 +31809,7 @@
       "sata_count": "4x",
       "m2_count": "3x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 5.0 x16（实际带宽未注明）\nPCIe 4.0 x4",
       "pcie_x16_generations": "1x PCIe 5.0",
       "wifi": "Wi-Fi 6E MT7902",
       "audio_codec_dac": "Realtek ALC897",
@@ -31323,7 +31823,21 @@
         "cpu_support": "官网写明支持 12、13、14 代 Core i3、i5、i7，未提 i9。"
       },
       "actual_phases": "10",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明"
     }
   },
   "jingyue/b760emsnowdreamwifib": {
@@ -31381,7 +31895,15 @@
         "pcie_x16_count": "下方全长槽电气带宽为 x4。"
       },
       "vcore_mosfet": "DrMOS",
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 3.0 x4"
     }
   },
   "jingyue/b760emsnowdreamwifiw": {
@@ -31439,7 +31961,15 @@
         "pcie_x16_count": "下方全长槽电气带宽为 x4。"
       },
       "vcore_mosfet": "DrMOS",
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_480m": 5,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "6x",
+      "clear_cmos": "按钮（位置未注明）",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 3.0 x4"
     }
   },
   "jingyue/b760msnowdream/v129": {
@@ -31496,7 +32026,21 @@
       "brand": "Jingyue",
       "model": "B760M Snow Dream (Rev. V1.29)",
       "notes": {},
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mhdd5": {
@@ -31551,7 +32095,17 @@
       "model": "B760M-HD D5",
       "notes": {},
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "vga": "X"
     }
   },
   "jingyue/b760evn": {
@@ -31608,7 +32162,17 @@
         "chipset": "产品名为 B760，官网规格写 Intel Q670 芯片组，按规格页记录。"
       },
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b660mhd": {
@@ -31665,7 +32229,17 @@
         "ethernet": "官方规格明示网卡型号 Realtek 8111H；速率按瑞昱官网芯片规格 https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391。"
       },
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mhd/v21": {
@@ -31717,7 +32291,18 @@
       "model": "B760M-HD (Rev. V2.1)",
       "notes": {},
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mhdw/v211": {
@@ -31769,7 +32354,18 @@
       "model": "B760M-HD/W (Rev. V2.11)",
       "notes": {},
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610me": {
@@ -31810,7 +32406,7 @@
       "sata_count": "3x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -31822,7 +32418,17 @@
       "brand": "Jingyue",
       "model": "H610M-E",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "rgb_5v": "3x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2",
+      "vga": "X"
     }
   },
   "jingyue/b760mhdwifi": {
@@ -31874,7 +32480,18 @@
       "model": "B760M-HD WIFI",
       "notes": {},
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "4x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mgaming/v112": {
@@ -31910,7 +32527,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -31923,7 +32540,19 @@
       "rear_usb_c": "X",
       "brand": "Jingyue",
       "model": "H610M-GAMING (Rev. V1.12)",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "3x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/b760mgamingwifi": {
@@ -31974,7 +32603,23 @@
       "brand": "Jingyue",
       "model": "B760M GAMING WIFI",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mgaming/v201": {
@@ -32026,7 +32671,23 @@
       "brand": "Jingyue",
       "model": "B760M GAMING (Rev. V2.01)",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mgamingwifi/v111": {
@@ -32067,7 +32728,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi 9560NGW",
       "ethernet": "1x 1GbE",
@@ -32079,7 +32740,18 @@
       "displayport": "1x DP",
       "brand": "Jingyue",
       "model": "H610M-GAMING WIFI (Rev. V1.11)",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "3x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 x4\nM.2 PCIe 3.0 x2"
     }
   },
   "jingyue/b760mhdw": {
@@ -32133,7 +32805,18 @@
         "ethernet": "官方规格明示网卡型号 Realtek 8111H；速率按瑞昱官网芯片规格 https://www.realtek.com/Product/Index?cate_id=194&id=3959&menu_id=391。"
       },
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/h610mdpluswifi/v112": {
@@ -32174,7 +32857,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "Wi-Fi 9560NGW",
       "ethernet": "1x 1GbE",
@@ -32187,7 +32870,17 @@
       "brand": "Jingyue",
       "model": "H610M-D PLUS WIFI (Rev. V1.12)",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "3x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z690msnowdream": {
@@ -32246,7 +32939,22 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125BG 以太网芯片；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "5x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/z790msnowdreamd4/v12": {
@@ -32305,7 +33013,21 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。12 代、13 代未确认",
         "ethernet": "官方规格明示网卡型号 RTL8125BG 以太网芯片；速率按瑞昱官网芯片规格 https://www.realtek.com/Article/NewsDetail?app_id=18&id=2590。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "5x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/h610mdplus/v111": {
@@ -32346,7 +33068,7 @@
       "sata_count": "4x",
       "m2_count": "2x",
       "pcie_x16_count": "1x",
-      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "pcie_x16_generations": "1x PCIe 4.0",
       "wifi": "OPT · M.2 Key E",
       "ethernet": "1x 1GbE",
@@ -32359,7 +33081,17 @@
       "brand": "Jingyue",
       "model": "H610M-D PLUS (Rev. V1.11)",
       "notes": {},
-      "actual_phases": "6"
+      "actual_phases": "6",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "3x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760isnowdreamd4": {
@@ -32417,7 +33149,22 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
       "cpu_power_connectors": "1x 8-pin",
-      "vcore_mosfet": "50A SIC631"
+      "vcore_mosfet": "50A SIC631",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mgamingd4": {
@@ -32472,7 +33219,21 @@
       "notes": {
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明"
     }
   },
   "jingyue/b760mvdh": {
@@ -32527,7 +33288,17 @@
         "cpu_support": "14 代未确认"
       },
       "actual_phases": "8+1",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）"
     }
   },
   "jingyue/b760mhd": {
@@ -32581,7 +33352,18 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
       "actual_phases": "8",
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b760mhd/withoutwifiinterfaceversion": {
@@ -32635,7 +33417,18 @@
         "cpu_support": "14 代至少在官方规格或 BIOS 更新说明中确认。"
       },
       "cpu_power_connectors": "1x 8-pin",
-      "actual_phases": "8"
+      "actual_phases": "8",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b660isnowdream": {
@@ -32692,8 +33485,25 @@
       "brand": "Jingyue",
       "model": "B660I Snow Dream",
       "notes": {
-        "cpu_support": "14 代未确认"
-      }
+        "cpu_support": "14 代未确认",
+        "front_usb_c": "官网只写有 1 个 Type-C 接口，后置接口里没有，因此记为前置接针。"
+      },
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "2x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "front_usb_c": "1x 速率未注明",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "vga": "X"
     }
   },
   "jingyue/b660mvdh/v102": {
@@ -32748,7 +33558,18 @@
       "notes": {
         "cpu_support": "13 代支持见 2022-12-23 BIOS。14 代未确认。"
       },
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明"
     }
   },
   "jingyue/b660mvdh": {
@@ -32806,7 +33627,17 @@
       "notes": {
         "cpu_support": "14 代未确认"
       },
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "3x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明"
     }
   },
   "galaxy/h610mev2": {
@@ -44714,6 +45545,289 @@
       "model": "PRO H610M-S DDR4 II",
       "notes": {},
       "cpu_power_connectors": "1x 8-pin"
+    }
+  },
+  "jingyue/z690mkingwifi": {
+    "core": {
+      "chipset": "Z690",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 1173
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "Z690",
+      "brand": "Jingyue",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "pcie_x16_count": "1x",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "audio_codec_dac": "Realtek ALC897",
+      "ethernet": "1x 1GbE",
+      "model": "Z690M KING WIFI",
+      "product_page": "https://www.jginyue.com.cn/index/Article/show/cat_id/22/id/232",
+      "cpu_support": "12 代、13 代、14 代",
+      "board_size": "240 × 190 mm",
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "10",
+      "hdmi": "1x HDMI",
+      "displayport": "2x DP",
+      "vga": "X",
+      "wifi": "Wi-Fi 6 · Intel AX201",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "rear_usb_a_480m": 2,
+      "fan_headers": "4x",
+      "rgb_5v": "4x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie4_x4": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie3_x1": "0x",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "notes": {
+        "wifi": "官网注明板载 AX201 模块并配天线。"
+      }
+    }
+  },
+  "jingyue/b760mgamingd5/black": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 1174
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "brand": "Jingyue",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "pcie_x16_count": "1x",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "audio_codec_dac": "Realtek ALC897",
+      "ethernet": "1x 1GbE",
+      "model": "B760M GAMING D5（黑色）",
+      "product_page": "https://jginyue.com/index/Article/show/cat_id/22/id/251",
+      "cpu_support": "12 代、13 代、14 代",
+      "board_size": "240 × 190 mm",
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "10",
+      "vcore_mosfet": "一上两下 MOS（型号未注明）",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "vga": "1x VGA",
+      "wifi": "OPT · M.2 Key E",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 4.0 x4（开放式插槽）",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "rear_usb_a_480m": 2,
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie4_x4": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie3_x1": "0x",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "notes": {
+        "actual_phases": "官网写 10 相，8+1+1。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "jingyue/h610igaming/v14white": {
+    "core": {
+      "chipset": "H610",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "unknown"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 5,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 1175
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "H610",
+      "brand": "Jingyue",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "Mini-ITX",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "pcie_x16_count": "1x",
+      "rear_usb_total": "5A0C",
+      "rear_usb_c": "X",
+      "audio_codec_dac": "Realtek ALC897",
+      "ethernet": "1x 1GbE",
+      "model": "H610I GAMING（Rev. V1.4，白色散热片）",
+      "product_page": "https://jginyue.com/index/Article/show/cat_id/22/id/17",
+      "cpu_support": "12 代、13 代",
+      "board_size": "170 × 170 mm",
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "8",
+      "hdmi": "1x HDMI",
+      "displayport": "2x DP",
+      "vga": "X",
+      "wifi": "OPT · M.2 Key E",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）",
+      "m2_layout": "M.2 PCIe 3.0 x4 · 正面\nM.2 PCIe 3.0 x2 · 背面",
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "rear_usb_a_480m": 3,
+      "fan_headers": "2x",
+      "rgb_5v": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "debug_indicators": "诊断灯",
+      "pcie4_x4": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie3_x1": "0x",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "notes": {
+        "cpu_support": "官网只写 12 代、13 代，14 代未确认。"
+      }
+    }
+  },
+  "jingyue/aioh610": {
+    "core": {
+      "chipset": "H610",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "unknown"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 2,
+      "x16": 0,
+      "wifi": "optional",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 1176
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "H610",
+      "brand": "Jingyue",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "Mini-ITX",
+      "m2_count": "1x",
+      "sata_count": "2x",
+      "pcie_x16_count": "0x",
+      "rear_usb_total": "4A0C",
+      "rear_usb_c": "X",
+      "audio_codec_dac": "Realtek ALC897",
+      "ethernet": "1x 1GbE",
+      "model": "AIO H610",
+      "product_page": "https://jginyue.com/index/Article/show/cat_id/47/id/243",
+      "cpu_support": "12 代、13 代（带核显的处理器）",
+      "board_size": "170 × 170 mm",
+      "cpu_power_connectors": "DC 12V–19V",
+      "hdmi": "2x HDMI",
+      "displayport": "X",
+      "vga": "X",
+      "wifi": "OPT · 无线网卡接口",
+      "m2_layout": "M.2 PCIe 4.0 · 带宽未注明",
+      "rear_usb_a_5g": "2 个 USB 3.2（速率未注明）",
+      "rear_usb_a_480m": 2,
+      "fan_headers": "2x",
+      "audio_jacks": "2x",
+      "pcie4_x4": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie3_x1": "0x",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "notes": {
+        "memory_type": "使用笔记本内存（SO-DIMM）。",
+        "cpu_support": "官网只写 12 代、13 代，14 代未确认。",
+        "hdmi": "官网写 2 个 HDMI。后置接口图可见 1 个。",
+        "cpu_power_connectors": "外接电源接口 5.5 × 2.5 mm，官网建议使用 19V 6A。",
+        "pcie_x16_count": "没有显卡插槽。",
+        "rear_usb_total": "另有 1 个 COM 接口。"
+      }
     }
   }
 }

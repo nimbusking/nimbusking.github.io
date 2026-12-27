@@ -1885,6 +1885,12 @@
     ],
     "lga1151-300-000665": [
       "supermicro/C9Z390-PGW"
+    ],
+    "lga1151-300-000666": [
+      "jingyue/8-9TH D4"
+    ],
+    "lga1151-300-000667": [
+      "jingyue/B360M-VH"
     ]
   },
   "quotes": [
@@ -78471,6 +78477,26 @@
     [
       "https://www.supermicro.com/manuals/motherboard/Z390/MNL-2030.pdf",
       "BOOT LED\n                                                                 Super I/O"
+    ],
+    [
+      "https://jginyue.com/index/Article/show/cat_id/24/id/170",
+      "8-9TH D4；支持 Intel LGA1151针 第八代 第九代处理器；2个DDR4内存插槽；1个HDMI，1个VGA，1个DVI；1个M.2 NVME协议接口，4个SATA3.0接口；后置2个USB3.0，4个USB2.0；前置1个USB3.0排针，1个USB2.0排针；1个PCI Express x16插槽，1个PCI Express x1插槽；Realtek 8111H；Realtek ALC662；1个4针，1个3针；6相供电；21.5x17cm M-ATX"
+    ],
+    [
+      "https://jginyue.com/public/upload/c9/02e043d2c11693f2adf5086ebc492e.png",
+      "后置接口图可见 6 个矩形 Type-A、3 个音频插孔，未见 Type-C。"
+    ],
+    [
+      "https://jginyue.com/index/Article/show/cat_id/24/id/35",
+      "B360M-VH；支持LGA1151针8代9代系列处理器；2*DDR4；6层PCB底板；4*USB3.1、1*USB2.0、1*USB3.0；4*SATA3.0；1*PCI Express x16；1*PCI Express x1；VGA+HDMI；千兆网卡；4相供电；风扇接口2个；M-ATX"
+    ],
+    [
+      "https://jginyue.com/public/upload/3e/77169f1321428265661a93bde95337.jpg",
+      "后置接口图可见 4 个蓝色矩形 Type-A、3 个音频插孔，未见 Type-C。"
+    ],
+    [
+      "https://jginyue.com/public/upload/2d/fe1f92ba117302590e2e2527d8c9ab.jpg",
+      "主板俯视图可见 1 个 M.2 插槽。"
     ]
   ],
   "proofs": {
@@ -240082,6 +240108,256 @@
         19143,
         19144,
         19145
+      ]
+    },
+    "jingyue/8-9TH D4": {
+      "identity": [
+        19146
+      ],
+      "product_page": [
+        19146
+      ],
+      "core.cpu": [
+        19146
+      ],
+      "core.memory": [
+        19146
+      ],
+      "core.sata": [
+        19146
+      ],
+      "core.lan": [
+        19146
+      ],
+      "core.x16": [
+        19146
+      ],
+      "core.dimm": [
+        19146
+      ],
+      "core.m2": [
+        19146
+      ],
+      "core.form": [
+        19146
+      ],
+      "core.usb_a": [
+        19146
+      ],
+      "core.usb_c": {
+        "image": 19147
+      },
+      "memory_type": [
+        19146
+      ],
+      "dimm_slots": [
+        19146
+      ],
+      "form_factor": [
+        19146
+      ],
+      "sata_count": [
+        19146
+      ],
+      "m2_count": [
+        19146
+      ],
+      "pcie_x16_count": [
+        19146
+      ],
+      "rear_usb_total": [
+        19146
+      ],
+      "rear_usb_c": {
+        "image": 19147
+      },
+      "cpu_support": [
+        19146
+      ],
+      "board_size": [
+        19146
+      ],
+      "m2_layout": [
+        19146
+      ],
+      "pcie_layout": [
+        19146
+      ],
+      "pci_slots": [
+        19146
+      ],
+      "pcie2_x4": [
+        19146
+      ],
+      "pcie3_x4": [
+        19146
+      ],
+      "pcie4_x4": [
+        19146
+      ],
+      "ethernet": [
+        19146
+      ],
+      "audio_codec_dac": [
+        19146
+      ],
+      "audio_jacks": {
+        "image": 19147
+      },
+      "actual_phases": [
+        19146
+      ],
+      "fan_headers": [
+        19146
+      ],
+      "hdmi": [
+        19146
+      ],
+      "vga": [
+        19146
+      ],
+      "displayport": [
+        19146
+      ],
+      "rear_usb_a_10g": [
+        19146
+      ],
+      "rear_usb_a_5g": [
+        19146
+      ],
+      "rear_usb_a_480m": [
+        19146
+      ],
+      "usb_19pin": [
+        19146
+      ],
+      "usb2_9pin": [
+        19146
+      ]
+    },
+    "jingyue/B360M-VH": {
+      "identity": [
+        19148
+      ],
+      "product_page": [
+        19148
+      ],
+      "core.chipset": [
+        19148
+      ],
+      "core.cpu": [
+        19148
+      ],
+      "core.memory": [
+        19148
+      ],
+      "core.sata": [
+        19148
+      ],
+      "core.lan": [
+        19148
+      ],
+      "core.x16": [
+        19148
+      ],
+      "core.dimm": [
+        19148
+      ],
+      "core.m2": {
+        "image": 19150
+      },
+      "core.form": [
+        19148
+      ],
+      "core.usb_a": {
+        "image": 19149
+      },
+      "core.usb_c": {
+        "image": 19149
+      },
+      "chipset": [
+        19148
+      ],
+      "memory_type": [
+        19148
+      ],
+      "dimm_slots": [
+        19148
+      ],
+      "form_factor": [
+        19148
+      ],
+      "sata_count": [
+        19148
+      ],
+      "m2_count": {
+        "image": 19150
+      },
+      "pcie_x16_count": [
+        19148
+      ],
+      "rear_usb_total": {
+        "image": 19149
+      },
+      "rear_usb_c": {
+        "image": 19149
+      },
+      "cpu_support": [
+        19148
+      ],
+      "m2_layout": {
+        "image": 19150
+      },
+      "pcie_layout": [
+        19148
+      ],
+      "pci_slots": [
+        19148
+      ],
+      "pcie2_x4": [
+        19148
+      ],
+      "pcie3_x4": [
+        19148
+      ],
+      "pcie4_x4": [
+        19148
+      ],
+      "ethernet": [
+        19148
+      ],
+      "audio_jacks": {
+        "image": 19149
+      },
+      "actual_phases": [
+        19148
+      ],
+      "pcb_layers": [
+        19148
+      ],
+      "fan_headers": [
+        19148
+      ],
+      "hdmi": [
+        19148
+      ],
+      "vga": [
+        19148
+      ],
+      "displayport": [
+        19148
+      ],
+      "rear_usb_a_5g": [
+        19148
+      ],
+      "rear_usb_a_480m": {
+        "image": 19149
+      },
+      "usb_19pin": [
+        19148
+      ],
+      "usb2_9pin": [
+        19148
       ]
     }
   }

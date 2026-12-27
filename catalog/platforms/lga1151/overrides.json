@@ -1,5 +1,5 @@
 {
-  "sha256": "57dd8b6c7e976b5d5a983877eebc03cce5a99deb1e177eff3bae8f75ebfdf4fb",
+  "sha256": "7442db91a665e95282efa499218c6885bed3bf106672e40951d1fbe3ab2b8ad5",
   "edits": [
     {
       "id": "lga1151-000285",
@@ -5191,6 +5191,127 @@
       "reason": "厂商未写长槽代数，按平台规格推算：Z170 平台的处理器和芯片组通道都只到 PCIe 3.0。",
       "note": "厂商未写长槽代数，按平台规格推算：Z170 平台的处理器和芯片组通道都只到 PCIe 3.0。",
       "evidence": "https://www.soyocn.net/2015/1031/2199.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "usb_19pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "usb2_9pin",
+      "type": "fill",
+      "before": null,
+      "after": "1x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "pcie2_x4",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "pcie3_x4",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "pcie4_x4",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "pci_slots",
+      "type": "fill",
+      "before": null,
+      "after": "0x",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "pcie_layout",
+      "type": "fill",
+      "before": null,
+      "after": "PCIe x16\nPCIe x1",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000622",
+      "key": "displayport",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/37",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000623",
+      "key": "pcb_layers",
+      "type": "fill",
+      "before": null,
+      "after": 6,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/38",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000624",
+      "key": "pcb_layers",
+      "type": "fill",
+      "before": null,
+      "after": 6,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/39",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-000625",
+      "key": "pcb_layers",
+      "type": "fill",
+      "before": null,
+      "after": 4,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/24/id/40",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
     }

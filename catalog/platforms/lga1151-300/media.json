@@ -1,5 +1,5 @@
 {
-  "sha256": "b9e01d8545f096abdb0784da95b7d2576a7f4666be6bd0c670d7ac278a835a82",
+  "sha256": "3b179aa8e9cd59815d5addd66d6ec99c797568e0c463ad51e6b484afa9eaea7b",
   "items": [
     {
       "target": "lga1151-300-000078",
@@ -16070,6 +16070,111 @@
       "width": 1600,
       "height": 1600,
       "crop": "1242x1480+171+36",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000666",
+      "role": "board",
+      "ref": "https://jginyue.com/index/Article/show/cat_id/24/id/170",
+      "evidence": "https://jginyue.com/public/upload/61/a39aaadb0a663d6f5e09d40f5419b5.png",
+      "reason": "官网本型号页面首图，红色内存插槽与散热片。",
+      "file": "62ce00d1e130ba15ed7b94cb814032f784ad3d526748c060bda89e0531e5bff6.png",
+      "original": "62ce00d1e130ba15ed7b94cb814032f784ad3d526748c060bda89e0531e5bff6",
+      "rgba": "56fe48f753e0c958f6203355558fb9181a2a1ea4173e9fd71fba875ac3d4dd77",
+      "thumb": {
+        "file": "ea66006fbe1938ac1af6b0aa.webp",
+        "w": 264,
+        "h": 320,
+        "sha256": "ea66006fbe1938ac1af6b0aa637445407408dd77a1a780e1575428d625d437b9"
+      },
+      "large": {
+        "file": "e88016d225f55097b2f67ca8.webp",
+        "w": 1691,
+        "h": 2048,
+        "sha256": "e88016d225f55097b2f67ca8f41c1d53703402beb98bd03f7608002a6e0ea46a"
+      },
+      "width": 2400,
+      "height": 2800,
+      "crop": "2240x2713+87+45",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000666",
+      "role": "rear_io",
+      "ref": "https://jginyue.com/index/Article/show/cat_id/24/id/170",
+      "evidence": "https://jginyue.com/public/upload/c9/02e043d2c11693f2adf5086ebc492e.png",
+      "reason": "官网本型号页面后置接口图，VGA、DVI、HDMI、6 个 USB-A。",
+      "file": "446d583fcfb449fc40f96577193dd7f24b060a2186010d6092b42574de4560b3.png",
+      "original": "446d583fcfb449fc40f96577193dd7f24b060a2186010d6092b42574de4560b3",
+      "rgba": "169e95fb2151e4ba24ebafe8248579ec7b4490adf1c8f055961e463b8a446f9a",
+      "thumb": {
+        "file": "ad73b59be6890fb136775129.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "ad73b59be6890fb136775129798276240f8cf9538820e5f97cd1d3fc3a40349a"
+      },
+      "large": {
+        "file": "d5c9dc31ae5c8e3e41b8d01f.webp",
+        "w": 2048,
+        "h": 506,
+        "sha256": "d5c9dc31ae5c8e3e41b8d01f2abd883fee8e1c08b2c9c6cd0cb070a3512ca4b4"
+      },
+      "width": 3300,
+      "height": 2000,
+      "crop": "3264x807+18+597",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000667",
+      "role": "board",
+      "ref": "https://jginyue.com/index/Article/show/cat_id/24/id/35",
+      "evidence": "https://jginyue.com/public/upload/2d/fe1f92ba117302590e2e2527d8c9ab.jpg",
+      "reason": "官网本型号页面首图，板上印 H3M VER:J21。",
+      "file": "5c6761fc48a0f62c07ff256fad014c72790df3a60a9d226aba35f7b257d94789.jpeg",
+      "original": "5c6761fc48a0f62c07ff256fad014c72790df3a60a9d226aba35f7b257d94789",
+      "caption": "厂商图上的板号为 H3M VER:J21，请核对实物版本。",
+      "rgba": "8f7f02523f7817e9d29fe6e6c8345fb8a26f4730d0ff19770a38dea8ddd808d5",
+      "thumb": {
+        "file": "e0d3437c51b0679b7ce8ad72.webp",
+        "w": 267,
+        "h": 320,
+        "sha256": "e0d3437c51b0679b7ce8ad72d0d67a33b5934733c501fb925be17c26690be008"
+      },
+      "large": {
+        "file": "705ddbf3e3c9ba0d360b1237.webp",
+        "w": 600,
+        "h": 720,
+        "sha256": "705ddbf3e3c9ba0d360b1237d8164b1ad524835fdd9b7b059b38f8190323abeb"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "600x720+100+44",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000667",
+      "role": "rear_io",
+      "ref": "https://jginyue.com/index/Article/show/cat_id/24/id/35",
+      "evidence": "https://jginyue.com/public/upload/3e/77169f1321428265661a93bde95337.jpg",
+      "reason": "官网本型号页面后置接口图，VGA、HDMI、4 个 USB-A。",
+      "file": "e7914117a03b418bf250166a4e5a62d94835948f802a009829087c3cbdddb087.jpeg",
+      "original": "e7914117a03b418bf250166a4e5a62d94835948f802a009829087c3cbdddb087",
+      "rgba": "f269e0428250ec378fe82b342b16c326afd752d5e5088c2aa260b24ae7fb7a6b",
+      "thumb": {
+        "file": "c955050bc48017d755c1f1e2.webp",
+        "w": 360,
+        "h": 78,
+        "sha256": "c955050bc48017d755c1f1e26a2f949f952d279efdd32128a93c782185d5e26e"
+      },
+      "large": {
+        "file": "9c44a3a031089520c68caedb.webp",
+        "w": 776,
+        "h": 168,
+        "sha256": "9c44a3a031089520c68caedbe6aaf5219f7310a6f369e87943c3084d9f94aa6b"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "776x168+12+316",
       "rotate": 0
     }
   ],

@@ -14,20 +14,20 @@ const data = valid(JSON.parse(content),slug,true)
 const api = engine(data)
 const decode = q => api.decode(new URLSearchParams(q),'',assert.fail)
 test('300 系四态筛选，未确认只补充尚未命中的主板',()=>{
-  assert.equal(data.boards.length,627)
+  assert.equal(data.boards.length,629)
   assert(gzipSync(content).length <= 400000)
   assert(!api.hasMedia && !decode('gallery=1').gallery)
   const s = decode('processor=9')
   const {result,counts,unknown} = api.query(s)
-  assert.equal(result.length,600)
-  assert.deepEqual(counts.processor,{6:85,7:85,8:623,9:600})
+  assert.equal(result.length,602)
+  assert.deepEqual(counts.processor,{6:85,7:85,8:625,9:602})
   assert.equal(unknown,20)
   assert(result.every(b=>['partial','yes'].includes(b.cpu[9])))
   const partial = result.find(b=>b.cpu[9]==='partial')
   assert.match(show(partial,'cpu_support'),/9 代（有条件）/)
   s.unknown = true
   const included = api.query(decode(encode(s,''))).result
-  assert.equal(included.length,620)
+  assert.equal(included.length,622)
   assert(!included.some(b=>b.cpu[9]==='no'))
   const absent = included.find(b=>!b.raw.cpu_support)
   assert(Object.values(absent.cpu).every(v=>v==='unknown'))
@@ -36,7 +36,7 @@ test('300 系四态筛选，未确认只补充尚未命中的主板',()=>{
   s.filters.processor.push('8')
   const multi = api.query(decode(encode(s,'')))
   assert.equal(multi.unknown,data.boards.filter(b=>[b.cpu[8],b.cpu[9]].every(x=>x==='unknown')).length)
-  assert.equal(multi.result.length,627)
+  assert.equal(multi.result.length,629)
   assert.equal(api.query({...initial(),q:'PRIME H310I-PLUS/CSM'}).result.length,1)
   assert.equal(api.query({...initial(),q:'H310M M.2 2.0 (Rev. 1.3)'}).result.length,1)
   delete absent.cpu[9]
@@ -75,11 +75,11 @@ test('LGA1200 两代处理器与未确认芯片组',()=>{
 const am4 = buildData('am4')
 const boards = valid(JSON.parse(am4),'am4',true)
 const ryzen = engine(boards)
-const hits = {A:[250,139], R1000:[353,129], R2000:[450,99], R2000G:[422,131],
-  R3000:[756,34], R3000G:[592,146], R4000:[724,58], R5000:[743,44], R5000G:[652,130]}
+const hits = {A:[250,140], R1000:[354,129], R2000:[451,99], R2000G:[422,132],
+  R3000:[757,34], R3000G:[592,147], R4000:[724,59], R5000:[743,45], R5000G:[652,131]}
 
 test('AM4 九个系列按固定顺序筛选和分享，未确认单独计数',()=>{
-  assert.equal(boards.boards.length,795)
+  assert.equal(boards.boards.length,796)
   assert.equal(ryzen.displayFields.length,63)
   assert(gzipSync(am4).length <= 400000 && !ryzen.hasMedia)
   assert.deepEqual(ryzen.options.processor,Object.keys(hits))
@@ -127,7 +127,7 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
   const content = buildData('lga1151')
   const api = engine(valid(JSON.parse(content),'lga1151',true))
   assert(gzipSync(content).length <= 400000 && !api.hasMedia)
-  for (const [generation,count,extra] of [[6,753,80],[7,790,43],[8,37,95],[9,18,114]]) {
+  for (const [generation,count,extra] of [[6,754,80],[7,791,43],[8,38,95],[9,19,114]]) {
     const state = api.decode(new URLSearchParams('processor='+generation),'',assert.fail)
     const {result,unknown} = api.query(state)
     assert.equal(result.length,count)
@@ -137,17 +137,17 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
     assert.equal(api.query({...state,unknown:true}).result.length,count+extra)
   }
   const state = api.decode(new URLSearchParams('chipset=unknown'),'',assert.fail)
-  assert.deepEqual(api.query(state).result.map(b=>b.raw.chipset),[null,null,null,null])
+  assert.deepEqual(api.query(state).result.map(b=>b.raw.chipset),[null,null,null,null,null])
 })
 
 const pinned = {
-  lga1151:'82db6ec5be8c1101f756ed27d6c9c0d38adb6677dce3aeae8f6a9bba7d0a69b7',
-  am4:'c56ea6dea67ae160b71454cdff3308b15569a486649e210ce3d398edd5bb4029',
-  lga1200:'1e37d41c8ff857a99a23401f4e7abb085b524f06ccba6c49ad3ca6471cde220a',
-  'lga1151-300':'e5a2e9f13b7d27e07c8201d35dcb841b7ab3ad110001c6a25a180c5364850f8d',
+  lga1151:'95a98e7f8e5b4d800054a3de11cc7304db0ed3deab4aa005fcf7186a3959f304',
+  am4:'45506c065005901fa906c55105987a475ce58c880b65530cdb26611e02642009',
+  lga1200:'5e8c652f50a6b78f1e9560a145a62de9d738ff9fc5e4b92eaeec1c9221025fb1',
+  'lga1151-300':'ea998a6ae91e13f7a170921eb60f99b58c0fea4cf959ed2fee21f3d2f065e031',
   lga1700:'0483ff9bdc7974939afd1c54b0ae128f384c3c5981718d080def19d3592825ae',
   am5:'177887cbb07c5bee1d3b56bd7fcf6095d9b709395da2224dd747dd697a1d4f8d',
-  lga1851:'c645b1ea28ddf1c5c7cbd28fceab51ad090af94221e7dcbaf050b82e9ba755ea'
+  lga1851:'2e5ee1f313205b28e06b0be340b55f450b693ac458e75f1e28db4395c5921a71'
 }
 test('七个平台公开数据哈希与三平台收据输入',()=>{
   const inputs = []
@@ -165,7 +165,7 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     const binding = originalBindings[key]
     inputs.push(binding,registry([key],binding.receiptSha256).inputs)
   }
-  assert.equal(sha(JSON.stringify(inputs)),'d9bcba0ac6b3cf7117e0cb458051862fa95cee981127dea25e7990eacd622e8c')
+  assert.equal(sha(JSON.stringify(inputs)),'d961351946b55fec474bf6e390e27cf6d48764524101a0e59f0a0e03fbe5f239')
 })
 
 test('300 系品牌按厂商写法展示，分享与筛选仍用原键', () => {

@@ -4,8 +4,8 @@ import { parseArgs } from 'node:util'
 import { fileURLToPath } from 'node:url'
 import fs from 'node:fs'
 import { root, sha } from './data.mjs'
-import { regular } from './media-plan.mjs'
-import { bindings, candidateBinding, checkPlatform } from './media-bindings.mjs'
+import { evidence, regular } from './media-plan.mjs'
+import { bindings, candidateBinding, checkPlatform, freshObjects } from './media-bindings.mjs'
 import { inspectWebp, verifyPublic } from './media-transfer.mjs'
 
 export function mediaTargets(release,platform,receipt) {
@@ -41,7 +41,9 @@ async function main() {
       const output = root + '.work/public-' + receipt + '.json'
       if (receipt && fs.existsSync(output)) fs.renameSync(output,output+'.prior')
       let done = 0
-      await verifyPublic(reg.objects,{onProgress:({stage})=>{
+      // 候选凭证只复验本次核对过的图片。不带参数时仍全量复验已上线的平台。
+      const objects = receipt ? freshObjects(evidence('receipts',receipt),reg.objects) : reg.objects
+      await verifyPublic(objects,{onProgress:({stage})=>{
         if (stage === 'verified' && ++done % 50 === 0) console.log(slug,'公开端已复验',done)
       }})
       if (receipt) {
@@ -53,8 +55,8 @@ async function main() {
         fs.writeFileSync(tmp,JSON.stringify(proof),{flag:'wx',flush:true})
         fs.renameSync(tmp,output)
       }
-      verified += reg.objects.length
-      console.log(slug,'公开域名全量复验通过',reg.objects.length,binding.receiptSha256)
+      verified += objects.length
+      console.log(slug,'公开域名复验通过',objects.length,'共',reg.objects.length,binding.receiptSha256)
     } else {
       for (const obj of reg.localObjects) await inspectWebp(reg.readSource(obj),obj)
       console.log(slug,'核准大图',reg.objects.length,'引用',reg.refs.length,'字节',

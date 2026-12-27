@@ -3,7 +3,7 @@ import test from 'node:test'
 import { originalBindings } from './original-bindings.mjs'
 import { buildData, sha } from '../tools/data.mjs'
 import { evidence, identityDigest, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
-import { bindings, candidateBinding, checkLocal, checkPlatform, keepOverrides, localPlan, localReceipt } from '../tools/media-bindings.mjs'
+import { bindings, candidateBinding, checkLocal, checkPlatform, freshObjects, keepOverrides, localPlan, localReceipt, reusable, sampleSize } from '../tools/media-bindings.mjs'
 import { mediaTargets } from '../tools/media-publish.mjs'
 import { isMediaAdapter } from '../tools/site-snapshot.mjs'
 import { directory, shortcut, tableRow, timelineStop } from '../tools/directory.mjs'
@@ -202,6 +202,37 @@ test('新收据绑定完整对象、关系、平台、核验时窗、父清单�
   assert.throws(()=>check(receipt,plan,{...reg,refs:[{...reg.refs[0],profile:'raphael'}]}))
   assert.throws(()=>check(receipt,plan,{...reg,inputs:[]}))
   assert.throws(()=>checkPlatform('am5','remote',undefined))
+})
+
+test('新凭证沿用已核对的旧图，新图和抽查数量不足、旧图被改动时仍被拦截', () => {
+  const parent = sha('reviewed parent'), key = bindings(JSON.parse(regular('release.json'))).am5.receiptSha256
+  const prior = evidence('receipts',key)
+  const known = prior.objects.map(({https,redirects,status,cacheControl,publicVerified,storeVerified,...obj}) => obj)
+  const added = {...known[0],sha256:sha('new image')}
+  const objects = [...known,added]
+  const reg = {refs:[{slug:'am5',target:'am5-000261'}], inputs:[{path:'platforms/am5/media.json',sha256:sha('reviewed')}], objects}
+  const plan = localPlan(reg,'am5',parent), now = new Date().toISOString()
+  // 旧图中前 n 张为本次抽查，其余沿用原时间。
+  const issue = (n,data=objects,from=key,last=now) =>
+    localReceipt(plan,data,[...prior.times.map((t,i) => i < n ? now : t),last],now,from)
+  const check = (receipt,data=reg,p=plan) => checkLocal(receipt,p,data,'am5',parent,true)
+  const old = reusable(key,'am5',objects)
+  assert.equal(old.size,known.length)
+  assert(!old.has(added.sha256))
+  const good = issue(sampleSize)
+  check(good)
+  assert.equal(freshObjects(good,objects).length,sampleSize + 1)
+  assert.equal(freshObjects({...good,reusedFrom:undefined},objects).length,objects.length)
+  assert.throws(() => check(issue(sampleSize-1)),/抽查数量不足/)
+  // 新图没有旧记录，不能用旧时间。
+  assert.throws(() => check(issue(sampleSize,objects,key,new Date(Date.now()-86400001).toISOString())),/过期/)
+  assert.throws(() => check(issue(sampleSize,objects,sha('missing'))))
+  assert.throws(() => reusable(key,'am4',objects),/不能沿用/)
+  // 尺寸、像素摘要等任一项与旧记录不同，就要重新核对。
+  for (const change of [{w:known[50].w+1},{bytes:known[50].bytes+1},{rgbaSha256:sha('x')},{alpha:!known[50].alpha}]) {
+    const changed = objects.map((o,i) => i === 50 ? {...o,...change} : o)
+    assert(!reusable(key,'am5',changed).has(known[50].sha256))
+  }
 })
 
 test('目录只生成指定平台，拒绝无效筛选、空结果和未归类的芯片组', () => {

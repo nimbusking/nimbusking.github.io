@@ -17535,7 +17535,13 @@
       "brand": "Jingyue",
       "model": "B650EM AURORA",
       "notes": {},
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650emaurorab": {
@@ -17618,7 +17624,13 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650emaurorawifib": {
@@ -17701,7 +17713,13 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650esnowdream": {
@@ -17783,7 +17801,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650inightdevil": {
@@ -17862,7 +17887,10 @@
       "brand": "Jingyue",
       "model": "B650I NIGHT DEVIL",
       "notes": {},
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "vga": "X"
     }
   },
   "jingyue/b650inightdevil~v23": {
@@ -17930,7 +17958,10 @@
       "notes": {
         "cpu_support": "R8000G1、R8000G2 系列未确认"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "vga": "X"
     }
   },
   "jingyue/b650md": {
@@ -18006,7 +18037,16 @@
       "brand": "Jingyue",
       "model": "B650M-D",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin"
+      "cpu_power_connectors": "1x 8-pin",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "vga": "X"
     }
   },
   "jingyue/b650mgaming": {
@@ -18053,7 +18093,7 @@
       "actual_phases": "11",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "rear_usb_total": "6A0C",
       "hdmi": "1x HDMI",
@@ -18069,8 +18109,16 @@
       "brand": "Jingyue",
       "model": "B650M GAMING",
       "notes": {
-        "cpu_support": "R8000G1、R8000G2 系列未确认"
-      }
+        "cpu_support": "R8000G1、R8000G2 系列未确认",
+        "front_usb_c": "官网只写有 1 个 Type-C 接口，后置接口里没有，因此记为前置接针。"
+      },
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "clear_cmos": "按钮（位置未注明）",
+      "front_usb_c": "1x 速率未注明",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x"
     }
   },
   "jingyue/b650mgamingplus": {
@@ -18131,7 +18179,7 @@
       "actual_phases": "11",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "rear_usb_total": "8A0C",
       "hdmi": "1x HDMI",
@@ -18151,7 +18199,12 @@
       "model": "B650M GAMING PLUS",
       "notes": {
         "rear_usb_total": "使用锐龙 8000 系列处理器时，一个后置 USB 接口不可用"
-      }
+      },
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x"
     }
   },
   "jingyue/b650mgamingplus~v251": {
@@ -18212,7 +18265,7 @@
       "actual_phases": "11",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x1",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "rear_usb_total": "8A0C",
       "hdmi": "1x HDMI",
@@ -18232,7 +18285,12 @@
       "model": "B650M GAMING PLUS (Rev. V2.51)",
       "notes": {
         "rear_usb_total": "使用锐龙 8000 系列处理器时，一个后置 USB 接口不可用"
-      }
+      },
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "clear_cmos": "按钮（位置未注明）",
+      "pcie3_x4": "0x",
+      "pcie4_x4": "0x"
     }
   },
   "jingyue/b650mnightdevil": {
@@ -18311,7 +18369,14 @@
       "brand": "Jingyue",
       "model": "B650M Night Devil",
       "notes": {},
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650mnightdevilwifi": {
@@ -18393,7 +18458,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650mpro": {
@@ -18453,7 +18525,7 @@
       "actual_phases": "9",
       "audio_codec_dac": "Realtek ALC897",
       "dimm_slots": 2,
-      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）",
+      "pcie_layout": "PCIe 代际未注明 x16（实际带宽未注明）\nPCIe 代际未注明 x4",
       "m2_layout": "M.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
       "rear_usb_total": "8A0C",
       "hdmi": "1x HDMI",
@@ -18471,7 +18543,12 @@
       "fan_headers": "4x",
       "brand": "Jingyue",
       "model": "B650M PRO",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_5g": "6 个 USB 3.2（速率未注明）",
+      "clear_cmos": "按钮（位置未注明）",
+      "pcie3_x1": "0x",
+      "pcie4_x1": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650mprov2": {
@@ -18551,7 +18628,13 @@
       "actual_phases": "9",
       "brand": "Jingyue",
       "model": "B650M PRO V2",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_5g": "6 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650msnowdream": {
@@ -18633,7 +18716,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b650msnowdreamwifi": {
@@ -18715,7 +18805,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850inightdevilwifi": {
@@ -18800,7 +18897,15 @@
       "model": "B850I NIGHT DEVIL WIFI",
       "notes": {
         "m2_layout": "1x PCI Express x16 5.0插槽，1x OCuLink接口（连接南桥PCIE 3.0 X4）"
-      }
+      },
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "clear_cmos": "按钮（位置未注明）",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850isnowdreamwifi": {
@@ -18886,7 +18991,15 @@
       "model": "B850I SNOW DREAM WIFI",
       "notes": {
         "m2_layout": "1x PCI Express x16 5.0插槽，1x OCuLink接口（连接南桥PCIE 3.0 X4）"
-      }
+      },
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "clear_cmos": "按钮（位置未注明）",
+      "vcore_mosfet": "DrMOS",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850maurora": {
@@ -18968,7 +19081,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X",
+      "displayport": "X"
     }
   },
   "jingyue/b850maurorab": {
@@ -19050,7 +19170,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "vcore_mosfet": "DrMOS"
+      "vcore_mosfet": "DrMOS",
+      "rear_usb_a_5g": "4 个 USB 3.2（速率未注明）",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X",
+      "displayport": "X"
     }
   },
   "jingyue/b850mpro": {
@@ -19133,7 +19260,14 @@
       "vcore_mosfet": "60A SPS",
       "sources": [
         "https://jginyue.com/index/Article/show/cat_id/25/id/237"
-      ]
+      ],
+      "rear_usb_a_5g": "6 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850mpro~v111": {
@@ -19212,7 +19346,14 @@
       "actual_phases": "9",
       "brand": "Jingyue",
       "model": "B850M PRO (Rev. V1.11)",
-      "notes": {}
+      "notes": {},
+      "rear_usb_a_5g": "6 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850msnowdreamwifi": {
@@ -19294,7 +19435,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "jingyue/b850msnowdreamwifi~v112": {
@@ -19376,7 +19524,14 @@
       "notes": {
         "rear_usb_total": "官方背板另有一个 Type-C；规格 USB 数量未单列该接口，Type-C 速率未明确。"
       },
-      "cpu_power_connectors": "1x 8-pin + 1x 4-pin"
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "rear_usb_a_5g": "3 个 USB 3.2（速率未注明）",
+      "usb_19pin": "1x",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "vga": "X"
     }
   },
   "onda/b650mbver10": {

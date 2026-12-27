@@ -2505,6 +2505,9 @@
     ],
     "lga1151-000876": [
       "supermicro/c7z270pg"
+    ],
+    "lga1151-000877": [
+      "jingyue/69thgk"
     ]
   },
   "quotes": [
@@ -70423,6 +70426,14 @@
     [
       "https://www.supermicro.com/en/products/motherboard/C7Z270-PG",
       "5x 4-pin fan headers"
+    ],
+    [
+      "https://jginyue.com/index/Article/show/cat_id/24/id/175",
+      "6-9TH-GK；Intel 100系列芯片；支持第6、7、8、9代CPU；2*DDR4 DIMM；1*M.2插槽(只支持NVME)；5*SATA 3.0；1*MSATA；1*HDMI；1*VGA；Intel I219V、Intel I211AT 千兆网卡；Realtek ALC897；4*USB3.0；2*USB2.0；3组USB2.0插针；1组USB3.0插针；1*PCIE X16；1*PCIE X4；2*PCI；1*4Pin CPU风扇；2*3Pin SYS风扇；24Pin+8Pin；215 x 250 mm，M-ATX"
+    ],
+    [
+      "https://jginyue.com/public/upload/2f/d164f11d76d5467722fd3817159498.png",
+      "后置接口图可见 6 个矩形 Type-A，未见椭圆形 Type-C。"
     ]
   ],
   "proofs": {
@@ -232745,6 +232756,131 @@
       ],
       "fan_headers": [
         16978
+      ]
+    },
+    "jingyue/69thgk": {
+      "identity": [
+        16979
+      ],
+      "product_page": [
+        16979
+      ],
+      "core.cpu": [
+        16979
+      ],
+      "core.memory": [
+        16979
+      ],
+      "core.sata": [
+        16979
+      ],
+      "core.lan": [
+        16979
+      ],
+      "core.x16": [
+        16979
+      ],
+      "core.dimm": [
+        16979
+      ],
+      "core.m2": [
+        16979
+      ],
+      "core.form": [
+        16979
+      ],
+      "core.usb_a": [
+        16979
+      ],
+      "core.usb_c": {
+        "image": 16980
+      },
+      "memory_type": [
+        16979
+      ],
+      "dimm_slots": [
+        16979
+      ],
+      "form_factor": [
+        16979
+      ],
+      "sata_count": [
+        16979
+      ],
+      "m2_count": [
+        16979
+      ],
+      "pcie_x16_count": [
+        16979
+      ],
+      "rear_usb_total": [
+        16979
+      ],
+      "rear_usb_c": {
+        "image": 16980
+      },
+      "cpu_support": [
+        16979
+      ],
+      "board_size": [
+        16979
+      ],
+      "m2_layout": [
+        16979
+      ],
+      "pcie_layout": [
+        16979
+      ],
+      "pci_slots": [
+        16979
+      ],
+      "pcie2_x1": [
+        16979
+      ],
+      "pcie3_x1": [
+        16979
+      ],
+      "pcie4_x1": [
+        16979
+      ],
+      "ethernet": [
+        16979
+      ],
+      "audio_codec_dac": [
+        16979
+      ],
+      "audio_jacks": [
+        16979
+      ],
+      "cpu_power_connectors": [
+        16979
+      ],
+      "fan_headers": [
+        16979
+      ],
+      "hdmi": [
+        16979
+      ],
+      "vga": [
+        16979
+      ],
+      "displayport": [
+        16979
+      ],
+      "rear_usb_a_10g": [
+        16979
+      ],
+      "rear_usb_a_5g": [
+        16979
+      ],
+      "rear_usb_a_480m": [
+        16979
+      ],
+      "usb_19pin": [
+        16979
+      ],
+      "usb2_9pin": [
+        16979
       ]
     }
   }

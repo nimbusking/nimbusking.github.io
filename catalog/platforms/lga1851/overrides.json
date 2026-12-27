@@ -25043,6 +25043,171 @@
       "evidence": "https://www.jginyue.com/index/Article/show/cat_id/63/id/221",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000332",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 3,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/246",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000332",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": "6 个 USB 3.2（速率未注明）",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/246",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000332",
+      "key": "vga",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/246",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000333",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 3,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/227",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000333",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": "6 个 USB 3.2（速率未注明）",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/227",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000333",
+      "key": "vga",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/227",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000334",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/295",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000334",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": "4 个 USB 3.2（速率未注明）",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/295",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000334",
+      "key": "vga",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/295",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000335",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/267",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000335",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": "4 个 USB 3.2（速率未注明）",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/267",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000335",
+      "key": "vga",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/267",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000336",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/263",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000336",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": "4 个 USB 3.2（速率未注明）",
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/263",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1851-000336",
+      "key": "vga",
+      "type": "fill",
+      "before": null,
+      "after": 0,
+      "reason": "按本型号官方规格页填写。",
+      "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/64/id/263",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-27"
     }
   ]
 }

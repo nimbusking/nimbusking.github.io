@@ -76,8 +76,9 @@
     },
     "jingyue": {
       "label": "精粤",
-      "count": 18,
+      "count": 20,
       "hosts": [
+        "jginyue.com",
         "www.jginyue.com.cn"
       ]
     },

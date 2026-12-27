@@ -101,7 +101,7 @@ test('网口按最高速率筛选，可多选、可叠加、可分享', async ({
   await page.locator('[data-filter="btf-yes"]').click()
   await expect(count).toContainText(/共 [0-2] /)
   await page.goto('/motherboard/lga1151/?v=1')
-  await expect(page.locator('[data-filter^="lan-"]')).toHaveText(['10G 1', '5G 2', '千兆 774', '百兆 50', '未确认 6'])
+  await expect(page.locator('[data-filter^="lan-"]')).toHaveText(['10G 1', '5G 2', '千兆 775', '百兆 50', '未确认 6'])
 })
 
 test('PCIe 5.0 按通道筛选，切到 8000G 视图时不残留', async ({ page }) => {
