@@ -75,11 +75,11 @@ test('LGA1200 两代处理器与未确认芯片组',()=>{
 const am4 = buildData('am4')
 const boards = valid(JSON.parse(am4),'am4',true)
 const ryzen = engine(boards)
-const hits = {A:[250,140], R1000:[354,129], R2000:[451,99], R2000G:[422,132],
-  R3000:[757,34], R3000G:[592,147], R4000:[724,59], R5000:[743,45], R5000G:[652,131]}
+const hits = {A:[250,144], R1000:[354,133], R2000:[451,103], R2000G:[422,136],
+  R3000:[760,35], R3000G:[592,151], R4000:[727,60], R5000:[746,46], R5000G:[652,135]}
 
 test('AM4 九个系列按固定顺序筛选和分享，未确认单独计数',()=>{
-  assert.equal(boards.boards.length,796)
+  assert.equal(boards.boards.length,800)
   assert.equal(ryzen.displayFields.length,63)
   assert(gzipSync(am4).length <= 400000 && !ryzen.hasMedia)
   assert.deepEqual(ryzen.options.processor,Object.keys(hits))
@@ -142,7 +142,7 @@ test('100 / 200 系四代筛选、扩展支持及未确认芯片组',()=>{
 
 const pinned = {
   lga1151:'95a98e7f8e5b4d800054a3de11cc7304db0ed3deab4aa005fcf7186a3959f304',
-  am4:'45506c065005901fa906c55105987a475ce58c880b65530cdb26611e02642009',
+  am4:'7543bb5bdf27c7124fcc13cedeeb5bfad0905935bf0757d842d38eb278c18046',
   lga1200:'5e8c652f50a6b78f1e9560a145a62de9d738ff9fc5e4b92eaeec1c9221025fb1',
   'lga1151-300':'ea998a6ae91e13f7a170921eb60f99b58c0fea4cf959ed2fee21f3d2f065e031',
   lga1700:'d08b9c6b23367d4e6f796380d8dbbee9d5e2d9a42505c7240d2fc6ec92770199',

@@ -126,6 +126,14 @@
         "www.onda.cn"
       ]
     },
+    "sapphire": {
+      "label": "蓝宝石",
+      "count": 4,
+      "hosts": [
+        "media.cdn.sapphiretech.com.cn",
+        "www.sapphiretech.com"
+      ]
+    },
     "soyo": {
       "label": "梅捷",
       "count": 15,

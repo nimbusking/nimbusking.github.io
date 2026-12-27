@@ -1,5 +1,5 @@
 {
-  "sha256": "bc936fbbbc13525ac12c056fe7f005c6c9220bf6d5a8296a4960140cf7246d64",
+  "sha256": "e3db2e7d3aa61ec89666e8677c4e7ae193a212585c1b1016cf40ff373c28bce0",
   "items": [
     {
       "target": "am4-000120",
@@ -23343,6 +23343,214 @@
       "width": 800,
       "height": 800,
       "crop": "712x760+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000825",
+      "role": "board",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b550i_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/mb_b550i_aviso/b550i7d752005.ashx",
+      "reason": "官网本型号页面主板图，板上印有本型号名称。",
+      "file": "50af27b6d6cc22e9bb2973dd493024b11bc38aa119ce79c94c76f3e2c4d1f978.png",
+      "original": "50af27b6d6cc22e9bb2973dd493024b11bc38aa119ce79c94c76f3e2c4d1f978",
+      "rgba": "3fc6407c132f93742d90a695c9fee1f58fb5527de5c30161b11472a4fc4a180c",
+      "thumb": {
+        "file": "9654c0b7aa9f9a64d6fa3352.webp",
+        "w": 336,
+        "h": 320,
+        "sha256": "9654c0b7aa9f9a64d6fa3352801298ea047891f180554a71a483115d525d7b81"
+      },
+      "large": {
+        "file": "afbda36e65ee7d56e9ce6640.webp",
+        "w": 454,
+        "h": 433,
+        "sha256": "afbda36e65ee7d56e9ce6640f469809e761dd091fc49e959295ab5f2a5216fb0"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "454x433+175+23",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000825",
+      "role": "rear_io",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b550i_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/mb_b550i_aviso/b550i7d752007.ashx",
+      "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+      "file": "61eb91b723844bba6905f8ae5dec8e59e0ed8dc35ecb2085a28895fe982770b6.png",
+      "original": "61eb91b723844bba6905f8ae5dec8e59e0ed8dc35ecb2085a28895fe982770b6",
+      "rgba": "7cce24e336e83ac179705d1dbaefe99176cfec7c28852b4c9d730e15bc281e64",
+      "thumb": {
+        "file": "d76a165d58e022b8482b9747.webp",
+        "w": 360,
+        "h": 107,
+        "sha256": "d76a165d58e022b8482b97471062296121c27b56f93aea81839539c3ceb663cc"
+      },
+      "large": {
+        "file": "ddf5074a6623d59f969e5052.webp",
+        "w": 550,
+        "h": 163,
+        "sha256": "ddf5074a6623d59f969e50525d2ce2fa1dd338483c4690cf729f12f52a845a8b"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "550x163+137+162",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000826",
+      "role": "board",
+      "ref": "https://www.sapphiretech.com/en/consumer/mb_pulse_b550m",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/mb_52103_05_pulse_b550m/52103_05-pulse-b550m.ashx?v=f5522a4c64a449c0b6772c302dba4057",
+      "reason": "官网本型号图片压缩包内的主板正面图。",
+      "file": "5f2d3cc13d24f3aa1b2753da9efced1a0f09b8b04aa353ced19f0d51e2c07c38.png",
+      "original": "5f2d3cc13d24f3aa1b2753da9efced1a0f09b8b04aa353ced19f0d51e2c07c38",
+      "rgba": "733489665dc4aa7b4df9615663431991cd3b4d25f5672349c4bc11890d714fe2",
+      "thumb": {
+        "file": "a33ffcab65b8b76e41e60717.webp",
+        "w": 300,
+        "h": 320,
+        "sha256": "a33ffcab65b8b76e41e607177668dc807b15fd79dfb1f548c04dec1bdd5d11f2"
+      },
+      "large": {
+        "file": "89ef5c1085e2586980dd2f9e.webp",
+        "w": 1919,
+        "h": 2048,
+        "sha256": "89ef5c1085e2586980dd2f9e87ec36280336cd40fec88ec1f5fdecca0bd49229"
+      },
+      "width": 3840,
+      "height": 2299,
+      "crop": "1926x2055+904+123",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000826",
+      "role": "rear_io",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b550m_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52103_05_pulse_b550m_c/5.ashx?v=ed534af18e124c64ba3ad9cae2801ec5",
+      "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+      "file": "1fcc4e66b5caa14051eb04d63adea485a39b31f2a9ae1f5456647d4b0a19fa88.png",
+      "original": "1fcc4e66b5caa14051eb04d63adea485a39b31f2a9ae1f5456647d4b0a19fa88",
+      "rgba": "c0067ff1f1ea28b8b210ae73f6155fb830b5326829bea6b72156919f990f514d",
+      "thumb": {
+        "file": "fc6f75b1a7f7c6e400dd54b6.webp",
+        "w": 360,
+        "h": 86,
+        "sha256": "fc6f75b1a7f7c6e400dd54b600a93d0c7f5c740d85a468522343e7df526f2e0c"
+      },
+      "large": {
+        "file": "f787d683559a4002f3f6fa6f.webp",
+        "w": 687,
+        "h": 164,
+        "sha256": "f787d683559a4002f3f6fa6f7462d234521624ad55ab7727c618516eba86a448"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "687x164+57+168",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000827",
+      "role": "board",
+      "ref": "https://www.sapphiretech.com/en/consumer/mb_sapphire-a520m-e",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/mb_52119_04_sapphire_a520me/52119_04-sapphire-a520me-0126.ashx?v=2f3d203a401b4ccb8c40f1477cc82c1e",
+      "reason": "官网本型号图片压缩包内的主板正面图。",
+      "file": "f42dac917081a6b0365870f25e952daf712eb554facbb5643b132d3274ee91d7.png",
+      "original": "f42dac917081a6b0365870f25e952daf712eb554facbb5643b132d3274ee91d7",
+      "rgba": "9ad6d3162952c252343193380c1b30299a2f1fc1fbb0552912460b49ae5bcb62",
+      "thumb": {
+        "file": "35020ac1a48c1328a84ff9ce.webp",
+        "w": 285,
+        "h": 320,
+        "sha256": "35020ac1a48c1328a84ff9ce4948e96e3ad20cd626139e358b4e7f6d62b2f2d2"
+      },
+      "large": {
+        "file": "ca1630dbcd816a299c0876c1.webp",
+        "w": 1717,
+        "h": 1931,
+        "sha256": "ca1630dbcd816a299c0876c1d1023ebac44fd9612cb9946b26107d86db3ae263"
+      },
+      "width": 3840,
+      "height": 2298,
+      "crop": "1717x1931+1018+244",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000827",
+      "role": "rear_io",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_sapphire-e_a520m_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52119_04_sapphire_a520m_e_c/5.ashx?v=398bcc369e3a4014aa1401a136212188",
+      "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+      "file": "72391bbc5244fccd62abe02c72be417df633b113999437e36d7437e7ee431e0e.png",
+      "original": "72391bbc5244fccd62abe02c72be417df633b113999437e36d7437e7ee431e0e",
+      "rgba": "f928e5396bd8cc36ba3842ff5cfc5c08dd2537ebb72766b8ce7be6073a7b2b67",
+      "thumb": {
+        "file": "66059cc47dc5170f03f658c0.webp",
+        "w": 360,
+        "h": 90,
+        "sha256": "66059cc47dc5170f03f658c011768055ce522831d175ca74bbed481a0dd1f2d9"
+      },
+      "large": {
+        "file": "21da58a61d34405f4db91677.webp",
+        "w": 646,
+        "h": 161,
+        "sha256": "21da58a61d34405f4db91677cfdb9c99e6c72c63209ddc6dfa16d98150e55ca1"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "646x161+77+169",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000828",
+      "role": "board",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_sapphire-e_b450m_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52124_01_sapphire_b450m_e_c/1.ashx?v=8351b3a8b7054494a6b9f5867ab6ff80",
+      "reason": "官网本型号页面主板图，板上印有本型号名称。",
+      "file": "1cc2a5602ea95d76bc009a409c084a3d5e92b0673faf69d52966a8f42b0d76ef.jpeg",
+      "original": "1cc2a5602ea95d76bc009a409c084a3d5e92b0673faf69d52966a8f42b0d76ef",
+      "rgba": "34214068cc9e728f0166e68574d1557d17b757cb89225da4f1d3727d1dba2bbb",
+      "thumb": {
+        "file": "a07a89cf83e7bbc7f45d2b4b.webp",
+        "w": 302,
+        "h": 320,
+        "sha256": "a07a89cf83e7bbc7f45d2b4bae9becdb3c8e9f76a12c04656844a837df441e10"
+      },
+      "large": {
+        "file": "9d20056cab9e51d07dbf71ac.webp",
+        "w": 472,
+        "h": 500,
+        "sha256": "9d20056cab9e51d07dbf71acd8d4f13a302ebe58986512bcdd82e36fa3cc5862"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "472x500+164+0",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000828",
+      "role": "rear_io",
+      "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_sapphire-e_b450m_c",
+      "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52124_01_sapphire_b450m_e_c/4.ashx?v=2f59c85721b049a08476938836f01c87",
+      "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+      "file": "d0cd07a14c226daa00e8a2125552ab182cce32c73c73dc3c18dfeaab17338c14.jpeg",
+      "original": "d0cd07a14c226daa00e8a2125552ab182cce32c73c73dc3c18dfeaab17338c14",
+      "rgba": "a66d5927081e3a3ed6ecb2dabe99abb3cba435c4506fb216ba49c1c78ca87548",
+      "thumb": {
+        "file": "72eb80eee2ceb053e56afa2b.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "72eb80eee2ceb053e56afa2bb54d55e96097147816ac4fa8c6e29197010f8afd"
+      },
+      "large": {
+        "file": "5df683c16d6770ea84541584.webp",
+        "w": 760,
+        "h": 193,
+        "sha256": "5df683c16d6770ea84541584ab09d604e2987c360d55ec558ca898564971204b"
+      },
+      "width": 800,
+      "height": 500,
+      "crop": "760x193+20+155",
       "rotate": 0
     }
   ],

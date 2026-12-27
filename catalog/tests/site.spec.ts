@@ -853,7 +853,7 @@ for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({p
   await page.setViewportSize({width,height:960})
   const app = page.locator('#mb-catalog')
   await page.goto('/motherboard/am4/?v=1&gallery=1')
-  await expect(app).toContainText('收录 796 款')
+  await expect(app).toContainText('收录 800 款')
   await expect(app).toContainText('新处理器常需更新 BIOS')
   await entry(app,'am4')
   const expand = app.locator('.mb-collapse')
@@ -862,8 +862,8 @@ for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({p
   if (await expand.isVisible()) await expand.click()
   await expect(app.locator('[data-filter="processor-R5000"]')).toContainText('锐龙 5000')
   await app.locator('[data-filter="processor-R5000"]').click()
-  await expect(app.locator('[data-count]')).toHaveText('共 743 款')
-  await expect(app.getByLabel(/另有 45 款未确认/)).toBeVisible()
+  await expect(app.locator('[data-count]')).toHaveText('共 746 款')
+  await expect(app.getByLabel(/另有 46 款未确认/)).toBeVisible()
   for (const view of ['list','detail']) {
     if (view === 'detail') {
       await app.locator('.mb-model').first().click()
@@ -922,10 +922,10 @@ test('AM4 和 AM5 各自还原处理器筛选与本地收藏',async ({page})=>{
   const am5 = '/motherboard/am5/?v=1&cpu=raphael&processor=R5000'
   const favorite = app.locator('[aria-label^="收藏 "]').first()
   await page.goto(am4)
-  await expect(app.locator('[data-count]')).toHaveText('共 743 款')
+  await expect(app.locator('[data-count]')).toHaveText('共 746 款')
   await favorite.click()
   await page.goto(am5)
-  await expect(app.locator('[data-count]')).toContainText('共 734 ')
+  await expect(app.locator('[data-count]')).toContainText('共 744 ')
   await expect(app.getByText('★ 收藏 0')).toBeVisible()
   await favorite.click()
   await page.goto(am4)

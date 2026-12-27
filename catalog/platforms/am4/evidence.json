@@ -2407,6 +2407,18 @@
     ],
     "am4-000824": [
       "jingyue/am4titanium"
+    ],
+    "am4-000825": [
+      "sapphire/nitrob550i"
+    ],
+    "am4-000826": [
+      "sapphire/pulseb550m"
+    ],
+    "am4-000827": [
+      "sapphire/a520me"
+    ],
+    "am4-000828": [
+      "sapphire/b450me"
     ]
   },
   "quotes": [
@@ -86385,6 +86397,26 @@
     [
       "https://jginyue.com/public/upload/06/4aea0856a7ea8ee780304d3c557917.jpg",
       "后置接口可见 6 个矩形 Type-A、1 个 HDMI、VGA 与 DVI、3 个音频插孔，未见 Type-C 和 DP。"
+    ],
+    [
+      "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b550i_c",
+      "NITRO+ B550I；AMD B550；Mini-ITX 170 x 170 mm；锐龙 3000、4000G、5000；双通道 DDR4 4600；1 条 PCIe 4.0 x16；2 个 M.2 PCIe 3.0 x4/SATA；4 个 SATA；2.5G LAN；ALC1220；后置 3 个 5Gbps、2 个 10Gbps Type-A 和 1 个 Type-C；HDMI、DP；8 层 PCB；8 相供电 70A Power Stage"
+    ],
+    [
+      "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b550i_c",
+      "官方实物图可见 1 个 8 针处理器供电接口、背板 CLEAR CMOS 按钮、3 个音频插孔，未见无线天线接口。"
+    ],
+    [
+      "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b550m_c",
+      "PULSE B550M；AMD B550；M-ATX 244 x 225 mm；锐龙 3000、4000、5000；2 条 DDR4 4000；PCIe 4.0 x16、PCIe 3.0 x4；M.2 PCIe 4.0 x4 2242/2280、M.2 PCIe 3.0 x4 2280；M.2 2230 无线插槽；4 个 SATA；RTL8125BG 2.5G；ALC897；后置 2 个 USB 2.0、3 个 5Gbps Type-A、1 个 5Gbps Type-C、PS/2、HDMI、DP；8+2 相供电，每相 63A；8 针 CPU 供电；4 个风扇接口；3 个 ARGB、1 个 RGB；USB 2.0、USB 3.2 Gen 1 插针各 1 组；CLR_CMOS 跳线"
+    ],
+    [
+      "https://www.sapphiretech.com/zh-cn/consumer/mb_sapphire-e_a520m_c",
+      "SAPPHIRE A520M-E；AMD A520；M-ATX 230 x 197 mm；锐龙 3000、4000、5000；2 条 DDR4 4000+；PCIe 3.0 x16、PCIe 3.0 x1；M.2 PCIe 3.0 x4 2242/2280；4 个 SATA；RTL8111M 千兆；ALC897；后置 2 个 USB 2.0、4 个 5Gbps Type-A、PS/2、HDMI、VGA；4+2+1 相供电，每相 50A；8 针 CPU 供电；2 个风扇接口；USB 2.0、USB 3.2 Gen 1 插针各 1 组；CLR_CMOS 跳线"
+    ],
+    [
+      "https://www.sapphiretech.com/zh-cn/consumer/mb_sapphire-e_b450m_c",
+      "SAPPHIRE B450M-E；AMD B450；M-ATX 230 x 197 mm；支持 AM4 插槽处理器；2 条 DDR4；PCIe 3.0 x16、PCIe x1；M.2 PCIe 3.0 x4；4 个 SATA；千兆网卡；ALC897；后置 2 个 USB 2.0、4 个 5Gbps Type-A、PS/2、HDMI、VGA；4+2+1 相供电；8 针 CPU 供电；2 个风扇接口；USB 2.0、USB 3.2 Gen 1 插针各 1 组；CLR_CMOS 跳线"
     ]
   ],
   "proofs": {
@@ -259711,6 +259743,701 @@
       "audio_jacks": {
         "image": 20993
       }
+    },
+    "sapphire/nitrob550i": {
+      "identity": [
+        20994
+      ],
+      "product_page": [
+        20994
+      ],
+      "core.chipset": [
+        20994,
+        20995
+      ],
+      "core.cpu": [
+        20994,
+        20995
+      ],
+      "core.memory": [
+        20994,
+        20995
+      ],
+      "core.sata": [
+        20994,
+        20995
+      ],
+      "core.lan": [
+        20994,
+        20995
+      ],
+      "core.x16": [
+        20994,
+        20995
+      ],
+      "core.dimm": [
+        20994,
+        20995
+      ],
+      "core.m2": [
+        20994,
+        20995
+      ],
+      "core.form": [
+        20994,
+        20995
+      ],
+      "core.wifi": [
+        20994,
+        20995
+      ],
+      "core.usb_a": [
+        20994,
+        20995
+      ],
+      "core.usb_c": [
+        20994,
+        20995
+      ],
+      "chipset": [
+        20994,
+        20995
+      ],
+      "cpu_support": [
+        20994,
+        20995
+      ],
+      "form_factor": [
+        20994,
+        20995
+      ],
+      "board_size": [
+        20994,
+        20995
+      ],
+      "dimm_slots": [
+        20994,
+        20995
+      ],
+      "memory_type": [
+        20994,
+        20995
+      ],
+      "pcie_x16_count": [
+        20994,
+        20995
+      ],
+      "pcie_x16_generations": [
+        20994,
+        20995
+      ],
+      "pcie_x16_bandwidth": [
+        20994,
+        20995
+      ],
+      "pcie_layout": [
+        20994,
+        20995
+      ],
+      "pcie2_x1": [
+        20994,
+        20995
+      ],
+      "pcie2_x4": [
+        20994,
+        20995
+      ],
+      "pcie3_x1": [
+        20994,
+        20995
+      ],
+      "pcie3_x4": [
+        20994,
+        20995
+      ],
+      "pcie4_x1": [
+        20994,
+        20995
+      ],
+      "pcie4_x4": [
+        20994,
+        20995
+      ],
+      "pci_slots": [
+        20994,
+        20995
+      ],
+      "sata_count": [
+        20994,
+        20995
+      ],
+      "m2_count": [
+        20994,
+        20995
+      ],
+      "m2_layout": [
+        20994,
+        20995
+      ],
+      "ethernet": [
+        20994,
+        20995
+      ],
+      "wifi": [
+        20994,
+        20995
+      ],
+      "rear_usb_total": [
+        20994,
+        20995
+      ],
+      "rear_usb_c": [
+        20994,
+        20995
+      ],
+      "rear_usb_a_10g": [
+        20994,
+        20995
+      ],
+      "rear_usb_a_5g": [
+        20994,
+        20995
+      ],
+      "rear_usb_a_480m": [
+        20994,
+        20995
+      ],
+      "audio_codec_dac": [
+        20994,
+        20995
+      ],
+      "audio_jacks": [
+        20994,
+        20995
+      ],
+      "hdmi": [
+        20994,
+        20995
+      ],
+      "displayport": [
+        20994,
+        20995
+      ],
+      "vga": [
+        20994,
+        20995
+      ],
+      "cpu_power_connectors": [
+        20994,
+        20995
+      ],
+      "actual_phases": [
+        20994,
+        20995
+      ],
+      "pcb_layers": [
+        20994,
+        20995
+      ],
+      "clear_cmos": [
+        20994,
+        20995
+      ],
+      "rgb_5v": [
+        20994,
+        20995
+      ],
+      "usb_19pin": [
+        20994,
+        20995
+      ],
+      "front_usb_c": [
+        20994,
+        20995
+      ]
+    },
+    "sapphire/pulseb550m": {
+      "identity": [
+        20996
+      ],
+      "product_page": [
+        20996
+      ],
+      "core.chipset": [
+        20996
+      ],
+      "core.cpu": [
+        20996
+      ],
+      "core.memory": [
+        20996
+      ],
+      "core.sata": [
+        20996
+      ],
+      "core.lan": [
+        20996
+      ],
+      "core.x16": [
+        20996
+      ],
+      "core.dimm": [
+        20996
+      ],
+      "core.m2": [
+        20996
+      ],
+      "core.form": [
+        20996
+      ],
+      "core.wifi": [
+        20996
+      ],
+      "core.usb_a": [
+        20996
+      ],
+      "core.usb_c": [
+        20996
+      ],
+      "chipset": [
+        20996
+      ],
+      "cpu_support": [
+        20996
+      ],
+      "form_factor": [
+        20996
+      ],
+      "board_size": [
+        20996
+      ],
+      "dimm_slots": [
+        20996
+      ],
+      "memory_type": [
+        20996
+      ],
+      "pcie_x16_count": [
+        20996
+      ],
+      "pcie_x16_generations": [
+        20996
+      ],
+      "pcie_x16_bandwidth": [
+        20996
+      ],
+      "pcie_layout": [
+        20996
+      ],
+      "pcie2_x1": [
+        20996
+      ],
+      "pcie2_x4": [
+        20996
+      ],
+      "pcie3_x1": [
+        20996
+      ],
+      "pcie3_x4": [
+        20996
+      ],
+      "pcie4_x1": [
+        20996
+      ],
+      "pcie4_x4": [
+        20996
+      ],
+      "pci_slots": [
+        20996
+      ],
+      "sata_count": [
+        20996
+      ],
+      "m2_count": [
+        20996
+      ],
+      "m2_layout": [
+        20996
+      ],
+      "ethernet": [
+        20996
+      ],
+      "wifi": [
+        20996
+      ],
+      "rear_usb_total": [
+        20996
+      ],
+      "rear_usb_c": [
+        20996
+      ],
+      "rear_usb_a_10g": [
+        20996
+      ],
+      "rear_usb_a_5g": [
+        20996
+      ],
+      "rear_usb_a_480m": [
+        20996
+      ],
+      "audio_codec_dac": [
+        20996
+      ],
+      "audio_jacks": [
+        20996
+      ],
+      "hdmi": [
+        20996
+      ],
+      "displayport": [
+        20996
+      ],
+      "vga": [
+        20996
+      ],
+      "cpu_power_connectors": [
+        20996
+      ],
+      "actual_phases": [
+        20996
+      ],
+      "fan_headers": [
+        20996
+      ],
+      "rgb_5v": [
+        20996
+      ],
+      "rgb_12v": [
+        20996
+      ],
+      "usb_19pin": [
+        20996
+      ],
+      "usb2_9pin": [
+        20996
+      ],
+      "front_usb_c": [
+        20996
+      ],
+      "clear_cmos": [
+        20996
+      ]
+    },
+    "sapphire/a520me": {
+      "identity": [
+        20997
+      ],
+      "product_page": [
+        20997
+      ],
+      "core.chipset": [
+        20997
+      ],
+      "core.cpu": [
+        20997
+      ],
+      "core.memory": [
+        20997
+      ],
+      "core.sata": [
+        20997
+      ],
+      "core.lan": [
+        20997
+      ],
+      "core.x16": [
+        20997
+      ],
+      "core.dimm": [
+        20997
+      ],
+      "core.m2": [
+        20997
+      ],
+      "core.form": [
+        20997
+      ],
+      "core.wifi": [
+        20997
+      ],
+      "core.usb_a": [
+        20997
+      ],
+      "core.usb_c": [
+        20997
+      ],
+      "chipset": [
+        20997
+      ],
+      "cpu_support": [
+        20997
+      ],
+      "form_factor": [
+        20997
+      ],
+      "board_size": [
+        20997
+      ],
+      "dimm_slots": [
+        20997
+      ],
+      "memory_type": [
+        20997
+      ],
+      "pcie_x16_count": [
+        20997
+      ],
+      "pcie_x16_generations": [
+        20997
+      ],
+      "pcie_x16_bandwidth": [
+        20997
+      ],
+      "pcie_layout": [
+        20997
+      ],
+      "pcie2_x1": [
+        20997
+      ],
+      "pcie2_x4": [
+        20997
+      ],
+      "pcie3_x1": [
+        20997
+      ],
+      "pcie3_x4": [
+        20997
+      ],
+      "pcie4_x1": [
+        20997
+      ],
+      "pcie4_x4": [
+        20997
+      ],
+      "pci_slots": [
+        20997
+      ],
+      "sata_count": [
+        20997
+      ],
+      "m2_count": [
+        20997
+      ],
+      "m2_layout": [
+        20997
+      ],
+      "ethernet": [
+        20997
+      ],
+      "wifi": [
+        20997
+      ],
+      "rear_usb_total": [
+        20997
+      ],
+      "rear_usb_c": [
+        20997
+      ],
+      "rear_usb_a_10g": [
+        20997
+      ],
+      "rear_usb_a_5g": [
+        20997
+      ],
+      "rear_usb_a_480m": [
+        20997
+      ],
+      "audio_codec_dac": [
+        20997
+      ],
+      "audio_jacks": [
+        20997
+      ],
+      "hdmi": [
+        20997
+      ],
+      "displayport": [
+        20997
+      ],
+      "vga": [
+        20997
+      ],
+      "cpu_power_connectors": [
+        20997
+      ],
+      "actual_phases": [
+        20997
+      ],
+      "fan_headers": [
+        20997
+      ],
+      "usb_19pin": [
+        20997
+      ],
+      "usb2_9pin": [
+        20997
+      ],
+      "front_usb_c": [
+        20997
+      ],
+      "clear_cmos": [
+        20997
+      ]
+    },
+    "sapphire/b450me": {
+      "identity": [
+        20998
+      ],
+      "product_page": [
+        20998
+      ],
+      "core.chipset": [
+        20998
+      ],
+      "core.cpu": [
+        20998
+      ],
+      "core.memory": [
+        20998
+      ],
+      "core.sata": [
+        20998
+      ],
+      "core.lan": [
+        20998
+      ],
+      "core.x16": [
+        20998
+      ],
+      "core.dimm": [
+        20998
+      ],
+      "core.m2": [
+        20998
+      ],
+      "core.form": [
+        20998
+      ],
+      "core.wifi": [
+        20998
+      ],
+      "core.usb_a": [
+        20998
+      ],
+      "core.usb_c": [
+        20998
+      ],
+      "chipset": [
+        20998
+      ],
+      "cpu_support": [
+        20998
+      ],
+      "form_factor": [
+        20998
+      ],
+      "board_size": [
+        20998
+      ],
+      "dimm_slots": [
+        20998
+      ],
+      "memory_type": [
+        20998
+      ],
+      "pcie_x16_count": [
+        20998
+      ],
+      "pcie_x16_generations": [
+        20998
+      ],
+      "pcie_x16_bandwidth": [
+        20998
+      ],
+      "pcie_layout": [
+        20998
+      ],
+      "pcie2_x4": [
+        20998
+      ],
+      "pcie3_x4": [
+        20998
+      ],
+      "pcie4_x1": [
+        20998
+      ],
+      "pcie4_x4": [
+        20998
+      ],
+      "pci_slots": [
+        20998
+      ],
+      "sata_count": [
+        20998
+      ],
+      "m2_count": [
+        20998
+      ],
+      "m2_layout": [
+        20998
+      ],
+      "ethernet": [
+        20998
+      ],
+      "wifi": [
+        20998
+      ],
+      "rear_usb_total": [
+        20998
+      ],
+      "rear_usb_c": [
+        20998
+      ],
+      "rear_usb_a_10g": [
+        20998
+      ],
+      "rear_usb_a_5g": [
+        20998
+      ],
+      "rear_usb_a_480m": [
+        20998
+      ],
+      "audio_codec_dac": [
+        20998
+      ],
+      "audio_jacks": [
+        20998
+      ],
+      "hdmi": [
+        20998
+      ],
+      "displayport": [
+        20998
+      ],
+      "vga": [
+        20998
+      ],
+      "cpu_power_connectors": [
+        20998
+      ],
+      "actual_phases": [
+        20998
+      ],
+      "fan_headers": [
+        20998
+      ],
+      "usb_19pin": [
+        20998
+      ],
+      "usb2_9pin": [
+        20998
+      ],
+      "front_usb_c": [
+        20998
+      ],
+      "clear_cmos": [
+        20998
+      ]
     }
   }
 }

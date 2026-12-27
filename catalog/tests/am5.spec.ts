@@ -57,7 +57,7 @@ test('AM5 首访、切换与历史导航只加载一份数据，普通列表不�
   await expect(page.getByRole('heading', {name:'选择你的 CPU'})).toBeVisible()
   await expect(page.locator('[data-count]')).toHaveCount(0)
   await cpu(page, 'raphael').click()
-  await count(page, 734)
+  await count(page, 744)
   await filter(page,'chipset-X870E').click()
   await count(page, 68)
   await cpu(page,'phoenix1').click()
@@ -91,7 +91,7 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
   test('AM5 组合筛选、别名、计数与时延 ' + name, async ({ page }) => {
     const first = name === 'raphael'
     await start(page,name)
-    await count(page,first ? 734 : 676)
+    await count(page,first ? 744 : 685)
     await expect(page.locator('#mb-catalog')).not.toContainText('停更')
     const p95 = await page.evaluate(async () => {
       const times: number[] = []
@@ -113,7 +113,7 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
       input.dispatchEvent(new InputEvent('input', { isComposing: true }))
     })
     await page.waitForTimeout(200)
-    await count(page, first ? 734 : 676)
+    await count(page, first ? 744 : 685)
     await q.dispatchEvent('compositionend')
     await q.fill('华硕 B650')
     await expect(page.locator('[data-row]').first()).toContainText('华硕')
@@ -122,8 +122,8 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
     await expect(page.getByText('导出 CSV')).toBeDisabled()
     await page.locator('.mb-empty button').click()
     for (const [key, n] of [
-      ['chipset-B650', first ? 212 : 188], ['form-matx', first ? 151 : 133],
-      ['slots-4', first ? 72 : 67], ['brand-asus', 13],
+      ['chipset-B650', first ? 219 : 194], ['form-matx', first ? 155 : 137],
+      ['slots-4', first ? 75 : 70], ['brand-asus', 13],
     ] as const) {
       await expect(filter(page,key).locator('small')).toHaveText(String(n))
       await filter(page,key).click()
@@ -190,15 +190,15 @@ test('AM5 无法确定 CPU、非法 ID、过期与超页分享', async ({ page }
     await expect(page.locator('.mb-hint')).toContainText('重新选择')
   }
   await start(page,'phoenix2','&rev=old&view=compare&ids=am5-000245&ids=am5-000245&ids=am5-000001&page=99999')
-  await count(page,676)
+  await count(page,685)
   await expect(page.locator('.mb-hint')).toContainText('数据已更新')
   await expect(page.locator('.mb-hint')).toContainText('已忽略')
-  await expect(page.getByLabel('页码')).toHaveValue('34')
-  await expect(page.locator('[data-row]')).toHaveCount(16)
+  await expect(page.getByLabel('页码')).toHaveValue('35')
+  await expect(page.locator('[data-row]')).toHaveCount(5)
   await expect(page.locator('.mb-picks')).toHaveCount(0)
   await page.evaluate(key => localStorage.setItem(key,'["am5-000246","am5-000247"]'),prefix+'phoenix2:selection')
   await start(page,'phoenix2','&view=compare&ids=am5-000245&ids=am5-000001')
-  await count(page,676)
+  await count(page,685)
   await expect(page.locator('.mb-picks button')).toHaveCount(2)
   await expect(row(page,12).getByText('对比',{exact:true})).toBeVisible()
   for (const n of [13,14]) await expect(row(page,n).getByText('已选',{exact:true})).toBeVisible()
@@ -247,7 +247,7 @@ for (const blocked of [false,true]) {
     await cpu(page,'raphael').click()
     await expect(page.getByText('★ 收藏 1')).toBeVisible()
     await expect(page.locator('.mb-picks button')).toHaveCount(1)
-    await count(page,734)
+    await count(page,744)
     await page.getByText('数据与本机设置').click()
     await page.getByText('清除当前视图的收藏、选择与偏好').click()
     await expect(page.getByText('★ 收藏 0')).toBeVisible()
@@ -260,17 +260,17 @@ for (const blocked of [false,true]) {
 
 test('AM5 Phoenix 2 导出与当前列、全量顺序和版本一致', async ({ page }) => {
   await start(page,'phoenix2','&chipset=B650&sort=model&dir=desc&page=2&cols=model,wifi,product_page')
-  await count(page,188)
+  await count(page,194)
   await expect(page.getByLabel('页码')).toHaveValue('2')
   const model = await page.locator('[data-row] .mb-model').first().textContent()
   const download = page.waitForEvent('download')
   await page.getByText('导出 CSV').click()
   const file = await download
-  expect(file.suggestedFilename()).toBe('am5-phoenix2-188.csv')
+  expect(file.suggestedFilename()).toBe('am5-phoenix2-194.csv')
   const rows: string[][] = JSON.parse(execFileSync('python3', ['-c',
     'import csv,sys,json; print(json.dumps(list(csv.reader(open(sys.argv[1],encoding="utf-8-sig",newline="")))))',
     await file.path()],{encoding:'utf8'}))
-  expect(rows).toHaveLength(189)
+  expect(rows).toHaveLength(195)
   expect(rows[0].slice(0,5)).toEqual(['CPU 视图','原表版本','原行号','品牌','主板型号'])
   expect(rows[21][4]).toContain(model!)
   expect(rows.slice(1).every(r => r[0]==='Phoenix 2' && (r[2]?r[1]==='2024-03-08':r[1]==='厂商资料补录 2026-12-26') && r.length===7)).toBe(true)
@@ -301,7 +301,7 @@ test('AM5 无图模式忽略画廊要求，禁用脚本可返回目录', async (
   page.on('request', r => { if (r.url().includes(folder + 'images/') || r.url().startsWith(remote)) requests.push(r.url()) })
   await fixture(page, d => { for (const b of d.boards) delete b.media; d.schemaVersion = 1 })
   await start(page,'phoenix1','&gallery=1')
-  await count(page,676)
+  await count(page,685)
   await expect(page.locator('#mb-gallery-mode')).toHaveCount(0)
   expect(requests).toEqual([])
   const other = await browser.newPage({ javaScriptEnabled:false })
@@ -328,7 +328,7 @@ test('AM5 超时可以重试，不破坏本机记录', async ({ page }) => {
     await page.clock.fastForward(20001)
     await expect(page.locator('#mb-catalog')).toContainText('加载失败')
     await page.locator('#mb-catalog button').click()
-    await count(page,734)
+    await count(page,744)
     await expect(page.getByText('★ 收藏 1')).toBeVisible()
   } finally {
     release()
@@ -343,7 +343,7 @@ for (const width of [360,768,1440]) {
     await expect(page.locator('.mb-cpu-start button')).toHaveCount(3)
     expect(await fit()).toBe(true)
     await cpu(page,'phoenix1').click()
-    await count(page,676)
+    await count(page,685)
     for (const colorScheme of ['dark','light'] as const) {
       await page.emulateMedia({ colorScheme })
       await page.waitForTimeout(600)
@@ -355,7 +355,7 @@ for (const width of [360,768,1440]) {
     await expect(page.locator('[data-row]').filter({ hasText:'待确认' })).toHaveCount(0)
     await expect(page.locator('[data-filter^=review-]')).toHaveCount(0)
     await filter(page,'chipset-B650').click()
-    await count(page,188)
+    await count(page,194)
     await page.getByLabel('每页').selectOption('50')
     await expect(page.locator('[data-row]')).toHaveCount(50)
     await row(page,52).locator('.mb-model').click()
@@ -403,7 +403,7 @@ test('AM5 画廊懒加载、主动放大、异常回退与键盘导航', async (
   await clipboard(page)
   const { requests, board, rear_io, full, ports } = await gallery(page)
   await start(page,'raphael','&size=100')
-  await count(page,734)
+  await count(page,744)
   expect(requests).toEqual([])
   await page.locator('#mb-gallery-mode').click()
   await expect(page.locator('.mb-card')).toHaveCount(100)

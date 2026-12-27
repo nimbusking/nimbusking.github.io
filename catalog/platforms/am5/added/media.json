@@ -29800,5 +29800,526 @@
     "height": 584,
     "crop": "1915x584+0+0",
     "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b850awifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b850a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52123_03_nitro_b850a_wifi_c/1.ashx?v=7135b89639124376baacfce9286ea851",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "74e2acf8063a3b423b9715f5974c1fcc184f20ef6b3aeb8dd72047382fd1edf3.png",
+    "original": "74e2acf8063a3b423b9715f5974c1fcc184f20ef6b3aeb8dd72047382fd1edf3",
+    "rgba": "c6dcab35bca09f5f4cbeb676147dff14cdeb4aeb8d00d8760447e0134666a014",
+    "thumb": {
+      "file": "c1be2d18f2618329586374c2.webp",
+      "w": 264,
+      "h": 320,
+      "sha256": "c1be2d18f2618329586374c2db3e31ff17695e01c41ef5ff0e837b545704bf9e"
+    },
+    "large": {
+      "file": "b6e53b890805869f67c555b5.webp",
+      "w": 412,
+      "h": 500,
+      "sha256": "b6e53b890805869f67c555b55629e4634a7b1dc4fd87f0c66651076f9517f5a9"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "412x500+194+0",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b850awifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b850a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52123_03_nitro_b850a_wifi_c/6.ashx?v=d3ef1e7298cc48b3b94de026555d219e",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "40814f718ea6f3097381e16fca5f6281dee5633d957de409f72ce0631de0cf7c.png",
+    "original": "40814f718ea6f3097381e16fca5f6281dee5633d957de409f72ce0631de0cf7c",
+    "rgba": "bbba49bc088dddb1b62c53809b5280ee1788697b4582d4d5f99e1fa2b7415832",
+    "thumb": {
+      "file": "b3cc4860d80475e95c488809.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "b3cc4860d80475e95c4888092a981f1342cc3f203a6aa70f818b7474110dfd53"
+    },
+    "large": {
+      "file": "3f19b1ac2e0aabfe7e42074c.webp",
+      "w": 762,
+      "h": 232,
+      "sha256": "3f19b1ac2e0aabfe7e42074c2ff894c79914c6ed72f2e44d0bddd6474c850ca3"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "762x232+19+134",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pureb850awifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b850a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52123_11_pure_b850a_wifi_c/2.ashx?v=616b347f603a44f890c7de3a70dd6dfe",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "2049073d90346f75a241ce24408f44e227e84428bfb9dc97cba8c9d639b42c64.png",
+    "original": "2049073d90346f75a241ce24408f44e227e84428bfb9dc97cba8c9d639b42c64",
+    "rgba": "6c6dc094721035f35cc5248f521488b119342bda73ab63d85b1035a8bdc5335c",
+    "thumb": {
+      "file": "3ec67aeadf697353e1c28f69.webp",
+      "w": 270,
+      "h": 320,
+      "sha256": "3ec67aeadf697353e1c28f69c83e761b65c5fd4cfd0d7f74b4ad88498f090099"
+    },
+    "large": {
+      "file": "63063cb6b54abdd65b8809d0.webp",
+      "w": 422,
+      "h": 500,
+      "sha256": "63063cb6b54abdd65b8809d0dbf0448fcaf8ad8053a95a6d40c04cd1a863756b"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "422x500+192+0",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pureb850awifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b850a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52123_11_pure_b850a_wifi_c/4.ashx?v=9b3d0ca2e3824d71ad3ace35d4be926c",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "ce85639b42e1e9d74522ba32c3f1043e569bd2de45aa1dc05cb9224bb5730575.png",
+    "original": "ce85639b42e1e9d74522ba32c3f1043e569bd2de45aa1dc05cb9224bb5730575",
+    "rgba": "d73e0c355f60e1fea4b6167894ac26b5c6786124a69b765f8b0def75e65088d9",
+    "thumb": {
+      "file": "c3ba5daffaf48276343b26ab.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "c3ba5daffaf48276343b26abc541e9d82d026e9c340006a361d96387589c7897"
+    },
+    "large": {
+      "file": "de5616a33fa48fe4be9513bf.webp",
+      "w": 568,
+      "h": 174,
+      "sha256": "de5616a33fa48fe4be9513bfa81d54e2e3630f468de48b3522440396e76d4731"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "568x174+116+167",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b650awifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_09_nitro_b650a_wifi_c/1.ashx?v=af2714ffdb3146f5b9303067513e0d7e",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "d8ac17ea4d3c2f0f523c016e10ab2009f0a041a6810dd07af4c75b82935cbf73.png",
+    "original": "d8ac17ea4d3c2f0f523c016e10ab2009f0a041a6810dd07af4c75b82935cbf73",
+    "rgba": "acae26db2c4456138b3fa867f6db98b2eaa6a6ad27103dfb3d872eddb0be8c81",
+    "thumb": {
+      "file": "0352b507cb0d460054178af1.webp",
+      "w": 270,
+      "h": 320,
+      "sha256": "0352b507cb0d460054178af137befed75fb6fcd936fba101ab309b8c376beaca"
+    },
+    "large": {
+      "file": "55d81bdd36eec68cc6ba7e7c.webp",
+      "w": 422,
+      "h": 500,
+      "sha256": "55d81bdd36eec68cc6ba7e7ce00aab8601ad9745012868a8736216900ddd3233"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "422x500+189+0",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b650awifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_09_nitro_b650a_wifi_c/yemian.ashx?v=d5eb6c88fd8e47a98a4ca168d47d85ac",
+    "reason": "裁自官网本型号介绍长图的“连接功能”部分，接口数量与规格表一致。",
+    "file": "2577ba03973b0b8c5a53015b7014c90ed76216540eea2edceb71b40705c8b87d.png",
+    "original": "2577ba03973b0b8c5a53015b7014c90ed76216540eea2edceb71b40705c8b87d",
+    "rgba": "158415be0806c52f739c239ad226c461b4628aef8269450fa59a242ae8bc64f7",
+    "thumb": {
+      "file": "f8639c2b978913a89bb93134.webp",
+      "w": 360,
+      "h": 126,
+      "sha256": "f8639c2b978913a89bb931342bc17980e11e24d1e8263b4a95d43576ed05dc2c"
+    },
+    "large": {
+      "file": "9fce2b3a23fb647e32d4b27e.webp",
+      "w": 544,
+      "h": 191,
+      "sha256": "9fce2b3a23fb647e32d4b27e9ff6e7e41ad70329a030c87e5b9295a214f2f7c3"
+    },
+    "width": 191,
+    "height": 544,
+    "crop": "191x544+0+0",
+    "rotate": -90
+  },
+  {
+    "target": "sapphire/nitro+b650mwifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650m-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_05_nitro_b650m_wifi_c/1.ashx?v=08ad32b20fa344c29518dba9c264c7e9",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "a362dd09cadd8fd2cb69de8babaff770f03be029e4198c3f8d5e4187ad97720c.jpeg",
+    "original": "a362dd09cadd8fd2cb69de8babaff770f03be029e4198c3f8d5e4187ad97720c",
+    "rgba": "82634cfe298fca974b8b35756041fab8fc75899876452df5906fad616c88a737",
+    "thumb": {
+      "file": "a9b3d6fa6371e3cf2cd6e192.webp",
+      "w": 335,
+      "h": 320,
+      "sha256": "a9b3d6fa6371e3cf2cd6e1921c241658262efb1ceb08f952e474faa5276fb3df"
+    },
+    "large": {
+      "file": "232e9a4244bbb59b022f14b0.webp",
+      "w": 520,
+      "h": 496,
+      "sha256": "232e9a4244bbb59b022f14b0be10e1521159d26c43e30e7cdfd2158cdf06d1d5"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "520x496+140+4",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b650mwifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650m-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_05_nitro_b650m_wifi_c/5.ashx?v=a7a2ae26147d47429a04dbdea5af9b58",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "52078c45122fc2093380eb0beacafe3a99322353d124880d9ca8fe3a7b36a882.jpeg",
+    "original": "52078c45122fc2093380eb0beacafe3a99322353d124880d9ca8fe3a7b36a882",
+    "rgba": "c0a1961a2e8460d86fe283382c60b8f9457cb4791e9d7046d8ce256bfd77a1c4",
+    "thumb": {
+      "file": "6cda45775add012c75eb1f39.webp",
+      "w": 360,
+      "h": 121,
+      "sha256": "6cda45775add012c75eb1f395629fe4c6472848472196bf2b892706a27a15caa"
+    },
+    "large": {
+      "file": "d8d7ab3a4a8ebb71ad27306c.webp",
+      "w": 500,
+      "h": 168,
+      "sha256": "d8d7ab3a4a8ebb71ad27306c3208aad451ee728fdbf4b54ee2721ce23587940f"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "168x500+316+0",
+    "rotate": -90
+  },
+  {
+    "target": "sapphire/pureb650mwifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b650m-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_07_pure_b650m_wifi_c/1.ashx?v=ec69e405b2bd4905a0e60ba1323220b4",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "640d4f8d0d9fa75704dffbf6f87f3d5f33a21b1fd654b8287fdeba79323b1962.png",
+    "original": "640d4f8d0d9fa75704dffbf6f87f3d5f33a21b1fd654b8287fdeba79323b1962",
+    "rgba": "7209a2a28e637eac5d290f44b3c4ce1ae891ca9e5b87c5497414ba66d2ffb4cc",
+    "thumb": {
+      "file": "cfb24bf5669faf1f9cbc7a0b.webp",
+      "w": 339,
+      "h": 320,
+      "sha256": "cfb24bf5669faf1f9cbc7a0bd2e531f14a88a5827bff4503ff580a395e677edc"
+    },
+    "large": {
+      "file": "119c033fe1408f7d887df2a1.webp",
+      "w": 530,
+      "h": 500,
+      "sha256": "119c033fe1408f7d887df2a15378b23414f6dabcd1bebf575aa475d9426e9f73"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "530x500+135+0",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pureb650mwifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b650m-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_07_pure_b650m_wifi_c/6.ashx?v=18a7b8e84dad4741bf353d8c9baf135a",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "515a0db02f5bdb76e04821a853504e51761dbcfac76b6a13dc5b03c38adacd22.png",
+    "original": "515a0db02f5bdb76e04821a853504e51761dbcfac76b6a13dc5b03c38adacd22",
+    "rgba": "9dce92184c47b591b3bbcf1d720bd80245951cb5561cd2355d88e204c8a178c8",
+    "thumb": {
+      "file": "f3e0776f28880648dd6b1175.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "f3e0776f28880648dd6b1175ba29a03ddc2626575f66faf28d71f06774f4806a"
+    },
+    "large": {
+      "file": "70947fb560e4eeb8d44c4d34.webp",
+      "w": 561,
+      "h": 173,
+      "sha256": "70947fb560e4eeb8d44c4d3478ca0822da6d374904b0bc7359bb3421425014d3"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "561x173+119+154",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b650iwifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/mb_b650i_aviso/b6503.ashx?v=c3a91fdaa48e451db7d81f1ec29d2b6b",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "5032969798171f277a6d79daa8cc55507e07ea487ce9f65ccfccf6901d5ce3e1.png",
+    "original": "5032969798171f277a6d79daa8cc55507e07ea487ce9f65ccfccf6901d5ce3e1",
+    "rgba": "18b6611f5686d758acd86d8171a8e5cb8db17c5645544d133c1bffad16fd5ca5",
+    "thumb": {
+      "file": "bece0a36a095e3469fe69f07.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "bece0a36a095e3469fe69f079c740877bee056a8e7fabc66f3a8becc07ee1ced"
+    },
+    "large": {
+      "file": "f570283ab31553b7e5c5b9bf.webp",
+      "w": 450,
+      "h": 441,
+      "sha256": "f570283ab31553b7e5c5b9bfe133e18518aab82dbc54ff462be1dd2142186678"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "450x441+188+29",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/nitro+b650iwifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/mb_b650i_aviso/b6505.ashx?v=018c6193ce324eae8b4963f41b168f2c",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "fc9e206cb578e9c793b618fa8eb4622529d3e5e2c3a3a1b34076c225657ff84a.png",
+    "original": "fc9e206cb578e9c793b618fa8eb4622529d3e5e2c3a3a1b34076c225657ff84a",
+    "caption": "官网没有接口正面图，这是斜视图。",
+    "rgba": "c20168844c0ae360ac5f27c7fca1c99e575c7c50a0d55d9e25ba97338f7dff75",
+    "thumb": {
+      "file": "22763bdceb5727798b9ae4d0.webp",
+      "w": 360,
+      "h": 171,
+      "sha256": "22763bdceb5727798b9ae4d043c7bbbdc8cf00ff60d0c10f820940c61376ffd9"
+    },
+    "large": {
+      "file": "6d8fd6de40aff507c34ed9a1.webp",
+      "w": 687,
+      "h": 326,
+      "sha256": "6d8fd6de40aff507c34ed9a1acc29525c2e36127d94e18474018f0a44830c4ba"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "687x326+40+96",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulseb650awifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_10_pulse_b650a_wifi_c/1.ashx?v=6a29e8676a014c948c0c5b217fd637ff",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "d507201272cc9269d0fcc718aed113c760c69519eb2125ef03af8c86961da58a.png",
+    "original": "d507201272cc9269d0fcc718aed113c760c69519eb2125ef03af8c86961da58a",
+    "rgba": "cdad0346fd087284e7a90cb89d9a70eab30d2d25a2c7b1a3f03f186a5b4b0c41",
+    "thumb": {
+      "file": "af7232d501ed835d3fb5106c.webp",
+      "w": 270,
+      "h": 320,
+      "sha256": "af7232d501ed835d3fb5106c65f94bbc30b44ef65d575c37d2b5001defd88cb3"
+    },
+    "large": {
+      "file": "63d7f5bf261851f1395ada9c.webp",
+      "w": 404,
+      "h": 478,
+      "sha256": "63d7f5bf261851f1395ada9c50279827b4a86f0b2cb82bd4c67cd3eccf5ef747"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "404x478+198+11",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulseb650awifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650a-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_10_pulse_b650a_wifi_c/b650a-pulse.ashx?v=8f64e8aa35eb480a988f5b9f70e47dd8",
+    "reason": "裁自官网本型号介绍长图的“连接功能”部分，接口数量与规格表一致。",
+    "file": "9e6d0972d66a75424d1936fb36743f0102cc3c0b7f3fab1ddd13f73e92133eed.png",
+    "original": "9e6d0972d66a75424d1936fb36743f0102cc3c0b7f3fab1ddd13f73e92133eed",
+    "rgba": "310a22246bb01506c9cc97d43b8838111c7ace9e8cea8c4960f381ef6505be71",
+    "thumb": {
+      "file": "81e47baaef1f7ead0673ce0a.webp",
+      "w": 360,
+      "h": 126,
+      "sha256": "81e47baaef1f7ead0673ce0aa7400770e5a98131e510bdf9fea2ad017b298346"
+    },
+    "large": {
+      "file": "a73b939db4776e17918f81f7.webp",
+      "w": 570,
+      "h": 199,
+      "sha256": "a73b939db4776e17918f81f732de41e6cae0a23d7253803726db6bce747af5b9"
+    },
+    "width": 199,
+    "height": 570,
+    "crop": "199x570+0+0",
+    "rotate": -90
+  },
+  {
+    "target": "sapphire/pulseb650mpwifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650mp-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_08_pulse_b650mp_wifi_c/1.ashx?v=c1b30640a9c74a49aa5349c756e456b7",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "4ec082f60c65d23ca7091611ae590df8e3eef8e992d6ba957f1c0e0fd3d008f9.png",
+    "original": "4ec082f60c65d23ca7091611ae590df8e3eef8e992d6ba957f1c0e0fd3d008f9",
+    "rgba": "d7ce7ccc64d5fd2566a5acd195b43bc521d2ae7237bbf780e75c70ddddbbf433",
+    "thumb": {
+      "file": "88d4e2fc4799ac9f522bc9e2.webp",
+      "w": 336,
+      "h": 320,
+      "sha256": "88d4e2fc4799ac9f522bc9e229c888974f1eb1cacfa6acf4502045893f82ff0a"
+    },
+    "large": {
+      "file": "415a808fa973d1d805d3e91f.webp",
+      "w": 504,
+      "h": 480,
+      "sha256": "415a808fa973d1d805d3e91fcfb663a81b4fc43fc29c1695d83e6cb82897b9f5"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "504x480+148+10",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulseb650mpwifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650mp-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52112_08_pulse_b650mp_wifi_c/5.ashx?v=0ef08a933f204700bfb6fa3fa8ea4a5a",
+    "reason": "官网本型号页面后置接口图，接口数量与规格表一致。",
+    "file": "1544c604926c2a7999593a57399a9410378ed6b970e1cba56fbc4f7503824639.png",
+    "original": "1544c604926c2a7999593a57399a9410378ed6b970e1cba56fbc4f7503824639",
+    "rgba": "9bc149fc7d888d03270497734b12b3dbc41f2999b9098a18243ebb74172ff27e",
+    "thumb": {
+      "file": "9a3ff5c83595a4861a048c3b.webp",
+      "w": 360,
+      "h": 112,
+      "sha256": "9a3ff5c83595a4861a048c3b42d9fb7230e0e9fa6fcb097936e5166e28788080"
+    },
+    "large": {
+      "file": "27fe4b1cff4fe409808b6654.webp",
+      "w": 660,
+      "h": 206,
+      "sha256": "27fe4b1cff4fe409808b66545b62b2a7d4fb2a9de7b1cdd5e2e1bf7fefb44613"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "660x206+70+147",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulseb650m",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650m_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/components/pulse_b650m-_c/800500-_1.ashx?v=03967b295bb84a25b28f9f72a4eba311",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "8392080e666601debb624391695b7242a9d7a07daf033b8b0b548315948da10c.png",
+    "original": "8392080e666601debb624391695b7242a9d7a07daf033b8b0b548315948da10c",
+    "rgba": "ccf7c1cec5493fb6b11c77f71ad87851f750af386c826a58a5ffa6ec01a4ea6a",
+    "thumb": {
+      "file": "14a252f7d5fa485672efe5c3.webp",
+      "w": 317,
+      "h": 320,
+      "sha256": "14a252f7d5fa485672efe5c3f13807d8d5e7655fc3d3568ccc86e812d052faba"
+    },
+    "large": {
+      "file": "7b4d82640c6fa2d1bd035d53.webp",
+      "w": 496,
+      "h": 500,
+      "sha256": "7b4d82640c6fa2d1bd035d53f585ef0a2511df6691be3a4fe18f6639205fe46f"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "496x500+152+0",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulseb650m",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650m_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/mgi9/pulse-b650m-yemian.ashx?v=185fe44bad2f44898f487f0a3e031596",
+    "reason": "裁自官网本型号介绍长图的“连接功能”部分，接口数量与规格表一致。",
+    "file": "496c1a0f2a218ab4001736c9c146857b52b44334aa67d43e529f6e4f27a9c65c.png",
+    "original": "496c1a0f2a218ab4001736c9c146857b52b44334aa67d43e529f6e4f27a9c65c",
+    "rgba": "ca8d0fa95c8fc02804958c20dcbb0a65a905070548f3c9447af4d57a8a568339",
+    "thumb": {
+      "file": "82f399498275c5aff0789f27.webp",
+      "w": 360,
+      "h": 126,
+      "sha256": "82f399498275c5aff0789f2784ce46c91ce24a4ff6c7c2ad741c06e622768dd9"
+    },
+    "large": {
+      "file": "7ac3981e71c8b923ea24d291.webp",
+      "w": 570,
+      "h": 199,
+      "sha256": "7ac3981e71c8b923ea24d2919dfa2c1ad78227ddece4e5c1ffa6f13628afdfeb"
+    },
+    "width": 199,
+    "height": 570,
+    "crop": "199x570+0+0",
+    "rotate": -90
+  },
+  {
+    "target": "sapphire/pulsea620amwifi",
+    "role": "board",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_a620am-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52118_02_pulse_a620am_wifi/2.ashx?v=5b63b7d825d645edad164f414c6cc56c",
+    "reason": "官网本型号页面主板图，板上印有本型号名称。",
+    "file": "dd6317ccc8b8456485f12da1f9ad9212c513aed4163e5db72a763d932d68f883.png",
+    "original": "dd6317ccc8b8456485f12da1f9ad9212c513aed4163e5db72a763d932d68f883",
+    "rgba": "638d4c12a98da9531a05a2977a524c16eebaee2f300ee4780439a4dd5257eede",
+    "thumb": {
+      "file": "6810093791d3b0b8a7898da3.webp",
+      "w": 334,
+      "h": 320,
+      "sha256": "6810093791d3b0b8a7898da3be0d4c168241a6e1d6751f9fb1a50bbf7db36ee4"
+    },
+    "large": {
+      "file": "51c9ba54065a02c0333d9ac0.webp",
+      "w": 508,
+      "h": 487,
+      "sha256": "51c9ba54065a02c0333d9ac0c08bd64e59e7c36312e40540b94d97d34f9f909a"
+    },
+    "width": 800,
+    "height": 500,
+    "crop": "508x487+146+7",
+    "rotate": 0
+  },
+  {
+    "target": "sapphire/pulsea620amwifi",
+    "role": "rear_io",
+    "ref": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_a620am-wifi_c",
+    "evidence": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/52118_02_pulse_a620am_wifi/a620am-yemian.ashx?v=909e25ae56974c31b14eb785e796d4a7",
+    "reason": "裁自官网本型号介绍长图的“连接功能”部分，接口数量与规格表一致。",
+    "file": "9580fcd4d3d21b8afaaf5ffa5f637bfa9af2162d2da8fd1d935fb523f0797bdc.png",
+    "original": "9580fcd4d3d21b8afaaf5ffa5f637bfa9af2162d2da8fd1d935fb523f0797bdc",
+    "rgba": "eb4ac3b85b8320239cf0e5ffd37b49686614c76b39eee41056b438d10e4f3d86",
+    "thumb": {
+      "file": "5dd9617ebf0c77030b055c56.webp",
+      "w": 360,
+      "h": 126,
+      "sha256": "5dd9617ebf0c77030b055c561f922d64c1f75e73892379858ee2df4bc28da89e"
+    },
+    "large": {
+      "file": "005ef1c408996761473141db.webp",
+      "w": 570,
+      "h": 199,
+      "sha256": "005ef1c408996761473141db934bc37bf6078e76a1c2d4c3b80a836d997589e4"
+    },
+    "width": 199,
+    "height": 570,
+    "crop": "199x570+0+0",
+    "rotate": -90
   }
 ]

@@ -14,6 +14,7 @@ const galleries = {
   biostar: ['www.biostar-europe.com'],
   nzxt: ['nzxt.com', 'support.nzxt.com'],
   jingyue: ['www.jginyue.com', 'jginyue.com'],
+  sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
 }
 
 export function check1851Images(media, boards, version, safe) {

@@ -40821,7 +40821,9 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_nitro_b850m-wifi",
       "brand": "Sapphire",
       "model": "NITRO+ B850M WIFI",
-      "notes": {},
+      "notes": {
+        "model": "中文名称 · 氮动 B850M WIFI"
+      },
       "cpu_power_connectors": "2x 8-pin",
       "vcore_mosfet": "每相 55A",
       "vrm_cooling": "加大型 VRM 散热片"
@@ -40911,7 +40913,8 @@
       "brand": "Sapphire",
       "model": "NITRO+ X870EA PhantomLink Edition",
       "notes": {
-        "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。"
+        "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。",
+        "model": "中文名称 · 氮动 X870EA PhantomLink"
       },
       "actual_phases": "16+2+1",
       "cpu_power_connectors": "2x 8-pin",
@@ -41003,7 +41006,8 @@
       "brand": "Sapphire",
       "model": "NITRO+ X870EA PhantomLink Polar Edition",
       "notes": {
-        "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。"
+        "pcie_layout": "M2_1 装 SSD 时 PCIex16_1 降为 x8，M2_3 装 SSD 时 PCIex16_2 停用。",
+        "model": "中文名称 · 氮动极光 X870EA PhantomLink PE"
       },
       "actual_phases": "16+2+1",
       "cpu_power_connectors": "2x 8-pin",
@@ -41178,7 +41182,9 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_pulse_b850m",
       "brand": "Sapphire",
       "model": "PULSE B850M WIFI",
-      "notes": {},
+      "notes": {
+        "model": "中文名称 · 脉动 B850MP WIFI（国行型号 PULSE B850MP WIFI）。产品编号同为 52123-04，规格一致，为同一款主板。"
+      },
       "vcore_mosfet": "每相 60A",
       "vrm_cooling": "VRM 散热装甲",
       "cpu_power_connectors": "1x 8-pin"
@@ -41358,7 +41364,9 @@
       "product_page": "https://www.sapphiretech.com/en/consumer/mb_pure_b850m-wifi",
       "brand": "Sapphire",
       "model": "PURE B850M WIFI",
-      "notes": {},
+      "notes": {
+        "model": "中文名称 · 极地 B850M WIFI"
+      },
       "cpu_power_connectors": "2x 8-pin",
       "vcore_mosfet": "每相 55A",
       "vrm_cooling": "加大型 VRM 散热装甲"
@@ -41448,7 +41456,8 @@
       "brand": "Sapphire",
       "model": "PURE X870A WIFI 7",
       "notes": {
-        "pcie_layout": "M2_3 装 SSD 时 PCIEx16_2 停用。"
+        "pcie_layout": "M2_3 装 SSD 时 PCIEx16_2 停用。",
+        "model": "中文名称 · 极地 X870A WIFI7"
       },
       "cpu_power_connectors": "2x 8-pin",
       "vcore_mosfet": "每相 55A",
@@ -52523,6 +52532,899 @@
         "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/"
       ],
       "vcore_mosfet": "每相 110A"
+    }
+  },
+  "sapphire/nitro+b850awifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B850",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2087,
+      "phoenix1": 2088,
+      "phoenix2": 2089
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B850",
+      "dimm_slots": 4,
+      "memory_frequency": "8000",
+      "form_factor": "ATX",
+      "board_size": "305 × 245 mm",
+      "pcie_x16_count": "3x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）\nPCIe 4.0 x16（x2）",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x2",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "12+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b850a-wifi_c",
+      "brand": "Sapphire",
+      "model": "NITRO+ B850A WIFI",
+      "audio_jacks": "6x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "usb2_9pin": "1x",
+      "notes": {
+        "model": "中文名称 · 氮动 B850A WIFI"
+      }
+    }
+  },
+  "sapphire/pureb850awifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B850",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2090,
+      "phoenix1": 2091,
+      "phoenix2": 2092
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B850",
+      "dimm_slots": 4,
+      "memory_frequency": "8000",
+      "form_factor": "ATX",
+      "board_size": "305 × 245 mm",
+      "pcie_x16_count": "3x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）\nPCIe 4.0 x16（x2）",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x2",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "12+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b850a-wifi_c",
+      "brand": "Sapphire",
+      "model": "PURE B850A WIFI",
+      "audio_jacks": "6x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "usb2_9pin": "1x",
+      "notes": {
+        "model": "中文名称 · 极地 B850A WIFI"
+      }
+    }
+  },
+  "sapphire/nitro+b650awifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2093,
+      "phoenix1": 2094,
+      "phoenix2": 2095
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "3x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "官网规格表写 8000 MHz（超频），介绍图写 7600+，两处不一致，暂不填写。"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；其余长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 4,
+      "form_factor": "ATX",
+      "board_size": "305 × 245 mm",
+      "pcie_x16_count": "3x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）\nPCIe 4.0 x16（x2）",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4 / x2",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "12+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650a-wifi_c",
+      "brand": "Sapphire",
+      "model": "NITRO+ B650A WIFI",
+      "audio_jacks": "6x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "usb2_9pin": "1x",
+      "notes": {
+        "model": "中文名称 · 氮动 B650A WIFI"
+      }
+    }
+  },
+  "sapphire/nitro+b650mwifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2096,
+      "phoenix1": 2097,
+      "phoenix2": 2098
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7600 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 4,
+      "memory_frequency": "7600",
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "12+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650m-wifi_c",
+      "brand": "Sapphire",
+      "model": "NITRO+ B650M WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "usb2_9pin": "1x",
+      "notes": {
+        "model": "中文名称 · 氮动 B650M WIFI"
+      }
+    }
+  },
+  "sapphire/pureb650mwifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2099,
+      "phoenix1": 2100,
+      "phoenix2": 2101
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7600 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 4,
+      "memory_frequency": "7600",
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "12+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pure_b650m-wifi_c",
+      "brand": "Sapphire",
+      "model": "PURE B650M WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "usb2_9pin": "1x",
+      "notes": {
+        "model": "中文名称 · 极地 B650M WIFI"
+      }
+    }
+  },
+  "sapphire/nitro+b650iwifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "unknown",
+        "R8000G1": "unknown",
+        "R8000G2": "unknown"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "Mini-ITX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2102
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 6000 MHz"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000",
+      "chipset": "B650",
+      "dimm_slots": 2,
+      "memory_frequency": "6000",
+      "form_factor": "Mini-ITX",
+      "board_size": "170 × 170 mm",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6 · Realtek RTL8852BE",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 速率未注明",
+      "rear_usb_a_10g": 2,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 2,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC1220",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "8",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650",
+      "brand": "Sapphire",
+      "model": "NITRO+ B650I WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "clear_cmos": "背板按钮",
+      "front_usb_c": "X",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "pcb_layers": 8,
+      "notes": {
+        "model": "中文名称 · 氮动 B650I WIFI",
+        "cpu_support": "官网处理器列表只写锐龙 7000，锐龙 8000、9000 未确认。",
+        "rear_usb_c": "官网写“USB 3.2 Gen 2 (20Gbps)”，代数与速率不对应，暂不填写速率。"
+      }
+    }
+  },
+  "sapphire/pulseb650awifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 8,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2103,
+      "phoenix1": 2104,
+      "phoenix2": 2105
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "2x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7400 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "按官方插槽说明和平台规格推算：第一长槽 PCIe 4.0（CPU）；第二长槽 PCIe 4.0（芯片组）。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 4,
+      "memory_frequency": "7400",
+      "form_factor": "ATX",
+      "board_size": "305 × 245 mm",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x16（x4）\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "8A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 6,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "7+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650a-wifi_c",
+      "brand": "Sapphire",
+      "model": "PULSE B650A WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "usb2_9pin": "2x",
+      "clear_cmos": "跳线",
+      "front_usb_c": "1x 5G",
+      "notes": {
+        "model": "中文名称 · 脉动 B650A WIFI",
+        "pcie_layout": "官网把第二条槽写作 PCIe 4.0 x4，官方图上为全长插槽，按长槽统计。"
+      }
+    }
+  },
+  "sapphire/pulseb650mpwifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 8,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2106,
+      "phoenix1": 2107,
+      "phoenix2": 2108
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7600 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 4,
+      "memory_frequency": "7600",
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 1GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "8A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 6,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "7+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650mp-wifi_c",
+      "brand": "Sapphire",
+      "model": "PULSE B650MP WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "usb2_9pin": "2x",
+      "clear_cmos": "跳线",
+      "front_usb_c": "1x 速率未注明",
+      "notes": {
+        "model": "中文名称 · 脉动 B650MP WIFI",
+        "front_usb_c": "官网规格表写 USB 3.2 Gen 1，卖点写 10Gbps，两处不一致，暂不填写速率。"
+      }
+    }
+  },
+  "sapphire/pulseb650m": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "B650",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2109,
+      "phoenix1": 2110,
+      "phoenix2": 2111
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7400 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "B650",
+      "dimm_slots": 2,
+      "memory_frequency": "7400",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 235 mm",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x4",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "8A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 6,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "7+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_b650m_c",
+      "brand": "Sapphire",
+      "model": "PULSE B650M",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "5x",
+      "rgb_5v": "3x",
+      "usb2_9pin": "2x",
+      "clear_cmos": "跳线",
+      "vcore_mosfet": "每相 60A",
+      "front_usb_c": "X",
+      "notes": {
+        "model": "中文名称 · 脉动 B650M",
+        "wifi": "官网规格表列有天线接口，官方图上天线孔为堵头，未配无线网卡。"
+      }
+    }
+  },
+  "sapphire/pulsea620amwifi": {
+    "core": {
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "chipset": "A620A",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2112,
+      "phoenix1": 2113,
+      "phoenix2": 2114
+    },
+    "phoenix1": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "phoenix2": {
+      "pcie_x16_generations": "1x PCIe 4.0"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7200 MHz"
+      },
+      "phoenix1": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      },
+      "phoenix2": {
+        "pcie_x16_generations": "厂商未写长槽代数，按平台规格推算：锐龙 8000 系列处理器的通道只到 PCIe 4.0。"
+      }
+    },
+    "values": {
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "chipset": "A620A",
+      "dimm_slots": 2,
+      "memory_frequency": "7200",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 235 mm",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_x16_bandwidth": "x16",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 3.0 x4",
+      "sata_count": "4x",
+      "ethernet": "1x 1GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "actual_phases": "6+2+1",
+      "product_page": "https://www.sapphiretech.com/zh-cn/consumer/mb_pulse_a620am-wifi_c",
+      "brand": "Sapphire",
+      "model": "PULSE A620AM WIFI",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "usb2_9pin": "1x",
+      "clear_cmos": "跳线",
+      "front_usb_c": "1x 5G",
+      "notes": {
+        "model": "中文名称 · 脉动 A620AM WIFI",
+        "chipset": "官网介绍图和包装写 A620A，规格表写 A620，按 A620A 收录。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
     }
   }
 }

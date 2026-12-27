@@ -4,7 +4,7 @@ import { buildData, buildOriginal, read, platformJsonLimit } from '../tools/data
 import { project, valid, engine, initial, csv } from '../src/catalog.ts'
 import { info } from '../src/platforms.ts'
 
-for (const [slug, total] of Object.entries({ am5: 585, lga1700: 697, lga1851: 21 })) {
+for (const [slug, total] of Object.entries({ am5: 595, lga1700: 697, lga1851: 21 })) {
   const get = (name) => read('platforms/' + slug + '/added/' + name)
   const data = valid(JSON.parse(buildData(slug, true, new Map(), 'remote')), slug, true)
   const old = JSON.parse(buildOriginal(slug, true, new Map(), 'remote'))
@@ -95,6 +95,17 @@ for (const [slug, total] of Object.entries({ am5: 585, lga1700: 697, lga1851: 21
       assert(csv([sample], view.fields, view.source).includes(sample.links.product_page.url))
     }
   })
+  if (slug === 'am5') {
+    test('蓝宝石的中文名称和国行型号可搜索，其他批注不进入搜索', () => {
+      const api = engine(project(data, 'raphael'))
+      const find = (q) => api.query({ ...initial('raphael'), q }).result.map((b) => b.raw.model)
+      assert(find('B850MP').includes('PULSE B850M WIFI'))
+      for (const q of ['脉动 B850MP', 'PULSE B850MP WIFI']) assert.deepEqual(find(q), ['PULSE B850M WIFI'])
+      assert.deepEqual(find('氮动 B650I'), ['NITRO+ B650I WIFI'])
+      assert.equal(find('脉动').length, 6)
+      assert.deepEqual(find('支持的处理器'), [])
+    })
+  }
   if (slug === 'lga1700') {
     test('铭瑄同页显示接口冲突留空，保留两条批注', () => {
       const b = byId.get(618)

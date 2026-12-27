@@ -466,6 +466,8 @@ export function engine(data: Data) {
         .filter((f) => f.role !== 'reference' && !(data.profile && ['pair_7950x', 'tier', 'review_listed'].includes(f.key)))
         .map((f) => compact(String(val(b, f.key) ?? '')))
       if (b.notes.model && processors) terms.push(...b.notes.model.map(n=>compact(n.text)))
+      // 补录型号的中文名称和国行型号写在型号批注里，也要能搜到。
+      if (b.added && b.notes.model) terms.push(...b.notes.model.filter(n=>n.text.startsWith('中文名称 · ')).map(n=>compact(n.text)))
       if (data.profile) terms.push(String(b.normalized.form))
       if (hiddenPorts(b)) terms.push('背插')
       const model = compact(String(val(b, 'model')))
