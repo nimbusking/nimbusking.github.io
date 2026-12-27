@@ -285,13 +285,24 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
   if(!['lga1700','am5','lga1851'].includes(slug))return content
   const data=JSON.parse(content)
   const get=name=>read('platforms/'+slug+'/'+name)
+  const originals=new Map(data.boards.map(b=>[b.id,b]))
   const {boards,targets}=appendAdded(data,get)
   if(media){
     const items=get('added/media').flatMap(p=>{
-      assert(targets.has(p.target) && /^[0-9a-f]{64}$/.test(p.original) && /^[0-9a-f]{64}$/.test(p.rgba))
+      // 原表图片清单已锁定。原表主板后补的图片登记在这里，target 直接写编号，
+      // replaces 写明因此失效的旧图注。
+      const known=originals.get(p.target)
+      if(known){
+        if(p.replaces){
+          assert.equal(known.media?.board?.caption,p.replaces,'旧图注不符 '+p.target)
+          delete known.media.board.caption
+        }
+        boards.set(p.target,known)
+      }
+      assert((known || targets.has(p.target)) && /^[0-9a-f]{64}$/.test(p.original) && /^[0-9a-f]{64}$/.test(p.rgba))
       assert(p.large.w<=2048 && p.large.h<=2048 && [0,-90].includes(p.rotate))
       if(p.rotate)assert(p.role==='rear_io' && p.large.w>p.large.h)
-      return targets.get(p.target).map(b=>({...p,target:b.id}))
+      return (known?[known]:targets.get(p.target)).map(b=>({...p,target:b.id}))
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }

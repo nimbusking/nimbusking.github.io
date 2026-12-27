@@ -94,7 +94,7 @@ CHROME_BIN=/usr/bin/google-chrome npm run test:e2e
 
 缩略图放在各平台 images 目录。无损大图不入库，转码后在本地 .work/gap/images，备份在仓库外 `gap-media-<平台>` 的 originals 与 images。预览在 .work 下独立构建。
 
-补录图片与原有图片共用一份平台收据，上传命令会同时核对两部分。LGA1700、AM5、LGA1851 须先基于同一份父清单分别取得收据并公开复验，再一次激活。
+补录图片与原有图片共用一份平台收据，上传命令会同时核对两部分。原表主板后补的图片也登记在 `added/media.json`，`target` 直接写永久编号，`replaces` 写明随之失效的旧图注。LGA1700、AM5、LGA1851 须先基于同一份父清单分别取得收据并公开复验，再一次激活。
 
 ```bash
 npm --prefix catalog run release -- --platform am5,lga1700,lga1851 --media approved --delivery remote --receipt "$K1,$K2,$K3"

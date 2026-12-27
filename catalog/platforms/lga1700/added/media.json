@@ -34944,5 +34944,32 @@
     "height": 800,
     "crop": "793x113+4+344",
     "rotate": 0
+  },
+  {
+    "target": "lga1700-000075",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/MPG-Z790-CARBON-MAX-WIFI-II/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_1705976677e3adae737cc3d8352fdd1b95e3a62a6d.png",
+    "reason": "官网本型号相册的后置接口图，网口丝印 5G，接口与手册第 23 页一致。",
+    "file": "74a4c57bfdea7f76a823c648bf2a4ea9de7acc5c07865de13b7167abf4295c4d.png",
+    "original": "74a4c57bfdea7f76a823c648bf2a4ea9de7acc5c07865de13b7167abf4295c4d",
+    "rgba": "21b5a876f7433c56c74c93c213923cf7d3960064debc5f660c9bd637c3be1b24",
+    "thumb": {
+      "file": "a84f4a63a9172f23210c5205.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "a84f4a63a9172f23210c52058ca4163bf59a118824a57489d8898c474a834ea8"
+    },
+    "large": {
+      "file": "9afde835ad1f0b7dd982b662.webp",
+      "w": 752,
+      "h": 232,
+      "sha256": "9afde835ad1f0b7dd982b662b99165e02a59072cb46b8a5fa6ab3f79e63c7875"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "752x232+124+284",
+    "rotate": 0,
+    "replaces": "原表的接口图标注 2.5G，与此款 5G 网口不符，暂不展示接口图。"
   }
 ]

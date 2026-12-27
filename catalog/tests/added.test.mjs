@@ -12,7 +12,11 @@ for (const [slug, total] of Object.entries({ am5: 585, lga1700: 697, lga1851: 21
   const byId = new Map(extra.map((b) => [Number(b.id.slice(-6)), b]))
   const records = get('records')
   test(slug + ' 原始数据逐条一致，补录永久编号唯一，普通 JSON 容量合规', () => {
-    assert.deepEqual(data.boards.slice(0, old.boards.length), old.boards)
+    // 后补图片的原表主板只有图片不同，参数仍须一致。
+    const later = new Set(get('media').map((p) => p.target).filter((t) => !Object.hasOwn(records, t)))
+    assert.deepEqual([...later], slug === 'lga1700' ? ['lga1700-000075'] : [])
+    const plain = (b) => (later.has(b.id) ? { ...b, media: undefined } : b)
+    assert.deepEqual(data.boards.slice(0, old.boards.length).map(plain), old.boards.map(plain))
     assert.equal(Object.keys(records).length, total)
     assert.equal(byId.size, extra.length)
     assert.equal(Math.min(...byId.keys()), old.boards.length + 1)
@@ -99,6 +103,13 @@ for (const [slug, total] of Object.entries({ am5: 585, lga1700: 697, lga1851: 21
         assert.equal(b.raw[field], null)
         assert.match(b.notes[field][0].text, /1x DP .*2x HDMI.*2x DP .*1x HDMI/)
       }
+    })
+    test('原表主板后补的接口图按编号绑定，并去掉失效的旧图注', () => {
+      const find = (d) => d.boards.find((b) => b.id === 'lga1700-000075')
+      const { board, rear_io } = find(JSON.parse(buildData(slug, true, new Map(), 'remote'))).media
+      assert(rear_io.large.sha256 && !rear_io.caption)
+      assert.equal(board.caption, undefined)
+      assert.match(find(JSON.parse(buildOriginal(slug, true))).media.board.caption, /暂不展示接口图/)
     })
     test('七彩虹中文规格和技嘉图册按原编号绑定', () => {
       const b = byId.get(564)

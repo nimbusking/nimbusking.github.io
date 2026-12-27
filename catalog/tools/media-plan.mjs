@@ -111,9 +111,14 @@ export function registry(slugs, remoteReceiptSha256, { staged = false, added = f
       for(const name of fs.readdirSync(root+folder+'added').filter(n=>n.endsWith('.json')))
         files.add(folder+'added/'+name)
       const records=read(folder+'added/records')
-      for(const p of read(folder+'added/media'))
+      for(const p of read(folder+'added/media')) {
+        if (!Object.hasOwn(records,p.target)) {
+          items.push({...p,added:true})
+          continue
+        }
         for(const [profile,n] of Object.entries(records[p.target].ids))
           items.push({...p,profile,target:slug+'-'+String(n).padStart(6,'0'),added:true})
+      }
     }
     for (const item of items) {
       const id = item.target + ':' + item.role
