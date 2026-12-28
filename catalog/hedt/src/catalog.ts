@@ -36,14 +36,14 @@ export const pictureRoles = [
   { key: 'rear_io', label: '后置接口', note: 'rear_io_image' },
 ]
 export const labels: Record<string, string> = {
-  processor: '处理器', chipset: '芯片组', brand: '品牌', form: '板型', channels: '内存通道', module: '内存条',
+  processor: '处理器', chipset: '芯片组', memory: '内存', brand: '品牌', form: '板型', channels: '内存通道', module: '内存条',
   lan: '网口', bmc: '远程管理', wifi: '无线', images: '图片',
   m2Min: '板载 M.2', slotsMin: '内存槽', fullMin: '全速 x16 槽', x16Min: '长槽', sataMin: 'SATA',
 }
 export const mins: Record<string, string> = {
   m2Min: 'm2_count', slotsMin: 'dimm_slots', fullMin: 'pcie_x16_full', x16Min: 'pcie_x16_count', sataMin: 'sata_count',
 }
-export const facets = ['processor', 'chipset', 'brand', 'form', 'channels', 'module', 'lan', 'bmc', 'wifi', 'images']
+export const facets = ['processor', 'chipset', 'memory', 'brand', 'form', 'channels', 'module', 'lan', 'bmc', 'wifi', 'images']
 export const defaultCols = ['brand', 'model', 'chipset', 'cpu_support', 'form_factor', 'memory_channels', 'dimm_slots',
   'pcie_x16_full', 'm2_count', 'ethernet', 'bmc']
 export const short: Record<string, string> = {
@@ -169,7 +169,7 @@ export function engine(data: Data) {
     ...data.fields.filter((f) => f.role !== 'reference').map((f) => compact(String((f.key === 'cpu_support' ? show : val)(b, f.key) ?? ''))),
     ...(b.notes.model ?? []).map((n) => compact(n.text)),
   ].join('\0')]))
-  // 一款主板可以同时属于多个选项，如同时支持 UDIMM 和 RDIMM。
+  // 一款主板可以同时属于多个选项，如同时支持 UDIMM 和 RDIMM，或同时有 DDR3 和 DDR4 插槽。
   function choices(b: Board, k: string): string[] {
     if (k === 'processor') return Object.keys(processors).filter((x) => ['yes', 'partial'].includes(b.cpu[x]))
     if (k === 'images') return [b.media?.board ? (b.media.rear_io ? 'both' : 'board') : b.media?.rear_io ? 'rear_io' : 'none']
@@ -178,7 +178,7 @@ export function engine(data: Data) {
   }
   const order: Record<string, string[]> = {
     processor: Object.keys(processors), chipset: chips, brand: Object.keys(data.aliases.brands), form: forms, lan: speeds,
-    channels: ['2', '3', '4', '6', '8', 'unknown'], module: ['UDIMM', 'SODIMM', 'RDIMM', 'LRDIMM', 'unknown'],
+    memory: ['DDR3', 'DDR4', 'DDR5', 'unknown'], channels: ['2', '3', '4', '6', '8', 'unknown'], module: ['UDIMM', 'SODIMM', 'RDIMM', 'LRDIMM', 'unknown'],
     bmc: ['yes', 'optional', 'no', 'unknown'], wifi: Object.keys(names.wifi), images: Object.keys(names.images),
   }
   const options: Record<string, string[]> = {}

@@ -43,6 +43,18 @@ test('筛选、对比、返回', async ({ page }) => {
   await page.goBack()
   await expect(page.locator('[data-count]')).toContainText('共 ' + n + ' 款')
 })
+test('按 DDR3、DDR4 筛选', async ({ page }) => {
+  await open(page, '/hedt/x99/')
+  for (const x of ['DDR3', 'DDR4']) {
+    const chip = page.locator('[data-filter="memory-' + x + '"]')
+    const n = Number(await chip.locator('small').textContent())
+    expect(n).toBeGreaterThan(0)
+    await chip.click()
+    await expect(page.locator('[data-count]')).toContainText('共 ' + n + ' 款')
+    await expect(page).toHaveURL(new RegExp('memory=' + x))
+    await chip.click()
+  }
+})
 test('图片浏览和放大', async ({ page }) => {
   await open(page, '/hedt/x299/?v=1&gallery=1&images=both')
   await expect.poll(() => page.locator('.mb-gallery img').first().evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(50)

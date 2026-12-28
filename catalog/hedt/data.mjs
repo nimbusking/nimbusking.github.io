@@ -36,7 +36,7 @@ function expand(b, chips) {
     raw, cpu: c.cpu,
     normalized: {
       chipset: c.chipset, brand: b.brand, form: c.form, channels: String(c.channels ?? 'unknown'),
-      module: c.module ?? ['unknown'], bmc: c.bmc ?? 'unknown', wifi: c.wifi ?? 'unknown',
+      memory: c.memory?.split('+') ?? ['unknown'], module: c.module ?? ['unknown'], bmc: c.bmc ?? 'unknown', wifi: c.wifi ?? 'unknown',
       lan: !lan ? 'unknown' : lan[0] ?? 'none', ...(lan && { lanPorts: lan }),
       ...Object.fromEntries([['memory_channels', c.channels], ['dimm_slots', c.dimm], ['memory_max', c.mem_max],
         ['pcie_x16_count', c.x16], ['pcie_x16_full', c.x16_full], ['m2_count', c.m2], ['sata_count', c.sata]]

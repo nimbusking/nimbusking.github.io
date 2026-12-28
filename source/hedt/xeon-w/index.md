@@ -10,9 +10,9 @@ description: 筛选 Intel 至强 W 主板，查看内存通道、PCIe 拆分、�
 
 {% raw %}
 <link rel="stylesheet" href="/hedt/static/assets/main-yEeiPJHk.css">
-<div id="mb-catalog" data-platform="xeon-w" data-src="/hedt/static/data/xeon-w.6346f7e0550b7478.json">
+<div id="mb-catalog" data-platform="xeon-w" data-src="/hedt/static/data/xeon-w.7ef734fb090769fe.json">
   Intel 至强 W 主板参数查询 · 参数和图片均取自各厂商官网与手册，整理于 2026-12-28。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/hedt/static/assets/main-Cd89qW1Y.js"></script>
+<script type="module" src="/hedt/static/assets/main-9MxG8whg.js"></script>
 {% endraw %}

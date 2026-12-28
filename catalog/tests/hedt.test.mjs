@@ -39,6 +39,15 @@ test('筛选计数与点击后的结果一致，内存条种类可多选', () =>
     for (const x of api.options.module) for (const b of run(api, 'module=' + x)) assert(b.normalized.module.includes(x), x)
   }
 })
+test('内存类型筛选，双插槽主板两边都能找到', () => {
+  const api = engine(pages.x99), ids = (x) => run(api, 'memory=' + x).map((b) => b.id)
+  assert.deepEqual(api.options.memory, ['DDR3', 'DDR4'])
+  const both = pages.x99.boards.filter((b) => b.raw.memory_type === 'DDR4+DDR3').map((b) => b.id)
+  assert.equal(both.length, 5)
+  assert.deepEqual(ids('DDR3').filter((x) => ids('DDR4').includes(x)), both)
+  assert.equal(ids('DDR3').length + ids('DDR4').length - both.length, pages.x99.boards.length)
+  assert.deepEqual(engine(pages.threadripper).options.memory, ['DDR4', 'DDR5'])
+})
 test('处理器筛选不含不支持和未确认的主板，勾选后才包含未确认', () => {
   for (const data of Object.values(pages)) {
     const api = engine(data)
