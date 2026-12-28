@@ -259,7 +259,7 @@
     "rear_usb_a_480m": 2,
     "rear_usb_c": "X",
     "hdmi": 1,
-    "displayport": 1,
+    "displayport": 0,
     "vga": "1× VGA + 1× DVI",
     "audio_codec_dac": "Realtek ALC1150",
     "fan_headers": "5x",
@@ -270,7 +270,7 @@
       "sata_count": "8 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
       "pcie_x16_bandwidth": "单槽 x16、双槽 x8/x8 或三槽 x8/x4/x4。",
       "rear_usb_total": "另有 PS/2 键鼠接口。",
-      "displayport": "另有 1 个 Thunderbolt 接口。"
+      "displayport": "官网另列 1 个 DP。实物和手册的后置接口只有 1 个 Thunderbolt，可输出 DP 1.1 信号。"
     },
     "sources": [
       "https://web.archive.org/web/20130712033613/http://www.supermicro.com:80/products/motherboard/Core/Z87/C7Z87-OCE.cfm"

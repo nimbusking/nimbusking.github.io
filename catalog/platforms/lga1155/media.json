@@ -1,5 +1,5 @@
 {
-  "sha256": "b5974bf1ba50cd492faffe887f3aa66cb2efa1b1c87868371f76f5929ef8c101",
+  "sha256": "1f7106d8b9cfaa59a9ef5c4806786cb423849d3487557ad0ee72eebf2b674c09",
   "items": [
     {
       "target": "lga1155-000001",
@@ -5807,6 +5807,438 @@
       "rotate": 0
     },
     {
+      "target": "lga1155-000113",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130202022544/http://jetway.com.tw/jw/motherboard_view.asp?productid=956&proname=HI12-H77",
+      "evidence": "https://web.archive.org/web/20150503080355id_/http://www.jetway.com.tw/pic/big/HI12.jpg",
+      "reason": "HI12-H77 官网产品页直接链接 HI12.jpg，板上印有 HI12，四条内存槽、两长一短 PCIe、一条 PCI 和散热管布局与同页照片一致。",
+      "file": "c89066c36796584a0943d1f8820789913983cc82ea2263b1079832e730af31e5.jpeg",
+      "original": "c89066c36796584a0943d1f8820789913983cc82ea2263b1079832e730af31e5",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "9eec71bf4077243d0bdd4b2ba1bf727801fb0572d6134cf2e9ede5d4e1fb4d81",
+      "thumb": {
+        "file": "bf25799b89c56856c2a62c50.webp",
+        "w": 360,
+        "h": 271,
+        "sha256": "bf25799b89c56856c2a62c50f0c6c136b585151a41c398544aea1fefc0531084"
+      },
+      "large": {
+        "file": "1623665193c74278696926d7.webp",
+        "w": 584,
+        "h": 440,
+        "sha256": "1623665193c74278696926d70587ededa139b2ca2d4e32de4ddf4528bc9057fd"
+      },
+      "width": 600,
+      "height": 467,
+      "crop": "584x440+4+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000113",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130202022544/http://jetway.com.tw/jw/motherboard_view.asp?productid=956&proname=HI12-H77",
+      "evidence": "https://web.archive.org/web/20150502233820id_/http://www.jetway.com.tw/pic/piclist/HI12-H77/2_big.JPG",
+      "reason": "捷波 HI12-H77 存档图库的面板正视照可见八个 USB、VGA、DVI、HDMI、单网口和六个音频孔。",
+      "file": "4ac70ddfed32a053484674e2be1ca1201bdc2ae0ebf35c94305ba483ed0eb9d1.jpeg",
+      "original": "4ac70ddfed32a053484674e2be1ca1201bdc2ae0ebf35c94305ba483ed0eb9d1",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "e5dab975138dd61905614f96f9a3a25f1c126a26b5c232936f683c48a68659e4",
+      "thumb": {
+        "file": "ff0a624fa517d8e716795985.webp",
+        "w": 360,
+        "h": 101,
+        "sha256": "ff0a624fa517d8e716795985c44db237a03b1bf73c30f7991df94fd8079b2200"
+      },
+      "large": {
+        "file": "47da0e903acaf01467f41dc2.webp",
+        "w": 536,
+        "h": 150,
+        "sha256": "47da0e903acaf01467f41dc2db6577b126de95aafaf9a68140445bbd6f220bb8"
+      },
+      "width": 550,
+      "height": 154,
+      "crop": "536x150+4+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000114",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130202014924/http://jetway.com.tw/jw/motherboard_view.asp?productid=1010&proname=HI16-H77",
+      "evidence": "https://web.archive.org/web/20150503020801id_/http://www.jetway.com.tw/pic/big/HI16-H77.jpg",
+      "reason": "整板丝印 HI16，HI16-H77 官网产品页直链此图，四条内存槽、一长两短 PCIe 和两条 PCI 与清单相符。",
+      "file": "0a80ec3faf653350c0aba9a917b5567b08b4bb4b5aab49d63ea5b16318ab7027.jpeg",
+      "original": "0a80ec3faf653350c0aba9a917b5567b08b4bb4b5aab49d63ea5b16318ab7027",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "276fd1b34c63a2e2dceb06c2ed3f2d7fd3e9845085f57c4d3f759153e092d3d6",
+      "thumb": {
+        "file": "ddd5ee719c786668f47d3831.webp",
+        "w": 360,
+        "h": 269,
+        "sha256": "ddd5ee719c786668f47d383181c951827ed34b28e7fe962a45eab8ad9a558657"
+      },
+      "large": {
+        "file": "c98d051d1aeaa73bbacf8dbe.webp",
+        "w": 791,
+        "h": 590,
+        "sha256": "c98d051d1aeaa73bbacf8dbee2eab1e8030dbd149bf8ffd6739c781d91e65daa"
+      },
+      "width": 800,
+      "height": 590,
+      "crop": "791x590+9+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000114",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130202014924/http://jetway.com.tw/jw/motherboard_view.asp?productid=1010&proname=HI16-H77",
+      "evidence": "https://web.archive.org/web/20150503210554id_/http://www.jetway.com.tw/pic/piclist/HI16-H77/1_big.JPG",
+      "reason": "HI16-H77 官网图库的独立面板照显示双 PS/2、VGA、DVI、HDMI、四个 USB、单网口和六个音频孔。",
+      "file": "218386bb9706b87dc1db48d71ed8945f013d0e0d82a5b600777c7775af79e114.jpeg",
+      "original": "218386bb9706b87dc1db48d71ed8945f013d0e0d82a5b600777c7775af79e114",
+      "caption": "图片取自网页存档中的厂商官网。捷波官网为 HI16-H77 和 HI16-B75 共用此图。",
+      "rgba": "dd509d330afe47563baaa17f1b258a112a68a2c75e66f1e280b62389827ab25f",
+      "thumb": {
+        "file": "fadddf07e2a8ebb5d2b7e551.webp",
+        "w": 360,
+        "h": 101,
+        "sha256": "fadddf07e2a8ebb5d2b7e5518e9ed073112da8e985024ece1833271c46094a37"
+      },
+      "large": {
+        "file": "a0c11b18db00fa1232666be0.webp",
+        "w": 744,
+        "h": 208,
+        "sha256": "a0c11b18db00fa1232666be0f65e121d85aec37994cdca298434452fd5d33e08"
+      },
+      "width": 800,
+      "height": 230,
+      "crop": "744x208+28+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000115",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20160324074904/http://jetway.com.tw/jw/motherboard_view.asp?productid=989&proname=TIH77AG",
+      "evidence": "https://web.archive.org/web/20160730222927id_/http://jetway.com.tw/pic/big/TIH77AG.jpg",
+      "reason": "捷波 TIH77AG 同名官网图可见 TIH77AG 丝印、两条蓝色内存槽、蓝色长槽、白色短槽及两条 PCI。",
+      "file": "c0cf966b6fc04da0f9229735fab76d6bccac0c834c7768063157345d8c7cdeae.jpeg",
+      "original": "c0cf966b6fc04da0f9229735fab76d6bccac0c834c7768063157345d8c7cdeae",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "09c12da4d89c3deb9e6033a36c31f435a7e03a8d34412efe95c61c85796d1e0c",
+      "thumb": {
+        "file": "ae311c12ca01a4a5426b7507.webp",
+        "w": 360,
+        "h": 246,
+        "sha256": "ae311c12ca01a4a5426b7507fc80bd9486c51de3df904e7f3aa00b101be07391"
+      },
+      "large": {
+        "file": "7c1272db364bf5620030216b.webp",
+        "w": 656,
+        "h": 448,
+        "sha256": "7c1272db364bf5620030216bb8643166206bc57f01737e30703f3d147ee5104c"
+      },
+      "width": 700,
+      "height": 483,
+      "crop": "656x448+28+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000115",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20160324074904/http://jetway.com.tw/jw/motherboard_view.asp?productid=989&proname=TIH77AG",
+      "evidence": "https://web.archive.org/web/20160730060425id_/http://jetway.com.tw/pic/piclist/TIH77AG/1_big.JPG",
+      "reason": "TIH77AG 同名官网图库中的面板正视图有 VGA、DVI、HDMI、两蓝两黑 USB 和一个网口。",
+      "file": "410239c5ed835b2efacc9841abd8f9f7078a7f12400a9b34ad8c202290e6aec4.jpeg",
+      "original": "410239c5ed835b2efacc9841abd8f9f7078a7f12400a9b34ad8c202290e6aec4",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "288373918fe671e49420feae50cb1a7d147c7b11513df4d85f5a8c7fc1e4d06b",
+      "thumb": {
+        "file": "00c85e11838f9c1a25195ce6.webp",
+        "w": 360,
+        "h": 101,
+        "sha256": "00c85e11838f9c1a25195ce635124e61f86a83e5c2a0873fc60c67d80b8ce2a3"
+      },
+      "large": {
+        "file": "549deefd181fc44747b1f9bd.webp",
+        "w": 536,
+        "h": 150,
+        "sha256": "549deefd181fc44747b1f9bda21b0ca78f597e33897fbfa4a3c24c04a399a1c0"
+      },
+      "width": 550,
+      "height": 154,
+      "crop": "536x150+4+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000116",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130202030933/http://jetway.com.tw/jw/motherboard_view.asp?productid=982&proname=TIH77MG7",
+      "evidence": "https://web.archive.org/web/20130609234352id_/http://www.jetway.com.tw/pic/big/TIH77MG7.jpg",
+      "reason": "官网 TIH77MG7 照片的 CPU 座与双内存槽之间有完整型号丝印，一长一短 PCIe 且无 PCI。",
+      "file": "0a4ecca1654fe4395a078c9f578a2e32fd698fe309b8532bbd88b30c5a7f23a3.jpeg",
+      "original": "0a4ecca1654fe4395a078c9f578a2e32fd698fe309b8532bbd88b30c5a7f23a3",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "c28dce3d7c983fba58273babb38f810ded957f65871e699b22b69413f048fb48",
+      "thumb": {
+        "file": "0b06b621c011a5fa982efa0d.webp",
+        "w": 360,
+        "h": 273,
+        "sha256": "0b06b621c011a5fa982efa0dc9eb514e0c3b4f971df98cd2a5f56c7a593b1ec3"
+      },
+      "large": {
+        "file": "9203b2b4bd05423d489f9356.webp",
+        "w": 591,
+        "h": 448,
+        "sha256": "9203b2b4bd05423d489f9356dbcece3dfff5e9c08518aa1175f7bce580c0cda6"
+      },
+      "width": 600,
+      "height": 463,
+      "crop": "591x448+5+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000116",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130202030933/http://jetway.com.tw/jw/motherboard_view.asp?productid=982&proname=TIH77MG7",
+      "evidence": "https://web.archive.org/web/20150503080221id_/http://www.jetway.com.tw/pic/piclist/TIH77MG7/2_big.JPG",
+      "reason": "TIH77MG7 官网图库第二张为双 PS/2、HDMI、VGA、四个 USB、单网口和三个音频孔，未见 DVI。",
+      "file": "4d28b8ee206ceff073fe051b786e55ca0d0f92a06266a6bd081262eccdab145a.jpeg",
+      "original": "4d28b8ee206ceff073fe051b786e55ca0d0f92a06266a6bd081262eccdab145a",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "3fe8fcf56aff4248a76f7367a06f04678ba3aeac289dfdb1cd2b723d242ee750",
+      "thumb": {
+        "file": "61f4e438d88a681a05517886.webp",
+        "w": 360,
+        "h": 101,
+        "sha256": "61f4e438d88a681a05517886cf2edef3c1e9158991fd199473568a079869cb9f"
+      },
+      "large": {
+        "file": "eb0622e775239ab7be634993.webp",
+        "w": 596,
+        "h": 167,
+        "sha256": "eb0622e775239ab7be6349931ea73815bea1ab69503a3b0319ec09c95ce965aa"
+      },
+      "width": 600,
+      "height": 173,
+      "crop": "596x167+0+5",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000117",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130202015814/http://jetway.com.tw/jw/motherboard_view.asp?productid=1009&proname=HI16-B75",
+      "evidence": "https://web.archive.org/web/20130905140151id_/http://jetway.com.tw/pic/big/HI16-B75.jpg",
+      "reason": "整板丝印 HI16，HI16-B75 专属官网图可见四条内存槽、一长两短 PCIe、两条 PCI 和一红三黑 SATA 口。",
+      "file": "f7d8680364a6159b0fdf75535fe87d25153698ce1174caf10861c8d93b045172.jpeg",
+      "original": "f7d8680364a6159b0fdf75535fe87d25153698ce1174caf10861c8d93b045172",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "b707334ac2f7caabef962dc083145070cc4e1372a81cf381e17ab3f728d864bd",
+      "thumb": {
+        "file": "7512d78ad4e9b809871ee7dc.webp",
+        "w": 360,
+        "h": 277,
+        "sha256": "7512d78ad4e9b809871ee7dc5fe0ef851b574056067a7a590ac5ed868225a2e9"
+      },
+      "large": {
+        "file": "42068b2b5e760955d3be4d94.webp",
+        "w": 760,
+        "h": 584,
+        "sha256": "42068b2b5e760955d3be4d94c741782307996a3a87997780c64247f21dadfabe"
+      },
+      "width": 800,
+      "height": 620,
+      "crop": "760x584+20+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000117",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130202015814/http://jetway.com.tw/jw/motherboard_view.asp?productid=1009&proname=HI16-B75",
+      "evidence": "https://web.archive.org/web/20150503035131id_/http://www.jetway.com.tw/pic/piclist/HI16-B75/1_big.JPG",
+      "reason": "捷波 HI16-B75 官网直接列出这张面板照，双 PS/2、VGA、DVI、HDMI、四个 USB 和单网口均吻合。",
+      "file": "218386bb9706b87dc1db48d71ed8945f013d0e0d82a5b600777c7775af79e114.jpeg",
+      "original": "218386bb9706b87dc1db48d71ed8945f013d0e0d82a5b600777c7775af79e114",
+      "caption": "图片取自网页存档中的厂商官网。捷波官网为 HI16-H77 和 HI16-B75 共用此图。",
+      "rgba": "dd509d330afe47563baaa17f1b258a112a68a2c75e66f1e280b62389827ab25f",
+      "thumb": {
+        "file": "fadddf07e2a8ebb5d2b7e551.webp",
+        "w": 360,
+        "h": 101,
+        "sha256": "fadddf07e2a8ebb5d2b7e5518e9ed073112da8e985024ece1833271c46094a37"
+      },
+      "large": {
+        "file": "a0c11b18db00fa1232666be0.webp",
+        "w": 744,
+        "h": 208,
+        "sha256": "a0c11b18db00fa1232666be0f65e121d85aec37994cdca298434452fd5d33e08"
+      },
+      "width": 800,
+      "height": 230,
+      "crop": "744x208+28+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000118",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130202013645/http://jetway.com.tw/jw/motherboard_view.asp?productid=991&proname=TIB75MG",
+      "evidence": "https://web.archive.org/web/20150505010111id_/http://www.jetway.com.tw/pic/big/TIB75MG.jpg",
+      "reason": "捷波 TIB75MG 同名官网整板有两条红色内存槽、一条红色 PCIe 长槽及两条黑色 PCI，后置 VGA 与 DVI 未见 HDMI。",
+      "file": "a736186e746595259a87941dd857ddb24d856aa7169f9783ed8ee4d9f14fce28.jpeg",
+      "original": "a736186e746595259a87941dd857ddb24d856aa7169f9783ed8ee4d9f14fce28",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "357712fd88d482acdb22b20bba4e24de4f4f2c05ace9f03d91b3142ba65f1bdb",
+      "thumb": {
+        "file": "3d4a5c9d54829247041ae43d.webp",
+        "w": 360,
+        "h": 271,
+        "sha256": "3d4a5c9d54829247041ae43dd0d049d5a30f191033b7a37e7deccfe94cd2bd73"
+      },
+      "large": {
+        "file": "d357317d2a3e537c28067b7c.webp",
+        "w": 648,
+        "h": 488,
+        "sha256": "d357317d2a3e537c28067b7c6f5d7c635ee38767b8be3e3bf10942ac2638e8ce"
+      },
+      "width": 700,
+      "height": 555,
+      "crop": "648x488+20+36",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000118",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130202013645/http://jetway.com.tw/jw/motherboard_view.asp?productid=991&proname=TIB75MG",
+      "evidence": "https://web.archive.org/web/20150505105521id_/http://www.jetway.com.tw/pic/piclist/TIB75MG/1_big.JPG",
+      "reason": "捷波 TIB75MG 官网独立面板照显示双 PS/2、VGA、DVI、四个 USB 和单网口，无 HDMI。",
+      "file": "4c13a57216641cef015cc91442a22d9756226c4805947f40bce7c0ecac017c35.jpeg",
+      "original": "4c13a57216641cef015cc91442a22d9756226c4805947f40bce7c0ecac017c35",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "24b0565c2b38693e0e8afacc941bb3be5d1936cd9e2989eba09fcdc2c5b4fbe3",
+      "thumb": {
+        "file": "dc5af131bea6557e19f16a65.webp",
+        "w": 360,
+        "h": 94,
+        "sha256": "dc5af131bea6557e19f16a65f9141db9e7c0fc2e32a785e093e5f7dd0c813d7e"
+      },
+      "large": {
+        "file": "f2782aabc0521582efa024ca.webp",
+        "w": 696,
+        "h": 181,
+        "sha256": "f2782aabc0521582efa024cad498261b106d1ef979c11eec57485f602374f2b3"
+      },
+      "width": 700,
+      "height": 185,
+      "crop": "696x181+4+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000119",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20120507124549/http://www.jetway.com.tw:80/cn/motherboard_view.asp?proname=HI09-Z&productid=867",
+      "evidence": "https://web.archive.org/web/20130202034746id_/http://jetway.com.tw/pic/piclist/HI09-Z/1_big.JPG",
+      "reason": "官网正面图在板边标有 HI09-Z，四条内存槽、两条蓝色长槽、一条 PCIe 短槽和一条 PCI 与清单一致。",
+      "file": "6989ba5c8dc74b2418725c1de20d4081928c56e47ed855a1a32d6978549b8acf.jpeg",
+      "original": "6989ba5c8dc74b2418725c1de20d4081928c56e47ed855a1a32d6978549b8acf",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "92475a44238b728049d7ae326e74de41afb85ef360c94f3e09429f66569908f8",
+      "thumb": {
+        "file": "4f9408f93a75fab4ba7ff270.webp",
+        "w": 360,
+        "h": 286,
+        "sha256": "4f9408f93a75fab4ba7ff27076ac4d3cef722935dd5779f0a8feaad8e23ddd63"
+      },
+      "large": {
+        "file": "7535cc485d396559ea76cf08.webp",
+        "w": 650,
+        "h": 517,
+        "sha256": "7535cc485d396559ea76cf083a456224a6c990faba1afe8688f2a533f46a1737"
+      },
+      "width": 650,
+      "height": 517,
+      "crop": "650x517+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000119",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20120507124549/http://www.jetway.com.tw:80/cn/motherboard_view.asp?proname=HI09-Z&productid=867",
+      "evidence": "https://web.archive.org/web/20130202034546id_/http://jetway.com.tw/pic/piclist/HI09-Z/3_big.JPG",
+      "reason": "捷波 HI09-Z 官方标注图正面展示了八个 USB、VGA、DVI、HDMI、单网口和六个音频孔。",
+      "file": "b210724003b79aadb763a15840f6e63aa2bfc4e953c652d6fe9abbfa58282656.jpeg",
+      "original": "b210724003b79aadb763a15840f6e63aa2bfc4e953c652d6fe9abbfa58282656",
+      "caption": "图片取自网页存档中的厂商官网。图中带接口名称和引线。",
+      "rgba": "88ce09e3c0aca4508b5c667a4e82711367b9d57294af9dcf91bb4959ef867997",
+      "thumb": {
+        "file": "1842602f76eed7ff14cc2ae3.webp",
+        "w": 360,
+        "h": 129,
+        "sha256": "1842602f76eed7ff14cc2ae3cda6037ad173f76e49dc65cac5f7c258049fcaa6"
+      },
+      "large": {
+        "file": "a326613dd31168e34408086b.webp",
+        "w": 692,
+        "h": 248,
+        "sha256": "a326613dd31168e34408086ba086816ee38fd836e0cc96d231064dd4a11f083f"
+      },
+      "width": 702,
+      "height": 451,
+      "crop": "692x248+0+92",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000121",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20120909011249/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=910&proname=TIZ68MG",
+      "evidence": "https://web.archive.org/web/20150503200333id_/http://www.jetway.com.tw/pic/big/TIZ68MG.jpg",
+      "reason": "官网整板 SATA 口旁印有 TIZ68MG，四条内存槽、一长两短 PCIe 和一条 PCI 与目标相符。",
+      "file": "6aa7590d06260eb96527bece860d5f0db36fb0fbcaefc1fbb827354fc652d9ea.jpeg",
+      "original": "6aa7590d06260eb96527bece860d5f0db36fb0fbcaefc1fbb827354fc652d9ea",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "e479998bbe83238813c0646a5e1679df77e91144e7e94537c02c1f33aeefc948",
+      "thumb": {
+        "file": "01d50e35989bf255dc5d27cc.webp",
+        "w": 354,
+        "h": 320,
+        "sha256": "01d50e35989bf255dc5d27ccd4f989431bb4ee31157eb38f26173ed49f88c8b1"
+      },
+      "large": {
+        "file": "39f41df3bac764479e42e24a.webp",
+        "w": 550,
+        "h": 497,
+        "sha256": "39f41df3bac764479e42e24a82bfb03648c43254bdca8c157dae0ab322dd016e"
+      },
+      "width": 550,
+      "height": 497,
+      "crop": "550x497+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000121",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/295/294844/pic.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/71/742/ceiPvGcm88NfA.jpg",
+      "reason": "中关村在线标为驚雷 TIZ68MG 接口图，面板正面有四个 USB、VGA、DVI、HDMI、一个网口及六个音频孔。",
+      "file": "872be0e6f9f7c208b7ea3790685d40bd5daf22117ba60dcf7575ee184ce4f6d2.jpeg",
+      "original": "872be0e6f9f7c208b7ea3790685d40bd5daf22117ba60dcf7575ee184ce4f6d2",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "df29f6e630e43e4aad55f67b9d70925ec2c9bdc0e0d37e5837711313d08e094e",
+      "thumb": {
+        "file": "3a8e06e78c7e020b809e2285.webp",
+        "w": 360,
+        "h": 270,
+        "sha256": "3a8e06e78c7e020b809e2285d1e022653db95a650c558e33252be83bcab8f72f"
+      },
+      "large": {
+        "file": "006b36273587aa2641450bb8.webp",
+        "w": 1280,
+        "h": 960,
+        "sha256": "006b36273587aa2641450bb881ae353ffed409fcb00c701327c6c4241b5df236"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1280x960+0+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1155-000124",
       "role": "board",
       "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/104",
@@ -6067,6 +6499,438 @@
       "rotate": 0
     },
     {
+      "target": "lga1155-000131",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1061/index10609043_551_p345573.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/106/43/ceujPcgbltGFs.jpg",
+      "reason": "MS-B75DL 专页正面可见铭瑄标志、蓝色 PCB、双红色内存槽、一条 PCIe x16 及两条白色 PCI，四边完整。",
+      "file": "32f1c9e69c6ae63ba690f4e89e53865a6811eb4edbd489781771430c1a924b35.jpeg",
+      "original": "32f1c9e69c6ae63ba690f4e89e53865a6811eb4edbd489781771430c1a924b35",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "52a582c7bf497d44a2fa3a35c934998eee57f0a8f7e45651217c823e8057c69c",
+      "thumb": {
+        "file": "1164d94626c749fdc3b19477.webp",
+        "w": 360,
+        "h": 291,
+        "sha256": "1164d94626c749fdc3b194779ffa053c0fb12779c1ead76a09470fbb63481547"
+      },
+      "large": {
+        "file": "ace5b7222de00a2f4668d2f9.webp",
+        "w": 1160,
+        "h": 937,
+        "sha256": "ace5b7222de00a2f4668d2f9d42d6d58a8149980d6682090f15e5f70dad3fb79"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1160x937+60+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000132",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1087/index10865880_551_p348804.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/108/880/cermsuxtyIaVI.jpg",
+      "reason": "MS-B75EL 专页的整板正面可见铭瑄标志、双灰色内存槽、一条 PCIe x16 和两条白色 PCI，同组包装标明 MS-B75EL。",
+      "file": "418100c3218c13d021849a431fa13d2474b981ddd8cbb306574c6eaca2efb6ce.jpeg",
+      "original": "418100c3218c13d021849a431fa13d2474b981ddd8cbb306574c6eaca2efb6ce",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "4a11ae28b5998c48e5a94535325d02204910d802fee888087bf175d25544f4d2",
+      "thumb": {
+        "file": "bc562549f939869ca2d1cb51.webp",
+        "w": 360,
+        "h": 284,
+        "sha256": "bc562549f939869ca2d1cb517f060416d88cdc78241b3604b357a8931417f25f"
+      },
+      "large": {
+        "file": "bcc8f95502f3bde2ab52d930.webp",
+        "w": 1186,
+        "h": 936,
+        "sha256": "bcc8f95502f3bde2ab52d9306e7ccdcb7c09abd193772b051e01b154839e372c"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1186x936+50+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000133",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1192/index11910146_0_p360319.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/119/146/cew0tfABvW83k.jpg",
+      "reason": "MS-B75IL 全固版专页的 Mini-ITX 整板正面可见铭瑄标志、双灰色内存槽、单条 PCIe x16 和三只 SATA 座。",
+      "file": "fa440db7908e8fed500edcbc8001a1faec08315a9466261c2c6271a68768c786.jpeg",
+      "original": "fa440db7908e8fed500edcbc8001a1faec08315a9466261c2c6271a68768c786",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "11f02b69d958e9c3bd0998e60a8d1aeae39e385841faa3a8635bd28867d9f125",
+      "thumb": {
+        "file": "d0079c3c841b8a76dc601690.webp",
+        "w": 348,
+        "h": 320,
+        "sha256": "d0079c3c841b8a76dc601690a73c117c332149cd1f21cbadf4d05153ec4f188d"
+      },
+      "large": {
+        "file": "7f631b4781b81a109dc925ce.webp",
+        "w": 969,
+        "h": 890,
+        "sha256": "7f631b4781b81a109dc925cef8bf32fd1189a9ed9a32b43d309c363400e0418a"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "969x890+219+27",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000133",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1192/index11910182_0_p360319.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/119/182/ceMjgitIhGc2o.jpg",
+      "reason": "MS-B75IL 全固版同组面板正视图可见双 PS/2、VGA、HDMI、两黑两蓝 USB、单网口及三个音频孔。",
+      "file": "09ed705ddf0375082880da3b983dbe23924d69b8a6132a2fc34f6b130e26d0d6.jpeg",
+      "original": "09ed705ddf0375082880da3b983dbe23924d69b8a6132a2fc34f6b130e26d0d6",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "68a8100dae26e86abd854fb4b1842a410a09be2dd580be8b806dc32b14a402b3",
+      "thumb": {
+        "file": "3613ac7915ea2142fb822823.webp",
+        "w": 360,
+        "h": 167,
+        "sha256": "3613ac7915ea2142fb822823cbdbeb70d60c261366ca65acf7f59065331c8795"
+      },
+      "large": {
+        "file": "7f28761fc585e2e3196befc4.webp",
+        "w": 1193,
+        "h": 552,
+        "sha256": "7f28761fc585e2e3196befc476169008b64ab858d5661a22fae8b3f231821014"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1193x552+44+316",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000134",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1233/index12322532_0_p362236.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/123/532/ceZRqSqPIVV3w.jpg",
+      "reason": "MS-B75M Turbo 专页的整板正面有双内存槽、一条 PCIe x16 和一条白色 PCI，蓝色排针和散热片位置与官网存档局部图一致。",
+      "file": "33032e22899b950faaa6381c910998b290f6d926157232fe5d97190743fa6f21.jpeg",
+      "original": "33032e22899b950faaa6381c910998b290f6d926157232fe5d97190743fa6f21",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "fd5bcdf005f241e0c7d13559f8715e5829a708152b7f43d16814681c74448dfb",
+      "thumb": {
+        "file": "e53bf0fb8b89ef1feccbb9e3.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "e53bf0fb8b89ef1feccbb9e3b18fb05e3dafb283dfd985e690f7db49280c4dbe"
+      },
+      "large": {
+        "file": "21d92c750428829d9c207921.webp",
+        "w": 1081,
+        "h": 905,
+        "sha256": "21d92c750428829d9c2079213f57398efce46d75e82b2b530e59b397e4d32cac"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1081x905+107+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000134",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1233/index12321510_0_p362236.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/123/510/ceQCOka89veo.jpg",
+      "reason": "MS-B75M Turbo 图库的面板正视图从左至右可见双 PS/2、HDMI、VGA、两黑两蓝 USB、单网口和三个音频孔。",
+      "file": "0163395c9f0fa179705942467ab6c290162fac283113aee4b81dba758e2dbb3a.jpeg",
+      "original": "0163395c9f0fa179705942467ab6c290162fac283113aee4b81dba758e2dbb3a",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b609a51431fa6d638af461e4e3c205c2d43792ab2c033f39ea9d071e4c47cf6f",
+      "thumb": {
+        "file": "f4408468e85fc4eab41c1939.webp",
+        "w": 360,
+        "h": 170,
+        "sha256": "f4408468e85fc4eab41c1939605807f6fb76af1997932d9053322102f4b82263"
+      },
+      "large": {
+        "file": "6edade7bef402b691e2fafd3.webp",
+        "w": 1205,
+        "h": 569,
+        "sha256": "6edade7bef402b691e2fafd3d569d37465dcd01a3403af0a64575a2ef9319efb"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1205x569+75+299",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000135",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1212/index12112412_551_p363521.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/121/412/ceWtQCRc0N17.jpg",
+      "reason": "MS-B75M 全固版专页整板正面可见铭瑄标志、双灰色内存槽、一条 PCIe x16 和一条白色 PCI，板边有 VGA、HDMI。",
+      "file": "9325ac9000ac9e54cd7b748c4a3aada8784ad7bcb62d75703f10c34611ff9316.jpeg",
+      "original": "9325ac9000ac9e54cd7b748c4a3aada8784ad7bcb62d75703f10c34611ff9316",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0b5aecc8bd4a89c257b32af315aa8c4d9a0be42ff4fc4045b871998871621799",
+      "thumb": {
+        "file": "945c8b36c6431fcc94fdd5d6.webp",
+        "w": 358,
+        "h": 320,
+        "sha256": "945c8b36c6431fcc94fdd5d6e04daf6b65a998174885645e271190bd3e5a1be4"
+      },
+      "large": {
+        "file": "087ce34c98200a480d1cde14.webp",
+        "w": 1049,
+        "h": 938,
+        "sha256": "087ce34c98200a480d1cde14a18ae751388e239718826bed681cdbfe82770bd5"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1049x938+139+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000136",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1319/index13188149_551_p376553.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/131/149/ceEt0iNPw1nZw.jpg",
+      "reason": "MS-B75ME 独立产品页的正面有铭瑄标志、双内存槽、一条 PCIe x16 和一条白色 PCI，区别于两条 PCI 的 Turbo 版。",
+      "file": "24d65ce0a8720e3ecba1002aedb99177e91faec60bd1fa733135de64d8beebee.jpeg",
+      "original": "24d65ce0a8720e3ecba1002aedb99177e91faec60bd1fa733135de64d8beebee",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "ec6ac9b3b6390637b6eb16cf765669045606c8d77146ee22e70a78a4a60e5c67",
+      "thumb": {
+        "file": "bfa8227b2511188257f1ef4b.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "bfa8227b2511188257f1ef4b9c3c11a8bbd56e7861fe1c0fe310fdff942b4d98"
+      },
+      "large": {
+        "file": "b4da1e9146da504a09796682.webp",
+        "w": 1120,
+        "h": 937,
+        "sha256": "b4da1e9146da504a09796682880a620014900ac1e5741d9c144ec542d4116b3a"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1120x937+84+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000137",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1098/index10974142_0_p348813.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/109/142/cei81dJ56JIXo.jpg",
+      "reason": "MS-B75ME Turbo 专页整板可见双内存槽、单条 PCIe x16、两条白色 PCI 和 1000BASE-T 字样，与官网存档的插槽局部一致。",
+      "file": "5a766a4e8f4dd5beddb1657a068a32bc9ed816c336770d1b29542604a4b975a4.jpeg",
+      "original": "5a766a4e8f4dd5beddb1657a068a32bc9ed816c336770d1b29542604a4b975a4",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "9ccb3598392d6c9469950bcb9c3177c1c4ba560d2a5c071259c5ee4b7ae02743",
+      "thumb": {
+        "file": "d51d4096af873c9fe7e1c483.webp",
+        "w": 360,
+        "h": 269,
+        "sha256": "d51d4096af873c9fe7e1c483fb41818ba23266e4fe7e8b1eccc68faed4aea9e0"
+      },
+      "large": {
+        "file": "a00b5d439285a86549d912bf.webp",
+        "w": 1257,
+        "h": 941,
+        "sha256": "a00b5d439285a86549d912bf8e2013cd13dc4c3adc126fcdaa33b1b1dd62f02c"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1257x941+12+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000137",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1098/index10974149_0_p348813.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/109/149/cer2WnidKNeoI.jpg",
+      "reason": "MS-B75ME Turbo 同组面板正视图显示双 PS/2、VGA、HDMI、两黑两蓝 USB 和单网口，顺序与该版整板一致。",
+      "file": "ec2f1c1d5644e567b1ecfe65c5d0cf4049c309d90190e3e42e5ac1de9d88ca4b.jpeg",
+      "original": "ec2f1c1d5644e567b1ecfe65c5d0cf4049c309d90190e3e42e5ac1de9d88ca4b",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "c7095eb424cd21275a2661c5e0e1f7d467aded66d4813c42cc3eb7272fb2c5b3",
+      "thumb": {
+        "file": "34ff92576f4a5e5a0d0a2dbf.webp",
+        "w": 360,
+        "h": 161,
+        "sha256": "34ff92576f4a5e5a0d0a2dbfbe2419d4b0a5c46e4a11ddb479de7dbdfb22cb54"
+      },
+      "large": {
+        "file": "9571ed53f280f62d460c8bb9.webp",
+        "w": 1276,
+        "h": 569,
+        "sha256": "9571ed53f280f62d460c8bb9c51e78d7dc10a7a438d859ed9b081819b3431622"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1276x569+4+299",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000138",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_988/index9873006_0_p332720.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/98/6/ceFFyCBtne22.jpg",
+      "reason": "MS-B75MU3 Turbo 专页的蓝色整板正面有两条红色内存槽、单条 PCIe x16、两条白色 PCI，网口旁可读 1000BASE-T。",
+      "file": "9b5399f259f1d6492feb4bc03c84ed0086e1169b91e1cc712959bba6ee81f6ab.jpeg",
+      "original": "9b5399f259f1d6492feb4bc03c84ed0086e1169b91e1cc712959bba6ee81f6ab",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "ded1318e3cf7484934d12fe6ddfaead392b87fa07004faa167686ab4756388a7",
+      "thumb": {
+        "file": "94e88556f29005452a578751.webp",
+        "w": 360,
+        "h": 291,
+        "sha256": "94e88556f29005452a578751b46f5adca3c936ea079a5b8001e2968dd11bd1de"
+      },
+      "large": {
+        "file": "a2c825e6ab9779417e1994ea.webp",
+        "w": 1162,
+        "h": 938,
+        "sha256": "a2c825e6ab9779417e1994ea4abc517125edf3011d7a84adb619cfab13f3785b"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1162x938+59+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000138",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_988/index9873020_0_p332720.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/98/20/ceKWmPy0CyE5.jpg",
+      "reason": "MS-B75MU3 Turbo 同组面板正面有双 PS/2、HDMI、VGA、两黑两蓝 USB 和单网口，蓝色 PCB 与红色内存槽对应整板。",
+      "file": "347a7a0974c668fa0aa3e92896305eb28f056abf98c72aa1d7840f56423c50f3.jpeg",
+      "original": "347a7a0974c668fa0aa3e92896305eb28f056abf98c72aa1d7840f56423c50f3",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "c2794476cef0f3b0a5982beecb8ceb5f74c5ae53fb4f45dea6b4b23be8484564",
+      "thumb": {
+        "file": "5d789ea49685bcea4e31bc16.webp",
+        "w": 360,
+        "h": 157,
+        "sha256": "5d789ea49685bcea4e31bc167ff86652b1e401396829d4e89b0f7a6bcbe997d7"
+      },
+      "large": {
+        "file": "129ce40a665d8ac3d47d110e.webp",
+        "w": 1269,
+        "h": 553,
+        "sha256": "129ce40a665d8ac3d47d110e1bdc9190f4cf070d5b2fa75618b1f4f1091aebd0"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1269x553+11+315",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000139",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_944/index9439763_0_p331313.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/94/763/ceJ8EmA3DSAr6.jpg",
+      "reason": "MS-B75U3 Pro 产品页的铭瑄整板有两条内存槽、一长一短 PCIe 和三条白色 PCI，布局与泡泡网同型号贴标样板一致。",
+      "file": "4bb54d21b745ea30993cdddf989e1ca9553eda6a9b2896b495c0e9e894c0488a.jpeg",
+      "original": "4bb54d21b745ea30993cdddf989e1ca9553eda6a9b2896b495c0e9e894c0488a",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "84eab27f295b8fd6a5f42ae925288ecc6691aeddc9a4aff3d8393f2c6d83dc99",
+      "thumb": {
+        "file": "802c2c5f02442917105411f6.webp",
+        "w": 360,
+        "h": 232,
+        "sha256": "802c2c5f02442917105411f6253ac27ceae5f1b36a1ff85e5f20443deea71534"
+      },
+      "large": {
+        "file": "e03fe558c36ad0d7e0345282.webp",
+        "w": 1258,
+        "h": 810,
+        "sha256": "e03fe558c36ad0d7e03452828702ef0ac1647e3482b2d6e7681f9a84a8927134"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1258x810+11+75",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000139",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_944/index9439768_0_p331313.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/94/768/ce6HWGUjAiv.jpg",
+      "reason": "MS-B75U3 Pro 专页面板正视图有双 PS/2、VGA、HDMI、两黑两蓝 USB、单网口和三音频孔，与该组整板对应。",
+      "file": "01790dfbdf0d42f7ffbd4e8bf215126a42fad4cfcd0f0646bae40275a92a6749.jpeg",
+      "original": "01790dfbdf0d42f7ffbd4e8bf215126a42fad4cfcd0f0646bae40275a92a6749",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "4b7bbf708610bcf532fd60092141c41318af2bac9bf36d80246ac4e2921ac70e",
+      "thumb": {
+        "file": "9a4c86f6be9b6e189844090d.webp",
+        "w": 360,
+        "h": 158,
+        "sha256": "9a4c86f6be9b6e189844090d62b14b8ddea22f7885e198d4abcd7d9688eec02b"
+      },
+      "large": {
+        "file": "b236a30e12c72b7682c57711.webp",
+        "w": 1280,
+        "h": 560,
+        "sha256": "b236a30e12c72b7682c577111d4cc52b35b68fe54e3ae85207ca2ef40bed593d"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1280x560+0+308",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000140",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_770/index7699734_0_p303825.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/76/734/cee8vjoHpc2s.jpg",
+      "reason": "MS-Z68U3 Pro 专页整板有四条内存槽、一长一短 PCIe 和两条白色 PCI，供电热管及 Giga LAN 字样与官网图吻合。",
+      "file": "c0c16e8d777990ca6453e09fa0c9d2baacf8ad36e55795d639de26193539a07b.jpeg",
+      "original": "c0c16e8d777990ca6453e09fa0c9d2baacf8ad36e55795d639de26193539a07b",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "f6d5d489d7d5b7dfb6625bb6d1497015c2f3afd666ae8fe3ce10271b54b6dd9e",
+      "thumb": {
+        "file": "e805dc0c594d607e842bc623.webp",
+        "w": 360,
+        "h": 290,
+        "sha256": "e805dc0c594d607e842bc623ba787f0f09598cac38713a2d96d52e91ecf8985c"
+      },
+      "large": {
+        "file": "cd248ef15918ab5b884719b5.webp",
+        "w": 1193,
+        "h": 960,
+        "sha256": "cd248ef15918ab5b884719b50e56b88339fd0a7d3bc69f89b0b8c941071662ae"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1193x960+44+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000140",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_770/index7699772_0_p303825.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/76/772/ceZeFaONSlcA.jpg",
+      "reason": "MS-Z68U3 Pro 专页面板正面有 HDMI、上下叠放的 DVI 和 VGA、四黑两蓝 USB、单网口及六音频孔，热管与整板图一致。",
+      "file": "428d71416b4620368e91b815dbf0e9e78e098fb99f35cf089ab6cb7113364ec4.jpeg",
+      "original": "428d71416b4620368e91b815dbf0e9e78e098fb99f35cf089ab6cb7113364ec4",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "ecfe3cb380b7d4191e4d6119a9098ad75a9308f8208f8b385d77fc6d80d09915",
+      "thumb": {
+        "file": "113de58588c98f4dde97f8ae.webp",
+        "w": 360,
+        "h": 157,
+        "sha256": "113de58588c98f4dde97f8aeb310a03959d0aaf8cc6a2f2e3b2ba9b9f2dc6db7"
+      },
+      "large": {
+        "file": "053b394eca638f884f9d61f0.webp",
+        "w": 1269,
+        "h": 555,
+        "sha256": "053b394eca638f884f9d61f09405a191cbb05640dd4b2725398c4437ee45b05c"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1269x555+11+313",
+      "rotate": 0
+    },
+    {
       "target": "lga1155-000141",
       "role": "board",
       "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=473",
@@ -6143,6 +7007,33 @@
       "width": 1280,
       "height": 960,
       "crop": "898x936+196+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000142",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/358/357026/pic.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/117/57/ce4fEkOiTBcRM.jpg",
+      "reason": "中关村在线标为梅捷 SY-B75-U3M I/O 接口图，正对面板可见双 PS/2、VGA、HDMI、四个 USB、单网口和三个音频孔。",
+      "file": "b238451560fc555269db0251f868289bf58d984b1e1a4f07a4b6d38b0de33e7a.jpeg",
+      "original": "b238451560fc555269db0251f868289bf58d984b1e1a4f07a4b6d38b0de33e7a",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "e8d90e29a8b9bb15a23c60e58574c7fb5a2a03c360677d566b2c504732f71146",
+      "thumb": {
+        "file": "ac2adc65ec912488f22807bd.webp",
+        "w": 360,
+        "h": 270,
+        "sha256": "ac2adc65ec912488f22807bdc3a644754f07106edf704357fe3daf3a7a928b10"
+      },
+      "large": {
+        "file": "b34cfb5eec63b678f9a064f6.webp",
+        "w": 1280,
+        "h": 960,
+        "sha256": "b34cfb5eec63b678f9a064f6ebcf62ff1895e448c994c1c6544dc1abdf8fc5be"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1280x960+0+0",
       "rotate": 0
     },
     {
@@ -11068,6 +11959,222 @@
       "rotate": 0
     },
     {
+      "target": "lga1155-000240",
+      "role": "board",
+      "ref": "https://hardware.info/moederborden.1/foxconn-h77mxv.150163.html",
+      "evidence": "https://hardware.info/images/products_500x300/150163/foxconn-h77mxv.jpg",
+      "reason": "H77MXV 商品页正面照有两条蓝色内存槽、一长两短 PCIe 和 VGA 旁的小型 HDMI 插座，无 -D 版宽 DVI 插座。",
+      "file": "9834b49a1e6a17dcceede2cced00d9bde02ba17c05bd59de9600212e13037253.jpeg",
+      "original": "9834b49a1e6a17dcceede2cced00d9bde02ba17c05bd59de9600212e13037253",
+      "caption": "图片转自Hardware Info。原图较小。",
+      "rgba": "b219f2ef7bda96520496edb477f1cad1d64a20e67b93c5c11da01a47056b2872",
+      "thumb": {
+        "file": "38f2eedc776f24c5db28120d.webp",
+        "w": 360,
+        "h": 281,
+        "sha256": "38f2eedc776f24c5db28120df015812e7f450ffefb9c65819a6a8af855b0c397"
+      },
+      "large": {
+        "file": "6711c41a3bd6a3aff863157c.webp",
+        "w": 384,
+        "h": 300,
+        "sha256": "6711c41a3bd6a3aff863157c38d2d7a4973697ec070f61725f032974eafbf1c9"
+      },
+      "width": 500,
+      "height": 300,
+      "crop": "384x300+60+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000240",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20150516155218id_/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip#page=12",
+      "evidence": "https://web.archive.org/web/20150516155218id_/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip",
+      "reason": "富士康系列手册第 5 页上图明确标注 H77MXV，4 号为 HDMI，另有 VGA、六个 USB、单网口和三个音频孔。",
+      "file": "3dfaed97c5d1e4aa86ef16848ed904ff5a35c57a3931e93fc98725ed7949533c.png",
+      "original": "3dfaed97c5d1e4aa86ef16848ed904ff5a35c57a3931e93fc98725ed7949533c",
+      "caption": "图片取自网页存档中的官方手册。图中带接口编号。",
+      "rgba": "8747ec584ae7d0bd525f53b75a7ac32ade1cd8e620f0e331359a835699744a7b",
+      "thumb": {
+        "file": "4fbf4c246a70b66c0b5bffbe.webp",
+        "w": 360,
+        "h": 143,
+        "sha256": "4fbf4c246a70b66c0b5bffbed5056424ce32330d1dfeb3002fac3582cf33acce"
+      },
+      "large": {
+        "file": "77d56731b633f643bb6b9028.webp",
+        "w": 1287,
+        "h": 512,
+        "sha256": "77d56731b633f643bb6b9028bc6d81db07cb3de6acfeee608fbe4012d3a0cd35"
+      },
+      "width": 1330,
+      "height": 545,
+      "crop": "1287x512+23+17",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000241",
+      "role": "board",
+      "ref": "https://www.newegg.com/foxconn-h77mxv-d-micro-atx-intel-motherboard-intel-h77/p/N82E16813186231",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-186-231-04.jpg",
+      "reason": "商品名为 H77MXV-D，整板丝印 H77MXV/H77MXV-D，VGA 旁为 DVI 插座，一长两短 PCIe 与双内存槽均吻合。",
+      "file": "57712794510b0774f78d95138026eabd3bcaa731f87db70ca6440ca1db03ba17.jpeg",
+      "original": "57712794510b0774f78d95138026eabd3bcaa731f87db70ca6440ca1db03ba17",
+      "caption": "图片转自新蛋。",
+      "rgba": "9f6df3345a3bb644f0c7ecb470e7525ec34f532733cdc019c78ed2f997720a8d",
+      "thumb": {
+        "file": "306bb6677f71295ef3f8b7f8.webp",
+        "w": 360,
+        "h": 284,
+        "sha256": "306bb6677f71295ef3f8b7f83467d776ae4dae0d09bf3afdddec5a68f237de01"
+      },
+      "large": {
+        "file": "53ff7f67cd94c6381efd674d.webp",
+        "w": 1280,
+        "h": 1011,
+        "sha256": "53ff7f67cd94c6381efd674dea75d4f29ffefa4eb7b6a4ac86bdabcbc5418e6d"
+      },
+      "width": 1280,
+      "height": 1011,
+      "crop": "1280x1011+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000241",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20150516155218id_/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip#page=12",
+      "evidence": "https://web.archive.org/web/20150516155218id_/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip",
+      "reason": "系列手册第 5 页下图在 5 号 DVI-D 下明确标注 H77MXV-D，可见 VGA、六个 USB、单网口和三音频孔。",
+      "file": "7d4ba568f3a269ddcf547401d1ca8b2858c877d7cda526ecae824b1e0a2b5044.png",
+      "original": "7d4ba568f3a269ddcf547401d1ca8b2858c877d7cda526ecae824b1e0a2b5044",
+      "caption": "图片取自网页存档中的官方手册。图中带接口编号。",
+      "rgba": "532cfd7ce1aaf6c5a0c17e509404be78c8b57b08dbfabade77ff4335d1838430",
+      "thumb": {
+        "file": "b5af61ba2d9f84a52ff096ae.webp",
+        "w": 360,
+        "h": 144,
+        "sha256": "b5af61ba2d9f84a52ff096ae5d8d474bebd2ce34f037af1e6b22e9a0ddc5353c"
+      },
+      "large": {
+        "file": "680b4fd1bb2075efa75f9634.webp",
+        "w": 1114,
+        "h": 447,
+        "sha256": "680b4fd1bb2075efa75f9634432398c3ef1dc1cfe845b4c527afd2056f7d848d"
+      },
+      "width": 1160,
+      "height": 485,
+      "crop": "1114x447+24+24",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000242",
+      "role": "board",
+      "ref": "https://www.newegg.com/boxdz77bh55k-atx-intel-motherboard-intel-z77-lga-1155/p/N82E16813121606",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-606-04.jpg",
+      "reason": "BOXDZ77BH55K 商品页的蓝色整板有四条内存槽、两长三短 PCIe 与两条 PCI，和本型号手册图 1 一致。",
+      "file": "776fc803c87d577029adf0a5736234e6a499370b89f24e79dcadcbe8e3b8ecbd.jpeg",
+      "original": "776fc803c87d577029adf0a5736234e6a499370b89f24e79dcadcbe8e3b8ecbd",
+      "caption": "图片转自新蛋。",
+      "rgba": "4a2b2048093ec7556318b5ef2a0a01500da5b703c22d6f6b6b208e324c57c248",
+      "thumb": {
+        "file": "01cc8aad1f59dd9ee2f4561d.webp",
+        "w": 269,
+        "h": 320,
+        "sha256": "01cc8aad1f59dd9ee2f4561db59a1ebbcd20c7760dab1ec54f04b8f383f2b539"
+      },
+      "large": {
+        "file": "7b2a5b87f474256c4d9c899f.webp",
+        "w": 1280,
+        "h": 1523,
+        "sha256": "7b2a5b87f474256c4d9c899f6c652bfe2ec9c24331c1b4f262fe3dd0755bf311"
+      },
+      "width": 1280,
+      "height": 1523,
+      "crop": "1280x1523+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000242",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326142014id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77bh-55k/dz77bh-55k_techprodspec05.pdf#page=48",
+      "evidence": "https://web.archive.org/web/20220326142014id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77bh-55k/dz77bh-55k_techprodspec05.pdf",
+      "reason": "DZ77BH-55K 技术规格书图 12 显示单网口、四个 USB 3.0、四个 USB 2.0、HDMI 及 F 位 DisplayPort。",
+      "file": "0d64f77dc5245d058748b4d814ae7d74d392fa5a5c2cdc3fa13a30e1e913b461.png",
+      "original": "0d64f77dc5245d058748b4d814ae7d74d392fa5a5c2cdc3fa13a30e1e913b461",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。",
+      "rgba": "2d2406d3cdf0b173a3bfe8e66446101babb5355869a0045f8f2478bad74db364",
+      "thumb": {
+        "file": "2af71bfc003315e6712360d8.webp",
+        "w": 360,
+        "h": 132,
+        "sha256": "2af71bfc003315e6712360d8444872013e13ad2a5cb9f03ee045bb7e22a5aa61"
+      },
+      "large": {
+        "file": "a6ec7cb827e52868d8c5764c.webp",
+        "w": 1535,
+        "h": 561,
+        "sha256": "a6ec7cb827e52868d8c5764cc72e67c7b278d05c4877c73d22e4524f17e2c4fe"
+      },
+      "width": 1580,
+      "height": 582,
+      "crop": "1535x561+25+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000243",
+      "role": "board",
+      "ref": "https://www.newegg.com/boxdz77ga70k-atx-intel-motherboard-intel-z77-lga-1155/p/N82E16813121605",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-605-04.jpg",
+      "reason": "商品图散热片印有 DZ77GA-70K，双蓝色长 PCIe、两条 PCI、四条内存槽及双网口与 GA 版一致。",
+      "file": "fb8b13352b6c970e5e442cde86aac4242e70ce66b047b8a47cc01522b2479595.jpeg",
+      "original": "fb8b13352b6c970e5e442cde86aac4242e70ce66b047b8a47cc01522b2479595",
+      "caption": "图片转自新蛋。",
+      "rgba": "8e25e65daae7b5bc75e835ae28ccd89cb5b0ef9078ad1a4c819cd72454fb55db",
+      "thumb": {
+        "file": "8c353276d5d9064a1e5daef1.webp",
+        "w": 268,
+        "h": 320,
+        "sha256": "8c353276d5d9064a1e5daef181189f52319cf73fd3648146454d0a51db482975"
+      },
+      "large": {
+        "file": "7da8c8d10035d94e6a385973.webp",
+        "w": 1280,
+        "h": 1526,
+        "sha256": "7da8c8d10035d94e6a385973aa973fd3c39fc8eaf33f3f11d135a94df4de312c"
+      },
+      "width": 1280,
+      "height": 1526,
+      "crop": "1280x1526+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000243",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20160909210100id_/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/dz77ga-70k/dz77ga-70k_techprodspec04.pdf#page=52",
+      "evidence": "https://web.archive.org/web/20160909210100id_/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/dz77ga-70k/dz77ga-70k_techprodspec04.pdf",
+      "reason": "DZ77GA-70K 技术规格书图 13 可见双网口、四个 USB 3.0、四个 USB 2.0、HDMI 和光纤口。",
+      "file": "1545ca759cf8fd6d563127358af6499460174b0e5a0d063c76dcc938fa6c827e.png",
+      "original": "1545ca759cf8fd6d563127358af6499460174b0e5a0d063c76dcc938fa6c827e",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。DZ77GA-70K 和 DZ77GAL-70K 的规格书共用此图。",
+      "rgba": "26c34a55ee3debc13b3acc8f12f591adea1b91c633ed998203bf5bb5aaed6034",
+      "thumb": {
+        "file": "6797306d61c7e2c7c26582a4.webp",
+        "w": 360,
+        "h": 147,
+        "sha256": "6797306d61c7e2c7c26582a4fbae571a5fd21096b0fff82c15bba17a426f4c31"
+      },
+      "large": {
+        "file": "97fc97ab3535c51b8ce4e461.webp",
+        "w": 1408,
+        "h": 573,
+        "sha256": "97fc97ab3535c51b8ce4e46108191f5a7bf9e342fc4970d832ca971e83393c28"
+      },
+      "width": 1450,
+      "height": 585,
+      "crop": "1408x573+23+12",
+      "rotate": 0
+    },
+    {
       "target": "lga1155-000244",
       "role": "board",
       "ref": "https://resources.mini-box.com/online/MBD-I-DH77DF/moreimages.html",
@@ -11365,6 +12472,330 @@
       "rotate": 0
     },
     {
+      "target": "lga1155-000249",
+      "role": "rear_io",
+      "ref": "https://robelighting.fr/res/downloads/software/bios/MNL-C7B75.pdf#page=37",
+      "evidence": "https://robelighting.fr/res/downloads/software/bios/MNL-C7B75.pdf",
+      "reason": "C7B75 手册第 2-13 页面板照片中有双串口、VGA 叠 DVI、四黑两蓝 USB、单网口、五个模拟音频孔与光纤口。",
+      "file": "48122bba6d3d09a1ca160bde4aef6796cd106860e631f629f3345d1fef6494ff.png",
+      "original": "48122bba6d3d09a1ca160bde4aef6796cd106860e631f629f3345d1fef6494ff",
+      "caption": "图片取自官方手册。图中带接口编号。",
+      "rgba": "2b57e2e880839f095bbb70d9582a4b8a3d7260b36890b35025cde9753a9607ce",
+      "thumb": {
+        "file": "9527344d3d07bbaaed23b71d.webp",
+        "w": 360,
+        "h": 155,
+        "sha256": "9527344d3d07bbaaed23b71dacc850e17dbe909ec4f95217958723ca82e80db8"
+      },
+      "large": {
+        "file": "2ed223db92a6c89dfeddfa85.webp",
+        "w": 1302,
+        "h": 559,
+        "sha256": "2ed223db92a6c89dfeddfa85b0c01e122033656ab2afa8d4ab63fa0356255aad"
+      },
+      "width": 1345,
+      "height": 569,
+      "crop": "1302x559+21+8",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000250",
+      "role": "board",
+      "ref": "https://www.hardwareluxx.de/index.php/news/hardware/mainboards/20029-neue-z68-mainboards-von-intel.html",
+      "evidence": "https://www.hardwareluxx.de/images/stories/newsbilder/pmoosdorf/2011/intel_DZ68ZV.jpg",
+      "reason": "Hardwareluxx 在 DZ68ZV 段落配此正面照，文件名含 DZ68ZV，双蓝色长槽、三短槽、双 PCI 和四条内存槽与手册相符。",
+      "file": "05e18ec74a12c5cc0812dcb8c701e81f4e30871962cb808d905485323d5eccca.jpeg",
+      "original": "05e18ec74a12c5cc0812dcb8c701e81f4e30871962cb808d905485323d5eccca",
+      "caption": "图片转自VR-Zone，带该站水印。由 Hardwareluxx 转载。",
+      "rgba": "44a3a1c1af69c91f68ede0c00dd074290335c5f801cb4f6f6dc479b0108d50ea",
+      "thumb": {
+        "file": "3c8952945b5574f962b09f56.webp",
+        "w": 266,
+        "h": 320,
+        "sha256": "3c8952945b5574f962b09f563bb9e62b9bcdb6c07d58528f9ce07cb2cdf9f2fc"
+      },
+      "large": {
+        "file": "5536bc2361da49e7143661cc.webp",
+        "w": 997,
+        "h": 1200,
+        "sha256": "5536bc2361da49e7143661cceea3dc828c06d0c1f58501746367c065b8c247eb"
+      },
+      "width": 997,
+      "height": 1200,
+      "crop": "997x1200+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000250",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326142447id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68zv/dz68zv_techprodspec02.pdf#page=46",
+      "evidence": "https://web.archive.org/web/20220326142447id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68zv/dz68zv_techprodspec02.pdf",
+      "reason": "DZ68ZV 规格书图 10 显示八个 USB 2.0、两个蓝色 USB 3.0、单网口和左端 eSATA。",
+      "file": "7a68f5979d7d44e69090de83889b17fb92641e898ad8051f02dbe4b4b1669d51.png",
+      "original": "7a68f5979d7d44e69090de83889b17fb92641e898ad8051f02dbe4b4b1669d51",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。",
+      "rgba": "5002ae31fa7a33a5f3ac954c68acb44e36373c8e0e7345a782dee12e975ec9a2",
+      "thumb": {
+        "file": "3221953cfa31d489ce944d21.webp",
+        "w": 360,
+        "h": 130,
+        "sha256": "3221953cfa31d489ce944d2181b993ea31fd8c49694d8ca87400f269dbda8fbc"
+      },
+      "large": {
+        "file": "5e673fb1de40ee249465c793.webp",
+        "w": 1585,
+        "h": 573,
+        "sha256": "5e673fb1de40ee249465c79349ab893007987374fdd4e1c80c2e7b8b0970d78f"
+      },
+      "width": 1630,
+      "height": 585,
+      "crop": "1585x573+25+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000251",
+      "role": "board",
+      "ref": "https://www.newegg.com/boxdz68bc-atx-intel-motherboard-intel-z68-lga-1155/p/N82E16813121533",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-533-05.jpg",
+      "reason": "BOXDZ68BC 商品图可见双蓝色长 PCIe、两条短 PCIe、三条 PCI 及四内存槽，DVI 与 DP 叠放位置对应本型号规格书。",
+      "file": "72cc85dd980ae8e13d57cb5115ee6bf727ff56a643d3cc156b5fce22223af49e.jpeg",
+      "original": "72cc85dd980ae8e13d57cb5115ee6bf727ff56a643d3cc156b5fce22223af49e",
+      "caption": "图片转自新蛋。",
+      "rgba": "67202c1dba9bc6c8e643794582514a943fbcf3095824f34b2d78b23bdea9af6e",
+      "thumb": {
+        "file": "b7215156306e076ec06888f9.webp",
+        "w": 274,
+        "h": 320,
+        "sha256": "b7215156306e076ec06888f9145d4c64306e7ba867c1e02287608604512ee4eb"
+      },
+      "large": {
+        "file": "1c0fb5f4cea270cb6375d084.webp",
+        "w": 1280,
+        "h": 1495,
+        "sha256": "1c0fb5f4cea270cb6375d084518638d5fefd4872e68c9bd27b23a42033ad45be"
+      },
+      "width": 1280,
+      "height": 1495,
+      "crop": "1280x1495+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000251",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20201023130509id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68bc/dz68bc_techprodspec08.pdf#page=50",
+      "evidence": "https://web.archive.org/web/20201023130509id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68bc/dz68bc_techprodspec08.pdf",
+      "reason": "DZ68BC 规格书图 11 画有叠放的 DVI-I 和 DP、独立 HDMI、八个 USB 和一个网口。",
+      "file": "2b012eb5f0946706c832edc963c0db3438b300dfce81319abdd3f81e82bb36cf.png",
+      "original": "2b012eb5f0946706c832edc963c0db3438b300dfce81319abdd3f81e82bb36cf",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。",
+      "rgba": "e39f7d73fce04b211f15329dcfeb3047261c47abf47fbd9000b4b7837b48507e",
+      "thumb": {
+        "file": "e2ef7a548459ee955c4fc3c3.webp",
+        "w": 360,
+        "h": 127,
+        "sha256": "e2ef7a548459ee955c4fc3c3865ba551ad3faa2d439a4d49054b55bed4943b15"
+      },
+      "large": {
+        "file": "6bd6354236d48359eb86aa87.webp",
+        "w": 1687,
+        "h": 593,
+        "sha256": "6bd6354236d48359eb86aa8715c7609dbc4353205b846023f7700155fd29080b"
+      },
+      "width": 1745,
+      "height": 610,
+      "crop": "1687x593+24+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000252",
+      "role": "board",
+      "ref": "https://www.newegg.com/foxconn-z68a-s-atx-intel-motherboard-intel-z68-lga-1155/p/N82E16813186220",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-186-220-04.jpg",
+      "reason": "商品标题为 Z68A-S，插座与内存之间印有 Z68A，四条内存槽、一长两短 PCIe 及三条黑色 PCI 与发布图一致。",
+      "file": "cc6e5b0bf8f5107befe91d1a20fff5a20e8807fc6f56fa581c03fbf636bd524b.jpeg",
+      "original": "cc6e5b0bf8f5107befe91d1a20fff5a20e8807fc6f56fa581c03fbf636bd524b",
+      "caption": "图片转自新蛋。",
+      "rgba": "dbff964ca7314d879ba587c961e1303701ea280987ff631970f68e65ba421025",
+      "thumb": {
+        "file": "5a796893f5edf7e19f4e28cb.webp",
+        "w": 245,
+        "h": 320,
+        "sha256": "5a796893f5edf7e19f4e28cb77d3dec10d07b517f155a79d0fe7e8a98eaf3c25"
+      },
+      "large": {
+        "file": "6bd3ee3780516bcd39255c72.webp",
+        "w": 1280,
+        "h": 1674,
+        "sha256": "6bd3ee3780516bcd39255c72897bddf0284c28a849cbbb44fbf3498ac030cd1f"
+      },
+      "width": 1280,
+      "height": 1674,
+      "crop": "1280x1674+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000253",
+      "role": "board",
+      "ref": "https://www.newegg.com/boxdz77gal-70k-atx-intel-motherboard-intel-z77-lga-1155/p/N82E16813121640",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-640-07.jpg",
+      "reason": "新蛋 BOXDZ77GAL-70K 图中有四内存槽、双网口和双 PCI，散热片的 DZ77GA-70K 字样与 GAL 专用规格书第 13 页图 1 一致。",
+      "file": "7eeb30798710a132a8efa246935ee34d058d7ca871dcb66143b294da1f366836.jpeg",
+      "original": "7eeb30798710a132a8efa246935ee34d058d7ca871dcb66143b294da1f366836",
+      "caption": "图片转自新蛋。图中散热片标为 DZ77GA-70K，DZ77GAL-70K 官方手册亦采用此标识。",
+      "rgba": "d5ed53599224e53b7311f88773e7c6c0a1a66e6b30135b43be0ff6a8c6826fba",
+      "thumb": {
+        "file": "f5541d5db7d9a7b8864f75ce.webp",
+        "w": 266,
+        "h": 320,
+        "sha256": "f5541d5db7d9a7b8864f75ce57e56b44cbd9f4f9f2298cccaa3359e2c97b9b6f"
+      },
+      "large": {
+        "file": "3d82f4d694e603ba5853acef.webp",
+        "w": 1280,
+        "h": 1537,
+        "sha256": "3d82f4d694e603ba5853acef706258f661e721cded7b43028d1610c0d2301b86"
+      },
+      "width": 1280,
+      "height": 1537,
+      "crop": "1280x1537+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000253",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326142024id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77gal-70k/dz77gal-70k_techprodspec03.pdf#page=50",
+      "evidence": "https://web.archive.org/web/20220326142024id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77gal-70k/dz77gal-70k_techprodspec03.pdf",
+      "reason": "DZ77GAL-70K 规格书图 13 显示两组带双 USB 的网口、左端 PS/2 与黄色 USB、HDMI 和后置光纤口。",
+      "file": "1545ca759cf8fd6d563127358af6499460174b0e5a0d063c76dcc938fa6c827e.png",
+      "original": "1545ca759cf8fd6d563127358af6499460174b0e5a0d063c76dcc938fa6c827e",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。DZ77GA-70K 和 DZ77GAL-70K 的规格书共用此图。",
+      "rgba": "26c34a55ee3debc13b3acc8f12f591adea1b91c633ed998203bf5bb5aaed6034",
+      "thumb": {
+        "file": "6797306d61c7e2c7c26582a4.webp",
+        "w": 360,
+        "h": 147,
+        "sha256": "6797306d61c7e2c7c26582a4fbae571a5fd21096b0fff82c15bba17a426f4c31"
+      },
+      "large": {
+        "file": "97fc97ab3535c51b8ce4e461.webp",
+        "w": 1408,
+        "h": 573,
+        "sha256": "97fc97ab3535c51b8ce4e46108191f5a7bf9e342fc4970d832ca971e83393c28"
+      },
+      "width": 1450,
+      "height": 585,
+      "crop": "1408x573+23+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000254",
+      "role": "board",
+      "ref": "https://www.newegg.com/boxdz77re75k-atx-intel-motherboard-intel-z77-lga-1155/p/N82E16813121639",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-639-07.jpg",
+      "reason": "整板散热片标明 DZ77RE-75K，四内存槽、双蓝色长 PCIe、两条 PCI 和右下角的骷髅图案与商品型号一致。",
+      "file": "02394cf8a720889d1f836f35fa8f068a81edc51b025112b0e2275bbaaaa705e9.jpeg",
+      "original": "02394cf8a720889d1f836f35fa8f068a81edc51b025112b0e2275bbaaaa705e9",
+      "caption": "图片转自新蛋。",
+      "rgba": "10f22cd75aa345ebe65467f1cc35934ae807b83ad9c7d13979a8d9c1d763c461",
+      "thumb": {
+        "file": "e04ad8a9131f39f1a2c04ade.webp",
+        "w": 264,
+        "h": 320,
+        "sha256": "e04ad8a9131f39f1a2c04ade64457cffb670e510488cd5577f1e63eca20f7109"
+      },
+      "large": {
+        "file": "1deae2edf854de2c6555d262.webp",
+        "w": 1280,
+        "h": 1553,
+        "sha256": "1deae2edf854de2c6555d2622890ebd151ec012c3abb231c89de0c2bd09f3d5f"
+      },
+      "width": 1280,
+      "height": 1553,
+      "crop": "1280x1553+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000254",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130512042645id_/http://download.intel.com:80/support/motherboards/desktop/dz77re-75k/sb/dz77re75k_configlabel.pdf#page=1",
+      "evidence": "https://web.archive.org/web/20130512042645id_/http://download.intel.com:80/support/motherboards/desktop/dz77re-75k/sb/dz77re75k_configlabel.pdf",
+      "reason": "Intel 的 DZ77RE-75K 配置标签左侧单列后面板图，八个 USB、双网口、HDMI 和最右端的 Thunderbolt 均清晰可辨。",
+      "file": "b2d3af741800124b3141e433e38f502423ab74703e36cd1bba03370086c3c12f.png",
+      "original": "b2d3af741800124b3141e433e38f502423ab74703e36cd1bba03370086c3c12f",
+      "caption": "图片为网页存档中的官方手册线图。取自该型号的配置标签，图中带英文接口名称。",
+      "rgba": "e3eb7442bde7c66b0114aaa74890c59113f4953cf92838d6daa8dd54c9f596d7",
+      "thumb": {
+        "file": "588e193f954b37c5a0f9a806.webp",
+        "w": 360,
+        "h": 119,
+        "sha256": "588e193f954b37c5a0f9a80602125fe928650d7f0bcb6efdb9b258b0a7f3b23a"
+      },
+      "large": {
+        "file": "97657c789c672ea4dbab0847.webp",
+        "w": 1018,
+        "h": 337,
+        "sha256": "97657c789c672ea4dbab08477f99817b6fe5f360daf7628366f7c654544d21b0"
+      },
+      "width": 1060,
+      "height": 370,
+      "crop": "1018x337+20+6",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000255",
+      "role": "board",
+      "ref": "https://www.newegg.com/dz77sl-50k-atx-intel-motherboard-lga-1155/p/N82E16813121726",
+      "evidence": "https://c1.neweggimages.com/productimage/nb1280/13-121-726-01.jpg",
+      "reason": "DZ77SL-50K 商品正面照可见四内存槽、蓝色 x16、黑色 x4 与 x1 和三条白色 PCI，对应规格书图 1。",
+      "file": "940de29c925a29c58f8184fca8ad3cecd4691e2eba26beb85c05c658d6801072.jpeg",
+      "original": "940de29c925a29c58f8184fca8ad3cecd4691e2eba26beb85c05c658d6801072",
+      "caption": "图片转自新蛋。",
+      "rgba": "70ccc69a38e0509663e15455d9938846ec78ae943e792dd3d937ad377aa234e4",
+      "thumb": {
+        "file": "423a3b5177f138b194ab7b85.webp",
+        "w": 360,
+        "h": 299,
+        "sha256": "423a3b5177f138b194ab7b85f71d3e16410bb286779e785d24063c32504522c4"
+      },
+      "large": {
+        "file": "a1dd3d2c14017c1f0729ae73.webp",
+        "w": 1280,
+        "h": 1062,
+        "sha256": "a1dd3d2c14017c1f0729ae738496eb36819e83890ca11f4057b9aaf2745b166e"
+      },
+      "width": 1280,
+      "height": 1062,
+      "crop": "1280x1062+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000255",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326143404id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77sl-50k/dz77sl-50k_techprodspec02.pdf#page=44",
+      "evidence": "https://web.archive.org/web/20220326143404id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77sl-50k/dz77sl-50k_techprodspec02.pdf",
+      "reason": "DZ77SL-50K 技术规格书图 9 显示 PS/2、六个 USB、eSATA、HDMI、单网口与三个音频孔。",
+      "file": "3d482fa68518afe37fbaad873219b78530d1139addc8b94e4da84c62083abeee.png",
+      "original": "3d482fa68518afe37fbaad873219b78530d1139addc8b94e4da84c62083abeee",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。",
+      "rgba": "9476bca9f38cf8394627427d7d450f19c711d7aec1f4621d2a2eada58a804454",
+      "thumb": {
+        "file": "0fdaa3424a7359bcd34c6a32.webp",
+        "w": 360,
+        "h": 120,
+        "sha256": "0fdaa3424a7359bcd34c6a32d8cabd75ce0935aa49027a823dd58587815034db"
+      },
+      "large": {
+        "file": "aa6d5e02811c7404231a7e67.webp",
+        "w": 1592,
+        "h": 529,
+        "sha256": "aa6d5e02811c7404231a7e6743f11f254a8df97db49e7592f977e319e478c097"
+      },
+      "width": 1640,
+      "height": 550,
+      "crop": "1592x529+25+11",
+      "rotate": 0
+    },
+    {
       "target": "lga1155-000256",
       "role": "board",
       "ref": "https://www.kabelfreak.de/info/datenblaetter/11800492.pdf#page=3",
@@ -11416,6 +12847,114 @@
       "width": 1223,
       "height": 325,
       "crop": "1197x298+13+9",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000257",
+      "role": "board",
+      "ref": "https://www.overclockers.ua/news/hardware/2011-11-03/108328/",
+      "evidence": "https://www.overclockers.ua/news/motherboard/108328-intel-z68-3.jpg",
+      "reason": "Overclockers.ua 图注明确为 DZ68AF，四内存槽、一长两短 PCIe、单条白色 PCI 及方形板型与 AF 的规格书相符。",
+      "file": "470624c1cd6957fc89d10deeff7b8703443bf2ce3dbb6a98d913898a07974589.jpeg",
+      "original": "470624c1cd6957fc89d10deeff7b8703443bf2ce3dbb6a98d913898a07974589",
+      "caption": "图片转自VR-Zone，带该站水印。由 Overclockers.ua 转载。",
+      "rgba": "c73753310d0a2fcfbb1a12cbeca6e726c2f1705f4684732fe675ae97ae3966d8",
+      "thumb": {
+        "file": "6e54d80d720e817a05b9d37a.webp",
+        "w": 327,
+        "h": 320,
+        "sha256": "6e54d80d720e817a05b9d37ac55b179679f1095a0d98e7d3263d5a95bc48ac1c"
+      },
+      "large": {
+        "file": "7892ca8a66e09ebea97b7857.webp",
+        "w": 625,
+        "h": 611,
+        "sha256": "7892ca8a66e09ebea97b78570160d6b8d4d04dc390ab3f8f58f006d392b7607f"
+      },
+      "width": 625,
+      "height": 611,
+      "crop": "625x611+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000257",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326142752id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68af/dz68af_techprodspec02.pdf#page=42",
+      "evidence": "https://web.archive.org/web/20220326142752id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68af/dz68af_techprodspec02.pdf",
+      "reason": "DZ68AF 技术规格书图 9 标出六个 USB 2.0、两个 USB 3.0、单网口、eSATA 与光纤口。",
+      "file": "00118f1ed29cc067bc00407062ffc30a93842ce7c4b4c2d3acdff3548dd9e9b6.png",
+      "original": "00118f1ed29cc067bc00407062ffc30a93842ce7c4b4c2d3acdff3548dd9e9b6",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。DZ68AF 和 DZ68PL 的规格书采用相同的接口布局图。",
+      "rgba": "670097513cbd3e6d2432299282d0c1331950d7de90197dcfa3fdf46d2ea5976e",
+      "thumb": {
+        "file": "5ccb726fc44d091d00af8367.webp",
+        "w": 360,
+        "h": 141,
+        "sha256": "5ccb726fc44d091d00af8367513e9d3365e723965bad044953320a411bd0da06"
+      },
+      "large": {
+        "file": "92d19d50567cf9bc412f4f8e.webp",
+        "w": 1504,
+        "h": 590,
+        "sha256": "92d19d50567cf9bc412f4f8e4e9023f944429615eb25477cb3b9499f0b60ac29"
+      },
+      "width": 1550,
+      "height": 598,
+      "crop": "1504x590+25+8",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000258",
+      "role": "board",
+      "ref": "https://www.overclockers.ua/news/hardware/2011-11-03/108328/",
+      "evidence": "https://www.overclockers.ua/news/motherboard/108328-intel-z68-1.jpg",
+      "reason": "Overclockers.ua 将图标为 DZ68PL，ATX 整板有四内存槽、一长两短 PCIe 和三条白色 PCI，符合 PL 手册布局。",
+      "file": "7dc79c0406361a5082d4d858cc4f7afc8529431af253b88fc1d54bef7833c78e.jpeg",
+      "original": "7dc79c0406361a5082d4d858cc4f7afc8529431af253b88fc1d54bef7833c78e",
+      "caption": "图片转自VR-Zone，带该站水印。由 Overclockers.ua 转载。",
+      "rgba": "4c9562a2d41d8374bc44c28047389ec5eea798f8eb1489081a14f9ca11bc2a8c",
+      "thumb": {
+        "file": "548e6c56fb089b4d03ca1e22.webp",
+        "w": 360,
+        "h": 308,
+        "sha256": "548e6c56fb089b4d03ca1e228304c56c3f8e305cb93fc5bd87aaa969d8b9ff2e"
+      },
+      "large": {
+        "file": "aa157013ec926b5c76e7a923.webp",
+        "w": 722,
+        "h": 618,
+        "sha256": "aa157013ec926b5c76e7a92335ccc8fd45cd0de367e42461163edcdfe2a7ebe1"
+      },
+      "width": 722,
+      "height": 618,
+      "crop": "722x618+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000258",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20220326142431id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68pl/dz68pl_techprodspec02.pdf#page=42",
+      "evidence": "https://web.archive.org/web/20220326142431id_/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68pl/dz68pl_techprodspec02.pdf",
+      "reason": "DZ68PL 技术规格书图 9 显示单网口、六黑两蓝 USB、eSATA、IEEE 1394a 和后置光纤口。",
+      "file": "4e9c88452f68823fb404041609933db02341883026c35da83b1fb449cf03b060.png",
+      "original": "4e9c88452f68823fb404041609933db02341883026c35da83b1fb449cf03b060",
+      "caption": "图片为网页存档中的官方手册线图。图中带接口编号。DZ68AF 和 DZ68PL 的规格书采用相同的接口布局图。",
+      "rgba": "a8de077536bbf2ac82763d45ad0bd6101f85dbe6b02b3cc25c17ea97ffab3505",
+      "thumb": {
+        "file": "5ccb726fc44d091d00af8367.webp",
+        "w": 360,
+        "h": 141,
+        "sha256": "5ccb726fc44d091d00af8367513e9d3365e723965bad044953320a411bd0da06"
+      },
+      "large": {
+        "file": "8ce3072d150d76fc5a63d962.webp",
+        "w": 1504,
+        "h": 590,
+        "sha256": "8ce3072d150d76fc5a63d9628815ddeeced70049bd21bd9351ace88a6e4b0278"
+      },
+      "width": 1550,
+      "height": 598,
+      "crop": "1504x590+25+8",
       "rotate": 0
     },
     {
@@ -12158,6 +13697,60 @@
       "width": 1024,
       "height": 819,
       "crop": "828x214+98+323",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000273",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1141/index11400784_551_p355621.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/114/784/cei2ckYf7t6.jpg",
+      "reason": "微星专页正面可读 Z77IA-E51 丝印，Mini-ITX 板上有双内存槽、一条 PCIe x16 和双天线座。",
+      "file": "0a09f66b9af8a234ab12eb0123c168e6e1bf758f7ff0689b97f715207a290bcb.jpeg",
+      "original": "0a09f66b9af8a234ab12eb0123c168e6e1bf758f7ff0689b97f715207a290bcb",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0369987660788f2ad559840dbe37e5d995657c16d431b205677d5a3da6658d5e",
+      "thumb": {
+        "file": "5c72cb6780c446de6bc8e934.webp",
+        "w": 360,
+        "h": 316,
+        "sha256": "5c72cb6780c446de6bc8e934803d4db8763c61e306b5c9ac010f2a43c3bee309"
+      },
+      "large": {
+        "file": "aa18cdfba255bd50edfd4cd5.webp",
+        "w": 425,
+        "h": 373,
+        "sha256": "aa18cdfba255bd50edfd4cd5f61e5d0324fada25d78207501a0ae25a7af4d749"
+      },
+      "width": 500,
+      "height": 375,
+      "crop": "425x373+59+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000273",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130630054714id_/http://www.msi.com:80/product/mb/Z77IA-E51.html",
+      "evidence": "https://download.msi.com/archive/mnu_exe/M7733v4.0.zip",
+      "reason": "微星 MS-7733 v4.x 官方手册封面列出 Z77IA-E51，第 136 页的独立面板图可见双网口、六个 USB、DVI-I、HDMI、DP 和六个音频孔。",
+      "file": "58bb57383446b734400a179ede57241fd24cad6d3fd2535d67665ae4826018d7.png",
+      "original": "58bb57383446b734400a179ede57241fd24cad6d3fd2535d67665ae4826018d7",
+      "caption": "图片为官方手册线图。Z77IA-E51 与 H77IA-E51 共用此图（MS-7733 v4.x）。",
+      "rgba": "91c7afe94269a5bef05d17bfe4b07c6523a89757167b820864186fb98bacb40e",
+      "thumb": {
+        "file": "2c2ec171010e9abf544b17ab.webp",
+        "w": 360,
+        "h": 210,
+        "sha256": "2c2ec171010e9abf544b17aba70381dddb496463ed60c0a5eb16a7484c5de841"
+      },
+      "large": {
+        "file": "f791c4336334824d6b7d88f7.webp",
+        "w": 932,
+        "h": 543,
+        "sha256": "f791c4336334824d6b7d88f7b1002de5196b99a576bccffa502e9eea9715d04b"
+      },
+      "width": 970,
+      "height": 580,
+      "crop": "932x543+19+18",
       "rotate": 0
     },
     {
@@ -13554,6 +15147,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1155-000300",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140625014639id_/http://www.msi.com:80/product/mb/Z68MAED55_B3.html",
+      "evidence": "https://web.archive.org/web/20140625014639id_/http://www.msi.com/pic/product/five_pictures4_2399_20110518092559.jpg",
+      "reason": "微星 Z68MA-ED55 (B3) 官网大图展示整排接口，四黑两蓝 USB、光纤、HDMI、单网口、VGA、DVI-D 和六个音频孔均可辨。",
+      "file": "592ad85a270b9ef22670704e323fdc68900225260b4ce2ae6138bb5890a63311.jpeg",
+      "original": "592ad85a270b9ef22670704e323fdc68900225260b4ce2ae6138bb5890a63311",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "7b433f2314a805bda73793e36143cf379feca74a519d2f4667e08e66d04a2769",
+      "thumb": {
+        "file": "0be8970648783109296c68ab.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "0be8970648783109296c68ab44eb65462782d9824d962e49064ae853029b37fc"
+      },
+      "large": {
+        "file": "dc4262b7e96eff519fa62f55.webp",
+        "w": 912,
+        "h": 232,
+        "sha256": "dc4262b7e96eff519fa62f5550700677d8a3fc42552cac63c43cfde834f9fac4"
+      },
+      "width": 1000,
+      "height": 800,
+      "crop": "912x232+44+284",
+      "rotate": 0
+    },
+    {
       "target": "lga1155-000301",
       "role": "board",
       "ref": "https://web.archive.org/web/20111028172158id_/http://www.msi.com:80/product/mb/Z68MA-G43--G3-.html",
@@ -13789,92 +15409,12 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1155-000113",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000113",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000114",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000114",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000115",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000115",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000116",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000116",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000117",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000117",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000118",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000118",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000119",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000119",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1155-000120",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
       "target": "lga1155-000120",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000121",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000121",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -13920,47 +15460,12 @@
     },
     {
       "target": "lga1155-000131",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000131",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
       "target": "lga1155-000132",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000132",
       "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000133",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000133",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000134",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000134",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000135",
-      "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
@@ -13970,56 +15475,6 @@
     },
     {
       "target": "lga1155-000136",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000136",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000137",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000137",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000138",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000138",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000139",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000139",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000140",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000140",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000142",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -14074,142 +15529,7 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1155-000240",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000240",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000241",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000241",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000242",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000242",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000243",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000243",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000249",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000250",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000250",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000251",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000251",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1155-000252",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000252",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000253",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000253",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000254",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000254",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000255",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000255",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000257",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000257",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000258",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000258",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000273",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000273",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000300",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     }

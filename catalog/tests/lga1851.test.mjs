@@ -66,7 +66,7 @@ test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字
   assert.throws(check, /未登记的转载网站/)
   m.items[0].caption = '厂商宣传图，转自 価格.com。'
   check()
-  // 带水印的图和存档图片只对七彩虹放开。
+  // 带水印的图和存档图片，在本平台只对七彩虹放开。
   const swap = brand => m.items.find(p => api.byId.get(p.target).normalized.brand === brand)
   const other = { ...m.items[0] }, own = swap('colorful'), kept = { ...own }
   Object.assign(own, { ref: 'https://detail.zol.com.cn/a.shtml', evidence: 'https://2f.zol-img.com.cn/a.jpg', caption: '图片转自中关村在线，带该站水印。' })
@@ -77,9 +77,33 @@ test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字
   assert.throws(check)
   Object.assign(own, kept)
   Object.assign(m.items[0], { ref: 'https://detail.zol.com.cn/a.shtml', evidence: 'https://2f.zol-img.com.cn/a.jpg', caption: '图片转自中关村在线，带该站水印。' })
-  assert.throws(check, /未登记的带水印来源/)
+  assert.throws(check, /未登记的图片来源/)
   Object.assign(m.items[0], other)
   check()
+})
+
+test('LGA1150、LGA1155 可收登记网站的图和存档里的官网图，来源须与图注相符', () => {
+  const safe = (url, allowed) => assert(allowed.includes(new URL(url).hostname), '未核准地址')
+  const pic = { ref: 'https://detail.zol.com.cn/a.shtml', evidence: 'https://2f.zol-img.com.cn/a.jpg', reason: '核对', crop: '10x10+0+0',
+    width: 10, height: 10, rotate: 0, large: { w: 10, h: 10 }, original: 'a'.repeat(64), rgba: 'b'.repeat(64), file: 'a'.repeat(64) + '.jpeg' }
+  const check = (platform, brand, change) => {
+    const target = platform + '-000001'
+    const media = { sha256: 'v', items: [{ ...pic, target, role: 'board', ...change }], omitted: [{ target, role: 'rear_io', reason: '缺' }] }
+    check1851Images(media, new Map([[target, { normalized: { brand } }]]), 'v', safe)
+  }
+  const old = 'https://web.archive.org/web/20130202022544id_/http://'
+  const zol = { caption: '图片转自中关村在线，带该站水印。' }
+  const manual = { ref: old + 'www.foxconnchannel.com/a', evidence: old + 'www.foxconnchannel.com/a.pdf', caption: '图片取自网页存档中的官方手册。' }
+  for (const p of ['lga1150', 'lga1155']) {
+    check(p, 'maxsun', zol)
+    check(p, 'jingyue', { caption: '图片转自中关村在线。' })
+    check(p, 'foxconn', manual)
+    assert.throws(() => check(p, 'maxsun', { caption: '图片转自某论坛。' }), /未登记的图片来源/)
+    assert.throws(() => check(p, 'maxsun', { caption: '图片转自新蛋。' }), /未核准地址/)
+    assert.throws(() => check(p, 'jetway', manual))
+  }
+  assert.throws(() => check('lga1700', 'maxsun', zol), /未登记的图片来源/)
+  assert.throws(() => check('lga1700', 'foxconn', manual))
 })
 
 test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => {

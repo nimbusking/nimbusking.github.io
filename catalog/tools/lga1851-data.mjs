@@ -20,10 +20,11 @@ const galleries = {
   huananzhi: ['www.huananzhi.com'],
   onda: ['www.onda.cn'],
   soyo: ['www.soyocn.net'],
-  intel: [],
-  foxconn: [],
-  supermicro: [],
-  zotac: [],
+  intel: ['www.intel.com', 'download.intel.com'],
+  foxconn: ['foxconnchannel.com', 'www.foxconnchannel.com'],
+  supermicro: ['www.supermicro.com'],
+  zotac: ['www.zotac.com'],
+  jetway: ['jetway.com.tw', 'www.jetway.com.tw'],
   sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
 }
 // 第三方网站转载的厂商宣传图，图注须写明转自哪个网站，域名与站名对应。
@@ -55,26 +56,34 @@ const reprints = {
   'Scan': ['www.scan.co.uk'],
   'Hardwareluxx': ['www.hardwareluxx.ru'],
 }
-// 七彩虹官网已停用旧产品页，可收中关村在线图库里带站点水印的图，图注须写明。
-const marked = {
-  colorful: { '中关村在线': ['detail.zol.com.cn', ...'abcdef'].map((h, i) => i ? `2${h}.zol-img.com.cn` : h) },
+// LGA1150、LGA1155 的官网图大多已撤下，可收这些网站的图，图注须写明站名和有无水印。
+const zol = ['detail.zol.com.cn', ...[...'abcdef'].map(h => `2${h}.zol-img.com.cn`)]
+const reposts = {
+  '中关村在线': zol,
+  '新蛋': ['www.newegg.com', 'c1.neweggimages.com'],
+  'iXBT': ['www.ixbt.com'],
+  'Hardware Info': ['hardware.info'],
+  '3Logic': ['3logic.ru'],
+  'Overclockers Club': ['www.overclockersclub.com'],
+  'VR-Zone': ['www.hardwareluxx.de', 'www.overclockers.ua'],
 }
 // 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
 const manuals = {
   intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de', 'gzhls.at'],
   msi: ['gzhls.at', 'cdn.inet.se', 'cdn-reichelt.de', 'helptechco.com'],
-  supermicro: ['gzhls.at', 'images-na.ssl-images-amazon.com'],
+  supermicro: ['gzhls.at', 'robelighting.fr', 'images-na.ssl-images-amazon.com'],
 }
-function hosts(brand, caption = '') {
+function hosts(brand, caption = '', relaxed = false) {
   const site = /^厂商宣传图，转自 (.+?)。/.exec(caption)?.[1]
   if (site) {
     assert(Object.hasOwn(reprints, site), '未登记的转载网站 ' + site)
     return reprints[site]
   }
-  const mark = /^图片转自(.+?)，带该站水印。/.exec(caption)?.[1]
-  if (mark) {
-    assert(marked[brand]?.[mark], '未登记的带水印来源 ' + mark)
-    return marked[brand][mark]
+  const repost = /^图片转自(.+?)(?:，带该站水印)?。/.exec(caption)?.[1]
+  if (repost) {
+    // 其他平台只有七彩虹可收中关村在线的图。
+    assert(relaxed ? Object.hasOwn(reposts, repost) : brand === 'colorful' && repost === '中关村在线', '未登记的图片来源 ' + repost)
+    return reposts[repost]
   }
   return /^图片(?:取自|为)官方手册/.test(caption) ? [...galleries[brand], ...(manuals[brand] || [])] : galleries[brand]
 }
@@ -97,13 +106,15 @@ export function check1851Images(media, boards, version, safe) {
   for (const p of media.items) {
     const brand = boards.get(p.target).normalized.brand
     assert(galleries[brand], p.target)
-    const allowed = hosts(brand, p.caption)
+    const relaxed = /^lga115[05]-/.test(p.target)
+    const allowed = hosts(brand, p.caption, relaxed)
     const page = original(p.ref)
     if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)
-    // 只有七彩虹收存档图片，原址须是厂商官网。
-    const archived = brand === 'colorful' && p.caption?.startsWith('图片取自网页存档中的厂商官网。') && original(p.evidence)
-    if (archived) assert(page && galleries[brand].includes(new URL(archived).hostname), p.target)
-    for (const url of archived ? [] : page ? [p.evidence] : [p.ref, p.evidence]) {
+    // 只有七彩虹和这两个老平台收存档里的官网图、手册图，原址须是厂商官网。
+    const archived = (relaxed || brand === 'colorful') &&
+      /^图片(?:取自网页存档中的(?:厂商官网|官方手册)|为网页存档中的官方手册线图)。/.test(p.caption) && original(p.evidence)
+    if (archived) assert(galleries[brand].includes(new URL(archived).hostname), p.target)
+    for (const url of archived ? page ? [] : [p.ref] : page ? [p.evidence] : [p.ref, p.evidence]) {
       assert(url.startsWith('https://') || plain.includes(new URL(url).hostname), p.target)
       safe(url, allowed)
     }

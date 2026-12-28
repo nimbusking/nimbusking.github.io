@@ -19,7 +19,7 @@
     "rear_usb_a_10g": 0,
     "ethernet": "1× 1GbE",
     "hdmi": 1,
-    "displayport": 0,
+    "displayport": 1,
     "vga": 0,
     "cpu_support": "2 代、3 代",
     "sata_count": "7x",
