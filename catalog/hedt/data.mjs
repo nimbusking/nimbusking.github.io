@@ -75,7 +75,7 @@ export function pageData(slug) {
   const used = new Set(boards.map((b) => b.normalized.brand))
   return valid({
     schemaVersion: 1, platform: slug, name: p.name,
-    source: { attribution: '参数和图片均取自各厂商官网与手册', asOf: p.asOf, kind: 'vendor' },
+    source: { attribution: '参数取自各厂商官网与手册；图片取自官网、手册，部分为第三方网站转载的厂商宣传图，已在图注注明', asOf: p.asOf, kind: 'vendor' },
     aliases: { brands: Object.fromEntries(Object.entries(brands).filter(([k]) => used.has(k))) },
     fields: fields.map(({ key, label, group, role, sortable }) => ({ key, label, group, role, col: '', ...(sortable && { sortable }) })),
     boards,

@@ -50,7 +50,7 @@ description: 筛选 ${p.name} 主板，查看内存通道、PCIe 拆分、接口
 {% raw %}
 <link rel="stylesheet" href="/hedt/static/${css.fileName}">
 <div id="mb-catalog" data-platform="${slug}" data-src="/hedt/${name}">
-  ${p.name} 主板参数查询 · 参数和图片均取自各厂商官网与手册，整理于 ${p.asOf}。
+  ${p.name} 主板参数查询 · 参数取自各厂商官网与手册；图片取自官网、手册，部分为第三方网站转载的厂商宣传图，已在图注注明，整理于 ${p.asOf}。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
 <script type="module" src="/hedt/static/${js.fileName}"></script>
