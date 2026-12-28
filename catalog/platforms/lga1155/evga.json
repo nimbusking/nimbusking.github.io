@@ -1,0 +1,322 @@
+[
+  {
+    "brand": "EVGA",
+    "model": "Z77 FTW",
+    "manual_en": "https://www.evga.com/support/manuals/files/151-ib-e699.pdf",
+    "chipset": "Z77",
+    "memory_type": "DDR3",
+    "form_factor": "E-ATX",
+    "board_size": "305 × 264 mm",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "8x",
+    "pcie_x16_count": "5x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_total": "10A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 6,
+    "rear_usb_c": "X",
+    "audio_jacks": "5x",
+    "hdmi": 0,
+    "displayport": 1,
+    "vga": 0,
+    "spdif": "后置光纤 + 板载接针",
+    "audio_codec_dac": "Realtek 音频芯片",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 3.0 x16\nPCIe x1\nPCIe 3.0 x16（x8）",
+    "pcie_x16_bandwidth": "x16 / x16 / x8 / x16 / x8",
+    "pci_slots": "0x",
+    "cpu_power_connectors": "2x 8-pin",
+    "debug_indicators": "Debug LED 数码管",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "cpu_support": "3 代",
+    "sata_non_native": "2x Marvell",
+    "notes": {
+      "cpu_support": "官网明确支持第 3 代；第 2 代具体支持范围未确认。",
+      "sata_count": "4 个 SATA 6Gb/s，4 个 SATA 3Gb/s。含 2 个 Marvell 接口。另有 2 个后置 eSATA。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_x16_bandwidth": "长槽按照片物理长度计，带宽按 Visual Guide 各槽标注。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120705205711/http://www.evga.com:80/products/moreInfo.asp?pn=151-IB-E699-KR",
+      "https://www.evga.com/products/moreInfo.asp?pn=151-IB-E699-KR",
+      "https://www.evga.com/support/manuals/files/visual/151-ib-e699_visual_guide.pdf"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "memory": "DDR3",
+      "form": "E-ATX",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 8,
+      "x16": 5,
+      "wifi": "none",
+      "usb_a": 10,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "EVGA",
+    "model": "Z77 Stinger",
+    "manual_en": "https://www.evga.com/support/manuals/files/111-ib-e692.pdf",
+    "chipset": "Z77",
+    "memory_type": "DDR3",
+    "form_factor": "Mini-ITX",
+    "board_size": "170 × 170 mm",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · Mini PCIe",
+    "ethernet": "1× 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "audio_jacks": "5x",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": 0,
+    "spdif": "后置光纤",
+    "audio_codec_dac": "Realtek 音频芯片",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_bandwidth": "x16",
+    "pci_slots": "0x",
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "3x",
+    "debug_indicators": "Debug LED 数码管",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "cpu_support": "3 代",
+    "notes": {
+      "cpu_support": "按插槽和芯片组归类支持第 3 代，另一代具体支持范围未确认。",
+      "m2_count": "Mini PCIe 插槽不计入 M.2。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。另有 2 个后置 eSATA。",
+      "rear_usb_total": "另有蓝牙模块。"
+    },
+    "sources": [
+      "https://www.evga.com/support/manuals/files/visual/111-ib-e692_visual_guide.pdf"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "memory": "DDR3",
+      "form": "Mini-ITX",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "EVGA",
+    "model": "Z68 FTW",
+    "manual_en": "https://www.evga.com/support/manuals/files/160-sb-e689.pdf",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "form_factor": "E-ATX",
+    "board_size": "305 × 262 mm",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "6x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_total": "8A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "rear_usb_c": "X",
+    "audio_jacks": "6x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": 0,
+    "spdif": "板载接针",
+    "audio_codec_dac": "Realtek 音频芯片",
+    "pcie_layout": "PCIe 2.0 x1\nPCIe 2.0 x16\nPCIe x16（x1）\nPCIe 2.0 x16\nPCIe 2.0 x16（x8）\nPCIe 2.0 x16\nPCIe 2.0 x16（x8）",
+    "pcie_x16_bandwidth": "x16 / x1 / x16 / x8 / x16 / x8",
+    "pci_slots": "0x",
+    "pcie2_x1": "1x",
+    "cpu_power_connectors": "2x 8-pin",
+    "debug_indicators": "Debug LED 数码管",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "notes": {
+      "cpu_support": "LGA1155 处理器；第 2、3 代具体支持范围未确认。",
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。另有 2 个后置 eSATA。",
+      "pcie_x16_bandwidth": "长槽按照片物理长度计，带宽按 Visual Guide 各槽标注。"
+    },
+    "sources": [
+      "https://www.evga.com/support/manuals/files/visual/160-sb-e689_visual_guide.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "unknown",
+        "3": "unknown"
+      },
+      "memory": "DDR3",
+      "form": "E-ATX",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 6,
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "brand": "EVGA",
+    "model": "Z68 Micro",
+    "manual_en": "https://www.evga.com/support/manuals/files/120-sb-e682.pdf",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "2x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE",
+    "rear_usb_total": "10A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 8,
+    "rear_usb_c": "X",
+    "audio_jacks": "6x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": 0,
+    "spdif": "后置光纤 + 板载接针",
+    "audio_codec_dac": "Realtek 音频芯片",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x16（x8）\nPCIe 2.0 x1",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "pci_slots": "0x",
+    "pcie2_x1": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "debug_indicators": "Debug LED 数码管",
+    "usb2_9pin": "2x",
+    "usb_19pin": "0x",
+    "form_factor": "M-ATX",
+    "notes": {
+      "cpu_support": "LGA1155 处理器；第 2、3 代具体支持范围未确认。",
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。另有 2 个后置 eSATA。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_x16_bandwidth": "长槽按照片物理长度计，带宽按 Visual Guide 各槽标注。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20110927183252/http://www.evga.com:80/products/moreinfo.asp?pn=120-SB-E682-KR",
+      "https://www.evga.com/products/moreinfo.asp?pn=120-SB-E682-KR",
+      "https://www.evga.com/support/manuals/files/visual/120-sb-e682_visual_guide.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "unknown",
+        "3": "unknown"
+      },
+      "memory": "DDR3",
+      "form": "M-ATX",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 10,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "EVGA",
+    "model": "Z68 SLI",
+    "manual_en": "https://www.evga.com/support/manuals/files/130-sb-e685.pdf",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "3x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_total": "8A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "rear_usb_c": "X",
+    "audio_jacks": "6x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": 0,
+    "spdif": "板载接针",
+    "audio_codec_dac": "Realtek 音频芯片",
+    "pcie_layout": "PCIe 2.0 x1\nPCIe 2.0 x16\nPCIe 2.0 x16（x8）\nPCIe 2.0 x1\nPCIe 2.0 x16（x4）\nPCIe 2.0 x1",
+    "pcie_x16_bandwidth": "x16 / x8 / x4",
+    "pci_slots": "0x",
+    "pcie2_x1": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "debug_indicators": "Debug LED 数码管",
+    "usb2_9pin": "2x",
+    "usb_19pin": "0x",
+    "form_factor": "ATX",
+    "notes": {
+      "cpu_support": "LGA1155 处理器；第 2、3 代具体支持范围未确认。",
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。另有 2 个后置 eSATA。",
+      "pcie_x16_bandwidth": "长槽按照片物理长度计，带宽按 Visual Guide 各槽标注。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20110925091034/http://www.evga.com:80/products/moreinfo.asp?pn=130-SB-E685-KR",
+      "https://www.evga.com/products/moreinfo.asp?pn=130-SB-E685-KR",
+      "https://www.evga.com/support/manuals/files/visual/130-sb-e685_visual_guide.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "unknown",
+        "3": "unknown"
+      },
+      "memory": "DDR3",
+      "form": "ATX",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 3,
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    },
+    "archived": true
+  }
+]

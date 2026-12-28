@@ -1,0 +1,692 @@
+[
+  {
+    "brand": "Soyo",
+    "model": "SY-H87+ 节能版",
+    "product_page": "https://www.soyocn.net/2013/0621/1715.html",
+    "chipset": "H87",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "3x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\nPCIe x1\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "audio_jacks": "6x",
+    "cpu_power_connectors": "1x 8-pin",
+    "spdif": "后置光纤 + 同轴",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "5 个 SATA，官网规格列 SATAIII 接口。",
+      "cpu_support": "BIOS 更新日志明确支持 Haswell Refresh；第五代支持未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2013/0704/1729.html"
+    ],
+    "core": {
+      "chipset": "H87",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 5,
+      "x16": 3,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B85+",
+    "product_page": "https://www.soyocn.net/2014/0220/1935.html",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B85+ 节能版",
+    "product_page": "https://www.soyocn.net/2013/1015/1828.html",
+    "chipset": "B85",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "2x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x1\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 5,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-B85-PIO",
+    "product_page": "https://www.soyocn.net/2015/1010/2185.html",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "2x",
+    "pcie_x16_count": "2x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16（PIO）\nPCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "pcie_layout": "板顶为 PIO 方向的 PCIe x16 插槽，另有一个常规长槽。",
+      "vga": "官方文档列 DVI+VGA，官方实物图为 HDMI+VGA。",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 2,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81 全固版",
+    "product_page": "https://www.soyocn.net/2015/0528/2117.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "model": "涵盖版本及别名：S1",
+      "cpu_support": "按 LGA1150 插槽和 H81 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81+",
+    "product_page": "https://www.soyocn.net/2013/1127/1864.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "cpu_support": "按 LGA1150 插槽和 H81 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81+ 节能版",
+    "product_page": "https://www.soyocn.net/2013/1012/1825.html",
+    "chipset": "H81",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "3x",
+    "pcie_x16_count": "2x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x1\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 8-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "cpu_support": "BIOS 更新日志明确支持 Haswell Refresh；第五代支持未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2014/0110/1898.html"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 3,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81-ITX",
+    "product_page": "https://www.soyocn.net/2016/0314/2260.html",
+    "chipset": "H81",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "wifi": "板面标 MINI PCIE，仅有预留焊盘，未安装可直接插入模块的插座。",
+      "cpu_support": "按 LGA1150 插槽和 H81 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81-L",
+    "product_page": "https://www.soyocn.net/2014/0306/1946.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "sata_count": "SATA 数量按官方板图，接口速率分布未确认。",
+      "cpu_support": "BIOS 更新日志明确支持 Haswell Refresh；第五代支持未确认。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2014/0306/1944.html"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81-L 全固版",
+    "product_page": "https://www.soyocn.net/2014/0317/1951.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2。",
+      "cpu_support": "G1.1L BIOS 支持 Haswell Refresh；第五代支持请核对 CPU 清单。"
+    },
+    "sources": [
+      "https://www.soyocn.net/2014/0306/1945.html"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-H81N 全固版",
+    "product_page": "https://www.soyocn.net/2015/0805/2155.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2。",
+      "cpu_support": "按官方插槽及芯片组归类支持第4代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-战龙 H81M-V3H M.2",
+    "product_page": "https://www.soyocn.net/2019/0829/2648.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "usb_19pin": "1x",
+    "m2_layout": "M.2 存储插槽",
+    "board_size": "215 × 170 mm",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2、串口。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第4代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 H81ITX",
+    "product_page": "https://www.soyocn.net/2021/0518/2802.html",
+    "chipset": "H81",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "usb_19pin": "1x",
+    "m2_layout": "M.2 存储插槽",
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第4代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Soyo",
+    "model": "SY-狂龙 H81M-V3H M.2",
+    "product_page": "https://www.soyocn.net/2019/1025/2668.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "usb_19pin": "1x",
+    "m2_layout": "M.2 存储插槽",
+    "board_size": "215 × 170 mm",
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2、串口。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第4代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  }
+]

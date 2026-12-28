@@ -1,0 +1,2561 @@
+[
+  {
+    "brand": "Colorful",
+    "model": "H81M-T M.2 (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "board_size": "215 × 170 mm",
+    "m2_layout": "M.2_1 [芯片组] PCIe 2.0 x4 · 2242/2280",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x1",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie2_x1": "1x",
+    "pcie2_x4": "0x",
+    "pcie3_x1": "0x",
+    "pcie3_x4": "0x",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_480m": 6,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "audio_codec_dac": "Realtek ALC897",
+    "fan_headers": "2x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "front_usb_c": "X",
+    "clear_cmos": "跳线",
+    "product_page": "https://www.colorfulgroup.com/home/product?id=70dd911a-8f01-41bf-85f1-34c32dff3243&mid=84",
+    "manual_en": "https://endownload.colorful.cn/EnDownload/MotherBroard/2026/其他/H81M-T%20M.2%20V20%20Manual.pdf",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorfulgroup.com/Home/GetAttrbuteValue?mid=84&id=70dd911a-8f01-41bf-85f1-34c32dff3243",
+      "https://www.colorfulgroup.com/Home/GetProductDownload?mid=84&id=70dd911a-8f01-41bf-85f1-34c32dff3243"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.Z97 X3 魔音版 (V20)",
+    "chipset": "Z97",
+    "cpu_support": "4 代、5 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "sata_count": "5x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "6x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111GS 1GbE",
+    "wifi": "OPT · Mini PCIe",
+    "product_page": "https://www.colorful.cn/home/product?id=162&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZFC.Z97%20X3MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "BIOS 1004N 新增第 5 代支持。",
+      "sata_count": "5 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=162",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=162"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "sata": 5,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "optional"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.Z97 X5 魔音版 (V20)",
+    "chipset": "Z97",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "305 × 220 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x4\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "sata_count": "5x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 SATA",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "6x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC892",
+    "product_page": "https://www.colorful.cn/home/product?id=160&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/9%20Series/ZF%20C.Z97%20X5%20MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "5 代支持未确认。CPU TDP 上限 95 W。",
+      "sata_count": "5 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=160",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=160"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": null,
+      "sata": 5,
+      "m2": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战旗C.Z97 X5 魔音版 (V20)",
+    "chipset": "Z97",
+    "cpu_support": "4 代、5 代",
+    "form_factor": "ATX",
+    "board_size": "305 × 243.8 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "sata_count": "6x",
+    "m2_count": "1x",
+    "m2_layout": "M.2（速率未注明）",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "6x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111AS 1GbE",
+    "wifi": "OPT · Mini PCIe",
+    "audio_codec_dac": "Realtek ALC1150",
+    "product_page": "https://www.colorful.cn/home/product?id=161&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZQC.Z97%20X5MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 125 W。BIOS 1004N 新增第 5 代支持。",
+      "sata_count": "6 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_x16_bandwidth": "两条长槽同时使用时为 x8 / x8。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=161",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=161"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "sata": 6,
+      "m2": 1,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "optional"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H97 X3 魔音版 (V20)",
+    "chipset": "H97",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "sata_count": "5x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "6x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111GS 1GbE",
+    "wifi": "NONE",
+    "product_page": "https://www.colorful.cn/home/product?id=163&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/9%20Series/ZF%20C.H97%20X3%20MYB%20%20V20.pdf",
+    "notes": {
+      "cpu_support": "5 代支持未确认。",
+      "sata_count": "5 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=163",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=163"
+    ],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "sata": 5,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H97M-E 魔音版 (V20)",
+    "chipset": "H97",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=164&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.H97M-E%20MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "5 代支持未确认。CPU TDP 上限 84 W。",
+      "sata_count": "6 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=164",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=164"
+    ],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.B85H (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8105E 100MbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=107&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "sata_count": "4 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=107",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=107"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.B85K 全固态版 (V24B)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "216 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "pcie3_x1": "1x",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "8A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=837&mid=84",
+    "manual_en": "https://download.colorful.cn/EnDownload/MotherBroard/2025/其他/B85K%20全固态版%20V24B.pdf",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=837",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=837"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.B85K-HD 全固态版 (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=110&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=110",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=110"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85A 魔音版 (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x4\nPCIe x1\nPCIe x1\nPCIe x1",
+    "sata_count": "5x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=134&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B85A%20%20MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "5 代支持未确认。CPU TDP 上限 84 W。",
+      "m2_count": "另有 mSATA 存储插槽。",
+      "sata_count": "4 个 SATA 6Gb/s，1 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=134",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=134"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": null,
+      "sata": 5,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85AK (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=105&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=105"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85AK 魔音版 (V21B)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=125&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B85AK%20MYB%20V21B.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=125",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=125"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85AK-PH (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI\nPCI",
+    "pci_slots": "3x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=114&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=114",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=114"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85K-HD (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=119&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZFC.B85K-HD%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=119",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=119"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85K-HD 魔音版 (V22)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=126&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B85K-HD%20MYB%20V22.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=126",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=126"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85K-PH (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=104&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.B85K-PH%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=104",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=104"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85M-G (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=118&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=118",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=118"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85M-G 魔音版 (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=124&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B85M-G%20MYB%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=124",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=124"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B85M-PT 魔音版 (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 185 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=130&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B85M-PT%20MYB%20V20.pdf",
+    "notes": {
+      "cpu_support": "5 代支持未确认。CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=130",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=130"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85A-PRO (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCIe x4",
+    "sata_count": "5x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=128&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/WC%20B85A-PRO%20V20.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "m2_count": "另有 mSATA 存储插槽。",
+      "sata_count": "4 个 SATA 6Gb/s，1 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=128",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=128"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": null,
+      "sata": 5,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85AK (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=106&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.B85AK%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=106",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=106"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85AK-PRO (V21B)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=129&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=129",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=129"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85K Green版 (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=112&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/B85K%20Green%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=112",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=112"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85K PRO (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "ATX",
+    "board_size": "295 × 200 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCIe x1\nPCI\nPCI\nPCI",
+    "pci_slots": "3x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=111&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=111",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=111"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85M-D (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235.4 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=117&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/B85M-D%20V20.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=117",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=117"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85M-D PRO (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235.4 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "product_page": "https://www.colorful.cn/home/product?id=123&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=123",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=123"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85M-E PRO (V20)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 185 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=131&mid=84",
+    "notes": {
+      "cpu_support": "5 代支持未确认。CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=131",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=131"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B85M-G PRO (V21)",
+    "chipset": "B85",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek 8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=127&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=127",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=127"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": 6,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81-DS 全固态版 (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "192 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe x1",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8105E 100MbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=155&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=155",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=155"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81-DV 全固态版 (V20A)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "190 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8111G 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=153&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=153",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=153"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81K 全固态版 (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "2A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC661",
+    "product_page": "https://www.colorful.cn/home/product?id=136&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=136",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=136"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 2,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81K-HD 全固态版 (V21)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=137&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=137",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=137"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81M 全固态版 (YV24A)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "216 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8105E 100MbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=156&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 54 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=156",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=156"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81M-HD (V21)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8105E 100MbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=139&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.H81M-HD%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=139",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=139"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81M-K 全固态版 (V25)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8111G 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=149&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=149",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=149"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81M-PT 全固态版 (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=150&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=150",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=150"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.H81T (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "225 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8105E 100MbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=140&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.H81T%20V20.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=140",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=140"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H81K (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC661",
+    "product_page": "https://www.colorful.cn/home/product?id=135&mid=84",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=135",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=135"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H81K-HD (V21)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=144&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.H81K-HD%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=144",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=144"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H81K-PH (V21)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=138&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.H81K-PH%20V21.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=138",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=138"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.H81M-P (V20)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235.4 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 6,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=146&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZFC.H81M-P%20V20.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 84 W。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_x16_generations": "厂商标称 PCIe 3.0/2.0 x16，实际工作代际未确认。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=146",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=146"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "虹军C.H81M-K纪念版 (V25A)",
+    "chipset": "H81",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "215 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "ethernet": "1× Realtek RTL8111G 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=154&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/HJ%20C.H81M-K%20JLB%20V25A.pdf",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=154",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=154"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "iGame Z97 烈焰战神X",
+    "chipset": "Z97",
+    "cpu_support": "4 代、5 代",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "3x",
+    "sata_count": "8x",
+    "m2_count": "0x",
+    "ethernet": "1× KILLER E2201 1GbE",
+    "wifi": "NONE",
+    "board_size": "305 × 243.8 mm",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16",
+    "rear_usb_total": "8A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "5x",
+    "spdif": "后置光纤",
+    "audio_codec_dac": "ALC1150 + SV36135",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "product_page": "https://www.colorful.cn/home/product?id=159&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/9%20Series/iGame%20Z97%20LYZS%20X.pdf",
+    "notes": {
+      "cpu_support": "支持 LGA1150 全系列，TDP 最高 125W。BIOS 1004N BATA 新增第 5 代支持。",
+      "sata_count": "8 个 SATA 6Gb/s，支持 RAID 0/1/5/0+1。超出 Z97 原生 6 口的 2 个为额外接口，第三方控制器型号未明确。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=159",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=159"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 3,
+      "sata": 8,
+      "m2": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0
+    }
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "brand": "ZOTAC",
+    "model": "Z77-ITX WiFi",
+    "product_page": "https://www.zotac.com/product/mainboards/zotac-z77-itx-wifi",
+    "chipset": "Z77",
+    "cpu_support": "2 代、3 代",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_bandwidth": "x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi 4 · 802.11n",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "hdmi": 2,
+    "displayport": 1,
+    "sata_count": "4x",
+    "notes": {
+      "m2_count": "有 mSATA 插槽。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。另有 mSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20180516140928/http://hkftp.zotac.com:80/External/Mainboard/Intel_CPU/Z77ITX-A-E/Brochure/Z77ITX-A-E_Z77-ITX-WiFi_v1.1.pdf",
+      "http://hkftp.zotac.com/External/Mainboard/Intel_CPU/Z77ITX-A-E/Brochure/Z77ITX-A-E_Z77-ITX-WiFi_v1.1.pdf",
+      "https://web.archive.org/web/20190921161153/https://www.zotac.com/product/mainboards/zotac-z77-itx-wifi"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "m2": 0,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "ZOTAC",
+    "model": "Z68-ITX WiFi",
+    "chipset": "Z68",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "2x",
+    "cpu_support": "2 代",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe x16",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi 4 · 802.11n",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "6A0C",
+    "hdmi": 2,
+    "displayport": 1,
+    "notes": {
+      "cpu_support": "支持第 2 代；第 3 代具体支持范围未确认。",
+      "sata_count": "官网规格表 SATA 栏列 2，速率分布未明确。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20190921161025/https://www.zotac.com/product/mainboards/zotac-z68-itx-wifi",
+      "https://www.zotac.com/product/mainboards/zotac-z68-itx-wifi"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "wifi": "onboard",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0,
+      "sata": 2,
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "x16": 1,
+      "m2": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "ZOTAC",
+    "model": "Z68-ITX WiFi Supreme",
+    "chipset": "Z68",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "2x",
+    "cpu_support": "2 代",
+    "pcie_layout": "PCIe x4",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi 4 · 802.11n",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "4A0C",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "2× DVI",
+    "notes": {
+      "cpu_support": "支持第 2 代；第 3 代具体支持范围未确认。",
+      "m2_count": "Mini PCIe 与 mSATA 共用插槽。",
+      "sata_count": "另有 1 个 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20190916011927/https://www.zotac.com/product/mainboards/zotac-z68-itx-wifi-supreme",
+      "https://www.zotac.com/product/mainboards/zotac-z68-itx-wifi-supreme"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0,
+      "sata": 2,
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "x16": null,
+      "m2": 0
+    },
+    "archived": true
+  }
+]

@@ -1,0 +1,349 @@
+[
+  {
+    "brand": "Colorful",
+    "model": "C.B75PT (V25)",
+    "chipset": "B75",
+    "cpu_support": "2 代、3 代",
+    "form_factor": "M-ATX",
+    "board_size": "223 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=302&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.B75PT%20V25.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 77 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=302",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=302"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "C.B75PT 全固态版 (V25)",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "board_size": "223 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=309&mid=84",
+    "cpu_support": "3 代",
+    "notes": {
+      "cpu_support": "3 代按 LGA1155 插槽与 B75 芯片组归类，2 代支持未确认。不建议使用 77W 及以上处理器。",
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=309",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=309"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B75AK (V26)",
+    "chipset": "B75",
+    "cpu_support": "2 代、3 代",
+    "form_factor": "ATX",
+    "board_size": "294 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=304&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.B75AK%20V26.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 100 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=304",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=304"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B75AK 旗舰版 (V26)",
+    "chipset": "B75",
+    "cpu_support": "2 代、3 代",
+    "form_factor": "ATX",
+    "board_size": "294 × 210 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=305&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/C.B75AK%20V26.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 100 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=305",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=305"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "战斧C.B75PT (V24)",
+    "chipset": "B75",
+    "cpu_support": "2 代、3 代",
+    "form_factor": "M-ATX",
+    "board_size": "243 × 183 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111E 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=307&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZF%20C.B75PT%20V24.pdf",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 77 W。",
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=307",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=307"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": 4,
+      "m2": 0,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  },
+  {
+    "brand": "Colorful",
+    "model": "网驰B75K Green版 (V21A)",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 195 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie_x16_bandwidth": "x16",
+    "rear_usb_total": "4A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "wifi": "NONE",
+    "audio_codec_dac": "Realtek ALC662",
+    "product_page": "https://www.colorful.cn/home/product?id=301&mid=84",
+    "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/WC%20B75K%20Green%20V21A.pdf",
+    "cpu_support": "2 代、3 代",
+    "notes": {
+      "cpu_support": "CPU TDP 上限 95 W。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。"
+    },
+    "sources": [
+      "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=301",
+      "https://www.colorful.cn/Home/GetProductDownload?mid=84&id=301"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "sata": null,
+      "m2": null,
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ],
+      "wifi": "none"
+    }
+  }
+]

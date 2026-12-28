@@ -6,10 +6,12 @@ import { info } from '../src/platforms.ts'
 
 const labels = {asus:'华硕',gigabyte:'技嘉',msi:'微星',asrock:'华擎',colorful:'七彩虹',onda:'昂达',
   maxsun:'铭瑄',soyo:'梅捷',biostar:'映泰',jingyue:'精粤',ecs:'精英',galaxy:'影驰',supermicro:'超微',
-  evga:'EVGA',asrockrack:'ASRock Rack',nzxt:'恩杰'}
+  evga:'EVGA',asrockrack:'ASRock Rack',nzxt:'恩杰',intel:'英特尔',foxconn:'富士康',jetway:'捷波',
+  huananzhi:'华南金牌',zotac:'索泰'}
 const brandNames = {asus:'ASUS',gigabyte:'Gigabyte',msi:'MSI',asrock:'ASRock',colorful:'Colorful',onda:'Onda',
   maxsun:'Maxsun',soyo:'Soyo',biostar:'Biostar',jingyue:'Jingyue',ecs:'ECS',galaxy:'Galaxy',supermicro:'Supermicro',
-  evga:'EVGA',asrockrack:'ASRock Rack',nzxt:'NZXT'}
+  evga:'EVGA',asrockrack:'ASRock Rack',nzxt:'NZXT',intel:'Intel',foxconn:'Foxconn',jetway:'Jetway',
+  huananzhi:'Huananzhi',zotac:'ZOTAC'}
 function model({model,revision}) {
   return revision && !model.includes(revision) ? model + ' (' + revision + ')' : model
 }
@@ -28,7 +30,7 @@ function generate(slug) {
   assert(info[slug]?.processors)
   const dir = root + 'platforms/' + slug + '/'
   fs.mkdirSync(dir,{recursive:true})
-  const read = file => fs.readFileSync(root+'.work/legacy/'+slug+'/'+file+'.jsonl','utf8').trim().split('\n').map(s=>JSON.parse(s))
+  const read = file => fs.readFileSync(root+'.work/legacy/'+slug+'/'+file+'.jsonl','utf8').split('\n').filter(Boolean).map(s=>JSON.parse(s))
   const save = (file,data) => fs.writeFileSync(dir+file+'.json',JSON.stringify(data,null,2)+'\n')
   const inventory = read('inventory')
   const items = inventory.filter(i=>i.decision==='include')
@@ -85,8 +87,8 @@ function generate(slug) {
     if (group.length>1) merged.push(group.map(r=>r.key))
     const annotation = aliases.length ? {model:'涵盖版本及别名：'+[...new Set(aliases)].join('、')} : {}
     const links = group.flatMap(r=>Object.values(r.values).filter(v=>/^https?:/.test(v)))
-    const cpuLinks = group.flatMap(r=>(r.facts['core.cpu'].quotes||[]).map(q=>urls.get(q.eid)))
-    const sources = [...new Set([...links,...cpuLinks])].filter(v=>!Object.values(values).includes(v))
+    const cpuLinks = group.flatMap(r=>(r.facts['core.cpu']?.quotes||[]).map(q=>urls.get(q.eid)))
+    const sources = [...new Set([...links,...cpuLinks,...group.flatMap(r=>r.sources??[])])].filter(v=>!Object.values(values).includes(v))
     const vendor = vendors[brand] ??= {label:labels[brand],count:0,hosts:[]}
     assert(vendor.label,brand)
     vendor.count++
@@ -96,7 +98,8 @@ function generate(slug) {
     const serial = identities[key] ??= existing ? ++last : items.indexOf(item)+1
     members[slug+'-'+String(serial).padStart(6,'0')] = group.map(r=>r.key)
     const list = rows[brand] ??= []
-    list.push({brand:brandNames[brand],model:name,...values,notes:{...notes,...annotation},sources,core})
+    list.push({brand:brandNames[brand],model:name,...values,notes:{...notes,...annotation},sources,core,
+      ...(group.some(r=>r.archived) && {archived:true})})
   }
   for (const [brand,list] of Object.entries(rows)) save(brand,list)
   save('catalog',{asOf:info[slug].asOf,vendors,forms,series:{}})

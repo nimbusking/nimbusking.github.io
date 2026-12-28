@@ -1,0 +1,157 @@
+{
+  "asOf": "2026-12-28",
+  "vendors": {
+    "asrock": {
+      "label": "华擎",
+      "count": 93,
+      "hosts": [
+        "asrock.com",
+        "download.asrock.com",
+        "web.archive.org",
+        "www.asrock.com"
+      ]
+    },
+    "asus": {
+      "label": "华硕",
+      "count": 112,
+      "hosts": [
+        "dlcdnets.asus.com",
+        "web.archive.org",
+        "www.asus.com"
+      ]
+    },
+    "biostar": {
+      "label": "映泰",
+      "count": 49,
+      "hosts": [
+        "web.archive.org",
+        "www.biostar-europe.com",
+        "www.biostar.com.tw"
+      ]
+    },
+    "onda": {
+      "label": "昂达",
+      "count": 9,
+      "hosts": [
+        "www.onda.cn"
+      ]
+    },
+    "maxsun": {
+      "label": "铭瑄",
+      "count": 16,
+      "hosts": [
+        "web.archive.org",
+        "www.maxsun.com.cn"
+      ]
+    },
+    "jingyue": {
+      "label": "精粤",
+      "count": 12,
+      "hosts": [
+        "jginyue.com",
+        "www.jginyue.com"
+      ]
+    },
+    "huananzhi": {
+      "label": "华南金牌",
+      "count": 1,
+      "hosts": [
+        "www.huananzhi.com"
+      ]
+    },
+    "soyo": {
+      "label": "梅捷",
+      "count": 14,
+      "hosts": [
+        "www.soyocn.net"
+      ]
+    },
+    "colorful": {
+      "label": "七彩虹",
+      "count": 43,
+      "hosts": [
+        "download.colorful.cn",
+        "endownload.colorful.cn",
+        "www.colorful.cn",
+        "www.colorfulgroup.com"
+      ]
+    },
+    "ecs": {
+      "label": "精英",
+      "count": 35,
+      "hosts": [
+        "www.ecs.com.tw"
+      ]
+    },
+    "gigabyte": {
+      "label": "技嘉",
+      "count": 133,
+      "hosts": [
+        "download.gigabyte.com",
+        "download1.gigabyte.com",
+        "web.archive.org",
+        "www.gigabyte.com"
+      ]
+    },
+    "evga": {
+      "label": "EVGA",
+      "count": 6,
+      "hosts": [
+        "www.evga.com"
+      ]
+    },
+    "supermicro": {
+      "label": "超微",
+      "count": 7,
+      "hosts": [
+        "web.archive.org",
+        "www.supermicro.com"
+      ]
+    },
+    "foxconn": {
+      "label": "富士康",
+      "count": 12,
+      "hosts": [
+        "foxconnchannel.com",
+        "web.archive.org",
+        "www.foxconnchannel.com"
+      ]
+    },
+    "zotac": {
+      "label": "索泰",
+      "count": 2,
+      "hosts": [
+        "hkftp.zotac.com",
+        "web.archive.org",
+        "www.zotac.com"
+      ]
+    },
+    "intel": {
+      "label": "英特尔",
+      "count": 5,
+      "hosts": [
+        "ark.intel.com",
+        "web.archive.org",
+        "www.intel.com"
+      ]
+    },
+    "msi": {
+      "label": "微星",
+      "count": 99,
+      "hosts": [
+        "dl.msi.com",
+        "download.msi.com",
+        "web.archive.org",
+        "www.msi.com"
+      ]
+    }
+  },
+  "forms": {
+    "ATX": "ATX",
+    "M-ATX": "M-ATX",
+    "Mini-ITX": "Mini-ITX",
+    "E-ATX": "E-ATX",
+    "XL-ATX": "XL-ATX"
+  },
+  "series": {}
+}

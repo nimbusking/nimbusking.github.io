@@ -79,6 +79,7 @@ for board in data['boards']:
         if key != primary:
             aliases.append(name(i))
         aliases.extend(i['aliases'])
+        sources.update(r.get('sources', []))
         for field in fields - {'brand', 'model'}:
             v = r['values'].get(field)
             if field in links and v:
@@ -117,6 +118,7 @@ for board in data['boards']:
     if aliases:
         notes['model'] = '涵盖版本及别名：' + '、'.join(dict.fromkeys(aliases))
     assert board['notes'] == {k:[dict(cell='规格',text=v)] for k,v in notes.items()}, primary
+    assert bool(board.get('archived')) == any(records[k].get('archived') for k in members), primary
     assert sources == {v['url'] for v in board['links'].values()} | set(board.get('sources', [])), primary
     for k, state in board['cpu'].items():
         states[k][state] += 1

@@ -1,0 +1,777 @@
+[
+  {
+    "brand": "Intel",
+    "model": "DZ77BH-55K",
+    "product_page": "https://ark.intel.com/products/63245/Intel-Desktop-Board-DZ77BH-55K",
+    "chipset": "Z77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie2_x1": "3x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 4,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": 0,
+    "cpu_support": "2 代、3 代",
+    "sata_count": "7x",
+    "sata_non_native": "2x Marvell 88SE9172",
+    "pcie_x16_count": "2x",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "pcie2_x4": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77bh-55k/dz77bh-55k_techprodspec05.pdf",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，3 个 SATA 3Gb/s。含 2 个 Marvell 接口。另有 1 个后置 eSATA。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326142014/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77bh-55k/dz77bh-55k_techprodspec05.pdf",
+      "https://web.archive.org/web/20120413214404/http://ark.intel.com:80/products/63245/Intel-Desktop-Board-DZ77BH-55K"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "m2": 0,
+      "wifi": "none",
+      "sata": 7,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ77GA-70K",
+    "product_page": "https://ark.intel.com/products/63244/Intel-Desktop-Board-DZ77GA-70K",
+    "chipset": "Z77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x4\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie2_x1": "2x",
+    "pcie2_x4": "1x",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 4,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": 0,
+    "cpu_support": "2 代、3 代",
+    "sata_count": "8x",
+    "sata_non_native": "2x Marvell 88SE9172",
+    "pcie_x16_count": "2x",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77ga-70k/dz77ga-70k_techprodspec04.pdf",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，4 个 SATA 3Gb/s。含 2 个 Marvell 接口。另有 1 个后置 eSATA。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20160909210100/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/dz77ga-70k/dz77ga-70k_techprodspec04.pdf",
+      "https://web.archive.org/web/20120414011715/http://ark.intel.com:80/products/63244/Intel-Desktop-Board-DZ77GA-70K"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "m2": 0,
+      "wifi": "onboard",
+      "sata": 8,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DH77DF",
+    "product_page": "https://ark.intel.com/products/59503/Intel-Desktop-Board-DH77DF",
+    "chipset": "H77",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "m2_count": "0x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "cpu_support": "2 代、3 代",
+    "sata_count": "4x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "0x",
+    "pcie2_x4": "0x",
+    "pci_slots": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh77df/dh77df_techprodspec04.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "dimm_slots": 2,
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。另有 1 个后置 eSATA。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。",
+      "m2_count": "有 mSATA 插槽。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326150434/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh77df/dh77df_techprodspec04.pdf",
+      "https://web.archive.org/web/20120413211651/http://ark.intel.com:80/products/59503/Intel-Desktop-Board-DH77DF"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "optional",
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DH77EB",
+    "product_page": "https://ark.intel.com/products/59505/Intel-Desktop-Board-DH77EB",
+    "chipset": "H77",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1",
+    "pcie2_x1": "3x",
+    "m2_count": "0x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "sata_count": "5x",
+    "cpu_support": "2 代、3 代",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x4": "0x",
+    "pci_slots": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh77eb/dh77eb_techprodspec06.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。另有 1 个后置 eSATA。其中 1 个内置 SATA 与 mSATA 复用。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。",
+      "m2_count": "有 mSATA 插槽。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326141937/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh77eb/dh77eb_techprodspec06.pdf",
+      "https://web.archive.org/web/20120413210318/http://ark.intel.com:80/products/59505/Intel-Desktop-Board-DH77EB"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "optional",
+      "sata": 5,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DH77KC",
+    "product_page": "https://ark.intel.com/products/59506/Intel-Desktop-Board-DH77KC",
+    "chipset": "H77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x4\nPCIe 2.0 x1\nPCI\nPCI\nPCI",
+    "pci_slots": "3x",
+    "pcie2_x1": "1x",
+    "pcie2_x4": "1x",
+    "m2_count": "0x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "sata_count": "5x",
+    "cpu_support": "2 代、3 代",
+    "pcie_x16_count": "1x",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh77kc/dh77kc_techprodspec04.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。另有 1 个后置 eSATA。其中 1 个内置 SATA 与 mSATA 复用。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。",
+      "m2_count": "有 mSATA 插槽。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20170110135552/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/dh77kc/dh77kc_techprodspec04.pdf",
+      "https://web.archive.org/web/20120411174516/http://ark.intel.com:80/products/59506/Intel-Desktop-Board-DH77KC"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "optional",
+      "sata": 5,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ68DB",
+    "product_page": "https://ark.intel.com/products/55744/Intel-Desktop-Board-DZ68DB",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI\nPCI",
+    "pci_slots": "3x",
+    "pcie2_x1": "2x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "rear_usb_a_480m": 6,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "sata_count": "5x",
+    "cpu_support": "2 代",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie2_x4": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68db/dz68db_techprodspec05.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "cpu_support": "具体支持范围以厂商 CPU 支持表为准，未确认的代际保留未知。",
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。含 1 个内部 eSATA 扩展接口。另有 1 个后置 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20110517083835/http://processormatch.intel.com:80/CompDB/SearchResult.aspx?BoardName=dz68db",
+      "https://web.archive.org/web/20110722180815/http://ark.intel.com:80/products/55744/Intel-Desktop-Board-DZ68DB",
+      "https://web.archive.org/web/20170506090350/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/dz68db/dz68db_techprodspec05.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "sata": 5,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ68ZV",
+    "product_page": "https://ark.intel.com/products/61217/Intel-Desktop-Board-DZ68ZV",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "pcie2_x1": "3x",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi",
+    "rear_usb_a_480m": 8,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "10A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "cpu_support": "2 代",
+    "sata_count": "6x",
+    "pcie_x16_count": "2x",
+    "pcie_x16_generations": "2× PCIe 2.0",
+    "pcie2_x4": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68zv/dz68zv_techprodspec02.pdf",
+    "notes": {
+      "cpu_support": "具体支持范围以厂商 CPU 支持表为准，未确认的代际保留未知。",
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。另有 1 个后置 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20111014033540/http://processormatch.intel.com:80/CompDB/SearchResult.aspx?Boardname=dz68zv",
+      "https://web.archive.org/web/20111018231806/http://ark.intel.com:80/products/61217/Intel-Desktop-Board-DZ68ZV",
+      "https://web.archive.org/web/20220326142447/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68zv/dz68zv_techprodspec02.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "m2": 0,
+      "wifi": "onboard",
+      "sata": 6,
+      "usb_a": 10,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ68BC",
+    "product_page": "https://ark.intel.com/products/56461/Intel-Desktop-Board-DZ68BC",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x16（x8）\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI\nPCI",
+    "pci_slots": "3x",
+    "pcie2_x1": "2x",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi",
+    "rear_usb_a_480m": 6,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "cpu_support": "2 代",
+    "sata_count": "8x",
+    "sata_non_native": "2x Marvell",
+    "pcie_x16_count": "2x",
+    "pcie_x16_generations": "2× PCIe 2.0",
+    "pcie2_x4": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68bc/dz68bc_techprodspec08.pdf",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "notes": {
+      "cpu_support": "具体支持范围以厂商 CPU 支持表为准，未确认的代际保留未知。",
+      "sata_count": "4 个 SATA 6Gb/s，4 个 SATA 3Gb/s。含 2 个 Marvell 接口。另有 1 个后置 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20111002051931/http://processormatch.intel.com:80/CompDB/SearchResult.aspx?BoardName=DZ68BC",
+      "https://web.archive.org/web/20110927074615/http://ark.intel.com:80/products/56461/Intel-Desktop-Board-DZ68BC",
+      "https://web.archive.org/web/20201023130509/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68bc/dz68bc_techprodspec08.pdf"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 2,
+      "m2": 0,
+      "wifi": "onboard",
+      "sata": 8,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ77GAL-70K",
+    "cpu_support": "2 代、3 代",
+    "chipset": "Z77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "8x",
+    "sata_non_native": "2x Marvell 88SE9172",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x4\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "pcie2_x1": "2x",
+    "pcie2_x4": "1x",
+    "pci_slots": "2x",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "8A0C",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77gal-70k/dz77gal-70k_techprodspec03.pdf",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，4 个 SATA 3Gb/s。含 2 个 Marvell 接口。另有 1 个后置 eSATA。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326142024/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77gal-70k/dz77gal-70k_techprodspec03.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "chipset": "Z77",
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 8,
+      "x16": 2,
+      "m2": 0,
+      "wifi": "onboard",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 8,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ77RE-75K",
+    "chipset": "Z77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "8x",
+    "pcie_x16_count": "2x",
+    "m2_count": "0x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x4\nPCI\nPCI",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，4 个 SATA 3Gb/s。另有后置 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20141220024439/http://www.intel.com:80/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dz77re-75k.html?wapkw=dz77re-75k",
+      "https://www.intel.com/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dz77re-75k.html?wapkw=dz77re-75k"
+    ],
+    "core": {
+      "chipset": "Z77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 8,
+      "x16": 2,
+      "lan": [
+        1,
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0,
+      "m2": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ77SL-50K",
+    "cpu_support": "2 代、3 代",
+    "chipset": "Z77",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x4\nPCIe 2.0 x1\nPCI\nPCI\nPCI",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "1x",
+    "pcie2_x4": "1x",
+    "pci_slots": "3x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "6A0C",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77sl-50k/dz77sl-50k_techprodspec02.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。另有 1 个后置 eSATA。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326143404/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz77sl-50k/dz77sl-50k_techprodspec02.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "chipset": "Z77",
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DB75EN",
+    "cpu_support": "2 代、3 代",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCI\nPCI",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "1x",
+    "pcie2_x4": "0x",
+    "pci_slots": "2x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "6A0C",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/db75en/db75en_techprodspec05.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，4 个 SATA 3Gb/s。含 1 个内部 eSATA 扩展接口。",
+      "pcie_x16_generations": "第 3 代处理器支持 PCIe 3.0，第 2 代限制为 PCIe 2.0。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20161213060838/http://www.intel.com:80/content/dam/support/us/en/documents/motherboards/desktop/db75en/db75en_techprodspec05.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "chipset": "B75",
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ68AF",
+    "chipset": "Z68",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "rear_usb_a_10g": 0,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "cpu_support": "2 代",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s（其中一个可用于 eSATA 扩展）。另有后置 eSATA。",
+      "cpu_support": "按 LGA1155 插槽和上市时的处理器归类支持 2 代，3 代支持未确认。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20111108115607/http://www.intel.com:80/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dz68af.html",
+      "https://www.intel.com/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dz68af.html"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0,
+      "m2": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DZ68PL",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI\nPCI\nPCI",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie2_x1": "2x",
+    "pcie2_x4": "0x",
+    "pci_slots": "3x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "8A0C",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68pl/dz68pl_techprodspec02.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "cpu_support": "2 代",
+    "notes": {
+      "cpu_support": "按 LGA1155 插槽和上市时的处理器归类支持 2 代，3 代支持未确认。",
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。含 1 个内部 eSATA 扩展接口。另有 1 个后置 eSATA。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326142431/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz68pl/dz68pl_techprodspec02.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "chipset": "Z68",
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 8,
+      "usb_c": 0
+    },
+    "archived": true
+  }
+]

@@ -66,6 +66,8 @@ export type Board = {
   supplements?: { sheet: string; cell: string; text: string; key: string | null; status: string }[]
   links: Record<string, { url: string; source: string }>
   sources?: string[]
+  // 部分资料取自网页存档里的厂商旧页面
+  archived?: boolean
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean; note?: string }>
   media?: Record<string, Picture>

@@ -1,0 +1,55 @@
+[
+  {
+    "brand": "Onda",
+    "model": "B75E 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=473",
+    "chipset": "B75",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "m2_layout": "M.2 SATA",
+    "board_size": "220 × 170 mm",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "notes": {
+      "rear_usb_total": "另有 PS/2。USB 速率按厂商规格为 USB2.0。",
+      "form_factor": "尺寸为 220 × 170 mm，实际规格表板型标注 ATX。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。",
+      "model": "涵盖版本及别名：Rev. 3.0"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": null,
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 3,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  }
+]

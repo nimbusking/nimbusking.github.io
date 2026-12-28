@@ -1,0 +1,119 @@
+[
+  {
+    "brand": "ZOTAC",
+    "model": "H87MAT-A-E",
+    "product_page": "https://www.zotac.com/product/mainboards/zotac-h87",
+    "chipset": "H87",
+    "cpu_support": "4 代",
+    "form_factor": "M-ATX",
+    "board_size": "235 × 170 mm",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCI1 PCI\nPCI2 PCI",
+    "pcie_x16_bandwidth": "x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pci_slots": "2x",
+    "sata_count": "6x",
+    "ethernet": "1× 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI",
+    "cpu_power_connectors": "1x 4-pin",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "fan_headers": "1x",
+    "spdif": "后置光纤",
+    "notes": {
+      "sata_count": "6 个 SATA 6Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "http://hkftp.zotac.com/External/Mainboard/Intel_CPU/H87MAT-A-E/Brochure/H87MAT-A-E_H87_v1.2.pdf",
+      "https://web.archive.org/web/20160428185304/https://www.zotac.com/product/mainboards/zotac-h87"
+    ],
+    "core": {
+      "chipset": "H87",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "wifi": "none",
+      "x16": 1,
+      "sata": 6,
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "ZOTAC",
+    "model": "H87ITX-A-E",
+    "cpu_support": "4 代",
+    "chipset": "H87",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "sata_count": "4x",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "0x",
+    "pcie2_x4": "0x",
+    "pci_slots": "0x",
+    "wifi": "Wi-Fi 4 · 802.11n",
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "6A0C",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI",
+    "notes": {
+      "m2_count": "另有 mSATA。",
+      "sata_count": "4 个 SATA 6Gb/s。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20191118055600/http://hkftp.zotac.com/External/Mainboard/Intel_CPU/H87ITX-A-E/Brochure/H87ITX-A-E_v1.1.pdf",
+      "http://hkftp.zotac.com/External/Mainboard/Intel_CPU/H87ITX-A-E/Brochure/H87ITX-A-E_v1.1.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "chipset": "H87",
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "sata": 4,
+      "m2": 0,
+      "x16": 1,
+      "wifi": "onboard",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  }
+]

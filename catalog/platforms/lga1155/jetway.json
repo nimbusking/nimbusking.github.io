@@ -1,0 +1,638 @@
+[
+  {
+    "brand": "Jetway",
+    "model": "HI12-H77",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=956&proname=HI12-H77",
+    "chipset": "H77",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "2x",
+    "wifi": "NONE",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "295 × 210 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有厂商标称 Mini S 插槽，类型未明确。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A04 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130202022544/http://jetway.com.tw/jw/motherboard_view.asp?productid=956&proname=HI12-H77"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 5,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "HI16-H77",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=1010&proname=HI16-H77",
+    "chipset": "H77",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "295 × 210 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有 Mini SATA 插槽。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A01 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130202014924/http://jetway.com.tw/jw/motherboard_view.asp?productid=1010&proname=HI16-H77"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 5,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIH77AG",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=989&proname=TIH77AG",
+    "chipset": "H77",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "295 × 185 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "dimm_slots": 2,
+    "audio_codec_dac": "ALC662",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有 Mini SATA 插槽。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A01 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20160324074904/http://jetway.com.tw/jw/motherboard_view.asp?productid=989&proname=TIH77AG"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": null,
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIH77MG7",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=982&proname=TIH77MG7",
+    "chipset": "H77",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "cpu_power_connectors": "1x 4-pin",
+    "board_size": "240 × 175 mm",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "form_factor": "M-ATX",
+    "dimm_slots": 2,
+    "audio_codec_dac": "ALC662",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有 Mini SATA 插槽。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A03 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130202030933/http://jetway.com.tw/jw/motherboard_view.asp?productid=982&proname=TIH77MG7"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "HI16-B75",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=1009&proname=HI16-B75",
+    "chipset": "B75",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "295 × 210 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，4 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有 Mini SATA 插槽。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A01 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130202015814/http://jetway.com.tw/jw/motherboard_view.asp?productid=1009&proname=HI16-B75"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 5,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIB75MG",
+    "product_page": "http://jetway.com.tw/jw/motherboard_view.asp?productid=991&proname=TIB75MG",
+    "chipset": "B75",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe 2.0 x16\nPCI\nPCI",
+    "pci_slots": "2x",
+    "cpu_power_connectors": "1x 4-pin",
+    "board_size": "240 × 175 mm",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "form_factor": "M-ATX",
+    "dimm_slots": 2,
+    "audio_codec_dac": "ALC887",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "m2_count": "另有 Mini SATA 插槽。",
+      "cpu_support": "支持 95W CPU；i7-3770K 自 BIOS A01 起支持，其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130202013645/http://jetway.com.tw/jw/motherboard_view.asp?productid=991&proname=TIB75MG",
+      "https://web.archive.org/web/20120909010351/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=993&proname=TIB75MG"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "HI09-Z",
+    "product_page": "http://www.jetway.com.tw/cn/motherboard_view.asp?proname=HI09-Z&productid=867",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "2x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 6,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "295 × 230 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "0x",
+    "vcore_phases": "4+1+1 相供电",
+    "notes": {
+      "cpu_support": "第三代 22nm 处理器需 A06 BIOS；具体型号请核对 CPU 支持清单。",
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。",
+      "wifi": "预留 1 个 Mini PCIe 插槽。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "vcore_phases": "厂商标称 4+1+1 相 CPU 供电。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120507124549/http://www.jetway.com.tw:80/cn/motherboard_view.asp?proname=HI09-Z&productid=867"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "MIZ68M-H",
+    "product_page": "http://www.jetway.com.tw/jw/motherboard_view.asp?productid=882&proname=MIZ68M-H",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "245 × 210 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "3x",
+    "usb_19pin": "0x",
+    "form_factor": "M-ATX",
+    "dimm_slots": 4,
+    "audio_codec_dac": "VT1705",
+    "audio_jacks": "6x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A06 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120909011240/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=879&proname=MIZ68M-H",
+      "https://web.archive.org/web/20120325222626/http://www.jetway.com.tw:80/jw/motherboard_view.asp?productid=882&proname=MIZ68M-H"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIZ68MG",
+    "product_page": "http://www.jetway.com.tw/jw/motherboard_view.asp?proname=TIZ68MG&productid=909",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "245 × 210 mm",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "3x",
+    "usb_19pin": "0x",
+    "form_factor": "M-ATX",
+    "dimm_slots": 4,
+    "audio_codec_dac": "VT1705",
+    "audio_jacks": "6x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，4 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A04 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120909011249/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=910&proname=TIZ68MG",
+      "https://web.archive.org/web/20111123094522/http://www.jetway.com.tw:80/jw/motherboard_view.asp?proname=TIZ68MG&productid=909"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 6,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIZ68MG-L",
+    "product_page": "http://www.jetway.com.tw/jw/motherboard_view.asp?productid=894&proname=TIZ68MG-L",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "245 × 180 mm",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "0x",
+    "form_factor": "M-ATX",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A05 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120909010450/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=892&proname=TIZ68MG-L",
+      "https://web.archive.org/web/20120325222636/http://www.jetway.com.tw:80/jw/motherboard_view.asp?productid=894&proname=TIZ68MG-L"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Jetway",
+    "model": "TIZ68MG3-L",
+    "product_page": "http://www.jetway.com.tw/jw/motherboard_view.asp?productid=901&proname=TIZ68MG3-L",
+    "chipset": "Z68",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "5A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 1,
+    "rear_usb_a_480m": 4,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "cpu_power_connectors": "1x 8-pin",
+    "board_size": "245 × 180 mm",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "usb2_9pin": "2x",
+    "usb_19pin": "0x",
+    "form_factor": "M-ATX",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "官方 CPU 支持表列 i7-3770K 自 BIOS A05 起支持；其他处理器请核对对应 BIOS 版本。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20120909010455/http://www.jetway.com.tw:80/cn/motherboard_view.asp?productid=911&proname=TIZ68MG3-L",
+      "https://web.archive.org/web/20120325222642/http://www.jetway.com.tw:80/jw/motherboard_view.asp?productid=901&proname=TIZ68MG3-L"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 5,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  }
+]

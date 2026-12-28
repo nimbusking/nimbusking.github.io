@@ -1,0 +1,501 @@
+[
+  {
+    "brand": "Onda",
+    "model": "B85S2 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=327",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "225 × 185 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "官方图有 4 个后置 USB-A，与规格表 6 个冲突。另有 PS/2。",
+      "pcie_layout": "官方图中仅一个长槽，另有两个短槽。",
+      "model": "官网产品标题与板图为 B85S2，规格主体误写 B82S2。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81C",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=609",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。",
+      "model": "涵盖版本及别名：Rev. 8.0"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=609"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81C 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=330",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "官方图有 4 个后置 USB-A，与规格表 6 个冲突。另有 PS/2。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=330"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81M",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=705",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "220 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "m2_layout": "M.2 PCIe 2.0 x4 · NVMe",
+    "dimm_slots": 2,
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "支持第四代酷睿及至强 E 系列。",
+      "model": "涵盖版本及别名：Rev. 1.0A、Rev. 1.0B"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Specifications.aspx?id=793"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81M 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=443",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "214 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。",
+      "model": "涵盖版本及别名：Rev. 6.0"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=443"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81P Pro",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=596",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "board_size": "235 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2、串口、并口。",
+      "model": "涵盖版本及别名：Rev. 4.0"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81P Pro 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=452",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "235 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2、串口、并口。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。",
+      "model": "涵盖版本及别名：Rev. 3.0"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=452"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81S",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=424",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "190 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 接口。",
+      "ethernet": "厂商网络类型与网卡规格分别标为千兆及百兆，网速未确认。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。",
+      "model": "涵盖版本及别名：Rev. 3.0"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=424"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": null
+    }
+  },
+  {
+    "brand": "Onda",
+    "model": "H81SD3 全固版",
+    "product_page": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=459",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI\nPCI",
+    "pci_slots": "2x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "board_size": "235 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2、串口。",
+      "cpu_support": "按 LGA1150 插槽及 H81 芯片组归类支持第四代，厂商提供第四代核显驱动；第五代支持未确认。",
+      "model": "涵盖版本及别名：Rev. 1.0"
+    },
+    "sources": [
+      "http://www.onda.cn/MotherBoard_Supports.aspx?id=459"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "brand": "Foxconn",
+    "model": "H77MXV",
+    "manual_en": "http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip",
+    "chipset": "H77",
+    "cpu_support": "2 代、3 代",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "form_factor": "M-ATX",
+    "board_size": "234 × 178 mm",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1",
+    "pcie_x16_bandwidth": "x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "2x",
+    "pci_slots": "0x",
+    "sata_count": "4x",
+    "sata_non_native": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA",
+    "audio_jacks": "3x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "audio_codec_dac": "Realtek ALC662",
+    "cpu_power_connectors": "1x 4-pin",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "spdif": "板载接针",
+    "fan_headers": "2x",
+    "clear_cmos": "跳线",
+    "notes": {
+      "pcie_x16_generations": "最高 PCIe 3.0。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键盘口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20150516155218/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "memory": "DDR3",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Foxconn",
+    "model": "H77MXV-D",
+    "manual_en": "http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip",
+    "chipset": "H77",
+    "cpu_support": "2 代、3 代",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "form_factor": "M-ATX",
+    "board_size": "234 × 178 mm",
+    "m2_count": "0x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1",
+    "pcie_x16_bandwidth": "x16",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "2x",
+    "pci_slots": "0x",
+    "sata_count": "4x",
+    "sata_non_native": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI-D",
+    "audio_jacks": "3x",
+    "ethernet": "1× Realtek RTL8111F 1GbE",
+    "audio_codec_dac": "Realtek ALC662",
+    "cpu_power_connectors": "1x 4-pin",
+    "usb2_9pin": "2x",
+    "usb_19pin": "1x",
+    "spdif": "板载接针",
+    "fan_headers": "2x",
+    "clear_cmos": "跳线",
+    "notes": {
+      "pcie_x16_generations": "最高 PCIe 3.0。",
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键盘口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20150516155218/http://www.foxconnchannel.com/driverdownload/Motherboard/Intel/Socket%201155/H77M01&H77M02/Manual/H77MXV%20Series-Manual-En-V1.0.pdf.zip"
+    ],
+    "core": {
+      "chipset": "H77",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "memory": "DDR3",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 0,
+      "x16": 1,
+      "wifi": "none",
+      "sata": 4,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Foxconn",
+    "model": "Z68A-S",
+    "chipset": "Z68",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "5x",
+    "pcie_x16_count": "1x",
+    "m2_count": "0x",
+    "pcie_layout": "PCIe 2.0 x16\nPCIe x1\nPCIe x1\nPCI\nPCI\nPCI",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，3 个 SATA 3Gb/s。另有后置 eSATA。",
+      "cpu_support": "官网标称 Sandy Bridge，第 3 代支持范围未确认。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20111006073430/http://www.foxconnchannel.com:80/product/Motherboards/detail_spec.aspx?ID=en-us0000544",
+      "http://www.foxconnchannel.com/product/Motherboards/detail_spec.aspx?ID=en-us0000544"
+    ],
+    "core": {
+      "chipset": "Z68",
+      "cpu": {
+        "2": "yes",
+        "3": "unknown"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 5,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": null,
+      "usb_c": null,
+      "m2": 0
+    },
+    "archived": true
+  }
+]

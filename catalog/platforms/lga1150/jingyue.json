@@ -1,0 +1,649 @@
+[
+  {
+    "brand": "Jingyue",
+    "model": "H97I GAMING",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/96",
+    "chipset": "H97",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · M.2",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 1,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "m2_layout": "M.2 PCIe 2.0 · NVMe",
+    "board_size": "170 × 170 mm",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "rear_usb_total": "两个 RJ45，另有 PS/2 与串口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H97I-PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/94",
+    "chipset": "H97",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · M.2",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "m2_layout": "M.2 PCIe 2.0 · NVMe",
+    "board_size": "170 × 170 mm",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H97M-VH",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/93",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcb_layers": 4,
+    "form_factor": "M-ATX",
+    "board_size": "240 × 190 mm",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "chipset": "H97",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "chipset": "按官方型号名称归类为 H97。部分板图可见 B85 字样，实际芯片组仍需确认。",
+      "cpu_support": "按 LGA1150 插槽和 H97 芯片组归类支持第四代；第五代支持未确认。",
+      "rear_usb_total": "官网规格写 6 个后置 USB，官方整板斜视图仅见 4 个，按图计数。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H97M-VH PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/95",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · M.2",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcb_layers": 6,
+    "form_factor": "M-ATX",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie3_x1": "1x",
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "board_size": "240 × 190 mm",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "chipset": "H97",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "rear_usb_total": "后置两个 PS/2 键鼠接口。",
+      "chipset": "按官方型号名称归类为 H97。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/6a/9e532123d919c39f55921c7a61423d.jpg"
+    ],
+    "core": {
+      "chipset": "H97",
+      "cpu": {
+        "4": "yes",
+        "5": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B85I-PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/90",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · M.2",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "m2_layout": "M.2 PCIe · NVMe",
+    "pcb_layers": 8,
+    "form_factor": "Mini-ITX",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "chipset": "B85",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。",
+      "chipset": "按官方型号名称归类为 B85。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B85M-H",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/91",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "m2_layout": "M.2 PCIe · NVMe",
+    "pcb_layers": 6,
+    "form_factor": "M-ATX",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie3_x1": "1x",
+    "ethernet": "1× Realtek RTL8111G 1GbE",
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "board_size": "215 × 170 mm",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "chipset": "B85",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "chipset": "按官方型号名称归类为 B85。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/2d/d3ee07deab9eb613da728db4921974.jpg"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B85M-VDH",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/92",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "m2_layout": "M.2 PCIe 2.0 · NVMe",
+    "audio_codec_dac": "Realtek ALC897",
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "board_size": "215 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "model": "官网另有双 HDMI、双 M.2 版本，购买前确认实物。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B85M-VH",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/89",
+    "chipset": "B85",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "pcb_layers": 4,
+    "form_factor": "M-ATX",
+    "board_size": "220 × 170 mm",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B85M-VH PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/88",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "m2_layout": "M.2 PCIe · NVMe",
+    "pcb_layers": 4,
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "board_size": "220 × 170 mm",
+    "fan_headers": "2x",
+    "cpu_power_connectors": "1x 8-pin",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/1d/59ef6adefb6dbfb8756e3790f15cc6.jpg"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H81M-E",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/304",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "audio_codec_dac": "Realtek ALC897",
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "board_size": "220 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "usb_19pin": "前置 USB3.0 接针仅为 USB2.0 速率。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 3,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H81M-H",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/302",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "2x",
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 2,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "fan_headers": "2x",
+    "m2_layout": "M.2 PCIe 2.0 x4 · NVMe\nM.2 SATA",
+    "audio_codec_dac": "Realtek ALC897",
+    "ethernet": "1× Realtek RTL8111H 1GbE",
+    "board_size": "215 × 170 mm",
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，1 个 SATA 3Gb/s",
+      "model": "官网另有 VGA、HDMI、DVI 单 M.2 版本，购买前确认实物。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 3,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "H81M-VH PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/41/id/111",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pci_slots": "0x",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "audio_jacks": "3x",
+    "m2_layout": "M.2 PCIe · NVMe",
+    "pcb_layers": 6,
+    "form_factor": "M-ATX",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie3_x1": "1x",
+    "ethernet": "1× Realtek RTL8111G 1GbE",
+    "fan_headers": "2x",
+    "board_size": "220 × 170 mm",
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_10g": 0,
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "chipset": "H81",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有独立 PS/2 键鼠接口和串口。",
+      "chipset": "按官方型号名称归类为 H81。",
+      "pcie_x16_generations": "PCIe 3.0 为厂商标称。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/e9/835940335780f610309a50b20b8e04.jpg"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  }
+]

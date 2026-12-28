@@ -9,6 +9,18 @@ type Platform = {
   processors?:Record<string,string>; notice?:string; related?:{slug:string; label:string; suffix?:string}; asOf?:string; http?:string[]
 }
 export const info: Record<string,Platform> = {
+  lga1155: {
+    vendor:'Intel', socket:'LGA1155', released:'2011-01', cpu:'酷睿 2 / 3 代', memory:'DDR3', unit:'款',
+    tiers:[['Z77','Z68'],['H77','B75'],[],[]],
+    processors:{2:'2 代',3:'3 代'}, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
+    notice:'这页只收 Z77、Z68、H77、B75 主板。部分主板要先更新 BIOS 才支持 3 代酷睿，以“处理器”一栏和批注为准。'
+  },
+  lga1150: {
+    vendor:'Intel', socket:'LGA1150', released:'2013-06', cpu:'酷睿 4 / 5 代', memory:'DDR3', unit:'款',
+    tiers:[['Z97','Z87'],['H97','H87','B85'],['H81'],['Q87','C226']],
+    processors:{4:'4 代',5:'5 代'}, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
+    notice:'5 代酷睿型号很少，主要由 Z97、H97 主板支持，部分要先更新 BIOS，以“处理器”一栏和批注为准。'
+  },
   lga1151: {
     vendor:'Intel', socket:'LGA1151（100 / 200 系）', released:'2015-08', cpu:'酷睿 6 / 7 代', memory:'DDR3 / DDR3L / DDR4', unit:'款',
     tiers:[['Z170','Z270'],['B150','B250','H170','H270'],['H110','H100'],['Q170','Q270','C232','C236']],

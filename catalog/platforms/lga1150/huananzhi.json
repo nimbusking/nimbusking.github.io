@@ -1,0 +1,68 @@
+[
+  {
+    "brand": "Huananzhi",
+    "model": "H81M-VH",
+    "product_page": "https://www.huananzhi.com/list_6/146.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "3x",
+    "pcie_x16_count": "1x",
+    "wifi": "OPT · M.2",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 2.0 x16（x8）",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "fan_headers": "1x",
+    "audio_jacks": "3x",
+    "pcie_x16_generations": "1× PCIe 2.0",
+    "pcie_x16_bandwidth": "x8",
+    "m2_layout": "M.2 PCIe 2.0 x4 / SATA · 2280",
+    "board_size": "190 × 170 mm",
+    "ethernet": "1× Realtek RTL8111 1GbE",
+    "audio_codec_dac": "Realtek ALC897",
+    "pcb_layers": 4,
+    "clear_cmos": "跳线",
+    "usb2_9pin": "1x",
+    "usb_19pin": "1x",
+    "manual_zh_cn": "https://www.huananzhi.com/attach/book/User/%E4%B8%AD%E8%8B%B1%E6%96%87H81M-VH%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+    "manual_en": "https://www.huananzhi.com/attach/book/User/%E4%B8%AD%E8%8B%B1%E6%96%87H81M-VH%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "m2_layout": "拨码切换 NVMe 与 SATA 模式。",
+      "usb_19pin": "前置 USB3.0 插针仅 USB2.0 速率。",
+      "pcie_x16_generations": "官网规格标称 PCIe 2.0 x8，说明书标称 PCIe 3.0 x8，实际速率未确认。",
+      "pcie_x16_bandwidth": "官网写这条插槽为 PCIe 2.0 x8。",
+      "model": "涵盖版本及别名：Rev. 1.0"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 3,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  }
+]

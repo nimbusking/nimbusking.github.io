@@ -1,0 +1,65 @@
+[
+  {
+    "brand": "Supermicro",
+    "model": "C7B75",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/B75/C7B75.cfm",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "2 代、3 代",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x16（x4）\nPCIe 2.0 x1\nPCI1 PCI",
+    "pcie2_x1": "1x",
+    "pci_slots": "1x",
+    "wifi": "NONE",
+    "ethernet": "1× Intel 82579V 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "audio_codec_dac": "Realtek ALC888",
+    "fan_headers": "3x",
+    "hdmi": 0,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_jacks": "3x",
+    "spdif": "后置光纤",
+    "usb2_9pin": "3x",
+    "usb_19pin": "1x",
+    "pcie_x16_bandwidth": "x16 / x4",
+    "pcie_x16_generations": "1× PCIe 3.0 + 1× PCIe 2.0",
+    "board_size": "244 × 244 mm",
+    "vcore_phases": "4+2 组供电模组",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，5 个 SATA 3Gb/s。",
+      "pcie_x16_generations": "最高 PCIe 3.0，需支持该代际的处理器。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20121005001638/http://www.supermicro.com:80/products/motherboard/Core/B75/C7B75.cfm"
+    ],
+    "core": {
+      "chipset": "B75",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "2": "yes",
+        "3": "yes"
+      },
+      "sata": 6,
+      "m2": 0,
+      "x16": 2,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  }
+]

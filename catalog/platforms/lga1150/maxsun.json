@@ -1,0 +1,793 @@
+[
+  {
+    "brand": "Maxsun",
+    "model": "MS-H87U3 Pro",
+    "product_page": "https://www.maxsun.com.cn/2013/0620/3056.html",
+    "chipset": "H87",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "3x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x16\nPCIe x16\nPCIe x1\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "spdif": "后置光纤 + 同轴",
+    "vcore_phases": "7相全固供电",
+    "notes": {
+      "sata_count": "5 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H87",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "m2": 0,
+      "sata": 5,
+      "x16": 3,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B85DL Turbo",
+    "product_page": "https://www.maxsun.com.cn/2015/0506/3929.html",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "cpu_support": "按 LGA1150 插槽和 B85 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B85P Turbo",
+    "product_page": "https://www.maxsun.com.cn/2015/1014/4265.html",
+    "chipset": "B85",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "6x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "form_factor": "官网介绍称 ATX、规格表称 mATX，板型未确认。",
+      "model": "涵盖版本及别名：M.2"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": null,
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 6,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B85U3 Pro",
+    "product_page": "https://www.maxsun.com.cn/2013/1016/3272.html",
+    "chipset": "B85",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "5x",
+    "pcie_x16_count": "2x",
+    "wifi": "OPT · Mini PCIe",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x16（x1）\nPCIe x1\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 8-pin",
+    "pcie_x16_bandwidth": "x16 / x1",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，1 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 5,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-B85XL Turbo",
+    "product_page": "https://www.maxsun.com.cn/2014/0613/3576.html",
+    "chipset": "B85",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "vcore_phases": "三相固态供电",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，0 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81DL Turbo",
+    "product_page": "https://www.maxsun.com.cn/2015/0521/3973.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81DVR",
+    "product_page": "https://www.maxsun.com.cn/2015/0119/3801.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2、串口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81EL",
+    "product_page": "https://www.maxsun.com.cn/2014/0710/3611.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81IL 全固版",
+    "product_page": "https://www.maxsun.com.cn/2016/0810/4524.html",
+    "chipset": "H81",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "model": "涵盖版本及别名：M.4"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81M 全固版",
+    "product_page": "https://www.maxsun.com.cn/2015/0420/3905.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "board_size": "190 × 170 mm",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "model": "涵盖版本及别名：M.1"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81XL",
+    "product_page": "https://www.maxsun.com.cn/2014/0317/3466.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81XL 全固版",
+    "product_page": "https://www.maxsun.com.cn/2016/0225/4388.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 0,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "ethernet": "介绍称百兆，规格表称千兆，网速未确认。",
+      "model": "涵盖版本及别名：M.4"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": null
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81EL 全固版",
+    "product_page": "https://www.maxsun.com.cn/2015/0512/3940.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "usb_19pin": "1x",
+    "usb2_9pin": "2x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_x16_generations": "PCIe 3.0 为厂商标称。",
+      "model": "涵盖版本及别名：M.1"
+    },
+    "sources": [
+      "https://web.archive.org/web/20160429041903/http://www.maxsun.com.cn/2015/0512/3940.html"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81XL Turbo",
+    "product_page": "https://www.maxsun.com.cn/2013/1130/3349.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-H81IL 行业版",
+    "product_page": "https://www.maxsun.com.cn/2015/1217/4355.html",
+    "chipset": "H81",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "model": "涵盖版本及别名：M.2"
+    },
+    "sources": [
+      "https://web.archive.org/web/20160428033124/http://www.maxsun.com.cn/2015/1217/4355.html"
+    ],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Maxsun",
+    "model": "MS-撼地者 H81M-V3H M.2",
+    "product_page": "https://www.maxsun.com.cn/2019/0829/5206.html",
+    "chipset": "H81",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 0,
+    "rear_usb_a_480m": 4,
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "cpu_power_connectors": "1x 4-pin",
+    "usb_19pin": "1x",
+    "m2_layout": "M.2",
+    "notes": {
+      "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "cpu_support": "按 LGA1150 插槽和 H81 芯片组归类支持第四代；第五代支持未确认。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "H81",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": null,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  }
+]

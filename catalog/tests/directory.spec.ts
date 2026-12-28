@@ -60,16 +60,16 @@ async function directory(page: Page, script = true) {
   await expect(area.locator('.mb-time').first()).toBeHidden()
   // 合计须等于各平台行内数量之和，AM5 不按处理器视图重复计数。
   const counts = await area.locator('.mb-table:not(.mb-hedt) th b').allTextContents()
-  expect(counts).toHaveLength(7)
+  expect(counts).toHaveLength(9)
   await expect(area.locator('[data-total]')).toHaveText(String(counts.reduce((n, x) => n + Number(x), 0)))
-  await expect(area.locator('p').first()).toContainText('共收录 7 个主流平台、5269 款主板，另有 发烧 / 工作站平台 4 个')
+  await expect(area.locator('p').first()).toContainText('共收录 9 个主流平台、6221 款主板，另有 发烧 / 工作站平台 4 个')
   const extra = await area.locator('.mb-table.mb-hedt th b').allTextContents()
   expect(extra.map(Number)).toEqual(hedt.map(p => p.count))
   await expect(area.locator('[data-hedt-total]')).toHaveText(String(hedt.reduce((n, p) => n + p.count, 0)))
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual([...list.map(h=>home+h), ...hedtHrefs])
-    await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
-    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1219 款','B760 475','755 款','374 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
+    await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1155/')
+    for (const phrase of ['LGA1155','304 款','LGA1150','648 款','LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1219 款','B760 475','755 款','374 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。
@@ -125,8 +125,9 @@ for (const width of [360,768,1440]) {
     // 时间轴：宽屏 Intel 在左、AMD 在右，窄屏合为一列，始终从早到晚。
     const boxes = await area.locator('.mb-stop').evaluateAll(ls => ls.map(el => el.getBoundingClientRect().toJSON()))
     for (let i=1;i<boxes.length;i++) expect(boxes[i].top).toBeGreaterThan(boxes[i-1].top)
-    if (width === 360) expect(boxes[0].left).toBe(boxes[1].left)
-    else expect(boxes[1].left).toBeGreaterThan(boxes[0].right)
+    const amd = (await area.locator('.mb-amd .mb-stop').first().boundingBox())!
+    if (width === 360) expect(boxes[0].left).toBe(amd.x)
+    else expect(amd.x).toBeGreaterThan(boxes[0].right)
     await area.getByText('按芯片组', {exact:true}).click()
     await area.locator('.mb-table a').first().focus()
     await page.keyboard.press('Tab')
@@ -168,7 +169,7 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
   await page.goto(home)
   await area.getByText('按时间轴', {exact:true}).click()
   await area.locator('.mb-time a').first().click()
-  await expect(page.locator('[data-count]')).toContainText('共 834 ')
+  await expect(page.locator('[data-count]')).toContainText('共 304 ')
   await page.goBack()
   await expect(area.locator('.mb-time').first()).toBeVisible()
 })

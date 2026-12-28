@@ -1,0 +1,366 @@
+[
+  {
+    "brand": "Jingyue",
+    "model": "B75M-G",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/104",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 8-pin",
+    "hdmi": 1,
+    "vga": "1× VGA + 1× DVI",
+    "displayport": 0,
+    "board_size": "215 × 170 mm",
+    "fan_headers": "2x",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "usb_19pin": "1x",
+    "usb2_9pin": "1x",
+    "pcb_layers": 6,
+    "ethernet": "1× Realtek 8111G 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "chipset": "B75",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "部分酷睿代际支持未确认，请核对 CPU 支持清单。",
+      "chipset": "按官方型号名称归类。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/df/60ca34628efcebeb45714e41e5b53e.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B75M-H",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/103",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "215 × 170 mm",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。",
+      "ethernet": "V2.0 为千兆，早期版本为百兆。",
+      "model": "涵盖版本及别名：Rev. 2.0"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/20/1374362af8eef2a397ac1cedc7875c.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B75M-H 升级加强版",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/102",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "220 × 170 mm",
+    "fan_headers": "2x",
+    "audio_jacks": "3x",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/ff/33eb9b702288dae5bad9821d1380ed.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B75M-L",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/100",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "215 × 170 mm",
+    "fan_headers": "2x",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/e6/5be807d62e4581b6c39c0aaf292b4b.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B75M-VH",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/99",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "240 × 170 mm",
+    "fan_headers": "2x",
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "audio_jacks": "3x",
+    "chipset": "B75",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。",
+      "chipset": "按官方型号名称归类。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "B75M-VH PLUS",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/97",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "1x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "240 × 170 mm",
+    "fan_headers": "2x",
+    "m2_layout": "M.2 PCIe · NVMe",
+    "audio_codec_dac": "ALC662",
+    "audio_jacks": "3x",
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16\nPCIe x1\nPCI",
+    "pci_slots": "1x",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/b3/ebd43f5d1296a5a06d4cc36c0e75a0.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  },
+  {
+    "brand": "Jingyue",
+    "model": "JY-B75M-H",
+    "product_page": "https://www.jginyue.com/index/Article/show/cat_id/42/id/101",
+    "chipset": "B75",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "4x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "board_size": "220 × 170 mm",
+    "fan_headers": "2x",
+    "ethernet": "1× 100MbE",
+    "pcie_layout": "PCIe x16\nPCIe x1",
+    "pci_slots": "0x",
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "notes": {
+      "sata_count": "1 个 SATA 6Gb/s，3 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [
+      "https://jginyue.com/public/upload/50/1f2e33ab4861f7da224602267dd7be.jpg"
+    ],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        0.1
+      ]
+    }
+  }
+]

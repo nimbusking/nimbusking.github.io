@@ -1,0 +1,49 @@
+[
+  {
+    "brand": "Soyo",
+    "model": "SY-B75-U3M",
+    "product_page": "https://www.soyocn.net/2013/0625/1718.html",
+    "chipset": "B75",
+    "form_factor": "Mini-ITX",
+    "memory_type": "DDR3",
+    "dimm_slots": 2,
+    "m2_count": "0x",
+    "sata_count": "2x",
+    "pcie_x16_count": "1x",
+    "wifi": "NONE",
+    "rear_usb_total": "4A0C",
+    "rear_usb_c": "X",
+    "cpu_power_connectors": "1x 4-pin",
+    "hdmi": 1,
+    "vga": "1× VGA",
+    "displayport": 0,
+    "ethernet": "1× 1GbE",
+    "pcie_layout": "PCIe x16",
+    "pci_slots": "0x",
+    "notes": {
+      "rear_usb_total": "另有 PS/2。",
+      "sata_count": "1 个 SATA 6Gb/s，1 个 SATA 3Gb/s。",
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+    },
+    "sources": [],
+    "core": {
+      "chipset": "B75",
+      "cpu": {
+        "2": "unknown",
+        "3": "yes"
+      },
+      "form": "Mini-ITX",
+      "memory": "DDR3",
+      "dimm": 2,
+      "m2": 0,
+      "sata": 2,
+      "x16": 1,
+      "wifi": "none",
+      "usb_a": 4,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    }
+  }
+]

@@ -877,6 +877,14 @@ for (const width of [360,768,1440]) test('AM4 列表与详情 '+width, async ({p
   }
 })
 
+test('用到网页存档的主板在详情和对比表头注明可能不准', async ({page})=>{
+  const note = page.locator('.mb-specs thead').getByText(/网页存档里的官网旧页面，可能不准/)
+  await page.goto('/motherboard/lga1150/?v=1&view=detail&id=lga1150-000001')
+  await expect(note).toBeVisible()
+  await page.goto('/motherboard/lga1151/?v=1&view=detail&id=lga1151-000001')
+  await expect(page.locator('.mb-specs thead')).toBeVisible()
+  await expect(note).toHaveCount(0)
+})
 test('两组 LGA1151 提示互链', async ({page})=>{
   await page.goto(legacy)
   const app = page.locator('#mb-catalog')

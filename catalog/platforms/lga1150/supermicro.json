@@ -1,0 +1,424 @@
+[
+  {
+    "brand": "Supermicro",
+    "model": "C7Z97-M",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/Z97/C7Z97-M.cfm",
+    "chipset": "Z97",
+    "form_factor": "M-ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "board_size": "244 × 244 mm",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x8\nPCIe 2.0 x4",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i210-AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": 0,
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "notes": {
+      "cpu_support": "第 5 代具体支持范围未确认。",
+      "sata_count": "6 个 SATA 6Gb/s。",
+      "pcie_x16_bandwidth": "两个 CPU 槽单槽 x16 或双槽 x8/x8。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20141015063117/http://www.supermicro.com:80/products/motherboard/Core/Z97/C7Z97-M.cfm"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "sata": 6,
+      "m2": 0,
+      "x16": null,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "C7Z97-MF",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/Z97/C7Z97-MF.cfm",
+    "chipset": "Z97",
+    "form_factor": "M-ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "board_size": "244 × 244 mm",
+    "sata_count": "6x",
+    "m2_count": "0x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x8\nPCIe 2.0 x4",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i210-AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "notes": {
+      "cpu_support": "第 5 代具体支持范围未确认。",
+      "sata_count": "6 个 SATA 6Gb/s。",
+      "pcie_x16_bandwidth": "两个 CPU 槽单槽 x16 或双槽 x8/x8。",
+      "vga": "VGA 仅供 IPMI 使用。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "ethernet": "网口与 IPMI 共用。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20141013160617/http://www.supermicro.com:80/products/motherboard/Core/Z97/C7Z97-MF.cfm"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "sata": 6,
+      "m2": 0,
+      "x16": null,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "C7Z97-OCE",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/Z97/C7Z97-OCE.cfm",
+    "chipset": "Z97",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "sata_count": "6x",
+    "m2_count": "1x",
+    "m2_layout": "M.2 PCIe / SATA",
+    "pcie_x16_count": "3x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 3.0 x16（x4）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）",
+    "pcie2_x1": "3x",
+    "pci_slots": "0x",
+    "sata_non_native": "2x ASMedia ASM1061",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i210 1GbE\n1× Intel i217LM 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI-D",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "board_size": "305 × 244 mm",
+    "pcie_x16_bandwidth": "x16 / x8 / x4",
+    "pcie_x16_generations": "3× PCIe 3.0",
+    "notes": {
+      "cpu_support": "第 5 代具体支持范围未确认。",
+      "sata_count": "6 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
+      "pcie_x16_bandwidth": "单槽 x16、双槽 x8/x8 或三槽 x8/x4/x4。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20140607112221/http://www.supermicro.com:80/products/motherboard/Core/Z97/C7Z97-OCE.cfm"
+    ],
+    "core": {
+      "chipset": "Z97",
+      "form": "ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "unknown"
+      },
+      "sata": 6,
+      "m2": 1,
+      "x16": 3,
+      "wifi": "none",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "C7Z87",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/Z87/C7Z87.cfm",
+    "chipset": "Z87",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "sata_count": "8x",
+    "m2_count": "0x",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI1 PCI\nPCI2 PCI",
+    "pcie2_x1": "3x",
+    "pci_slots": "2x",
+    "sata_non_native": "2x ASMedia ASM1061",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i217V 1GbE\n1× Intel i210AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "board_size": "305 × 244 mm",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "notes": {
+      "sata_count": "8 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
+      "pcie_x16_bandwidth": "单槽 x16 或双槽 x8/x8。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130610103051/http://www.supermicro.com:80/products/motherboard/Core/Z87/C7Z87.cfm"
+    ],
+    "core": {
+      "chipset": "Z87",
+      "form": "ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "sata": 8,
+      "m2": 0,
+      "x16": 2,
+      "wifi": "none",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "C7Z87-OCE",
+    "product_page": "https://www.supermicro.com/products/motherboard/Core/Z87/C7Z87-OCE.cfm",
+    "chipset": "Z87",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "sata_count": "8x",
+    "m2_count": "0x",
+    "pcie_x16_count": "3x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 3.0 x16（x4）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）",
+    "pcie2_x1": "3x",
+    "pci_slots": "0x",
+    "sata_non_native": "2x ASM1061",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i217V 1GbE\n1× Intel i210AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "board_size": "305 × 244 mm",
+    "pcie_x16_bandwidth": "x16 / x8 / x4",
+    "pcie_x16_generations": "3× PCIe 3.0",
+    "notes": {
+      "sata_count": "8 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
+      "pcie_x16_bandwidth": "单槽 x16、双槽 x8/x8 或三槽 x8/x4/x4。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "displayport": "另有 1 个 Thunderbolt 接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130712033613/http://www.supermicro.com:80/products/motherboard/Core/Z87/C7Z87-OCE.cfm"
+    ],
+    "core": {
+      "chipset": "Z87",
+      "form": "ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "sata": 8,
+      "m2": 0,
+      "x16": 3,
+      "wifi": "none",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "X10SAE",
+    "product_page": "https://www.supermicro.com/products/motherboard/Xeon/C220/X10SAE.cfm",
+    "chipset": "C226",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "sata_count": "8x",
+    "m2_count": "0x",
+    "pcie_x16_count": "2x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）\nPCI1 PCI\nPCI2 PCI",
+    "pcie2_x1": "3x",
+    "pci_slots": "2x",
+    "sata_non_native": "2x ASMedia ASM1061",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i217LM 1GbE\n1× Intel i210AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 4,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× VGA + 1× DVI",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "board_size": "305 × 244 mm",
+    "pcie_x16_bandwidth": "x16 / x8",
+    "pcie_x16_generations": "2× PCIe 3.0",
+    "notes": {
+      "sata_count": "8 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
+      "cpu_support": "官网明确支持至强 E3-1200 v3。",
+      "pcie_x16_bandwidth": "单槽 x16 或双槽 x8/x8。",
+      "rear_usb_total": "另有 PS/2 键鼠接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130608014819/http://www.supermicro.com:80/products/motherboard/Xeon/C220/X10SAE.cfm"
+    ],
+    "core": {
+      "chipset": "C226",
+      "form": "ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "sata": 8,
+      "m2": 0,
+      "x16": 2,
+      "wifi": "none",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  },
+  {
+    "brand": "Supermicro",
+    "model": "X10SAT",
+    "product_page": "https://www.supermicro.com/products/motherboard/xeon/c220/x10sat.cfm",
+    "chipset": "C226",
+    "form_factor": "ATX",
+    "dimm_slots": 4,
+    "memory_type": "DDR3",
+    "cpu_support": "4 代",
+    "sata_count": "8x",
+    "m2_count": "0x",
+    "pcie_x16_count": "3x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 3.0 x16（x4）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）\nPCIe 2.0 x1（x4 物理）",
+    "pcie2_x1": "3x",
+    "pci_slots": "0x",
+    "sata_non_native": "2x ASMedia ASM1061",
+    "wifi": "NONE",
+    "ethernet": "1× Intel i217LM 1GbE\n1× Intel i210AT 1GbE",
+    "rear_usb_total": "6A0C",
+    "rear_usb_a_10g": 0,
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_c": "X",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× VGA + 1× DVI",
+    "audio_codec_dac": "Realtek ALC1150",
+    "fan_headers": "5x",
+    "board_size": "305 × 244 mm",
+    "pcie_x16_bandwidth": "x16 / x8 / x4",
+    "pcie_x16_generations": "3× PCIe 3.0",
+    "notes": {
+      "sata_count": "8 个 SATA 6Gb/s，含 2 个 ASM1061 接口。",
+      "cpu_support": "官网明确支持至强 E3-1200 v3。",
+      "pcie_x16_bandwidth": "单槽 x16、双槽 x8/x8 或三槽 x8/x4/x4。",
+      "displayport": "另有 1 个 Thunderbolt 接口。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130627030533/http://www.supermicro.com:80/products/motherboard/xeon/c220/x10sat.cfm"
+    ],
+    "core": {
+      "chipset": "C226",
+      "form": "ATX",
+      "dimm": 4,
+      "memory": "DDR3",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "sata": 8,
+      "m2": 0,
+      "x16": 3,
+      "wifi": "none",
+      "lan": [
+        1,
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  }
+]

@@ -1,0 +1,283 @@
+[
+  {
+    "brand": "Intel",
+    "model": "DZ87KLT-75K",
+    "product_page": "https://ark.intel.com/products/70898/Intel-Desktop-Board-DZ87KLT-75K",
+    "chipset": "Z87",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x16（x8）\nPCIe 3.0 x16（x4）\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI",
+    "pci_slots": "1x",
+    "pcie2_x1": "3x",
+    "pcie2_x4": "0x",
+    "m2_count": "0x",
+    "wifi": "Wi-Fi",
+    "sata_count": "8x",
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_5g": 6,
+    "rear_usb_total": "8A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE\n1× 1GbE",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": 0,
+    "cpu_support": "4 代",
+    "sata_non_native": "2x Marvell 88SE9172",
+    "pcie_x16_count": "3x",
+    "pcie_x16_generations": "3× PCIe 3.0",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz87klt-75k/dz87klt-75k_techprodspec02.pdf",
+    "pcie_x16_bandwidth": "x16 / x8 / x4",
+    "notes": {
+      "sata_count": "8 个 SATA 6Gb/s，0 个 SATA 3Gb/s。含 2 个 Marvell 接口。",
+      "m2_count": "有 mSATA 插槽。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20210624170003/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dz87klt-75k/dz87klt-75k_techprodspec02.pdf",
+      "https://web.archive.org/web/20130703032441/http://ark.intel.com:80/products/70898/Intel-Desktop-Board-DZ87KLT-75K"
+    ],
+    "core": {
+      "chipset": "Z87",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 3,
+      "m2": 0,
+      "wifi": "onboard",
+      "sata": 8,
+      "usb_a": 8,
+      "usb_c": 0,
+      "lan": [
+        1,
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DH87MC",
+    "product_page": "https://ark.intel.com/products/69045/Intel-Desktop-Board-DH87MC",
+    "chipset": "H87",
+    "form_factor": "ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_layout": "PCI1 PCI\nPCI2 PCI\nPCI3 PCI\nPCIe x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x4",
+    "pci_slots": "3x",
+    "pcie2_x1": "2x",
+    "pcie2_x4": "1x",
+    "m2_count": "0x",
+    "wifi": "OPT · Mini PCIe",
+    "sata_count": "6x",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "cpu_support": "4 代",
+    "notes": {
+      "sata_count": "6 个 SATA 6Gb/s。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20130611075618/http://www.intel.com:80/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dh87mc.html",
+      "https://web.archive.org/web/20130617042552/http://ark.intel.com:80/products/69045/Intel-Desktop-Board-DH87MC",
+      "https://www.intel.com/content/www/us/en/motherboards/desktop-motherboards/desktop-board-dh87mc.html"
+    ],
+    "core": {
+      "chipset": "H87",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": null,
+      "m2": 0,
+      "wifi": "optional",
+      "sata": 6,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DH87RL",
+    "product_page": "https://ark.intel.com/products/69044/Intel-Desktop-Board-DH87RL?",
+    "chipset": "H87",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCIe 2.0 x1",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "3x",
+    "m2_count": "0x",
+    "wifi": "OPT · Mini PCIe",
+    "sata_count": "5x",
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_5g": 4,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 1,
+    "vga": "1× DVI-I",
+    "cpu_support": "4 代",
+    "pcie2_x4": "0x",
+    "pci_slots": "0x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh87rl/dh87rl_techprodspec03.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "5 个 SATA 6Gb/s，0 个 SATA 3Gb/s。",
+      "m2_count": "有 mSATA 插槽。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20210331212745/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dh87rl/dh87rl_techprodspec03.pdf",
+      "https://web.archive.org/web/20130609203715/http://ark.intel.com:80/products/69044/Intel-Desktop-Board-DH87RL?"
+    ],
+    "core": {
+      "chipset": "H87",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "optional",
+      "sata": 5,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DB85FL",
+    "product_page": "https://ark.intel.com/products/72031/Intel-Desktop-Board-DB85FL?wapkw=boxdb85fl",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCIe 2.0 x1\nPCI",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "2x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "sata_count": "6x",
+    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_total": "6A0C",
+    "rear_usb_c": "X",
+    "rear_usb_a_10g": 0,
+    "ethernet": "1× 1GbE",
+    "hdmi": 1,
+    "displayport": 0,
+    "vga": "1× DVI-I",
+    "chipset": "B85",
+    "dimm_slots": 4,
+    "cpu_support": "4 代",
+    "pcie2_x4": "0x",
+    "pci_slots": "1x",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/db85fl/db85fl_techprodspec03.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20211027010043/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/db85fl/db85fl_techprodspec03.pdf",
+      "https://web.archive.org/web/20150421131653/http://ark.intel.com/products/72031/Intel-Desktop-Board-DB85FL?wapkw=boxdb85fl"
+    ],
+    "core": {
+      "chipset": "B85",
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "sata": 6,
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        1
+      ]
+    },
+    "archived": true
+  },
+  {
+    "brand": "Intel",
+    "model": "DQ87PG",
+    "cpu_support": "4 代",
+    "chipset": "Q87",
+    "form_factor": "M-ATX",
+    "memory_type": "DDR3",
+    "dimm_slots": 4,
+    "sata_count": "6x",
+    "pcie_x16_count": "1x",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 2.0 x1\nPCI\nPCI",
+    "pcie_x16_generations": "1× PCIe 3.0",
+    "pcie2_x1": "1x",
+    "pcie2_x4": "0x",
+    "pci_slots": "2x",
+    "m2_count": "0x",
+    "wifi": "NONE",
+    "ethernet": "1× 1GbE",
+    "rear_usb_a_5g": 4,
+    "rear_usb_a_480m": 2,
+    "rear_usb_a_10g": 0,
+    "rear_usb_c": "X",
+    "rear_usb_total": "6A0C",
+    "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dq87pg/dq87pg_techprodspec04.pdf",
+    "pcie_x16_bandwidth": "x16",
+    "notes": {
+      "sata_count": "6 个 SATA 6Gb/s，0 个 SATA 3Gb/s。"
+    },
+    "sources": [
+      "https://web.archive.org/web/20220326144517/https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dq87pg/dq87pg_techprodspec04.pdf"
+    ],
+    "core": {
+      "cpu": {
+        "4": "yes",
+        "5": "no"
+      },
+      "chipset": "Q87",
+      "form": "M-ATX",
+      "memory": "DDR3",
+      "dimm": 4,
+      "sata": 6,
+      "x16": 1,
+      "m2": 0,
+      "wifi": "none",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "archived": true
+  }
+]

@@ -24,7 +24,7 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
     inputs[brand] = rows
     assert.equal(rows.length, vendor.count, brand)
     for (const item of rows) {
-      const { notes = {}, sources = [], core, ...values } = item
+      const { notes = {}, sources = [], core, archived, ...values } = item
       const { model, chipset, form_factor, memory_type, dimm_slots, wifi } = values
       const key = brand + '/' + model.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
       assert.equal(values.brand.toLowerCase().replaceAll(' ', ''), brand)
@@ -69,7 +69,7 @@ export function buildVendor({ slug, get, fields, name, safe, sha, count, quantit
         annotations[k] = [{ cell: '规格', text }]
       }
       const id = slug + '-' + String(serial).padStart(6, '0')
-      const board = { id, row: serial, raw, notes: annotations, links, issues: {}, ...(sources.length && { sources }) }
+      const board = { id, row: serial, raw, notes: annotations, links, issues: {}, ...(sources.length && { sources }), ...(archived && { archived }) }
       const effective = { ...raw }
       for (const e of edits.get(id) ?? []) {
         safe(e.evidence, [...vendor.hosts, ...(evidenceHosts[slug] ?? [])])

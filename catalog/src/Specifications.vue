@@ -4,6 +4,7 @@ import { vThumbnail } from './thumbnail.ts'
 import { doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
+const site = (url: string) => domain(url) === 'web.archive.org' ? '官网旧页面存档' : domain(url)
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
 function reviewLabel(b: Board, f: Field) {
   const edit = b.edits![f.key]
@@ -211,6 +212,7 @@ function shortcuts(e: KeyboardEvent) {
             <div class="mb-muted">
               {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="b.added">厂商资料补录 · 2026-12-26 核对 · </template><template v-else-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
             </div>
+            <div v-if="b.archived" class="mb-alert">部分资料取自网页存档里的官网旧页面，可能不准，请以实物为准。</div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
         </tr>
@@ -280,7 +282,7 @@ function shortcuts(e: KeyboardEvent) {
               <details v-if="b.cpu && f.key === 'product_page' && b.sources?.length">
                 <summary>补充资料（{{ b.sources.length }}）</summary>
                 <div v-for="(url,i) in b.sources" :key="url">
-                  <a :href="url" target="_blank" rel="noopener noreferrer">{{ i+1 }} · {{ domain(url) }} ↗</a>
+                  <a :href="url" target="_blank" rel="noopener noreferrer">{{ i+1 }} · {{ site(url) }} ↗</a>
                 </div>
               </details>
               <template v-else-if="f.key === 'product_page'">

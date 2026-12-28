@@ -6,14 +6,18 @@
     "lga1151-300": "approved",
     "lga1200": "approved",
     "am4": "approved",
-    "lga1151": "off"
+    "lga1151": "off",
+    "lga1155": "off",
+    "lga1150": "off"
   },
   "inputs": {
     "lga1700": "863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df",
     "am4": "e3db2e7d3aa61ec89666e8677c4e7ae193a212585c1b1016cf40ff373c28bce0",
     "am5": "d3172dce14b9e5fae525243b5b918fae90aef7b6c2da0bc558a95007b73527a5",
+    "lga1150": "15eae9fb31654055099fca0ab45f372d9b8d0cd7680b18ba075678db207a670f",
     "lga1151": "6abe82726ec456d4807410c37114281dd776df51e9b4ef90bd517db1f3b7e679",
     "lga1151-300": "84f7e28a2f2593341e93005e6ba7338ea6c30bae7da9a9bb547efab05574d3ba",
+    "lga1155": "408330c2cb67a1775f994ba816252399c0f70135638fbee5400fe3dc8b653fa7",
     "lga1200": "7ad15537113aeef34c9063eff381e9a261a40369d7a771fce187a8162023479c",
     "lga1851": "20c6e156383ab6add34622f86ed669cc81e9d6a54dc7b49156b694c2dc13dd2c"
   },
@@ -24,7 +28,9 @@
     "lga1151-300": "remote",
     "lga1200": "remote",
     "am4": "remote",
-    "lga1151": "none"
+    "lga1151": "none",
+    "lga1155": "none",
+    "lga1150": "none"
   },
   "bindings": {
     "am4": {
@@ -75,39 +81,47 @@
   "current": {
     "am4/index.md": {
       "bytes": 731,
-      "sha256": "595c8eabbfa8642d0d7f8881be79642258e93dd4eb0a65a1e4fcc535b787612a"
+      "sha256": "b6cf1ce21d6a698e6de1135e4ecade9a6037372f62737aeccde1e430b97067e1"
     },
     "am5/index.md": {
       "bytes": 824,
-      "sha256": "242fca5d74c3e00c9c35a4d60637ae7f87f0993fd1a917770c7c57cbb0ca5256"
+      "sha256": "b6da8ec2cb3e80fae15fb9e79fb20b5361f5cb2f8ac6be83369204c1306aa3f7"
     },
     "index.md": {
-      "bytes": 31284,
-      "sha256": "644e1fab13fb8d952abebcd4d2f1283c642ba1ba1950b0d2fc5108f8e952df54"
+      "bytes": 34418,
+      "sha256": "427dd1898f3d6e5968660870596939146d365bcc3de12a034894d509b54f26d6"
+    },
+    "lga1150/index.md": {
+      "bytes": 751,
+      "sha256": "2ebbc1f6ec08c2c830e0351630e9f0d1e3c82d470e67d1e4e15e56108cc931d1"
     },
     "lga1151-300/index.md": {
       "bytes": 785,
-      "sha256": "4b43f9c04f88666c3584ec90ad51677202630f492368756e8abe372af542515a"
+      "sha256": "ab12273e822a6c521cd263c6d514e3030c5750d7468b208b7b3fa6e848cde8c8"
     },
     "lga1151/index.md": {
       "bytes": 789,
-      "sha256": "d29b9573513d8f27077936a163c38b5bf65f57497af1464fc1e5a8fc1b3cffc9"
+      "sha256": "f224c326001ad0295ab9883d6c18a117733e5f9696832137e0c298563063409c"
+    },
+    "lga1155/index.md": {
+      "bytes": 751,
+      "sha256": "de2f88be95c606969aa951fa85abd70bc7e33812d23a46a45aceb232162a5367"
     },
     "lga1200/index.md": {
       "bytes": 751,
-      "sha256": "05de723a3cb803c4ac0836a73f0061f4606c56d3af131cc834595303f092ba1c"
+      "sha256": "aab254f81241bc4c4e37c536f63dc91f0348bb14f56aa690d17f3acf4bebbeb7"
     },
     "lga1700/index.md": {
       "bytes": 826,
-      "sha256": "9eadb30aa2cffa0457b24759996a5a9a1473df56da81cf2fa1e12966985b5ad9"
+      "sha256": "6ba438f7805e0841b95df1f43b965baab6caa8632e5175006a8e2203317fa454"
     },
     "lga1851/index.md": {
       "bytes": 826,
-      "sha256": "f4067f8aba241140d0d6fd2514502306c0d3c28fb64bf962f45e81aadc339950"
+      "sha256": "9783805cec7a671ea463d4a8c2bf81eb4c1528d35092dee1266046548f034da5"
     },
-    "static/assets/main-BzkhTV0u.js": {
-      "bytes": 167641,
-      "sha256": "223697743ffe9572ab5640a9956dc2c98ab204ae3752c66577517786f752e481"
+    "static/assets/main-BjSbjwh_.js": {
+      "bytes": 168845,
+      "sha256": "fc6495b17b07137342a768d0ffd2c708f09fb65013d6a4c7da132f4476c4c1dd"
     },
     "static/assets/main-yEeiPJHk.css": {
       "bytes": 12290,
@@ -125,6 +139,10 @@
       "bytes": 7311330,
       "sha256": "188a8431c0cf589bdb585d59ae2a3153919ae10f45aec7738015416044b67562"
     },
+    "static/data/lga1150.bd49b22834685aef.json": {
+      "bytes": 1620304,
+      "sha256": "bd49b22834685aef8904c9122e453bed51f8e4635114d8d4ee41e95ca4144348"
+    },
     "static/data/lga1151-300.b450b19367a63597.json": {
       "bytes": 2049366,
       "sha256": "b450b19367a6359714e69371e20e9da8f610c7e6c5d3b7dfddc3300307ace7b1"
@@ -132,6 +150,10 @@
     "static/data/lga1151.26866384768895ec.json": {
       "bytes": 2288147,
       "sha256": "26866384768895ec9b734c30194bb637c5cb383bbac419143bebcb75c92059ed"
+    },
+    "static/data/lga1155.31ff30d6d6d6580e.json": {
+      "bytes": 797027,
+      "sha256": "31ff30d6d6d6580e923144ed1689a31931c46f0e8db59d1b3bd81673ced27dac"
     },
     "static/data/lga1200.1fd0c1bdb10e0de7.json": {
       "bytes": 2074638,
@@ -25838,31 +25860,11 @@
       "sha256": "ffeca59e3362c933e2680e7baef4aa778a10dd35cf212e53cb8c5f94f8e3888f"
     }
   },
-  "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77",
+  "parentReleaseSha256": "43614756a9e1150402d941f385c3f084211661192d8ceed5e6c12391f4f1bcac",
   "previous": {
-    "static/data/am4.ee4e1891898ef9b4.json": {
-      "bytes": 2711469,
-      "sha256": "ee4e1891898ef9b44aa3b2f00f467a1f9317d4db05517824d4ff682e870e1bb1"
-    },
-    "static/data/am5.492566680ef2f76a.json": {
-      "bytes": 7306992,
-      "sha256": "492566680ef2f76ad9318f24f7aac4888a20e6a9e6a3043b5057d4f567555611"
-    },
-    "static/data/lga1151-300.d464a30b5f640748.json": {
-      "bytes": 2046692,
-      "sha256": "d464a30b5f640748d194d89d7db8e83fa12c82478d64f0e791d737e3e31a7904"
-    },
-    "static/data/lga1200.936bedb11a834e56.json": {
-      "bytes": 2068313,
-      "sha256": "936bedb11a834e56b9a210d830af50b7ba705991d18498dd68c0688cac0fab0e"
-    },
-    "static/data/lga1700.1fc2b21d41cc63c0.json": {
-      "bytes": 3787277,
-      "sha256": "1fc2b21d41cc63c0a0153157e208f350e784ee5a2ded8824cff2341f9fd83eb4"
-    },
-    "static/data/lga1851.ccb18173f68ef06d.json": {
-      "bytes": 1608279,
-      "sha256": "ccb18173f68ef06d9b6cecd53dd455d02ca6cece7b32c6f34d4d08c53e8fd159"
+    "static/assets/main-BzkhTV0u.js": {
+      "bytes": 167641,
+      "sha256": "223697743ffe9572ab5640a9956dc2c98ab204ae3752c66577517786f752e481"
     }
   },
   "legacy": {},
@@ -25871,56 +25873,56 @@
       "static/assets/main-BzkhTV0u.js",
       "static/assets/main-yEeiPJHk.css",
       "static/assets/vue-license.txt",
-      "static/data/am4.ee4e1891898ef9b4.json",
-      "static/data/am5.492566680ef2f76a.json",
-      "static/data/lga1151-300.d464a30b5f640748.json",
+      "static/data/am4.075ad589d3b8c3d1.json",
+      "static/data/am5.188a8431c0cf589b.json",
+      "static/data/lga1151-300.b450b19367a63597.json",
       "static/data/lga1151.26866384768895ec.json",
-      "static/data/lga1200.936bedb11a834e56.json",
-      "static/data/lga1700.1fc2b21d41cc63c0.json",
-      "static/data/lga1851.ccb18173f68ef06d.json"
+      "static/data/lga1200.1fd0c1bdb10e0de7.json",
+      "static/data/lga1700.713c621a2fcaf993.json",
+      "static/data/lga1851.8e0b6e83dee1ad51.json"
     ],
     "bindings": {
       "am4": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "5e8c0ec4860d5ab9ec59c46d8fbbccb8164e4fc943a0616781a2521b5118c225",
-        "planSha256": "9cb2ebaf5e9cac8bb79c46c080227d33d4876d5164dae293639723c6ab117f58",
-        "parentReleaseSha256": "1a9da08acc65b00b21347423bc01d6e644845ba783e8a1bfc6b160b18bfa27be"
+        "receiptSha256": "5722e67d4de158854fc9ad8b40a4facb8ef7ef7c2c8571b93ed6c95c973d9338",
+        "planSha256": "a9ddd2de7379667c9259a3f5c32813fb2c8e91d94883eb459135d91237482204",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       },
       "am5": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "d257bd42e528564ef9b8f4e1c85cd92a892e9eccb431f699f16904dc3aa4cab9",
-        "planSha256": "bf824cc81298f35b013a441884437c7117e13f1ee4b9c58c5e035926f2a74d48",
-        "parentReleaseSha256": "4273cd2f4724563420c418a78d17a08d0dd304e7f8b6b8476120f643c34c7eb7"
+        "receiptSha256": "2e93bd182e28c4bca7275cbe66765d2412ce7dcfa7d8af70ae84a9a2792391d8",
+        "planSha256": "e82654e1ef95b8423db6dbc024bcce32cd390ae0d956ab29c9becf593e703822",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       },
       "lga1151-300": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "098a950f4e33721bd676c7e993b701a78892a154d008cd482f92af381f8e57c2",
-        "planSha256": "1d9c7410cb2609807f32987d28494910564030c7ae77f8b84e3d553ab8f39cdb",
-        "parentReleaseSha256": "de6a9f34040b72edbb947b78afc1f1a72dde81cda96927df381117ff120ba8a2"
+        "receiptSha256": "7117bfe284d4fc06534587300438998477482966a1b1de6ca257090264174538",
+        "planSha256": "b856663a80ca6d6916fe94201c4e235563b1511e3ef2bd7a30cd99bbdefae85c",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       },
       "lga1200": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "101ad3b620c0d39611d87511ada0e21bd36cac85d4a5ff2b5d9af57aa4cf1f00",
-        "planSha256": "368904821426ffa37caf76b1d8d42e5e0e9bc67e46fbc5b52442684170b115f4",
-        "parentReleaseSha256": "9aa2c9b99fdfdc6fd77189db1c7b4d3902e6f3a9c9863b60ac4050627dfa25fd"
+        "receiptSha256": "5bc865013a40fcc42d34593dc703aa4e59d62f3a5da369d8ba09cadf57358e44",
+        "planSha256": "3612f12f06738e81f2c52dbb2f1758601cb48a9c1f9da215b169cf0e1a10acf4",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       },
       "lga1700": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "d147889b50913ef890425c7923bc306cf3c6cb2795bd919acf082d1ca2dbf733",
-        "planSha256": "41ba091a512e003b099f3811e7be3437715b78d3a32ef1ecd386a34ad7a03d57",
-        "parentReleaseSha256": "7abeba6b889db2a59e9ee017fe2e885793ce6334f11e90f716935d85bc94559a"
+        "receiptSha256": "f94d5ced880cb610435b891bc796515917f98f3bc871593752da09b5d99ebeed",
+        "planSha256": "2463ca502b411c79d7fb31022c314dc4b996cd73d65539eb3a2d7e6fdce40468",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       },
       "lga1851": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "3dd844fc5dd4d58d4d7448d45b2baea8adb42c96b6b4c27b4c94c577f4bc139b",
-        "planSha256": "b1f5589535ac0761cfa1c8d6c78e1342f694f7d1244789c8643340f81efb543b",
-        "parentReleaseSha256": "1cf102270a0010395879c7672eff31f0dcbd10b8bcc177ff7349c8347ada5d88"
+        "receiptSha256": "963e599dd3c24d87eac99dc0973cf7d32c7427018bbedc0d54d60c0ea213a25f",
+        "planSha256": "71088a4f67ca3d16696976f8261b624016c7e2d8dd6c033c809074cbe5afb2ac",
+        "parentReleaseSha256": "07e36ac6c25ea2af981731b513ae1d1974b65c3ece9382880f230d7ebb1f4a77"
       }
     }
   },

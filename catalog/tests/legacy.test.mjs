@@ -227,3 +227,23 @@ test('老平台补录的供电参数会显示，不列入未提供的参数', ()
   const d = JSON.parse(buildData('lga1151'))
   assert.equal(val(d.boards.find(b => b.id === 'lga1151-000093'),'actual_phases'),'10')
 })
+
+test('LGA1150、LGA1155 标明存档来源，各修订版分开', () => {
+  for (const [slug, total, archived, processors] of [['lga1155',304,170,{2:263,3:289}],['lga1150',648,261,{4:648,5:160}]]) {
+    const content = buildData(slug)
+    assert(gzipSync(content).length <= 400000)
+    const data = valid(JSON.parse(content),slug,true), api = engine(data)
+    assert.equal(data.boards.length,total)
+    assert.deepEqual(api.query(initial()).counts.processor,processors)
+    // 用了存档页面的必须标注，没用的不能标。
+    for (const b of data.boards)
+      assert.equal(!!b.archived,(b.sources ?? []).some(u => new URL(u).hostname === 'web.archive.org'),b.id)
+    assert.equal(data.boards.filter(b => b.archived).length,archived)
+    // 官网链接写原址，不写存档地址。
+    assert(data.boards.every(b => Object.values(b.links).every(l => !l.url.includes('web.archive.org'))))
+  }
+  const api = engine(valid(JSON.parse(buildData('lga1155')),'lga1155',true))
+  const layouts = api.query({...initial(),q:'GA-Z68XP-UD4'}).result.map(b => val(b,'pcie_x16_generations'))
+  assert.equal(layouts.length,2)
+  assert.notEqual(layouts[0],layouts[1])
+})
