@@ -31,3 +31,12 @@ npm run release -- --platform lga1150 --media off
 npm run check:release
 python3 tools/verify-legacy.py lga1150
 ```
+
+## 图片
+
+[查看图集](https://nimbusk.cc/motherboard/lga1150/?v=1&gallery=1)。176 款有图，其中 152 款主板图和后置接口图齐全。328 处引用对应 325 张无损大图。
+
+- 只收厂商现行官网和官方图床仍能打开的图。逐张对照丝印、内存槽、扩展槽和后置接口后收录，来源与核对说明见[图集清单](platforms/lga1150/media.json)。
+- 说明页已下线的，`ref` 记录网页存档地址，按存档内的厂商原址校验。
+- 图片与记录的修订版不同、或多个型号共用一张图时，附有图注。
+- 其余型号显示“暂未收录图片”，存档页面里的图片以后再补。

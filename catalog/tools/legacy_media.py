@@ -4,10 +4,11 @@ import lga1851_media as base
 
 if __name__ == '__main__':
     slug = sys.argv.pop(1)
-    if slug not in ('lga1151', 'lga1151-300', 'lga1200', 'am4'):
-        raise SystemExit('平台应为 lga1151、lga1151-300、lga1200 或 am4')
+    if slug not in ('lga1150', 'lga1151', 'lga1151-300', 'lga1155', 'lga1200', 'am4'):
+        raise SystemExit('平台应为 lga1150、lga1151、lga1151-300、lga1155、lga1200 或 am4')
     base.SLUG = slug
-    base.OMITTED = '本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。'
+    base.OMITTED = '厂商现行官网没有可用图片，暂未收录。' if slug in ('lga1150', 'lga1155') else \
+        '本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。'
     base.WORK = base.ROOT / '.work' / slug
     base.IMAGES = base.WORK / 'images'
     base.DATA = base.ROOT / 'platforms' / slug

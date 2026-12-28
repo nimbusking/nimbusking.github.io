@@ -6,16 +6,25 @@ const galleries = {
   asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
     'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com', 'dlcdnets.asus.com'],
   msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'storage-asset.msi.com',
-    'www.msi.cn', 'storage-asset.msi.cn', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'download-2.msi.com'],
+    'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'download-2.msi.com'],
   gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com'],
   asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
   colorful: ['www.colorful.cn', 'www.colorfulgroup.com', 'test.colorful.cn'],
   maxsun: ['www.maxsun.com', 'www.maxsun.com.cn', 'cdn.shopify.com', 'download.maxsun.com.cn'],
-  biostar: ['www.biostar-europe.com'],
+  biostar: ['www.biostar-europe.com', 'www.biostar.com.tw'],
   nzxt: ['nzxt.com', 'support.nzxt.com', 'cdn-g.nzxt.com'],
   jingyue: ['www.jginyue.com', 'jginyue.com'],
+  ecs: ['www.ecs.com.tw', 'campaign.ecs.com.tw'],
+  evga: ['www.evga.com'],
+  huananzhi: ['www.huananzhi.com'],
+  onda: ['www.onda.cn'],
+  soyo: ['www.soyocn.net'],
   sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
 }
+// 昂达官网没有 https。
+const plain = ['www.onda.cn']
+// 停产型号的说明页可能只剩网页存档，按存档内的厂商原址核对。图片本身须是厂商现行地址。
+const original = url => /^https:\/\/web\.archive\.org\/web\/\d{14}(?:id_)?\/(https?:\/\/.+)$/.exec(url)?.[1]
 
 export function check1851Images(media, boards, version, safe) {
   assert.equal(media.sha256, version, '图集与主板数据版本不匹配')
@@ -30,8 +39,11 @@ export function check1851Images(media, boards, version, safe) {
   const digest = /^[a-f0-9]{64}$/
   for (const p of media.items) {
     const brand = boards.get(p.target).normalized.brand
-    for (const url of [p.ref, p.evidence]) {
-      assert(url.startsWith('https://') && galleries[brand], p.target)
+    assert(galleries[brand], p.target)
+    const page = original(p.ref)
+    if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)
+    for (const url of page ? [p.evidence] : [p.ref, p.evidence]) {
+      assert(url.startsWith('https://') || plain.includes(new URL(url).hostname), p.target)
       safe(url, galleries[brand])
     }
     assert(digest.test(p.original) && digest.test(p.rgba) &&

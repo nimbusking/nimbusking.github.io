@@ -759,7 +759,7 @@ async function entry(app: Locator, slug: string) {
   await expect(app.locator('.mb-gallery')).toHaveCount(0)
   await expect(app.locator('#mb-gallery-mode')).toHaveCount(modes[slug] === 'approved' ? 1 : 0)
 }
-for (const slug of ['lga1151-300','lga1200','am4'].filter(k => modes[k] === 'approved'))
+for (const slug of ['lga1155','lga1150','lga1151-300','lga1200','am4'].filter(k => modes[k] === 'approved'))
   test('老平台图集 ' + slug, async ({page}) => {
     const media = JSON.parse(fs.readFileSync('platforms/'+slug+'/media.json','utf8'))
     const roles: Record<string,Set<string>> = {}

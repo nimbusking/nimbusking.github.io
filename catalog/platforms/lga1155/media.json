@@ -1,0 +1,5766 @@
+{
+  "sha256": "408330c2cb67a1775f994ba816252399c0f70135638fbee5400fe3dc8b653fa7",
+  "items": [
+    {
+      "target": "lga1155-000098",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20210414223957id_/https://www.biostar.com.tw/app/en/mb/introduction.php?S_ID=582&tab=2",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20120313_29.jpg",
+      "reason": "逐张打开，正视整板，型号丝印 TZ77XE4，红黑散热片、4 DIMM、3 长槽、1 短槽及 2 PCI 槽可见。",
+      "file": "f1cc60eee7caa343a4c37ec85ad2e066bdc6974759ec2e40b7c618218671e11d.jpeg",
+      "original": "f1cc60eee7caa343a4c37ec85ad2e066bdc6974759ec2e40b7c618218671e11d",
+      "rgba": "0498cd505cd367ec4ebecc69ade946acf2eb594d6777b24dfdcdd4b0e517b2b4",
+      "thumb": {
+        "file": "20f4e41322116950fb138f23.webp",
+        "w": 360,
+        "h": 304,
+        "sha256": "20f4e41322116950fb138f23e9ada7da3bf336b6fbbf8f44f740b2091c637ce0"
+      },
+      "large": {
+        "file": "4b78f311dd047c4b09fc0e72.webp",
+        "w": 596,
+        "h": 504,
+        "sha256": "4b78f311dd047c4b09fc0e72de8df7a7b667126b8e549d1aadc0dce6d3895a42"
+      },
+      "width": 600,
+      "height": 512,
+      "crop": "596x504+4+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000098",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20210414223957id_/https://www.biostar.com.tw/app/en/mb/introduction.php?S_ID=582&tab=2",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20120313_31.jpg",
+      "reason": "逐张打开，后置接口完整可见，PS/2、DP、HDMI、VGA、DVI、红色 eSATA、2 蓝 4 黑 USB-A、RJ45 和 6 音频孔。",
+      "file": "f399dec451e253706786fe4571f3b615f4bb375edf9f6ed8a92a4199fd250397.jpeg",
+      "original": "f399dec451e253706786fe4571f3b615f4bb375edf9f6ed8a92a4199fd250397",
+      "rgba": "b5271affc8bbc566971f50c9a84a3ea6579f64b1eabc485083ad6f14bfebf492",
+      "thumb": {
+        "file": "556950a7cb8410de50f4aad1.webp",
+        "w": 360,
+        "h": 95,
+        "sha256": "556950a7cb8410de50f4aad16b851959cbefc495c0216622aa7cfc226a11d8db"
+      },
+      "large": {
+        "file": "3b26b0d8d5e52bf32f091b68.webp",
+        "w": 592,
+        "h": 157,
+        "sha256": "3b26b0d8d5e52bf32f091b68a3e08e363c590ac2d4b439441250240e0e00e916"
+      },
+      "width": 600,
+      "height": 161,
+      "crop": "592x157+4+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000108",
+      "role": "board",
+      "ref": "https://www.huananzhi.com/list_6/95.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666571927212624036.png",
+      "reason": "整板正视，双 DIMM，长槽与短槽，型号对应官网图库。",
+      "file": "34710fd50a46377266ac979a5343a9875421fd06f8dc7a83a0ef7041cce6c1d5.png",
+      "original": "34710fd50a46377266ac979a5343a9875421fd06f8dc7a83a0ef7041cce6c1d5",
+      "rgba": "849f905ae02b25ecd54cf8ef9cb861c86dd50fce7adba8192d37235748f51a13",
+      "thumb": {
+        "file": "93a125b915a9996a84c479f7.webp",
+        "w": 261,
+        "h": 320,
+        "sha256": "93a125b915a9996a84c479f7675e4d28007c8f5385beef69ecc0d17195c031ab"
+      },
+      "large": {
+        "file": "adcc20255d4330428eeef43b.webp",
+        "w": 588,
+        "h": 720,
+        "sha256": "adcc20255d4330428eeef43b39e5eef0d710814abdf7d30d916c802e659b1432"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "588x720+108+42",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000108",
+      "role": "rear_io",
+      "ref": "https://www.huananzhi.com/list_6/95.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666571927891875061.png",
+      "reason": "接口面板正视，显示、USB、网络和三个音频孔完整可见。",
+      "file": "7931199e1429d665c0ccf76e50b544126448b7f7da75c4b1dae38f26443da00b.png",
+      "original": "7931199e1429d665c0ccf76e50b544126448b7f7da75c4b1dae38f26443da00b",
+      "rgba": "8a1b60e64a072aa5e72fe7c0d986cc0ccaecd551731beeb7ba78a2f7d6048582",
+      "thumb": {
+        "file": "a2f05e5f64b5b09bb6bdc5bf.webp",
+        "w": 360,
+        "h": 88,
+        "sha256": "a2f05e5f64b5b09bb6bdc5bf2ad3f3344b86ee79585c679ea6bf6fae7d5789f3"
+      },
+      "large": {
+        "file": "f4bad80ac583ae9f6ce9a4ff.webp",
+        "w": 772,
+        "h": 188,
+        "sha256": "f4bad80ac583ae9f6ce9a4ffdc9d2e2c50010d5a62c96ef679c7e85b5bf44f77"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "772x188+28+307",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000109",
+      "role": "board",
+      "ref": "https://www.huananzhi.com/list_6/76.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666503309866166944.png",
+      "reason": "整板正视，双 DIMM，长槽与短槽，型号对应官网图库。",
+      "file": "040a5fa239a4718b7860373bcb1bb09ed1a22bbfff890a3527d8452facb451ac.png",
+      "original": "040a5fa239a4718b7860373bcb1bb09ed1a22bbfff890a3527d8452facb451ac",
+      "rgba": "a929aae011e9d299fedcd5d606f9ca7267a3ea7a3b57e9678fc4b81f640475d8",
+      "thumb": {
+        "file": "8d10df6282d30c0762b8be7d.webp",
+        "w": 267,
+        "h": 320,
+        "sha256": "8d10df6282d30c0762b8be7da3cd6e8be3a2840e7e847de5eb7a0040574e5ea0"
+      },
+      "large": {
+        "file": "8bf89702c7bf49514e245b56.webp",
+        "w": 597,
+        "h": 715,
+        "sha256": "8bf89702c7bf49514e245b56da66102eb735b9e12a0deba8469504cc553f1c03"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "597x715+101+42",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000109",
+      "role": "rear_io",
+      "ref": "https://www.huananzhi.com/list_6/76.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666503309574996479.png",
+      "reason": "接口面板正视，显示、USB、网络和三个音频孔完整可见。",
+      "file": "9a18988e08e12e9952c4fbad56504a5bf3c50960513fa06a2a1fd603166c8050.png",
+      "original": "9a18988e08e12e9952c4fbad56504a5bf3c50960513fa06a2a1fd603166c8050",
+      "rgba": "6b714ebc70a82f70aeb405eb5311459816d465ef2c70a8f1dee2e5abb4186f96",
+      "thumb": {
+        "file": "9ffeeac55ccf5ef4e28ebc4c.webp",
+        "w": 360,
+        "h": 87,
+        "sha256": "9ffeeac55ccf5ef4e28ebc4cd6629154115485ce0c6c26c50dc983b81e029c1c"
+      },
+      "large": {
+        "file": "5fd467498e99961d19065112.webp",
+        "w": 769,
+        "h": 185,
+        "sha256": "5fd467498e99961d19065112ffbae33ec1e71fbec0b57aded19d1f9317c7e244"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "769x185+28+304",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000110",
+      "role": "board",
+      "ref": "https://www.huananzhi.com/list_6/79.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666504676004250679.png",
+      "reason": "整板正视，双 DIMM，长槽与短槽，型号对应官网图库。",
+      "file": "07c648a1ecd9510eeb3ccb966cdc190878d94d1e0fec011bcc8ea656ae36dc45.png",
+      "original": "07c648a1ecd9510eeb3ccb966cdc190878d94d1e0fec011bcc8ea656ae36dc45",
+      "rgba": "fb35837f309121b1e8796ee98a2e74917ac966fc33673cba115081e5c7ce31ce",
+      "thumb": {
+        "file": "e37685dc7bd72614b7c46a29.webp",
+        "w": 264,
+        "h": 320,
+        "sha256": "e37685dc7bd72614b7c46a29ee2ff8ab525d1e15ce5da75893c6b4a8de016d83"
+      },
+      "large": {
+        "file": "5d8af5135bb7d174f1741b8b.webp",
+        "w": 544,
+        "h": 660,
+        "sha256": "5d8af5135bb7d174f1741b8b5e1e844c695d132ba601b4c1f716e32e7cba2a5e"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "544x660+120+73",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000110",
+      "role": "rear_io",
+      "ref": "https://www.huananzhi.com/list_6/79.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666504676500892121.png",
+      "reason": "接口面板正视，显示、USB、网络和三个音频孔完整可见。",
+      "file": "25674eb292c5f9091708e4238c85b26b374df18a29b3e96b0ea314e908fc527e.png",
+      "original": "25674eb292c5f9091708e4238c85b26b374df18a29b3e96b0ea314e908fc527e",
+      "rgba": "5f899a0b5e8cabbf5b2ecfad9d7e97228d5b8b837c0a8be0c4607b05c9f69277",
+      "thumb": {
+        "file": "66ae429768dec593cf95efee.webp",
+        "w": 360,
+        "h": 88,
+        "sha256": "66ae429768dec593cf95efeea383891d5aaab34c4eaafecb1bf95dcee94af774"
+      },
+      "large": {
+        "file": "56404ac997b8119f48d7ba45.webp",
+        "w": 779,
+        "h": 191,
+        "sha256": "56404ac997b8119f48d7ba45f349fa0635ac57721b9bba04eb748ee27b19c90a"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "779x191+21+351",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000111",
+      "role": "board",
+      "ref": "https://www.huananzhi.com/list_6/86.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666567783057953931.png",
+      "reason": "整板正视，双 DIMM，长槽与短槽，型号对应官网图库。",
+      "file": "9ff583d00adc151c060cd3ae1cafc91d83abd97c6d58c9f68521038490e8d917.png",
+      "original": "9ff583d00adc151c060cd3ae1cafc91d83abd97c6d58c9f68521038490e8d917",
+      "rgba": "7a9786813e2cd4ce13a1979afff5e8720be42f678ea2c27bf65b323b8367efc6",
+      "thumb": {
+        "file": "0081095750dd9b3b15ad035d.webp",
+        "w": 242,
+        "h": 320,
+        "sha256": "0081095750dd9b3b15ad035d581405327759974fd37807eb49a31abdfbaf9182"
+      },
+      "large": {
+        "file": "40dee602df97cc1002a3c818.webp",
+        "w": 502,
+        "h": 664,
+        "sha256": "40dee602df97cc1002a3c818fe52f94eb5c6c909f85a885e9d63bc331f51e7d1"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "502x664+143+82",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000111",
+      "role": "rear_io",
+      "ref": "https://www.huananzhi.com/list_6/86.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666567783002768161.png",
+      "reason": "接口面板正视，显示、USB、网络和三个音频孔完整可见。",
+      "file": "164633b48d851eec5d8d5895ed17058a773c1862eb612d5c0c41c0b9fd7c4027.png",
+      "original": "164633b48d851eec5d8d5895ed17058a773c1862eb612d5c0c41c0b9fd7c4027",
+      "rgba": "8eb4388949dbc92a75af01ff027bc850b05095d4eec8c41e292ce63360997c03",
+      "thumb": {
+        "file": "52d9c13edb267a858f9e6899.webp",
+        "w": 360,
+        "h": 84,
+        "sha256": "52d9c13edb267a858f9e6899ea4007b6d78e49ac82b58f31489218418ecf6c41"
+      },
+      "large": {
+        "file": "f6c6aa3db3cb44d87633bdb6.webp",
+        "w": 763,
+        "h": 178,
+        "sha256": "f6c6aa3db3cb44d87633bdb696b38227b59a9680817ce0a5da11d235b2d52c80"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "763x178+37+311",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000112",
+      "role": "board",
+      "ref": "https://www.huananzhi.com/list_6/103.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666577530275648967.png",
+      "reason": "整板正视，双 DIMM，长槽与短槽，型号对应官网图库。",
+      "file": "ad1e0deb892f22c79b26b0e23674cde1e2a71af2c0bc2a8b5d4198de4374668d.png",
+      "original": "ad1e0deb892f22c79b26b0e23674cde1e2a71af2c0bc2a8b5d4198de4374668d",
+      "rgba": "1126c73e12939988428c0b54f8545e7be806e9b9736447c3ef5f4dfcb6fff38d",
+      "thumb": {
+        "file": "11ff522433f29f820d52b3ee.webp",
+        "w": 260,
+        "h": 320,
+        "sha256": "11ff522433f29f820d52b3eec22ffbf8f953b66dbea7fd589e3da2fad3678792"
+      },
+      "large": {
+        "file": "c944e041c84ede93fbddbe75.webp",
+        "w": 623,
+        "h": 768,
+        "sha256": "c944e041c84ede93fbddbe75dbe52c214f1a06afbea13d6735e23d19605ea9b4"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "623x768+87+22",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000112",
+      "role": "rear_io",
+      "ref": "https://www.huananzhi.com/list_6/103.html",
+      "evidence": "https://www.huananzhi.com/attach/202210/1666577530863727803.png",
+      "reason": "接口面板正视，显示、USB、网络和三个音频孔完整可见。",
+      "file": "56a358e853fd007a8f57fbec485abece47ee0b62b76a7e3bcefe62c48c3a884d.png",
+      "original": "56a358e853fd007a8f57fbec485abece47ee0b62b76a7e3bcefe62c48c3a884d",
+      "rgba": "ee01d330a67d80e1b34b3e418cc1fc4712d29a5dfc2d32e38a89527b0c03768b",
+      "thumb": {
+        "file": "68c579160384889d42b1c043.webp",
+        "w": 360,
+        "h": 82,
+        "sha256": "68c579160384889d42b1c043c5f1467bad6e533cf79216616786416b9d555835"
+      },
+      "large": {
+        "file": "4df18c072a9d7c00e6048857.webp",
+        "w": 780,
+        "h": 178,
+        "sha256": "4df18c072a9d7c00e604885704cd5d6f5ef672fa149972810ca6aeebc7e8ee2e"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "780x178+20+367",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000124",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/104",
+      "evidence": "https://jginyue.com/public/upload/74/e5e2bb37b1f35abf8ab2d74b2cc9a3.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "31e63ae6d84ab6642373c67f3840bf22895b2d69b9c8c875b42e3acd777c6905.jpeg",
+      "original": "31e63ae6d84ab6642373c67f3840bf22895b2d69b9c8c875b42e3acd777c6905",
+      "rgba": "6f3b0ef134c909c8817dbf7998925dae977d04fe67f6ba8dbe8c851e28a792a2",
+      "thumb": {
+        "file": "13aeabd34865c3d829fc209d.webp",
+        "w": 266,
+        "h": 320,
+        "sha256": "13aeabd34865c3d829fc209dfb000a1e33245c28eac5ac0cb5af98d3a6e4af62"
+      },
+      "large": {
+        "file": "7d150337dae7dbb3774fe52e.webp",
+        "w": 632,
+        "h": 760,
+        "sha256": "7d150337dae7dbb3774fe52e46aa60d129aaa9a0148d99e6816cf4601a93b514"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "632x760+84+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000125",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/103",
+      "evidence": "https://jginyue.com/public/upload/83/100437cf8b1de9478b2e4a0564f2ac.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "ad573e1171d2e61b157f31f84c0f4149ecb941c5887cb766847b26302cea6c11.jpeg",
+      "original": "ad573e1171d2e61b157f31f84c0f4149ecb941c5887cb766847b26302cea6c11",
+      "rgba": "b7fb236ec3b7a859e81526d1d4e3b4e9d6e60ad3ba34c90e500ccf98a8487d0f",
+      "thumb": {
+        "file": "87d9a7d8464cf3a1dc5fad1c.webp",
+        "w": 267,
+        "h": 320,
+        "sha256": "87d9a7d8464cf3a1dc5fad1c96928c4cd9679454c3ef677645934b8f1a24bef3"
+      },
+      "large": {
+        "file": "fb28fc87dd79234cc1a4facd.webp",
+        "w": 649,
+        "h": 778,
+        "sha256": "fb28fc87dd79234cc1a4facd137ff5b9132889c16cb52c0b22b9724544f24c07"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "649x778+76+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000125",
+      "role": "rear_io",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/103",
+      "evidence": "https://jginyue.com/public/upload/51/9ebccfda4b30bc880c37185ca3b829.jpg",
+      "reason": "后置接口视图，各接口及三个模拟音频孔可见。",
+      "file": "c33cf35efda2b5d81829af0f927a9426e46572dd5f61cba60b0438edc6ed219b.jpeg",
+      "original": "c33cf35efda2b5d81829af0f927a9426e46572dd5f61cba60b0438edc6ed219b",
+      "rgba": "6ad74be29c09f7b60e645ed7408c1626914800124b743ba8a8ecbd7fad36f544",
+      "thumb": {
+        "file": "89463f0c71b4022c7bcfe5a6.webp",
+        "w": 360,
+        "h": 85,
+        "sha256": "89463f0c71b4022c7bcfe5a69d0d281a095d5c6e98198e203c67a881eb453cf5"
+      },
+      "large": {
+        "file": "558d084c362bec9b96d76160.webp",
+        "w": 776,
+        "h": 184,
+        "sha256": "558d084c362bec9b96d76160db4cb99b9cd92153243d39fd5eec55953733aebf"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "776x184+12+308",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000126",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/102",
+      "evidence": "https://jginyue.com/public/upload/5a/771ca12b4afc09272c34e343ab582d.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "29843320cf4c7519d422a499dbf4c99ee069d82e67899458dde059f849898048.jpeg",
+      "original": "29843320cf4c7519d422a499dbf4c99ee069d82e67899458dde059f849898048",
+      "rgba": "fa2fce621a752779031ee71b4a2857854f245a45e99cad5e011ff5dd6c964c84",
+      "thumb": {
+        "file": "319363fbee7d8ec7bc418b6e.webp",
+        "w": 262,
+        "h": 320,
+        "sha256": "319363fbee7d8ec7bc418b6ede18c2e9bf4e7693c7b3277f4270d8cbc4d6d21b"
+      },
+      "large": {
+        "file": "2dde273145d84d17372dae40.webp",
+        "w": 623,
+        "h": 760,
+        "sha256": "2dde273145d84d17372dae400654166726f04bed10d510edc82e62a92ecf81cb"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "623x760+92+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000126",
+      "role": "rear_io",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/102",
+      "evidence": "https://jginyue.com/public/upload/da/f970c915d22826b113e7801cb40404.jpg",
+      "reason": "后置接口视图，各接口及三个模拟音频孔可见。",
+      "file": "65ab5f9d22704cc8f041ad1efd6d74d7ef2abc1fc4a90d89719ee3f3dbf38c21.jpeg",
+      "original": "65ab5f9d22704cc8f041ad1efd6d74d7ef2abc1fc4a90d89719ee3f3dbf38c21",
+      "rgba": "51b0195388fca7f4f84e13421c0cd2ccf977957f904f98707d0759fe6899f699",
+      "thumb": {
+        "file": "bafaffd265c590b542355961.webp",
+        "w": 360,
+        "h": 81,
+        "sha256": "bafaffd265c590b54235596194b8056819f8ecefafb80f1a78efe914a0f25dca"
+      },
+      "large": {
+        "file": "a203848661c21302e147909f.webp",
+        "w": 744,
+        "h": 168,
+        "sha256": "a203848661c21302e147909f9bc81a7d933dccd28a2651d8989fb6b5458aaa60"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "744x168+28+316",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000127",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/100",
+      "evidence": "https://jginyue.com/public/upload/67/275803a1ef49039abe81efd9b02efb.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "8e9ec2e2f586d61ae3b85170c2b770c841b09cc6be0d140d96bda202bd237bb8.jpeg",
+      "original": "8e9ec2e2f586d61ae3b85170c2b770c841b09cc6be0d140d96bda202bd237bb8",
+      "rgba": "0284bd4d6b45ffb42c2a87cb03d06093c12f099b8814a3632738d3bd20fe9b5b",
+      "thumb": {
+        "file": "5264ce02b2401d12f42e6bac.webp",
+        "w": 261,
+        "h": 320,
+        "sha256": "5264ce02b2401d12f42e6bac9d2162b5e37f7b01be9ae128405f702ef9982586"
+      },
+      "large": {
+        "file": "fc5ff7d3c0a32111017fa79f.webp",
+        "w": 632,
+        "h": 776,
+        "sha256": "fc5ff7d3c0a32111017fa79f3ed448877e474b45aa7ae09acbf9e915d7a20f1f"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "632x776+84+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000128",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/99",
+      "evidence": "https://jginyue.com/public/upload/a8/b88c57f658b4cee56538e063b78c60.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "5cefefe639430f5717f544ba897651c49cff221e5e7f2af2eaaec0cea77389bc.jpeg",
+      "original": "5cefefe639430f5717f544ba897651c49cff221e5e7f2af2eaaec0cea77389bc",
+      "rgba": "7cd941c5fdc6b4b001c55e047b78b7fe99d64a93bf4ad1a26f9c5f86a7d13bc5",
+      "thumb": {
+        "file": "c9be1a094a549486b843aef5.webp",
+        "w": 243,
+        "h": 320,
+        "sha256": "c9be1a094a549486b843aef5e47c007d19324cff0dd063762aa6b5dda1e07e14"
+      },
+      "large": {
+        "file": "a9a545517ce6e784499f7776.webp",
+        "w": 552,
+        "h": 728,
+        "sha256": "a9a545517ce6e784499f7776d2bbaeb8462ddfea0f3429c10764a1a3070e32ce"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "552x728+124+36",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000129",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/97",
+      "evidence": "https://jginyue.com/public/upload/cd/06d586d4efbfea8ad5b865126f9814.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "985f55f236a86901c49cb03177dfa6a11fe7e052ec4edf206f63372a83c868cd.jpeg",
+      "original": "985f55f236a86901c49cb03177dfa6a11fe7e052ec4edf206f63372a83c868cd",
+      "rgba": "96cdef64bd5f205c5c97c4c99a7e778b47e86f87d49be131a87da41212b1987e",
+      "thumb": {
+        "file": "06a867d50f114c0359330cdc.webp",
+        "w": 237,
+        "h": 320,
+        "sha256": "06a867d50f114c0359330cdcaeb624e164debc973acadc2ce0156a411e17b944"
+      },
+      "large": {
+        "file": "f3be000ab2b0cdf2689b70c6.webp",
+        "w": 552,
+        "h": 744,
+        "sha256": "f3be000ab2b0cdf2689b70c6c1a066a675bfed8d2d5b608c83e31a6ca8721e5c"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "552x744+124+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000129",
+      "role": "rear_io",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/97",
+      "evidence": "https://jginyue.com/public/upload/73/1662ea62db70bc7ad74abf65d6934a.jpg",
+      "reason": "后置接口视图，各接口及三个模拟音频孔可见。",
+      "file": "01a3c263ebfc96391ce1b9b04b5b2e1aaf06a648a59fe65fa4649e89107b8525.jpeg",
+      "original": "01a3c263ebfc96391ce1b9b04b5b2e1aaf06a648a59fe65fa4649e89107b8525",
+      "rgba": "bc759dfb5b58c352ba3a96de41b50d913d9e241cdca140eb824e59774cca3212",
+      "thumb": {
+        "file": "870a62b9f2d423f9f91cf9e2.webp",
+        "w": 360,
+        "h": 64,
+        "sha256": "870a62b9f2d423f9f91cf9e217b6eb25db541046821b90f150a0ea50641afa3a"
+      },
+      "large": {
+        "file": "da3a77957008aa4b600d1463.webp",
+        "w": 768,
+        "h": 136,
+        "sha256": "da3a77957008aa4b600d14630a51f40696314d55f4c5f449253fdf0ad3b465d6"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "768x136+20+332",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000130",
+      "role": "board",
+      "ref": "https://www.jginyue.com/index/Article/show/cat_id/42/id/101",
+      "evidence": "https://jginyue.com/public/upload/25/c12aa21bca5a0345e446103b59dcba.jpg",
+      "reason": "本型号官网整板，双 DIMM，长显卡槽和短槽可见。",
+      "file": "ca5f583a11dc540ab48b8da1575fd40568c3488f9f8d22201a7c9e7e35942eef.jpeg",
+      "original": "ca5f583a11dc540ab48b8da1575fd40568c3488f9f8d22201a7c9e7e35942eef",
+      "rgba": "e0967408bad7c22881b0bc53b7fa27ebf294182f0b52fe1d7ab1acefe557ab27",
+      "thumb": {
+        "file": "943a6b811d170f5d3dd923b7.webp",
+        "w": 266,
+        "h": 320,
+        "sha256": "943a6b811d170f5d3dd923b75c179acbd2cf106cfa4d83cc0fae072b8df69f8d"
+      },
+      "large": {
+        "file": "29b859823d5a3e545334f091.webp",
+        "w": 632,
+        "h": 760,
+        "sha256": "29b859823d5a3e545334f091aff37a08dc9d7ae2d85cacb8de143a1e71ea7afc"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "632x760+84+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000141",
+      "role": "board",
+      "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=473",
+      "evidence": "http://www.onda.cn/upfiles/20200518094639.jpg",
+      "reason": "完整斜视整板，双内存槽、长槽与短槽。",
+      "file": "c0bc4b0fe33ac88e15aca1864c72859d70b571f3e6039d03574e15ecbb296e87.jpeg",
+      "original": "c0bc4b0fe33ac88e15aca1864c72859d70b571f3e6039d03574e15ecbb296e87",
+      "rgba": "8f633b2626e9fe07f5d98a298d3587831f9e851d62b817cc5a2cb455c56232b2",
+      "thumb": {
+        "file": "c7425ece12835c601d774bf9.webp",
+        "w": 360,
+        "h": 275,
+        "sha256": "c7425ece12835c601d774bf9d8f18060606b9fc2a709e1500934b24c9b4e870a"
+      },
+      "large": {
+        "file": "fe418fa399ad9314992b121d.webp",
+        "w": 1352,
+        "h": 1032,
+        "sha256": "fe418fa399ad9314992b121dce1a4ece9bf545fbc3d575e5b4375b38d779c312"
+      },
+      "width": 1500,
+      "height": 1500,
+      "crop": "1352x1032+76+236",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000141",
+      "role": "rear_io",
+      "ref": "http://www.onda.cn/MotherBoard_Photos.aspx?id=473",
+      "evidence": "http://www.onda.cn/upfiles/20200518094642.jpg",
+      "reason": "面板正视，四个 USB-A、三种视频接口和三个音频孔可见。",
+      "file": "7cf3a6d123fbde28350e78626711ded778accb05678ad03af11155f0e519d39c.jpeg",
+      "original": "7cf3a6d123fbde28350e78626711ded778accb05678ad03af11155f0e519d39c",
+      "caption": "图中有 2 个蓝色 USB 接口，厂商规格写的是 USB 2.0。",
+      "rgba": "2053596262fa0b0301fe9aa2de8ec8b87502d03f4bfe73c86f1f9cd1643515c6",
+      "thumb": {
+        "file": "1147ef3f36e6487d60e5b9ce.webp",
+        "w": 360,
+        "h": 65,
+        "sha256": "1147ef3f36e6487d60e5b9ce1f16611f2436a3474157b32b080f5c9521ad0f87"
+      },
+      "large": {
+        "file": "0fed29e0b2b3922ed4e7e19c.webp",
+        "w": 1384,
+        "h": 248,
+        "sha256": "0fed29e0b2b3922ed4e7e19c8b81fdb1dfa64cf3332fb9a32122d33d703e2f78"
+      },
+      "width": 1500,
+      "height": 1500,
+      "crop": "1384x248+60+628",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000142",
+      "role": "board",
+      "ref": "https://www.soyocn.net/2013/0625/1718.html",
+      "evidence": "https://www.soyocn.net/uploadfile/2013/0625/20130625045620799.jpg",
+      "reason": "正视蓝色双内存槽、长显卡槽和本型号布局。",
+      "file": "d7a9efe0dd21d9d1efe8b5d3dc8ec6c112d331c723eef9eb0db183e5f63dda91.jpeg",
+      "original": "d7a9efe0dd21d9d1efe8b5d3dc8ec6c112d331c723eef9eb0db183e5f63dda91",
+      "rgba": "d75242786a1fbe2b3990726b6748a2e55035030dab2f61d971a2912ccf6e41c5",
+      "thumb": {
+        "file": "ea9c2e09176ea041cd25e129.webp",
+        "w": 307,
+        "h": 320,
+        "sha256": "ea9c2e09176ea041cd25e1291c919da4c046a0cac9c39495592a17d21f8d69a4"
+      },
+      "large": {
+        "file": "809a719e01254040931b45e2.webp",
+        "w": 898,
+        "h": 936,
+        "sha256": "809a719e01254040931b45e224657bcb233ca52b5b61801f4a6809c32f447f37"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "898x936+196+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000149",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A2X/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A2X_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "黑板金色散热片，4 DIMM、2 长槽、2 PCI",
+      "file": "64de07008ff313095d8ce257a6f7bc46e7c2868b801dd67624017873261aa8fa.jpeg",
+      "original": "64de07008ff313095d8ce257a6f7bc46e7c2868b801dd67624017873261aa8fa",
+      "rgba": "e42d1c9e2d1ecca4bde049e394eda3a737bb7656ef7d624cda38dd03d95c14b9",
+      "thumb": {
+        "file": "f4c75772b5111e2e790ac108.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "f4c75772b5111e2e790ac10836e0a6b94c09475471c9ba7e474c7075693384aa"
+      },
+      "large": {
+        "file": "d386c1379d17b14988cb1d26.webp",
+        "w": 800,
+        "h": 672,
+        "sha256": "d386c1379d17b14988cb1d26cbc2887b3683b28ad873684aef919f91769ed5f3"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "800x672+100+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000149",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A2X/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A2X_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "金色背板，VGA、DVI、HDMI、eSATA、音频与光纤",
+      "file": "78874890a4bcd85ac7b910e28c13c06bee53b6a37b9b5b6634d1599722669825.jpeg",
+      "original": "78874890a4bcd85ac7b910e28c13c06bee53b6a37b9b5b6634d1599722669825",
+      "rgba": "405bfbca2044479d753f37e901d1138c28acf4fd05d1b07ae7751d3b5d852400",
+      "thumb": {
+        "file": "f6bac48c4e20c5f2a63002ad.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "f6bac48c4e20c5f2a63002ad0d62af9b265329c79cad61e9eb93bc03e0c7cca6"
+      },
+      "large": {
+        "file": "ff6a1363b4bf9eb576599989.webp",
+        "w": 976,
+        "h": 248,
+        "sha256": "ff6a1363b4bf9eb576599989f3670644e1764bdb889a90e90e6586b75e3fa657"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x248+12+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000150",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A2X_Deluxe/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A2X-Deluxe_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "黑灰板，4 DIMM、2 长槽、2 PCI",
+      "file": "68df7645b47d677fbf45286936c50a2dd4d42b6df0fe0cd22752b77ceb2fab03.jpeg",
+      "original": "68df7645b47d677fbf45286936c50a2dd4d42b6df0fe0cd22752b77ceb2fab03",
+      "rgba": "2089cfb72f95c614c0fd9cd4def971ad3a61046fe7e4c9004643812c15e770b7",
+      "thumb": {
+        "file": "e5f4c20802d698fe1f81970a.webp",
+        "w": 360,
+        "h": 299,
+        "sha256": "e5f4c20802d698fe1f81970a6799372934a64e5972832ea914a0cfff96950dc5"
+      },
+      "large": {
+        "file": "9f7001d09d4087e75c88ef37.webp",
+        "w": 808,
+        "h": 672,
+        "sha256": "9f7001d09d4087e75c88ef37ffd12d675e913759c5ac6a11d5998261ad62d4e8"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "808x672+92+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000150",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A2X_Deluxe/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A2X-Deluxe_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "VGA、DVI、HDMI、eSATA、8 USB、光纤",
+      "file": "04a7bafbd38afdd57c1799c35e68549cbf90867161815a760aed26cd40ef58cc.jpeg",
+      "original": "04a7bafbd38afdd57c1799c35e68549cbf90867161815a760aed26cd40ef58cc",
+      "rgba": "6c4835a480f67c2e1456cd9d089f4c8c4cbff486e773ba0582500deb9e01a800",
+      "thumb": {
+        "file": "02edd6abedbe862cdd0b605d.webp",
+        "w": 360,
+        "h": 86,
+        "sha256": "02edd6abedbe862cdd0b605d9afd4dfd4d6b34fa1cd64e514f1d739246701351"
+      },
+      "large": {
+        "file": "66ce4e911d74837819258073.webp",
+        "w": 976,
+        "h": 232,
+        "sha256": "66ce4e911d7483781925807390913217f0d59115c65cceea28b88ee0a0b18241"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x232+12+236",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000151",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A3/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A3_V1.2_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "灰黑 ATX，4 DIMM、1 长槽、4 短槽和2 PCI",
+      "file": "781e44a094593abf0ba7c622ec4bdf51947854b8f4531a984d7e81ff86b7a633.jpeg",
+      "original": "781e44a094593abf0ba7c622ec4bdf51947854b8f4531a984d7e81ff86b7a633",
+      "rgba": "e8f41f3cc4db676c8ff0f98749d895fefa0722dcf6d5bb5a4944b1d0a1747956",
+      "thumb": {
+        "file": "cecd74ee5b7745213782c2cd.webp",
+        "w": 360,
+        "h": 258,
+        "sha256": "cecd74ee5b7745213782c2cdf43a49598f8cafb0fffe7fba5fe2dcc807bee982"
+      },
+      "large": {
+        "file": "29f3db91a92ff68ed348ce74.webp",
+        "w": 928,
+        "h": 664,
+        "sha256": "29f3db91a92ff68ed348ce74f40e329d890138900f0a90945b3813f9f40f019c"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "928x664+36+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000151",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A3/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A3_V1.2_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "PS/2、VGA、DVI、8 USB、6 音频孔",
+      "file": "324941c740f35a1424c9b8357faadba1eb376185f7d8b73cfcbeb4344c713855.jpeg",
+      "original": "324941c740f35a1424c9b8357faadba1eb376185f7d8b73cfcbeb4344c713855",
+      "rgba": "f3b8f3ef31ec6aaae79d6718ddae196e29d503488c4358f72873add5370f3638",
+      "thumb": {
+        "file": "6750d22e8001ff599c8683c6.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "6750d22e8001ff599c8683c61207ef31188e880ff3a6b9ee4acd464b091edcc6"
+      },
+      "large": {
+        "file": "9e33a910b48ffd41e344843e.webp",
+        "w": 976,
+        "h": 240,
+        "sha256": "9e33a910b48ffd41e344843e4647ac41e2256ea16c5c44809a4caedc85efc45c"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x240+12+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000152",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A3D/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A3D_580_r1.jpg",
+      "reason": "灰黑 ATX，4 DIMM、1 长槽、4 短槽和2 PCI",
+      "file": "41a48a67fde65345ec76952e33f7f3a0070cbe7a859fe08ca669c7b720865395.jpeg",
+      "original": "41a48a67fde65345ec76952e33f7f3a0070cbe7a859fe08ca669c7b720865395",
+      "rgba": "abcb56e7701fbddf200a86927ad5561582ff7d4a3e1e22efa9f3317361623fc0",
+      "thumb": {
+        "file": "d5019cc7914aa534fc3ae2aa.webp",
+        "w": 360,
+        "h": 255,
+        "sha256": "d5019cc7914aa534fc3ae2aaef82b68c2c7423abf57399dd51795b48104eae2a"
+      },
+      "large": {
+        "file": "a0902ada94ad47022534a149.webp",
+        "w": 984,
+        "h": 698,
+        "sha256": "a0902ada94ad47022534a14977ccd3e3664539e1e5117b314eebcf1dd762797f"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "984x698+4+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000152",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A3D/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A3D_580_IO.jpg",
+      "reason": "PS/2、VGA、DVI、8 USB、6 音频孔",
+      "file": "a4bef10a00586ca447292a45937b54ee1ad8a42fa72ca97bd129603727669f28.jpeg",
+      "original": "a4bef10a00586ca447292a45937b54ee1ad8a42fa72ca97bd129603727669f28",
+      "rgba": "38742ff1baff1ec6e8053478cd49d291529adc24acacb064e837ee5c50ecc43c",
+      "thumb": {
+        "file": "43d06b4728d7bcb0d108bc42.webp",
+        "w": 360,
+        "h": 93,
+        "sha256": "43d06b4728d7bcb0d108bc42cca26fdedfc4d836289af7f2c01845e4d15fb504"
+      },
+      "large": {
+        "file": "b7f53e4db3fe83f2c8645fbf.webp",
+        "w": 992,
+        "h": 256,
+        "sha256": "b7f53e4db3fe83f2c8645fbfb8304f870e04017adc4117591ac8a267fd850137"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "992x256+4+220",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000153",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A4_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板金色散热片，4 DIMM、2 长槽、2 PCI",
+      "file": "02f3a0bc71688e94b7c80d9976c97f5b446448c75d672087be1b8d716efbdd98.jpeg",
+      "original": "02f3a0bc71688e94b7c80d9976c97f5b446448c75d672087be1b8d716efbdd98",
+      "rgba": "b62443287c69cb1a5e31ff7ce5ec03abf4ff66297a11a700b599668c030095a7",
+      "thumb": {
+        "file": "51f7475a83ab4b02951bb669.webp",
+        "w": 360,
+        "h": 263,
+        "sha256": "51f7475a83ab4b02951bb669825886d3d9effd069e6b0dc02006461c8c90a4cb"
+      },
+      "large": {
+        "file": "f8afcacce1f58e23d5da909a.webp",
+        "w": 920,
+        "h": 672,
+        "sha256": "f8afcacce1f58e23d5da909aed67d4a39dccc7770135a44e408f19ff4affc4ee"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "920x672+44+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000153",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A4_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "PS/2、VGA、DVI、HDMI、8 USB、6 音频孔",
+      "file": "6e64f2c5bd4d5607aa314fc3087a05802d27cdebcd40522f1efbbee2efca5198.jpeg",
+      "original": "6e64f2c5bd4d5607aa314fc3087a05802d27cdebcd40522f1efbbee2efca5198",
+      "rgba": "50cfd3df22a9e5e491a16b3ce0167f703b5978413cbf2f85ce68949f62622ec3",
+      "thumb": {
+        "file": "93d2944cd0b7f43157ed0d28.webp",
+        "w": 360,
+        "h": 103,
+        "sha256": "93d2944cd0b7f43157ed0d2827bdcef47b4f6c01735f49d1f7caba380577adb6"
+      },
+      "large": {
+        "file": "2ea237c82eee6f2b25b6bf46.webp",
+        "w": 976,
+        "h": 280,
+        "sha256": "2ea237c82eee6f2b25b6bf4636633d4fb9aa7ec40f306db393900449b23007d1"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x280+12+212",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000154",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A5X_DELUXE/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A5X-Deluxe_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "灰黑板金色散热片，4 DIMM、3 长槽及短槽",
+      "file": "1bd1b01da261e7f3bb48aaad1f7893443bb9d09592cbd34491a46319ce73d380.jpeg",
+      "original": "1bd1b01da261e7f3bb48aaad1f7893443bb9d09592cbd34491a46319ce73d380",
+      "rgba": "9c192659c39ddf6ee04015cf2ffece708798027b77b4f6545cde25924c76c5dc",
+      "thumb": {
+        "file": "01f9ab163a546506abc522eb.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "01f9ab163a546506abc522eb100933bfbc69eec410ce768ae74d6ac43662c013"
+      },
+      "large": {
+        "file": "c3885aeaf5f8ec69a1382460.webp",
+        "w": 800,
+        "h": 672,
+        "sha256": "c3885aeaf5f8ec69a1382460c545f209ddad46f2fdde81e29f9bed185e896030"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "800x672+100+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000154",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-A5X_DELUXE/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-A5X-Deluxe_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "VGA、HDMI、Thunderbolt、6 USB、光纤",
+      "file": "a43f773cd7c065f57a9c338416f32ed70e19aae4e1fc2b229d01af4b4f25319d.jpeg",
+      "original": "a43f773cd7c065f57a9c338416f32ed70e19aae4e1fc2b229d01af4b4f25319d",
+      "caption": "网口右侧的小接口为雷电（Thunderbolt）。",
+      "rgba": "d51335757446206a3e4344f399fb02ea91c75fce9b423ebcb081be39e4e5bbb3",
+      "thumb": {
+        "file": "185a640e49febe0d6fb29a0a.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "185a640e49febe0d6fb29a0a09e7fbbc0bc8053ad26229fdbb77c14b87168054"
+      },
+      "large": {
+        "file": "d19bc9c359dc9d6518a7dffc.webp",
+        "w": 976,
+        "h": 264,
+        "sha256": "d19bc9c359dc9d6518a7dffc5ffeae7ec2346bdfff54d86a35bcf6816b0a6cab"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x264+12+220",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000155",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-AX/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-AX_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "金色散热组件，4 DIMM、3 长槽及2 PCI",
+      "file": "75c5dd508a51aca14b3bdebf29e080dba44d9581ca50abaf24818e1ea1a3bb6f.jpeg",
+      "original": "75c5dd508a51aca14b3bdebf29e080dba44d9581ca50abaf24818e1ea1a3bb6f",
+      "rgba": "6b95d9784782cae1ed7c72071685d7b79508c83cbbb0642e9f31929b50faaa27",
+      "thumb": {
+        "file": "7ba58dd0bb123480453df3ab.webp",
+        "w": 360,
+        "h": 314,
+        "sha256": "7ba58dd0bb123480453df3ab59fd2bd2772999b83d0788b0bdaca7c1f66494b2"
+      },
+      "large": {
+        "file": "98aef45435eb8e22dc389ec9.webp",
+        "w": 771,
+        "h": 672,
+        "sha256": "98aef45435eb8e22dc389ec936372418eb0428ced2969a3e92d58f0403e4210a"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "771x672+116+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000155",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/Z77H2-AX/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/Z77H2-AX_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "金色背板、VGA、HDMI、8 USB、eSATA、光纤",
+      "file": "acca549ce8d941fded44f9935e4c59691e23a977f4111231c6513fe8aa95ed34.jpeg",
+      "original": "acca549ce8d941fded44f9935e4c59691e23a977f4111231c6513fe8aa95ed34",
+      "rgba": "6491092d623867b887bcf1d1082864d1d28c514ac3dcecfab732ffa7186ef965",
+      "thumb": {
+        "file": "2dc18e49c4337c23c7b8b48c.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "2dc18e49c4337c23c7b8b48cf523289843cec3b0d8304d96706c4570e06d8479"
+      },
+      "large": {
+        "file": "ffff59fd4a84a03ba84664b9.webp",
+        "w": 976,
+        "h": 240,
+        "sha256": "ffff59fd4a84a03ba84664b99151dba41a087b31fe6fd90ad265dc8382165173"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x240+12+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000156",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，4 DIMM、1 长槽及2 PCI",
+      "file": "5f8fbfc07f6defedc012a4b8bf57540cb2e0a7d767e4932a504feb57dd79b86d.jpeg",
+      "original": "5f8fbfc07f6defedc012a4b8bf57540cb2e0a7d767e4932a504feb57dd79b86d",
+      "rgba": "70f1c763f813fb23a9e299131db263034a2bdc2b45823b6243ca22cde5eb3cb9",
+      "thumb": {
+        "file": "26c4285d397649497169cced.webp",
+        "w": 335,
+        "h": 320,
+        "sha256": "26c4285d397649497169cced7fde7956aa11131a2e9bb45d2d7f96678371060c"
+      },
+      "large": {
+        "file": "29a2f7382c53642c91bf6a9c.webp",
+        "w": 704,
+        "h": 672,
+        "sha256": "29a2f7382c53642c91bf6a9c6842fd7081282ad923172b99c4ef60df80e078ff"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "704x672+148+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000156",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "双 PS/2、VGA、DVI、HDMI、6 USB、光纤",
+      "file": "21619636837384e25756889c85728dc1e8f852e7f075b378af4cc415ad0d94dc.jpeg",
+      "original": "21619636837384e25756889c85728dc1e8f852e7f075b378af4cc415ad0d94dc",
+      "rgba": "553961b98f3f088da0eb46a762afe2aab592d9abeaff8f3d6ce415eb51efc051",
+      "thumb": {
+        "file": "1f95c8c9e0b66df2374fb4c2.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "1f95c8c9e0b66df2374fb4c25d8e7b9d7a89de282eb360ac4f5582c585460a29"
+      },
+      "large": {
+        "file": "a053aa5dccd03a836203c3b3.webp",
+        "w": 968,
+        "h": 240,
+        "sha256": "a053aa5dccd03a836203c3b3803ecd258a2b4e290c1749a6d6645d038150191e"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "968x240+20+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000157",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M3/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M3_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，2 DIMM、1 长槽、1 短槽及2 PCI",
+      "file": "81a0713e902b2434be29d8c908349bf709039da2021aca6e5f4e7d7d35516022.jpeg",
+      "original": "81a0713e902b2434be29d8c908349bf709039da2021aca6e5f4e7d7d35516022",
+      "rgba": "a7bafbe264d3d1f7ba9548f36be34cdebb8bbe39785f6010f37c3f54d42e1517",
+      "thumb": {
+        "file": "d74a7643993be5f7f5dec123.webp",
+        "w": 339,
+        "h": 320,
+        "sha256": "d74a7643993be5f7f5dec123665fa3f9fd5f8153534f58913fbccb55d8f589a1"
+      },
+      "large": {
+        "file": "02c923646a90d59571acd462.webp",
+        "w": 712,
+        "h": 672,
+        "sha256": "02c923646a90d59571acd462ded56959db97fbba3da108a9a340e2d0da6f7a70"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "712x672+140+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000157",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M3/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M3_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "双 PS/2、VGA、DVI、HDMI、6 USB、3 音频孔",
+      "file": "409ebbcd2f8627e8dd60a649c07195d1e14024a9fc9edcbce7d99555d32920d7.jpeg",
+      "original": "409ebbcd2f8627e8dd60a649c07195d1e14024a9fc9edcbce7d99555d32920d7",
+      "rgba": "76e45627a745675f8cf00f84d103f0cea8c2f7b6d3309cd9b6693ea51c777822",
+      "thumb": {
+        "file": "a5facac82e702a48179ca8c8.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "a5facac82e702a48179ca8c86eb4e152323f67d727b5130f5bd19ad6fab6eba8"
+      },
+      "large": {
+        "file": "f0ecbaeab94836084d21e274.webp",
+        "w": 968,
+        "h": 240,
+        "sha256": "f0ecbaeab94836084d21e274852225b83999de52191d7a6ec1a863d3ef138c38"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "968x240+20+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000158",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M4_580_r1.jpg",
+      "reason": "深色板，4 DIMM、1 长槽、3 短槽",
+      "file": "afb7cfe480a88908f122435450029d08ee69e0004e072b49af52a4a416b0c6fb.jpeg",
+      "original": "afb7cfe480a88908f122435450029d08ee69e0004e072b49af52a4a416b0c6fb",
+      "rgba": "f774eb01e77bb8f30b2b98ca5faaab0b88ccb9bcd8cac1fb9d2e4339b28884ec",
+      "thumb": {
+        "file": "31c4701de61670e9580713df.webp",
+        "w": 347,
+        "h": 320,
+        "sha256": "31c4701de61670e9580713df8239b901ce81525b4f8c5b466f5e1f775706c962"
+      },
+      "large": {
+        "file": "b1f46a56520772d4cf85e443.webp",
+        "w": 720,
+        "h": 664,
+        "sha256": "b1f46a56520772d4cf85e443df19dc026c201cc4d51e1f83e3756e1dc208e960"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "720x664+140+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000158",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/H77H2-M4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/H77H2-M4_580_IO.jpg",
+      "reason": "PS/2、VGA、DVI、HDMI、6 USB、6 音频孔",
+      "file": "9053cee78d77ffbf67f787d1ced9f98670882cafe849e9bef04284aae3cf771f.jpeg",
+      "original": "9053cee78d77ffbf67f787d1ced9f98670882cafe849e9bef04284aae3cf771f",
+      "rgba": "322b30beaadbe9d1cd2bc9473f2e3c9e6083e8375338154f359e6589578d9e78",
+      "thumb": {
+        "file": "a9c71e27ec9c28780b94c46e.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "a9c71e27ec9c28780b94c46e2b371240042696fd907e8a2ca2a4304f94e142ed"
+      },
+      "large": {
+        "file": "fad915f0f1e34f29dfbc4356.webp",
+        "w": 904,
+        "h": 224,
+        "sha256": "fad915f0f1e34f29dfbc4356372de9d2bf9701f5ff1c6501266d365e5695619d"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "904x224+44+276",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000159",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-AM2/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/b75h2-am2_1000_r1.jpg",
+      "reason": "绿色板，4 DIMM、1 长槽及2 PCI",
+      "file": "c467966bdd9da302704239f46434973090deb7c0b19b083acb388a61f180de78.jpeg",
+      "original": "c467966bdd9da302704239f46434973090deb7c0b19b083acb388a61f180de78",
+      "rgba": "4847b19149e167b89989ec466b2faa71616d9b8958bc77df37d05331000cd109",
+      "thumb": {
+        "file": "6704c14a54ae5510ffca53ec.webp",
+        "w": 312,
+        "h": 320,
+        "sha256": "6704c14a54ae5510ffca53ec29180838c8825676ee89d9acbb279c1640907238"
+      },
+      "large": {
+        "file": "22788235103d0f706d9f76a3.webp",
+        "w": 680,
+        "h": 698,
+        "sha256": "22788235103d0f706d9f76a3e81ea76c093b422d1cc703e877402409a9fa8ea2"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "680x698+156+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000159",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-AM2/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/b75h2-am2_1000_r3.jpg",
+      "reason": "双 PS/2、串口、VGA、2 DP、6 USB、3 音频孔",
+      "file": "5109e95c4065e13d358bdf40c49db1087256d4fc3e46c4ae5a30ecce3137418a.jpeg",
+      "original": "5109e95c4065e13d358bdf40c49db1087256d4fc3e46c4ae5a30ecce3137418a",
+      "rgba": "b97449333162a00fdcd58ee36796b31643afae695b7838f5ab2d89a527c890e5",
+      "thumb": {
+        "file": "e98f184f6df1daffb0c6e688.webp",
+        "w": 360,
+        "h": 90,
+        "sha256": "e98f184f6df1daffb0c6e688e5f7026406c271cf6dffbeba08388071f7e7bdae"
+      },
+      "large": {
+        "file": "8d172936c6a2a16ec2607f02.webp",
+        "w": 988,
+        "h": 248,
+        "sha256": "8d172936c6a2a16ec2607f02cf464c87f03b679dea6175332c7c7c82494ea8a2"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "988x248+12+220",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000160",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-D/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-D_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，2 DIMM、1 长槽及短槽，底部 SATA",
+      "file": "b8b1a36d107b37630476a110f52ce384438d88d0e9ba8fd7b75605e97576bed5.jpeg",
+      "original": "b8b1a36d107b37630476a110f52ce384438d88d0e9ba8fd7b75605e97576bed5",
+      "rgba": "808a8fd722736c637ba7dcf3c1f73e2d995f032a441000a07d87791e7a02c34d",
+      "thumb": {
+        "file": "90a599e5c1f7e706f3df6d3a.webp",
+        "w": 251,
+        "h": 320,
+        "sha256": "90a599e5c1f7e706f3df6d3a7f719d9e206d6c784e802965ce186d9364a506bc"
+      },
+      "large": {
+        "file": "3bc151fb732ccd4ce509d7af.webp",
+        "w": 528,
+        "h": 672,
+        "sha256": "3bc151fb732ccd4ce509d7afac1b649cde8d48eb8191c371ddeef92b2efdb488"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "528x672+236+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000160",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-D/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-D_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "双 PS/2、VGA、DVI、4 USB、3 音频孔",
+      "file": "7b0df550ad175a5a2b9050e4b5abb3e0cca755ff4580bd2523461ac0a830c20b.jpeg",
+      "original": "7b0df550ad175a5a2b9050e4b5abb3e0cca755ff4580bd2523461ac0a830c20b",
+      "rgba": "ef7df0e4c3829dbe31d69d7aec27dcf4d7c71e4cce88360687526479b6391fe8",
+      "thumb": {
+        "file": "356be8fa1cd74b1124ca1dfa.webp",
+        "w": 360,
+        "h": 86,
+        "sha256": "356be8fa1cd74b1124ca1dfa8f1194eb9c6fa96be414b46e9711ca4f41152343"
+      },
+      "large": {
+        "file": "c2770cbeb581aca386ad94d3.webp",
+        "w": 968,
+        "h": 232,
+        "sha256": "c2770cbeb581aca386ad94d3fea2ef8717d89640aa227aa164019b5ac5ab503f"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "968x232+20+236",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000161",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，4 DIMM、1 长槽、1 短槽、1 PCI",
+      "file": "9e2709ee58ef4793b2ff2f867882f90bde29a5602c048adb5cf8a822548723ae.jpeg",
+      "original": "9e2709ee58ef4793b2ff2f867882f90bde29a5602c048adb5cf8a822548723ae",
+      "rgba": "249b49598a328fef70e24db8f4ecfbd71d9e1fc5de2fc812d2d4d8f5aa042eb7",
+      "thumb": {
+        "file": "11874387c0ad3db71562e14b.webp",
+        "w": 305,
+        "h": 320,
+        "sha256": "11874387c0ad3db71562e14b7550e3f8d0426a03192359e6f6a529846520fad2"
+      },
+      "large": {
+        "file": "75555303321d80e3bd09af00.webp",
+        "w": 656,
+        "h": 688,
+        "sha256": "75555303321d80e3bd09af002baa1bf4855ab59ccbe3b71c51f4ba8cff961a57"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "656x688+172+4",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000161",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "双 PS/2、串口、VGA、HDMI、DP、6 USB、3 音频孔",
+      "file": "cf9651b06c5d7d1f68305cbd84ec33a883f03679b5afd2cef83430e69c45eeff.jpeg",
+      "original": "cf9651b06c5d7d1f68305cbd84ec33a883f03679b5afd2cef83430e69c45eeff",
+      "rgba": "1fbab9c05a07c90945fe7aa005e721b1d18fd850bbfdcfdcb54cb1940e1c56f7",
+      "thumb": {
+        "file": "2580402cc8cb09b7457704c2.webp",
+        "w": 360,
+        "h": 59,
+        "sha256": "2580402cc8cb09b7457704c2d15c5ef816fa56230ecd6e909e368b9460ec1f25"
+      },
+      "large": {
+        "file": "87dcfd03b72dfb5c27566ee5.webp",
+        "w": 976,
+        "h": 160,
+        "sha256": "87dcfd03b72dfb5c27566ee53d359063c72fc5488860cb3d64e4016d4e1db646"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "976x160+12+268",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000162",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M2_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M2_V1_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，2 DIMM、1 长槽、3 短槽",
+      "file": "b2e49590563954f6d4826e7f403445787edfe38d453617c08685ed22619a961e.jpeg",
+      "original": "b2e49590563954f6d4826e7f403445787edfe38d453617c08685ed22619a961e",
+      "rgba": "49e4062045681d5453431a341156f7404439a77f823e97a8ebe672eaf3d8576a",
+      "thumb": {
+        "file": "53c1f9a8746749fa76bd96f1.webp",
+        "w": 360,
+        "h": 305,
+        "sha256": "53c1f9a8746749fa76bd96f1274eeeee098766328371bba6c541977757de0b91"
+      },
+      "large": {
+        "file": "237bea04d1c85a0d52152bf1.webp",
+        "w": 784,
+        "h": 664,
+        "sha256": "237bea04d1c85a0d52152bf16fa978f0e0a25e2f54afef6c2a559d877470a8af"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "784x664+108+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000162",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M2_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M2_V1_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "PS/2、VGA、DVI、6 USB、3 音频孔",
+      "file": "4935399628cd19ba1110af9b7c56bc60570c36401658fc7f3928723f8eb3ec4a.jpeg",
+      "original": "4935399628cd19ba1110af9b7c56bc60570c36401658fc7f3928723f8eb3ec4a",
+      "rgba": "0cca753a0a297762503d469654625ac304fae8c31cb7d484ab7918c64de274b7",
+      "thumb": {
+        "file": "9919fd73b980c35ba445267b.webp",
+        "w": 360,
+        "h": 89,
+        "sha256": "9919fd73b980c35ba445267b4f86dc505f2b5f0568e7a86a2ec817a0a8af3dfb"
+      },
+      "large": {
+        "file": "a4c6796d0801610bed380f54.webp",
+        "w": 968,
+        "h": 240,
+        "sha256": "a4c6796d0801610bed380f54f58886f70d70014719850a5cc3fe995c2681ff59"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "968x240+20+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000163",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M3_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M3_580_1.jpg",
+      "reason": "深色板，2 DIMM、1 长槽、1 短槽和2 PCI，V1.0",
+      "file": "dc79eed9f586fd67a45c740415ff030597c25169e12753599a59e2fc52425fc1.jpeg",
+      "original": "dc79eed9f586fd67a45c740415ff030597c25169e12753599a59e2fc52425fc1",
+      "rgba": "a370020b49fe2b77e970de8ee712c734806ae3548287c694cb7fc61209f61232",
+      "thumb": {
+        "file": "ae511b8baed41fedbe459393.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "ae511b8baed41fedbe459393eecbe9fc4d5da39f6ab87095f681337266c54b7d"
+      },
+      "large": {
+        "file": "8e1200c882bf5f3b45427424.webp",
+        "w": 784,
+        "h": 656,
+        "sha256": "8e1200c882bf5f3b45427424c989b68bc8b2fdea6cb87030b0947a87cac2ddfc"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "784x656+108+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000163",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M3_V1.0/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M3_580_IOjpg.jpg",
+      "reason": "PS/2、VGA、HDMI、6 USB、3 音频孔",
+      "file": "26b7793f9cd89bb73e8982cdda24c1346547583a413fee8364280ea03df5738a.jpeg",
+      "original": "26b7793f9cd89bb73e8982cdda24c1346547583a413fee8364280ea03df5738a",
+      "rgba": "8fb1a95786fa587d2120b52af28efeb6e19301237ba15b361331df0e0170fb4a",
+      "thumb": {
+        "file": "54425e8a2915cf87fc83a4a8.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "54425e8a2915cf87fc83a4a8419ab78c802f636deba29e7522b979333dff9a0d"
+      },
+      "large": {
+        "file": "b0b4b22d2940aaa2b6e0ac9a.webp",
+        "w": 880,
+        "h": 224,
+        "sha256": "b0b4b22d2940aaa2b6e0ac9a330bbb063aefd9005f4a6d830f57b41a6d8e5113"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "880x224+52+276",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000164",
+      "role": "board",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M4_V1_HDMI_LGA_1155_Intel_Motherboard_2.jpg",
+      "reason": "深色板，2 DIMM、1 长槽、1 短槽及 PCI",
+      "file": "6c511a5ed637938af7b978710ca41a02ff5181ae86025f848bab633d1d47e705.jpeg",
+      "original": "6c511a5ed637938af7b978710ca41a02ff5181ae86025f848bab633d1d47e705",
+      "rgba": "6fd22dbe16618551f4ffd48ff475f2ed2023adb120134df778e12c3046d19ac2",
+      "thumb": {
+        "file": "1bc66c7a6ab3e847bf9ad40b.webp",
+        "w": 360,
+        "h": 293,
+        "sha256": "1bc66c7a6ab3e847bf9ad40b0675e17d19df8a9b85925c8e7da8abc5bf00f87f"
+      },
+      "large": {
+        "file": "64358a192dc3439c06702e54.webp",
+        "w": 816,
+        "h": 664,
+        "sha256": "64358a192dc3439c06702e54016251d6001055a086589341527b8ae4e80c5cae"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "816x664+92+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000164",
+      "role": "rear_io",
+      "ref": "https://www.ecs.com.tw/en/Product/Motherboard/B75H2-M4/gallery",
+      "evidence": "https://campaign.ecs.com.tw/images/Products/large/B75H2-M4_V1_HDMI_LGA_1155_Intel_Motherboard_4.jpg",
+      "reason": "PS/2、VGA、HDMI、6 USB、3 音频孔",
+      "file": "7f2e7c4e3edf7aa43b3ce9c4935723f2c3f076616f5abcc5933c16ad88290c13.jpeg",
+      "original": "7f2e7c4e3edf7aa43b3ce9c4935723f2c3f076616f5abcc5933c16ad88290c13",
+      "rgba": "71875719bae5a00dc7060e9d3565d674c226c53dde3e3143761e7698f5f5247e",
+      "thumb": {
+        "file": "b96014790baa93d7c8bb1643.webp",
+        "w": 360,
+        "h": 83,
+        "sha256": "b96014790baa93d7c8bb1643784dae86e5ff62d11518681ed7d926508f7a810f"
+      },
+      "large": {
+        "file": "f0eb2244980b35a5525e1276.webp",
+        "w": 968,
+        "h": 224,
+        "sha256": "f0eb2244980b35a5525e12763e9cd22aaa081c5ac5734c6e767989749ea911ea"
+      },
+      "width": 1000,
+      "height": 698,
+      "crop": "968x224+20+236",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000172",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20261015003256id_/https://www.gigabyte.com/Motherboard/GA-Z77MX-D3H-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/329e9cb48b103e4b143a716b45e9af6d/Product/5650/Png",
+      "reason": "正视整板，GA-Z77MX-D3H REV:1.0 丝印、蓝白配色、4 DIMM、3 长槽、1 短槽、6 SATA。",
+      "file": "a84eab0eb1f357425340f36693928b20bbe97d2d4c145a8e3c9197e5b8e1d3be.jpeg",
+      "original": "a84eab0eb1f357425340f36693928b20bbe97d2d4c145a8e3c9197e5b8e1d3be",
+      "caption": "图为 Rev. 1.0。",
+      "rgba": "cd18baf7b3f62791380123d35ccfb645522d3917aa84ac2abf27f464273cba4b",
+      "thumb": {
+        "file": "586918fa60c42a94f7fbbc1e.webp",
+        "w": 334,
+        "h": 320,
+        "sha256": "586918fa60c42a94f7fbbc1ef1181b84c0c6a25a7a4a01892ab51312400458aa"
+      },
+      "large": {
+        "file": "a28d5b15d3b2ada5293cd7cb.webp",
+        "w": 960,
+        "h": 920,
+        "sha256": "a28d5b15d3b2ada5293cd7cb43b33aaeef682af823d494f92fde6db2b4c8a473"
+      },
+      "width": 1000,
+      "height": 951,
+      "crop": "960x920+20+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000172",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20261015003256id_/https://www.gigabyte.com/Motherboard/GA-Z77MX-D3H-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/c5d4e997f7884d6755b03f2c21dd05e0/Product/5653/Png",
+      "reason": "完整后置接口，2 蓝色 USB、6 黑色 USB、PS/2、VGA、DVI-D、HDMI、RJ45、5 音频孔及光纤 S/PDIF，与手册一致。",
+      "file": "15c172a71a38e12babb025bd5ccc068405e8317ac55b5df80abfe899b9dd587b.jpeg",
+      "original": "15c172a71a38e12babb025bd5ccc068405e8317ac55b5df80abfe899b9dd587b",
+      "caption": "图为 Rev. 1.0。",
+      "rgba": "bcf88a344aa75f213ff59ee634ffe600e061a882a8164a55dfa4cd8ea7c727e9",
+      "thumb": {
+        "file": "7ded1a0c78a09d4f9670a696.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "7ded1a0c78a09d4f9670a696c9b73be5856270441b5db6d0bc94dd88237fe4bc"
+      },
+      "large": {
+        "file": "cc90511a91f585b6c3692a11.webp",
+        "w": 944,
+        "h": 240,
+        "sha256": "cc90511a91f585b6c3692a11d8d7a49a7df987ba6e849606329fdcce29a4d86f"
+      },
+      "width": 1000,
+      "height": 600,
+      "crop": "944x240+28+180",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000173",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20261015003256id_/https://www.gigabyte.com/Motherboard/GA-Z77MX-D3H-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/329e9cb48b103e4b143a716b45e9af6d/Product/5650/Png",
+      "reason": "正视整板，GA-Z77MX-D3H REV:1.0 丝印、蓝白配色、4 DIMM、3 长槽、1 短槽、6 SATA。",
+      "file": "a84eab0eb1f357425340f36693928b20bbe97d2d4c145a8e3c9197e5b8e1d3be.jpeg",
+      "original": "a84eab0eb1f357425340f36693928b20bbe97d2d4c145a8e3c9197e5b8e1d3be",
+      "caption": "图为 Rev. 1.0，CPU 供电为 4-pin；Rev. 1.1 为 8-pin。",
+      "rgba": "cd18baf7b3f62791380123d35ccfb645522d3917aa84ac2abf27f464273cba4b",
+      "thumb": {
+        "file": "586918fa60c42a94f7fbbc1e.webp",
+        "w": 334,
+        "h": 320,
+        "sha256": "586918fa60c42a94f7fbbc1ef1181b84c0c6a25a7a4a01892ab51312400458aa"
+      },
+      "large": {
+        "file": "a28d5b15d3b2ada5293cd7cb.webp",
+        "w": 960,
+        "h": 920,
+        "sha256": "a28d5b15d3b2ada5293cd7cb43b33aaeef682af823d494f92fde6db2b4c8a473"
+      },
+      "width": 1000,
+      "height": 951,
+      "crop": "960x920+20+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000173",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20261015003256id_/https://www.gigabyte.com/Motherboard/GA-Z77MX-D3H-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/c5d4e997f7884d6755b03f2c21dd05e0/Product/5653/Png",
+      "reason": "完整后置接口，2 蓝色 USB、6 黑色 USB、PS/2、VGA、DVI-D、HDMI、RJ45、5 音频孔及光纤 S/PDIF，与手册一致。",
+      "file": "15c172a71a38e12babb025bd5ccc068405e8317ac55b5df80abfe899b9dd587b.jpeg",
+      "original": "15c172a71a38e12babb025bd5ccc068405e8317ac55b5df80abfe899b9dd587b",
+      "caption": "图为 Rev. 1.0。",
+      "rgba": "bcf88a344aa75f213ff59ee634ffe600e061a882a8164a55dfa4cd8ea7c727e9",
+      "thumb": {
+        "file": "7ded1a0c78a09d4f9670a696.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "7ded1a0c78a09d4f9670a696c9b73be5856270441b5db6d0bc94dd88237fe4bc"
+      },
+      "large": {
+        "file": "cc90511a91f585b6c3692a11.webp",
+        "w": 944,
+        "h": 240,
+        "sha256": "cc90511a91f585b6c3692a11d8d7a49a7df987ba6e849606329fdcce29a4d86f"
+      },
+      "width": 1000,
+      "height": 600,
+      "crop": "944x240+28+180",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000177",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20250320073857id_/https://www.gigabyte.com/Motherboard/GA-Z77X-D3H-rev-12/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/ab8a49a6d5ea38d6f7c44fd92a06a08b/Product/8695/Png",
+      "reason": "正视整板，GA-Z77X-D3H REV:1.2 丝印、黑蓝配色、4 DIMM、3 长槽、3 PCIe 短槽、1 PCI 及 8 SATA；8-pin CPU 供电对应 Rev. 1.2。",
+      "file": "20c66924cb2014a86b1a72816282f9c354fb9701b9830cd86997b111e21dde0d.jpeg",
+      "original": "20c66924cb2014a86b1a72816282f9c354fb9701b9830cd86997b111e21dde0d",
+      "caption": "图为 Rev. 1.2，CPU 供电为 8-pin；Rev. 1.0 为 4-pin。",
+      "rgba": "8883fe913096f25f07cac8982c85c9121059453d72b7a445f7362cfb57220bc2",
+      "thumb": {
+        "file": "6b0fcd7534bf4597c82e7f88.webp",
+        "w": 360,
+        "h": 300,
+        "sha256": "6b0fcd7534bf4597c82e7f8839f69e20cd6b32928747f3ca8158700604348182"
+      },
+      "large": {
+        "file": "7408d3a0be2539c597ac7e25.webp",
+        "w": 968,
+        "h": 808,
+        "sha256": "7408d3a0be2539c597ac7e25a2954b3acc8e30b8c2305c609c54534aa06a4b79"
+      },
+      "width": 1000,
+      "height": 831,
+      "crop": "968x808+12+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000178",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20250320073857id_/https://www.gigabyte.com/Motherboard/GA-Z77X-D3H-rev-12/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/ab8a49a6d5ea38d6f7c44fd92a06a08b/Product/8695/Png",
+      "reason": "正视整板，GA-Z77X-D3H REV:1.2 丝印、黑蓝配色、4 DIMM、3 长槽、3 PCIe 短槽、1 PCI 及 8 SATA；8-pin CPU 供电对应 Rev. 1.2。",
+      "file": "20c66924cb2014a86b1a72816282f9c354fb9701b9830cd86997b111e21dde0d.jpeg",
+      "original": "20c66924cb2014a86b1a72816282f9c354fb9701b9830cd86997b111e21dde0d",
+      "caption": "图为 Rev. 1.2。",
+      "rgba": "8883fe913096f25f07cac8982c85c9121059453d72b7a445f7362cfb57220bc2",
+      "thumb": {
+        "file": "6b0fcd7534bf4597c82e7f88.webp",
+        "w": 360,
+        "h": 300,
+        "sha256": "6b0fcd7534bf4597c82e7f8839f69e20cd6b32928747f3ca8158700604348182"
+      },
+      "large": {
+        "file": "7408d3a0be2539c597ac7e25.webp",
+        "w": 968,
+        "h": 808,
+        "sha256": "7408d3a0be2539c597ac7e25a2954b3acc8e30b8c2305c609c54534aa06a4b79"
+      },
+      "width": 1000,
+      "height": 831,
+      "crop": "968x808+12+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000184",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20260219062001id_/https://www.gigabyte.com/Motherboard/GA-Z77X-UP5-TH-rev-10/sp",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/fd1776a1da126ff51bbfe2c2df7b245a/ProductRemoveBg/6368/png",
+      "reason": "黑色 PCB、蓝边散热片，Rev. 1.0，4 DIMM、3 长槽、3 短槽及 1 PCI。",
+      "file": "5b9e0518e78d8c7daf9d38972c31992123e58b1b354397374dc3d90850af4b67.jpeg",
+      "original": "5b9e0518e78d8c7daf9d38972c31992123e58b1b354397374dc3d90850af4b67",
+      "rgba": "c858161f20233ae09176d400a7596c8a65eab1a6f29c38e8c4882c8668a1a36f",
+      "thumb": {
+        "file": "83cbdc574e80a02781ec50a0.webp",
+        "w": 360,
+        "h": 300,
+        "sha256": "83cbdc574e80a02781ec50a052169012d31b80c0c350a13a21a43355e8277b44"
+      },
+      "large": {
+        "file": "e7ce8543f4641d6a8684a32d.webp",
+        "w": 945,
+        "h": 788,
+        "sha256": "e7ce8543f4641d6a8684a32d21836b2d0f4bbbc230759a637004c63978e94660"
+      },
+      "width": 945,
+      "height": 788,
+      "crop": "945x788+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000184",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20260219062001id_/https://www.gigabyte.com/Motherboard/GA-Z77X-UP5-TH-rev-10/sp",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/1450cf0f2fcce3676c2f9b7cee48d450/ProductRemoveBg/6370/png",
+      "reason": "接口面完整，4 蓝色 USB-A、2 黑色 USB-A、HDMI、VGA、DVI、双雷电、RJ45、5 音频孔及光纤。",
+      "file": "f536216da3465cff5d5210c8fedce07b5ff69ac1d0f3b876714e94f76d6e6ce8.jpeg",
+      "original": "f536216da3465cff5d5210c8fedce07b5ff69ac1d0f3b876714e94f76d6e6ce8",
+      "rgba": "93037db2baed80cddaa605dd2e28e83ed24d659b1859a01d57840bbf3a906bd8",
+      "thumb": {
+        "file": "d22cf4ca836a7aeb9c642657.webp",
+        "w": 360,
+        "h": 88,
+        "sha256": "d22cf4ca836a7aeb9c642657a86cb75fa8789dc8b7f6d86e8b040f7f5462a89d"
+      },
+      "large": {
+        "file": "bb4200a378cb067aa98954fb.webp",
+        "w": 969,
+        "h": 237,
+        "sha256": "bb4200a378cb067aa98954fbe3c3f85a6ec9ae0d0c76519a061d058e696476f9"
+      },
+      "width": 969,
+      "height": 237,
+      "crop": "969x237+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000199",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20220812115022id_/https://www.gigabyte.com/Motherboard/GA-B75M-D3P-rev-11/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/9701763e3967b6d613715e3c7c13970d/Product/9252/Png",
+      "reason": "蓝色 PCB，丝印 GA-B75M-D3P，4 DIMM、2 长槽及 SATA 接口清晰。",
+      "file": "9e6c72c8346a6e5b01481a3f4fdd8f99e1356f8a85abb0cbd5321f77e2938126.png",
+      "original": "9e6c72c8346a6e5b01481a3f4fdd8f99e1356f8a85abb0cbd5321f77e2938126",
+      "caption": "图为 Rev. 1.1。",
+      "rgba": "bb0a1302950a6ee7a8f6c7e4ee6bddb093c5166ed005efbf1c0ad5d3131c5c81",
+      "thumb": {
+        "file": "10eca48b2e70789d88778df5.webp",
+        "w": 311,
+        "h": 320,
+        "sha256": "10eca48b2e70789d88778df55415b3b016c30dcfa3dd6db84a79f062eac9a4dd"
+      },
+      "large": {
+        "file": "4e20333c8acddd5f9c3405c9.webp",
+        "w": 972,
+        "h": 1000,
+        "sha256": "4e20333c8acddd5f9c3405c929cfbf88a0b962091d5109b3652ff46ad0f9980e"
+      },
+      "width": 972,
+      "height": 1000,
+      "crop": "972x1000+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000203",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20251102025848id_/https://www.gigabyte.com/Motherboard/GA-B75M-S-rev-10/sp",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/812885a56923a19c7a48b911ec9839ac/Product/19006/Png",
+      "reason": "黑色 PCB，GA-B75M-S、Rev. 1.0 丝印，2 DIMM、1 长 1 短槽、4 SATA。",
+      "file": "ef7a2ff25757ad14513a1971ab8b4b5af85d4acba248c0d803e9ad0132f31057.png",
+      "original": "ef7a2ff25757ad14513a1971ab8b4b5af85d4acba248c0d803e9ad0132f31057",
+      "rgba": "49e52939b8b714cfee990b6856491c37e4c76fc54a0b356de805298c6ddc7d49",
+      "thumb": {
+        "file": "082c5d520883c0ad0edd78b8.webp",
+        "w": 343,
+        "h": 320,
+        "sha256": "082c5d520883c0ad0edd78b82570fcb36419fc994952147a8946546025ea62ea"
+      },
+      "large": {
+        "file": "bf51725fe2c7c5bbe6626975.webp",
+        "w": 969,
+        "h": 903,
+        "sha256": "bf51725fe2c7c5bbe6626975dc4d7351541a8df0459a922e78ac9192cc974dd9"
+      },
+      "width": 1000,
+      "height": 933,
+      "crop": "969x903+11+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000203",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20260306113053id_/https://www.gigabyte.com/Motherboard/GA-B75M-S-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/0ff30c058c4f58446672cf372acea774/ProductRemoveBg/19009/png",
+      "reason": "完整接口面，独立 PS/2 键鼠、VGA、4 USB-A、RJ45 和 3 音频孔。",
+      "file": "5708a215dc845b02982c7675eacc22c51d59e36a88d30f72f71cc1f2257a7558.png",
+      "original": "5708a215dc845b02982c7675eacc22c51d59e36a88d30f72f71cc1f2257a7558",
+      "rgba": "983fb07343d4272022106325c43dbff100e46653de2afba4cf33ed5eff26fdc4",
+      "thumb": {
+        "file": "f1ba81941cca47eaafe9ce6a.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "f1ba81941cca47eaafe9ce6a1d382b37458b6e6d2603ca1e75e9858ea82b4a1e"
+      },
+      "large": {
+        "file": "5727ed4f08ebd31e032b964b.webp",
+        "w": 921,
+        "h": 247,
+        "sha256": "5727ed4f08ebd31e032b964b7b003bb4622e23394a42b550255ccbcdb84e54c6"
+      },
+      "width": 921,
+      "height": 247,
+      "crop": "921x247+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000227",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20260218055834id_/https://www.gigabyte.com/Motherboard/GA-Z68XP-UD3-iSSD-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/380ccd97699e098adadd42f2aea1a93e/ProductRemoveBg/4440/png",
+      "reason": "蓝色 PCB，GA-Z68XP-UD3-iSSD 丝印和已安装 mSATA SSD，4 DIMM、2 长槽、8 SATA。",
+      "file": "300d9db1618704a4823527beb29b97371539d45ec4c1db4f6b7548458b13872d.jpeg",
+      "original": "300d9db1618704a4823527beb29b97371539d45ec4c1db4f6b7548458b13872d",
+      "caption": "图为 Rev. 0.1。",
+      "rgba": "355d0300f51001ddebc204f89fe9bf558554e43c7904ca263fb9864b3b21c5c9",
+      "thumb": {
+        "file": "4fe9a739cbe47d75d4ae0232.webp",
+        "w": 360,
+        "h": 298,
+        "sha256": "4fe9a739cbe47d75d4ae0232282e351e15e063da5edc1216bc7ed4f191b23a40"
+      },
+      "large": {
+        "file": "040b53697f1427763a3faa5b.webp",
+        "w": 941,
+        "h": 780,
+        "sha256": "040b53697f1427763a3faa5ba5dbaad8071a89b515d0b17c971c8ab6b173d205"
+      },
+      "width": 941,
+      "height": 780,
+      "crop": "941x780+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000227",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20260218055834id_/https://www.gigabyte.com/Motherboard/GA-Z68XP-UD3-iSSD-rev-10/support",
+      "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/55934af0de980e14e41c2347bd6a6c81/ProductRemoveBg/4589/png",
+      "reason": "完整接口面，8 红色 USB-A、2 蓝色 USB-A、PS/2、HDMI、IEEE 1394、RJ45、6 音频孔和光纤。",
+      "file": "528c3fadcfb25f0db4474cb49260635e66bb72335ede67f4a5ab283758aefd62.jpeg",
+      "original": "528c3fadcfb25f0db4474cb49260635e66bb72335ede67f4a5ab283758aefd62",
+      "rgba": "1603cb9da08412b4543bf1e89c80a8fabbfa590b88e8f6e2fb0786fc2173d98c",
+      "thumb": {
+        "file": "9748e049351d7b3b1873d1a9.webp",
+        "w": 360,
+        "h": 88,
+        "sha256": "9748e049351d7b3b1873d1a94bff308303ed163abe32f3300c11ede34e758b72"
+      },
+      "large": {
+        "file": "0a5ddf026ab523ff40d61919.webp",
+        "w": 924,
+        "h": 227,
+        "sha256": "0a5ddf026ab523ff40d619196083473d446796c80fe0e1252d3c0b65d7c59e21"
+      },
+      "width": 924,
+      "height": 227,
+      "crop": "924x227+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000235",
+      "role": "board",
+      "ref": "https://www.evga.com/support/manuals/files/visual/151-ib-e699_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/151-ib-e699_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第1页主板原图，丝印产品号对应 151-IB-E699，4 个 DIMM、8 个内部 SATA、5 个物理长槽、1 个独立短槽。",
+      "file": "f41bb388ffe8c370779736ada14f95b761766521be9185d91e5b411b6a3fd2b7.jpeg",
+      "original": "f41bb388ffe8c370779736ada14f95b761766521be9185d91e5b411b6a3fd2b7",
+      "rgba": "086f3eccbfca250efacff1f09b2e34ff33cf3ac9e22cb73a4b8fc884c8f707ce",
+      "thumb": {
+        "file": "ad2945bd9e38e94c1f36f28f.webp",
+        "w": 284,
+        "h": 320,
+        "sha256": "ad2945bd9e38e94c1f36f28fc67a04e1921fbacff4c91c7274eee0b0aa1b9e30"
+      },
+      "large": {
+        "file": "b54d8ea1cc8018a872ab47c0.webp",
+        "w": 1018,
+        "h": 1146,
+        "sha256": "b54d8ea1cc8018a872ab47c04b6264983aa5331568406d59c666b1b504f57e60"
+      },
+      "width": 1124,
+      "height": 1294,
+      "crop": "1018x1146+59+75",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000235",
+      "role": "rear_io",
+      "ref": "https://www.evga.com/support/manuals/files/visual/151-ib-e699_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/151-ib-e699_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第2页后置接口原图，6 个黑色 USB-A、4 个蓝色 USB-A，2 个 RJ45、5 个模拟音频孔、0 个 HDMI、1 个 DisplayPort，无 USB-C。",
+      "file": "bfccc8a41e2158386c877d0d9da0343507d38f7a0970a7b5b8a44f52fdb39fa3.jpeg",
+      "original": "bfccc8a41e2158386c877d0d9da0343507d38f7a0970a7b5b8a44f52fdb39fa3",
+      "rgba": "98c124e7243cc025d35776db97d4a9a9bd45a6c905901da8062913d8743dc32a",
+      "thumb": {
+        "file": "7e570a7789a8a2e986c7fca6.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "7e570a7789a8a2e986c7fca69f600993da71ee97d9cc52afc7ce9b65fa3279c9"
+      },
+      "large": {
+        "file": "7c3d5a13b3de018e8b021eca.webp",
+        "w": 609,
+        "h": 154,
+        "sha256": "7c3d5a13b3de018e8b021eca31e9b03126e52245f73e426ad0f89373fc0a30d6"
+      },
+      "width": 649,
+      "height": 436,
+      "crop": "609x154+20+123",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000236",
+      "role": "board",
+      "ref": "https://www.evga.com/support/manuals/files/visual/111-ib-e692_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/111-ib-e692_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第1页主板原图，丝印产品号对应 111-IB-E692，2 个 DIMM、4 个内部 SATA、1 个物理长槽、0 个独立短槽。",
+      "file": "53e506d07775dad0d3b373015fc6a6aebc4947e7ff508b67b2312eb2ffc88477.jpeg",
+      "original": "53e506d07775dad0d3b373015fc6a6aebc4947e7ff508b67b2312eb2ffc88477",
+      "rgba": "727263d0ef16899cd17d0a132898c97931dcaeff813b2f766ddbe7b5ea615bf4",
+      "thumb": {
+        "file": "5c507df42e733c2611aeea8a.webp",
+        "w": 341,
+        "h": 320,
+        "sha256": "5c507df42e733c2611aeea8afaf80736f206655e8051d586958cb00b5bc74ba4"
+      },
+      "large": {
+        "file": "168c9faee18124c4f7e6610d.webp",
+        "w": 1050,
+        "h": 986,
+        "sha256": "168c9faee18124c4f7e6610dd7246c0b8cd09580a7518ef1ec970306f194941b"
+      },
+      "width": 1100,
+      "height": 1267,
+      "crop": "1050x986+27+139",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000236",
+      "role": "rear_io",
+      "ref": "https://www.evga.com/support/manuals/files/visual/111-ib-e692_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/111-ib-e692_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第2页后置接口原图，2 个黑色 USB-A、4 个蓝色 USB-A，1 个 RJ45、5 个模拟音频孔、1 个 HDMI、1 个 DisplayPort，无 USB-C。",
+      "file": "79e718222e3ecdddd068790198434b30bfbe8b0ed51a9e4df1e0b0cf77fdb2f4.jpeg",
+      "original": "79e718222e3ecdddd068790198434b30bfbe8b0ed51a9e4df1e0b0cf77fdb2f4",
+      "rgba": "97a295ce5d53a8fd4edbb186c77558df085530715bd559534bf21c66301f5d41",
+      "thumb": {
+        "file": "4f86a516928ca1a35daf70f0.webp",
+        "w": 360,
+        "h": 96,
+        "sha256": "4f86a516928ca1a35daf70f0e366082fc96891d1fcdea5fa3086f498fcdbacc5"
+      },
+      "large": {
+        "file": "9c378414725d1735347453f6.webp",
+        "w": 602,
+        "h": 160,
+        "sha256": "9c378414725d1735347453f6374fecf6a02077bc61cc0ac50843b8bd6519421d"
+      },
+      "width": 649,
+      "height": 436,
+      "crop": "602x160+27+116",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000237",
+      "role": "board",
+      "ref": "https://www.evga.com/support/manuals/files/visual/160-sb-e689_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/160-sb-e689_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第1页主板原图，丝印产品号对应 160-SB-E689，4 个 DIMM、6 个内部 SATA、6 个物理长槽、1 个独立短槽。",
+      "file": "5dc8a1643ac789090ee15536d3edd95a0f8170087fe6b08c3ceeeb417cd12af5.jpeg",
+      "original": "5dc8a1643ac789090ee15536d3edd95a0f8170087fe6b08c3ceeeb417cd12af5",
+      "rgba": "17da601c35bcea14744d47c443d8077acfae1eee551d7aadbbec23b1b7ddaacf",
+      "thumb": {
+        "file": "726a31ac8fdf22821ef8dc3e.webp",
+        "w": 280,
+        "h": 320,
+        "sha256": "726a31ac8fdf22821ef8dc3e8ec8615da16d011256cdc01429015d435fc7e7f5"
+      },
+      "large": {
+        "file": "293d4ae0b65dcfdb24f9735c.webp",
+        "w": 1018,
+        "h": 1162,
+        "sha256": "293d4ae0b65dcfdb24f9735c54cfb3552ed090c882f7ce53747c7d59a2d5cb0f"
+      },
+      "width": 1124,
+      "height": 1294,
+      "crop": "1018x1162+59+43",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000237",
+      "role": "rear_io",
+      "ref": "https://www.evga.com/support/manuals/files/visual/160-sb-e689_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/160-sb-e689_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第2页后置接口原图，6 个黑色 USB-A、2 个蓝色 USB-A，2 个 RJ45、6 个模拟音频孔、0 个 HDMI、0 个 DisplayPort，无 USB-C。",
+      "file": "64761c2ee75dcc845344bf0717d0f5b7dcc992f6d12d23afcafda3db910e7cbb.jpeg",
+      "original": "64761c2ee75dcc845344bf0717d0f5b7dcc992f6d12d23afcafda3db910e7cbb",
+      "rgba": "d6dceb5779bb4a79007bdbb4a6d8143350379b80fa56a063355c89780e46e6d5",
+      "thumb": {
+        "file": "3da2dc042ce7835e4b622bf2.webp",
+        "w": 360,
+        "h": 105,
+        "sha256": "3da2dc042ce7835e4b622bf234056314ac918e610f1fa9f46c8cb7388a12db5e"
+      },
+      "large": {
+        "file": "82e39b257c48dcf9152d8268.webp",
+        "w": 584,
+        "h": 170,
+        "sha256": "82e39b257c48dcf9152d8268d33f3e2599251f0a403ae83f219f944a8e1898dd"
+      },
+      "width": 691,
+      "height": 464,
+      "crop": "584x170+52+123",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000238",
+      "role": "board",
+      "ref": "https://www.evga.com/support/manuals/files/visual/120-sb-e682_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/120-sb-e682_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第1页主板原图，丝印产品号对应 120-SB-E682，4 个 DIMM、6 个内部 SATA、2 个物理长槽、2 个独立短槽。",
+      "file": "2ee734687505eed9a0fbf51ecee8daaaf2a2d43bccaa5f41edbdf22114b7a619.jpeg",
+      "original": "2ee734687505eed9a0fbf51ecee8daaaf2a2d43bccaa5f41edbdf22114b7a619",
+      "rgba": "29e9999844c705cd84f355364f7f28013aa36f3485a019327089bccddf82327e",
+      "thumb": {
+        "file": "fbc506b4a2e7cd642951f4bb.webp",
+        "w": 346,
+        "h": 320,
+        "sha256": "fbc506b4a2e7cd642951f4bb9cd2449aa0e6ec93ec31002f072fba163bb543f8"
+      },
+      "large": {
+        "file": "241702f013b3673c08179980.webp",
+        "w": 1040,
+        "h": 961,
+        "sha256": "241702f013b3673c08179980c21110de4052dbdc27364e8b0bf298dea84c84ed"
+      },
+      "width": 1124,
+      "height": 1294,
+      "crop": "1040x961+21+155",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000238",
+      "role": "rear_io",
+      "ref": "https://www.evga.com/support/manuals/files/visual/120-sb-e682_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/120-sb-e682_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第2页后置接口原图，8 个黑色 USB-A、2 个蓝色 USB-A，1 个 RJ45、6 个模拟音频孔、0 个 HDMI、0 个 DisplayPort，无 USB-C。",
+      "file": "eb2bd20e4f102aa36e78360d143df5bbc399db90f7038c545122af95887a4f00.jpeg",
+      "original": "eb2bd20e4f102aa36e78360d143df5bbc399db90f7038c545122af95887a4f00",
+      "rgba": "7e56afab811baf350f4a5cd25776f220287ba9cf3e6d3290432d0abd4152252f",
+      "thumb": {
+        "file": "170545ea6b26685379243507.webp",
+        "w": 360,
+        "h": 106,
+        "sha256": "170545ea6b26685379243507f6327c407ddde22f54bfdd6e8faa4fb33c742b48"
+      },
+      "large": {
+        "file": "7d2415647ebd802d1b6ab62d.webp",
+        "w": 577,
+        "h": 170,
+        "sha256": "7d2415647ebd802d1b6ab62dda074e46ea525a9a7833fddbc5e71a596c695532"
+      },
+      "width": 691,
+      "height": 464,
+      "crop": "577x170+52+123",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000239",
+      "role": "board",
+      "ref": "https://www.evga.com/support/manuals/files/visual/130-sb-e685_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/130-sb-e685_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第1页主板原图，丝印产品号对应 130-SB-E685，4 个 DIMM、6 个内部 SATA、3 个物理长槽、3 个独立短槽。",
+      "file": "1369905378dbe464ae00053510ac08b21e6f2a37a639a2d4ba69e34755e4a6c7.jpeg",
+      "original": "1369905378dbe464ae00053510ac08b21e6f2a37a639a2d4ba69e34755e4a6c7",
+      "rgba": "87bd93f904b908d84b27abaa3a416997757091ba8dd464bd4aebcfd1168f296b",
+      "thumb": {
+        "file": "8d0e1ee60f88e2bc49933e73.webp",
+        "w": 273,
+        "h": 320,
+        "sha256": "8d0e1ee60f88e2bc49933e73860c9bd2f6e7b081bff0b55edd274f62ea21e88e"
+      },
+      "large": {
+        "file": "499b53cbbd786d7d13df12ed.webp",
+        "w": 1018,
+        "h": 1194,
+        "sha256": "499b53cbbd786d7d13df12ed309ce30fe4f88d8969faa1cc110e0f97bf81dc0e"
+      },
+      "width": 1124,
+      "height": 1294,
+      "crop": "1018x1194+27+59",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000239",
+      "role": "rear_io",
+      "ref": "https://www.evga.com/support/manuals/files/visual/130-sb-e685_visual_guide.pdf",
+      "evidence": "https://www.evga.com/support/manuals/files/visual/130-sb-e685_visual_guide.pdf",
+      "reason": "官方 Visual Guide 第2页后置接口原图，6 个黑色 USB-A、2 个蓝色 USB-A，2 个 RJ45、6 个模拟音频孔、0 个 HDMI、0 个 DisplayPort，无 USB-C。",
+      "file": "cd2ba397eb6d487e35a8569cf8d71559b4e004997f2172b9f99d54eb150129e0.jpeg",
+      "original": "cd2ba397eb6d487e35a8569cf8d71559b4e004997f2172b9f99d54eb150129e0",
+      "rgba": "2fc1fa4a19fd1f1a29578ddae0c614b41b1dcddabc12c37dfdcce8b337618823",
+      "thumb": {
+        "file": "163f74933cd6a4a48ef2eae2.webp",
+        "w": 360,
+        "h": 96,
+        "sha256": "163f74933cd6a4a48ef2eae2ae8987740a2e5c125c531f9aa41b5ce0d8f6aa5b"
+      },
+      "large": {
+        "file": "207689db1c3defec535e0367.webp",
+        "w": 577,
+        "h": 154,
+        "sha256": "207689db1c3defec535e0367fe0ef5e4eee15296ea0965ecc3c74b3dc12d3d67"
+      },
+      "width": 691,
+      "height": 464,
+      "crop": "577x154+52+139",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000261",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140301131156id_/http://www.msi.com:80/product/mb/Z77_MPOWER.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures3_2681_20130116153516.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "整板斜视，Z77 MPOWER 丝印、黄黑散热片、4 DIMM、3 长槽、4 短槽、6 SATA。",
+      "file": "550c352cc15e3ed056694c90c569a199b277bbe1240e40ebce5f1b95109a73a9.png",
+      "original": "550c352cc15e3ed056694c90c569a199b277bbe1240e40ebce5f1b95109a73a9",
+      "rgba": "6f402a1c2aae26b601fae805b9e33d5ae1fffed06d937c23e128062bcf72fb67",
+      "thumb": {
+        "file": "e954dedd8bd2e54caa0bb5d1.webp",
+        "w": 360,
+        "h": 277,
+        "sha256": "e954dedd8bd2e54caa0bb5d15eb0962eb1e288c63ff1e58cc2a245dbb2ce67dd"
+      },
+      "large": {
+        "file": "c7b497b4b992ba93f27317c5.webp",
+        "w": 828,
+        "h": 637,
+        "sha256": "c7b497b4b992ba93f27317c5854b545d12b55dcbd56927b711dd69bf370aaed2"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "828x637+98+88",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000261",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140301131156id_/http://www.msi.com:80/product/mb/Z77_MPOWER.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2681_20130116153528.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、2 黑色 USB 和 6 蓝色 USB、无线模块、HDMI、DP、光纤、网口及 6 音频孔。",
+      "file": "1b494777af3a1c0982a074da58898225cf426bfc65e1d21a8838f3ae9255d20d.png",
+      "original": "1b494777af3a1c0982a074da58898225cf426bfc65e1d21a8838f3ae9255d20d",
+      "rgba": "43d59569f82dec29483b7a53a3eba7bd4e1344c4eb37063cc676422f5f5a1ee3",
+      "thumb": {
+        "file": "d1dc28eb6a06fcdf04b81a54.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "d1dc28eb6a06fcdf04b81a543d8882456186cf1d306a76cbea0cfa5aceb4e525"
+      },
+      "large": {
+        "file": "22202cab70d61c3d6b3a4a9d.webp",
+        "w": 824,
+        "h": 210,
+        "sha256": "22202cab70d61c3d6b3a4a9d62691e73f0fb67308180d3a4e5c465a9643f580f"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "824x210+100+305",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000263",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20130607042542id_/http://www.msi.com:80/product/mb/Z77A-G41-Plus.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2797_20130410110044.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-G41 Plus，蓝黑 4 DIMM、2 长槽、2 短槽、2 PCI、6 SATA。",
+      "file": "1cf6b266aaf4c7b2d54a7ec2b570709344108b9c537e7b88db5c12c845a912f4.jpeg",
+      "original": "1cf6b266aaf4c7b2d54a7ec2b570709344108b9c537e7b88db5c12c845a912f4",
+      "rgba": "2fd223e9928ea28903c9e0ff810df649849507b6cfd76550edba299ac43d8737",
+      "thumb": {
+        "file": "2de1b0c9cc23051f9e85569b.webp",
+        "w": 360,
+        "h": 278,
+        "sha256": "2de1b0c9cc23051f9e85569b75a1ee1d13b574310a0a46a81d3d0deef8755e7d"
+      },
+      "large": {
+        "file": "4b0a202ec7896058732bc22b.webp",
+        "w": 936,
+        "h": 723,
+        "sha256": "4b0a202ec7896058732bc22b37dfe1daba596e4ea6c2e5f111807caff946e1fb"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x723+44+44",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000263",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20130607042542id_/http://www.msi.com:80/product/mb/Z77A-G41-Plus.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2797_20130410110044.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "双 PS/2、6 USB（2 蓝色）、HDMI、VGA、DVI-D、网口、3 音频孔。",
+      "file": "64af65bdad811f7a821eabd1959f011c366b860535de81cb6cb5dc6c913d001f.jpeg",
+      "original": "64af65bdad811f7a821eabd1959f011c366b860535de81cb6cb5dc6c913d001f",
+      "rgba": "743b295a53d1d65e90479f70ecc67ec72d4c88a07e00d2eff55d6ac60bee0585",
+      "thumb": {
+        "file": "5a0b5e579db4f1e76e99a0e9.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "5a0b5e579db4f1e76e99a0e9089152d440a4fbc07590c18f97d3a2ac4f04db00"
+      },
+      "large": {
+        "file": "3d644743f6655f1bae2eb746.webp",
+        "w": 928,
+        "h": 250,
+        "sha256": "3d644743f6655f1bae2eb746ea7103f563216b533cfc76457186f2940958c03f"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "928x250+52+290",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000265",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140312202736id_/http://www.msi.com:80/product/mb/Z77AG43_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2785_20130409173314.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-G43 GAMING、红黑龙纹散热片、4 DIMM、2 长槽、2 短槽、3 PCI、6 SATA。",
+      "file": "9fd19532f4272ea7fe9fcd7854779799fdc4e7d162172a9591082da6af051e9e.png",
+      "original": "9fd19532f4272ea7fe9fcd7854779799fdc4e7d162172a9591082da6af051e9e",
+      "rgba": "c5b6c6cca8260ebd0b99fee63d8d551704225ab0e643142f296a58c739cc1acc",
+      "thumb": {
+        "file": "2d291b242ec2f22dac39b294.webp",
+        "w": 360,
+        "h": 288,
+        "sha256": "2d291b242ec2f22dac39b2946d82c5f2bd6250ba5270ea69e8a7e8e0f0eed231"
+      },
+      "large": {
+        "file": "5aae09d419d22faa89e51e54.webp",
+        "w": 1024,
+        "h": 819,
+        "sha256": "5aae09d419d22faa89e51e546b8b0559e09d62e120786b2477dc1fe1127e2273"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "1024x819+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000265",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140312202736id_/http://www.msi.com:80/product/mb/Z77AG43_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2785_20130409173314.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 黑色 USB 和 2 蓝色 USB、HDMI、VGA、DVI、网口及 6 音频孔。",
+      "file": "a8d8d7956d5979f3029c630c8147252a887056e058273f6075e9406f937ae903.png",
+      "original": "a8d8d7956d5979f3029c630c8147252a887056e058273f6075e9406f937ae903",
+      "rgba": "56a3bc04d4a7b3ba0a03fcd22d60477ac3878aa727369ed31e8beaee7e5ab798",
+      "thumb": {
+        "file": "1d989a6b730c090079ca68a8.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "1d989a6b730c090079ca68a856cba466145a9b1d7b75b7c3051e3c10d3ddfb80"
+      },
+      "large": {
+        "file": "a33853eee3aebd51bddf1904.webp",
+        "w": 963,
+        "h": 259,
+        "sha256": "a33853eee3aebd51bddf190443c447d6eb6ae16b37c3543e7165879728f26acb"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "963x259+40+272",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000267",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140302024812id_/http://www.msi.com:80/product/mb/Z77AG45_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2782_20130409173547.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-G45 GAMING、红黑龙纹散热片、4 DIMM、3 长槽、4 短槽、6 SATA。",
+      "file": "4a61235d39b717c0a096ba7b8fd350ab03aaf0e9fa3e88f8717940b21bd1b6fc.png",
+      "original": "4a61235d39b717c0a096ba7b8fd350ab03aaf0e9fa3e88f8717940b21bd1b6fc",
+      "rgba": "a12cb96a26c6cd1d89686ecb843c6e7b285958384595b3047d26bf10ac4fce3c",
+      "thumb": {
+        "file": "d2bc2f4dd0eeb2c98257bb91.webp",
+        "w": 360,
+        "h": 304,
+        "sha256": "d2bc2f4dd0eeb2c98257bb91e2d6bd472d2d42196d27d69315c1b2c3e830aed7"
+      },
+      "large": {
+        "file": "d6ee51c4f6e3711773d44f0d.webp",
+        "w": 914,
+        "h": 771,
+        "sha256": "d6ee51c4f6e3711773d44f0dacc208f1b2b8879830a862e27270b4627ac63ebd"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "914x771+55+18",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000267",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140302024812id_/http://www.msi.com:80/product/mb/Z77AG45_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2782_20130409173547.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色 USB 和 2 蓝色 USB、HDMI、VGA、DVI、光纤/同轴、网口及 6 音频孔。",
+      "file": "2d04471a4086648ae45d62267449d4453bb893254b7b776f6b9c82c52871060e.png",
+      "original": "2d04471a4086648ae45d62267449d4453bb893254b7b776f6b9c82c52871060e",
+      "rgba": "dd7edb598ec70ed137ca86b1ec0e285943cfc8f632f1d3488b16e29da48f9855",
+      "thumb": {
+        "file": "6e9546de727c788333651031.webp",
+        "w": 360,
+        "h": 98,
+        "sha256": "6e9546de727c7883336510318b870ea6dcc515aa863bbb53e7f5fc3657428697"
+      },
+      "large": {
+        "file": "33695f92db7b9664fa4f2831.webp",
+        "w": 944,
+        "h": 258,
+        "sha256": "33695f92db7b9664fa4f2831444b8f0d6cc1d1fa7d66a6354894e1d4c82c417b"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "944x258+21+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000268",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140325212116id_/http://www.msi.com:80/product/mb/Z77AG45_Thunderbolt.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2695_20130116153639.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-G45 Thunderbolt、蓝黑配色与 Thunderbolt 标志、4 DIMM、3 长槽、4 短槽、6 SATA。",
+      "file": "bce5c62d1efb7a1782a8c51521d9db446f6be6a88eb09ebfb942cfae8b9700e4.png",
+      "original": "bce5c62d1efb7a1782a8c51521d9db446f6be6a88eb09ebfb942cfae8b9700e4",
+      "rgba": "65e4166c0879aa244d63005d0bdc00e36f6ea20efbe180b2cc61883d04232ec3",
+      "thumb": {
+        "file": "14ee4fc9c69dac39893c9d0c.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "14ee4fc9c69dac39893c9d0c27b175ac1b95ced774909b99ef466c863b3a4b6a"
+      },
+      "large": {
+        "file": "91571127315b583848e5a396.webp",
+        "w": 828,
+        "h": 693,
+        "sha256": "91571127315b583848e5a3963d3f05f243cbbcd7980efd11d5ea62bb3d3c9b51"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "828x693+98+63",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000268",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140325212116id_/http://www.msi.com:80/product/mb/Z77AG45_Thunderbolt.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2695_20130116153651.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色 USB 和 2 蓝色 USB、HDMI、VGA、Thunderbolt、光纤/同轴、网口及 6 音频孔。",
+      "file": "3de9f98b4101bec4fe7652372b33e857bd28e9b8f4db4e43aea0f1b861b4662d.png",
+      "original": "3de9f98b4101bec4fe7652372b33e857bd28e9b8f4db4e43aea0f1b861b4662d",
+      "rgba": "1cf73a384683940bda17a4c1e71a61a64caac9aa88c4f79bc2b285af58846fea",
+      "thumb": {
+        "file": "a6e58de9701c17069d142e70.webp",
+        "w": 360,
+        "h": 90,
+        "sha256": "a6e58de9701c17069d142e70c1f91e2f3db2e9faa6e5594d7668ce0e47d1994d"
+      },
+      "large": {
+        "file": "3726fe15e4f4ebe93c51e57f.webp",
+        "w": 826,
+        "h": 206,
+        "sha256": "3726fe15e4f4ebe93c51e57f3e30e3d4bfcb3ccb956757d63b047320bfe60c1b"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "826x206+98+306",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000271",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140301131152id_/http://www.msi.com:80/product/mb/Z77AGD65_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2783_20130409173454.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-GD65 GAMING、红黑龙纹散热片、4 DIMM、3 长槽、4 短槽、8 SATA。",
+      "file": "b9d6bccb6773662031232202eadb8efa47563ae992c541fce195ebcf0705d423.png",
+      "original": "b9d6bccb6773662031232202eadb8efa47563ae992c541fce195ebcf0705d423",
+      "rgba": "5e9ba2539494e60adb74c510628545b7236eb1305d85e6bab5150c983950206c",
+      "thumb": {
+        "file": "6b5e058e6c7ff0bf47162e10.webp",
+        "w": 360,
+        "h": 300,
+        "sha256": "6b5e058e6c7ff0bf47162e100984bb0318126819ede0b5bee2d75c768c565bf0"
+      },
+      "large": {
+        "file": "a3dff81e738b9d6d8e934f38.webp",
+        "w": 972,
+        "h": 811,
+        "sha256": "a3dff81e738b9d6d8e934f386ab5cb2e27e3b0a5773782e1d59d4a3bfb87c588"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "972x811+27+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000271",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140301131152id_/http://www.msi.com:80/product/mb/Z77AGD65_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2783_20130409173454.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色 USB 和 2 蓝色 USB、HDMI、VGA、DVI、光纤/同轴、网口及 6 音频孔。",
+      "file": "29f29f8a21e455f49e7f4ceec1d3ea3054c0decc6552ea78af9ca813f9f8971f.png",
+      "original": "29f29f8a21e455f49e7f4ceec1d3ea3054c0decc6552ea78af9ca813f9f8971f",
+      "rgba": "2a7855241d7e1cc85831313290b807c4d84b9c2f5f7ff8b2d1381a901b926a1b",
+      "thumb": {
+        "file": "52c799331edcdc5e28a451c6.webp",
+        "w": 360,
+        "h": 100,
+        "sha256": "52c799331edcdc5e28a451c6d878a219667244a0a954d90c5e847e1447b49c08"
+      },
+      "large": {
+        "file": "baa631f6f977cef5efc0e67c.webp",
+        "w": 944,
+        "h": 262,
+        "sha256": "baa631f6f977cef5efc0e67c194919042079d303742177a07ac7257368217ad4"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "944x262+34+280",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000272",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140314071248id_/http://www.msi.com:80/product/mb/Z77AGD80.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2575_20130116153713.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77A-GD80、蓝黑散热片及 Thunderbolt 标志，4 DIMM、3 长槽、4 短槽、8 SATA。",
+      "file": "6b42fc206716fd8827066b04895b6dccea991b21b5faaee007f62b2998449f94.png",
+      "original": "6b42fc206716fd8827066b04895b6dccea991b21b5faaee007f62b2998449f94",
+      "rgba": "85b7e4fa9d446fcd4e675ea11bae99e5e042835415f9f8120332d4685f9856a1",
+      "thumb": {
+        "file": "871da1f32a22df9a7c05e66a.webp",
+        "w": 360,
+        "h": 299,
+        "sha256": "871da1f32a22df9a7c05e66a7c7a792eb25cc0651a6ed1e1e7dc391d4c2bc9d3"
+      },
+      "large": {
+        "file": "30c7da3aeadc35a7cbc2e0cf.webp",
+        "w": 828,
+        "h": 687,
+        "sha256": "30c7da3aeadc35a7cbc2e0cfee9a454121519a97a79709a9c0ccb60f38f29675"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "828x687+98+53",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000272",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140314071248id_/http://www.msi.com:80/product/mb/Z77AGD80.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2575_20130116153725.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色 USB 和 2 蓝色 USB、HDMI、VGA、Thunderbolt、光纤/同轴、网口及 6 音频孔。",
+      "file": "552a7f05b997aec593d0e5cc9a21b6e848bd86fd9cc9252d83c07cc8c1ede20b.png",
+      "original": "552a7f05b997aec593d0e5cc9a21b6e848bd86fd9cc9252d83c07cc8c1ede20b",
+      "rgba": "3adc269533c334644c9fa991697e9ac9254f5c8d017bf436cc0856e6e08e153a",
+      "thumb": {
+        "file": "c1af6d8e2ee177152b40f216.webp",
+        "w": 360,
+        "h": 93,
+        "sha256": "c1af6d8e2ee177152b40f216027577e443805bf1ecc7ca5d46b36f059e809b8d"
+      },
+      "large": {
+        "file": "c7ff223407f098638ac718fd.webp",
+        "w": 828,
+        "h": 214,
+        "sha256": "c7ff223407f098638ac718fd5e0eb978a2c19797b527c861a7898b63e7af5063"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "828x214+98+323",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000274",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20120825152944id_/http://www.msi.com:80/product/mb/Z77IA-E53.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2678_20120808111956.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z77IA-E53、2 DIMM、1 蓝色长槽、4 SATA、蓝色散热片及无线模块。",
+      "file": "8ba880f866f75d1416508245061cf95961f732081a68142f93c2d9c1e8af3866.jpeg",
+      "original": "8ba880f866f75d1416508245061cf95961f732081a68142f93c2d9c1e8af3866",
+      "rgba": "ed0226ec09b289c6843b6d967d8de7e4d3eea898f733e7f3d500d269d03add41",
+      "thumb": {
+        "file": "16caf6e540ae16161e3ae266.webp",
+        "w": 293,
+        "h": 320,
+        "sha256": "16caf6e540ae16161e3ae266017f2f5bf175fc5403c9dd75aa641a31214ecc28"
+      },
+      "large": {
+        "file": "ccc84ad94e6000d4607172e6.webp",
+        "w": 688,
+        "h": 752,
+        "sha256": "ccc84ad94e6000d4607172e6f392e2bf0aabac608ceab549ff32c3d7a2508d79"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "688x752+172+44",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000274",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20120825152944id_/http://www.msi.com:80/product/mb/Z77IA-E53.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2678_20120808112001.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "VGA、HDMI、网口、2 蓝色及 4 黑色 USB、PS/2、光纤、eSATA、无线天线与 3 音频孔。",
+      "file": "ffe7f5db5f07c48a99af7076fe502f618ecb486318017d64fb63cdb88b716998.jpeg",
+      "original": "ffe7f5db5f07c48a99af7076fe502f618ecb486318017d64fb63cdb88b716998",
+      "rgba": "d4639fb0967f617bcd0af679d9e1a4a887b3fcc1ad5bd39cc4126c5379667e92",
+      "thumb": {
+        "file": "83d1eca8484ab79bafac47ea.webp",
+        "w": 360,
+        "h": 104,
+        "sha256": "83d1eca8484ab79bafac47eab530ee42c8824e6412aaf8812d548a9631f5ded5"
+      },
+      "large": {
+        "file": "a166569a87bdc587a383312c.webp",
+        "w": 896,
+        "h": 258,
+        "sha256": "a166569a87bdc587a383312cb4e2b3e9206aba9b5eae58c01359ec3a4e2b4adb"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "896x258+52+282",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000279",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20120809211919id_/http://www.msi.com:80/product/mb/B75A-E33.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2666_20120725114351.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 B75A-E33，2 DIMM、1 蓝色长槽、2 短槽、3 PCI 及 6 SATA。",
+      "file": "9e0c5ca23efa0f6ff049b152cecff7bf7e7c2a2b1bceb2ab9eaa1e5310f0d295.jpeg",
+      "original": "9e0c5ca23efa0f6ff049b152cecff7bf7e7c2a2b1bceb2ab9eaa1e5310f0d295",
+      "rgba": "bd3fcc1bc58b61b8053917f423f330ac7876a868e3543fdead2a6d498ceb8d37",
+      "thumb": {
+        "file": "1b67c872147da26af0e66305.webp",
+        "w": 360,
+        "h": 254,
+        "sha256": "1b67c872147da26af0e663051acfe7878e162fedaef1e0bc4a98fbdb07cfd112"
+      },
+      "large": {
+        "file": "86e0fd79e2595cf5ed2a9816.webp",
+        "w": 1020,
+        "h": 720,
+        "sha256": "86e0fd79e2595cf5ed2a981666017d1a5b08b965e1641573bc9add9fab53bb23"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "1020x720+0+44",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000279",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20120809211919id_/http://www.msi.com:80/product/mb/B75A-E33.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2666_20120725114411.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "双 PS/2、2 蓝色及 4 黑色 USB、HDMI、VGA、网口、3 音频孔，与整板一致。",
+      "file": "7578d02976db8e39d0f171df37d65ee9621123d244bf5712aa16cbf02051f377.jpeg",
+      "original": "7578d02976db8e39d0f171df37d65ee9621123d244bf5712aa16cbf02051f377",
+      "rgba": "323e598c110355b8d77bbd89042be8b62c8bb845962e80f9f8b58645ea41c4d3",
+      "thumb": {
+        "file": "3cb17351c071990fb7c143c6.webp",
+        "w": 360,
+        "h": 93,
+        "sha256": "3cb17351c071990fb7c143c672b9a47a0fcfb7acd3bbab3a62d71812a8eb566c"
+      },
+      "large": {
+        "file": "255a7a1e826f267fafea18e8.webp",
+        "w": 936,
+        "h": 243,
+        "sha256": "255a7a1e826f267fafea18e899f643173f6c357ef4e7d432257af2eaef0711c3"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x243+44+289",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000282",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140302024156id_/http://www.msi.com:80/product/mb/B75AG43_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2784_20130409173404.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 B75A-G43 GAMING、红黑龙纹散热片、4 DIMM、2 长槽、2 短槽、3 PCI、6 SATA。",
+      "file": "604f74f1a642ce468b8cdba12faebbdd5f00ffe616190d726396b36c69f92e90.png",
+      "original": "604f74f1a642ce468b8cdba12faebbdd5f00ffe616190d726396b36c69f92e90",
+      "rgba": "4ae9e563675658345a93540f6e7fe9085d69c2cd65d0f87f9bc6bbec7c1cfd30",
+      "thumb": {
+        "file": "bf79bf3b3b688ac7873b3c7d.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "bf79bf3b3b688ac7873b3c7de2c4ba66257e9b9939255959cdd1b292ddaa7293"
+      },
+      "large": {
+        "file": "30f40d6c1c2c04713a2f819e.webp",
+        "w": 855,
+        "h": 715,
+        "sha256": "30f40d6c1c2c04713a2f819efc4e9bb05d06f176e4480d2eec16b7e4e98e9544"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "855x715+95+55",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000282",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20140302024156id_/http://www.msi.com:80/product/mb/B75AG43_GAMING.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2784_20130409173404.png62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色 USB 和 2 蓝色 USB、HDMI、VGA、DVI、网口及 6 音频孔。",
+      "file": "131bbde0c7ec6438bab8077962cbaa82e333c8a394f34aaabb8bf83c21550144.png",
+      "original": "131bbde0c7ec6438bab8077962cbaa82e333c8a394f34aaabb8bf83c21550144",
+      "rgba": "0b8e3eed3d2b9ebc7381f0735d740c4a30149d2c94339c9e42276332365918d1",
+      "thumb": {
+        "file": "e69f754fc14236a9106e4fb5.webp",
+        "w": 360,
+        "h": 100,
+        "sha256": "e69f754fc14236a9106e4fb52d0a2b02c3565e50c8d99cf4902632c019b248d7"
+      },
+      "large": {
+        "file": "695446e945f8812b1618eff2.webp",
+        "w": 954,
+        "h": 264,
+        "sha256": "695446e945f8812b1618eff29974d1b5faf69f1393c0abf8242269fddf11088e"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "954x264+33+269",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000290",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111015170359id_/http://www.msi.com:80/product/mb/Z68A-G43--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2438_20110725143210.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-G43 (B3)，4 DIMM、2 蓝色长槽、2 短槽、3 PCI，灰色散热片。",
+      "file": "e64572a2e2ed958678e4b1ad0b4f04ad0283a246e312b2c5ad149d3a459bfb7a.jpeg",
+      "original": "e64572a2e2ed958678e4b1ad0b4f04ad0283a246e312b2c5ad149d3a459bfb7a",
+      "rgba": "83ceef909a129e1e9dd41681583f43b8b13e743ab67a68b8459a88a0b4d78c86",
+      "thumb": {
+        "file": "2b99f769bf655603c184cc19.webp",
+        "w": 360,
+        "h": 277,
+        "sha256": "2b99f769bf655603c184cc196c77f0f27b049111169e1fa3ee64b5061e652eb6"
+      },
+      "large": {
+        "file": "4cf113c02de0b213f3a84fb1.webp",
+        "w": 936,
+        "h": 720,
+        "sha256": "4cf113c02de0b213f3a84fb1c5e818abe35ab904458cdc9660556dc62ef58a99"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x720+44+52",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000290",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111015170359id_/http://www.msi.com:80/product/mb/Z68A-G43--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2438_20110725143210.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "双 PS/2、6 USB（2 蓝色）、VGA、DVI、网口、6 音频孔。",
+      "file": "1ec42f8710040813590d8bf9c0dbbd0f29bd2aaf5ad0bdf5e67c970709d9d08a.jpeg",
+      "original": "1ec42f8710040813590d8bf9c0dbbd0f29bd2aaf5ad0bdf5e67c970709d9d08a",
+      "rgba": "e34a61d3d6cfc093a3d62ffd6267a4a3ad49e66e4700b2bae3e0cbd0ee01293c",
+      "thumb": {
+        "file": "336cddf8c16a14b71fcf07c0.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "336cddf8c16a14b71fcf07c0ad3129f3a2fa4fa9886b1d2724020d890dbf1565"
+      },
+      "large": {
+        "file": "d31c21ccadeb3027de31d565.webp",
+        "w": 920,
+        "h": 232,
+        "sha256": "d31c21ccadeb3027de31d56581e92e6a924d7a36b418a1e4b4cb9d7a21fbd9ab"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x232+52+292",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000291",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110923152011id_/http://www.msi.com:80/product/mb/Z68A-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2457_20110916110316.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "Z68A-G43 (G3) 丝印，蓝黑 4 DIMM、2 长槽、2 短槽、3 PCI。",
+      "file": "a48a9dbff3d27b42f72860fa324564e6c2a759744f3f31f0504728c68d8a5fdc.jpeg",
+      "original": "a48a9dbff3d27b42f72860fa324564e6c2a759744f3f31f0504728c68d8a5fdc",
+      "rgba": "807d7c246c30196086295aacc52fe606ec9e2e2b54671b0f2f232e1705650c21",
+      "thumb": {
+        "file": "99fe2b5110e52ec503c6f131.webp",
+        "w": 360,
+        "h": 268,
+        "sha256": "99fe2b5110e52ec503c6f1313e69cf6fdde258a319bce6799ee74c7412928586"
+      },
+      "large": {
+        "file": "e9b833f79bba886ee2400a2b.webp",
+        "w": 944,
+        "h": 704,
+        "sha256": "e9b833f79bba886ee2400a2becfa22c18cd66082583729d24c8e6a0259160dcc"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "944x704+44+60",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000291",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110923152011id_/http://www.msi.com:80/product/mb/Z68A-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2457_20110916110316.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "双 PS/2、2 蓝色及 4 黑色 USB、VGA、DVI、网口及 6 音频孔。",
+      "file": "528be130dd7ac3b4b8df193bb99851d76590817b5775fe67f3357523cfd45779.jpeg",
+      "original": "528be130dd7ac3b4b8df193bb99851d76590817b5775fe67f3357523cfd45779",
+      "rgba": "56721bb728aa337519fa9651d0b0810a32c241c85caa61972e9c2cb58885dd73",
+      "thumb": {
+        "file": "9a495973b4029dc07eafa465.webp",
+        "w": 360,
+        "h": 96,
+        "sha256": "9a495973b4029dc07eafa465ef879c042b5c4e33d61ed2a537a102effc907ae0"
+      },
+      "large": {
+        "file": "aecfd3a27fc6a2743ab0cfed.webp",
+        "w": 904,
+        "h": 242,
+        "sha256": "aecfd3a27fc6a2743ab0cfed66db1dac022a20d12842bf9bb383c7a1f1d6971c"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "904x242+60+290",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000292",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111006180038id_/http://www.msi.com:80/product/mb/Z68A-G45--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2435_20110707171856.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-G45 (B3)，4 DIMM、2 蓝色长槽、3 短槽及 2 PCI。",
+      "file": "ea2f3d6708c27e5136b2914244921f06393f6f0a86bcce814381734d830ae83f.jpeg",
+      "original": "ea2f3d6708c27e5136b2914244921f06393f6f0a86bcce814381734d830ae83f",
+      "rgba": "780fcf55fad15d492044c4e3d37a61c2078bfe738255fd140031b16dea4063a7",
+      "thumb": {
+        "file": "dd382d3db3aa7e78f291a9b5.webp",
+        "w": 360,
+        "h": 298,
+        "sha256": "dd382d3db3aa7e78f291a9b5d534dee2a3906e94e2a0d71bd6e76d1c801d8c39"
+      },
+      "large": {
+        "file": "bfadb472cfb7d7a56c10db4c.webp",
+        "w": 936,
+        "h": 776,
+        "sha256": "bfadb472cfb7d7a56c10db4c1e36afe47f7174913129dcfc831233c65b4c55ee"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x776+44+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000292",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111006180038id_/http://www.msi.com:80/product/mb/Z68A-G45--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2435_20110707171910.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 USB（2 蓝色）、光纤及同轴 S/PDIF、HDMI、VGA、DVI、网口、6 音频孔。",
+      "file": "94bad414d1f9b002734563c38b24b0e1f2b642be3ad90d6ed5b4de681aa2221d.jpeg",
+      "original": "94bad414d1f9b002734563c38b24b0e1f2b642be3ad90d6ed5b4de681aa2221d",
+      "rgba": "3e8e27a38919a15e59f583b1649adbdc7c3609187e2e733926cd208850cfdd98",
+      "thumb": {
+        "file": "6ee1d31361bab64f8fac3835.webp",
+        "w": 360,
+        "h": 95,
+        "sha256": "6ee1d31361bab64f8fac38356521737ac6222c50b9f4bce8ad832e016fe0f76c"
+      },
+      "large": {
+        "file": "cfa5d71e6ac315da52218aad.webp",
+        "w": 976,
+        "h": 258,
+        "sha256": "cfa5d71e6ac315da52218aadd047191ab534576c77a9f780b17fb243456bd768"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "976x258+20+274",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000293",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110926183507id_/http://www.msi.com:80/product/mb/Z68A-G45--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2458_20110909091206.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "Z68A-G45 (G3) 丝印，4 DIMM、2 长槽、3 短槽、2 PCI。",
+      "file": "b30e12f9dcd079a67f3770c53c32672cf3040c89388e200f606cb90027b957ed.jpeg",
+      "original": "b30e12f9dcd079a67f3770c53c32672cf3040c89388e200f606cb90027b957ed",
+      "rgba": "d0c3dab15788e1efba9544105ee2e047e147a399ea520a5ae45ef36cfefbb73a",
+      "thumb": {
+        "file": "f6df2c0df056494eacf0547c.webp",
+        "w": 360,
+        "h": 295,
+        "sha256": "f6df2c0df056494eacf0547c94e0b80ec9662898b1c77cd532117421b22260ad"
+      },
+      "large": {
+        "file": "ef06abe04ce97723315f97b8.webp",
+        "w": 936,
+        "h": 768,
+        "sha256": "ef06abe04ce97723315f97b8e91e59d1dffbb20b2253d3188fe81892e0c86829"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x768+44+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000293",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110926183507id_/http://www.msi.com:80/product/mb/Z68A-G45--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2458_20110909091206.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、光纤和同轴数字音频、HDMI、VGA、DVI、6 USB、6 音频孔。",
+      "file": "575864aff8047e9da29e506590ce0bc1ef406d49a054b8bf62b045e58165895a.jpeg",
+      "original": "575864aff8047e9da29e506590ce0bc1ef406d49a054b8bf62b045e58165895a",
+      "rgba": "756bf13728e42d363d1f784eefc67929bcae05cc179edd3bb4d1fc4fc2efcd91",
+      "thumb": {
+        "file": "158293fabcd7aa5a12d4273f.webp",
+        "w": 360,
+        "h": 96,
+        "sha256": "158293fabcd7aa5a12d4273f23ff501ceffa4dd365d9e69eddfee0ba6d1bf335"
+      },
+      "large": {
+        "file": "e68db4724412951b7799f040.webp",
+        "w": 904,
+        "h": 240,
+        "sha256": "e68db4724412951b7799f040a924ef49857c59499231478671ebe4b2158234b1"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "904x240+60+292",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000294",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110624035314id_/http://www.msi.com:80/product/mb/Z68A-GD55--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2416_20110615164207.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD55 (B3)，4 DIMM、2 蓝色长槽、3 短槽、2 PCI。",
+      "file": "3b57d87e27b332762fc7bbd57932a5ab257e9ab0b4b87686d3696e32b13b2826.jpeg",
+      "original": "3b57d87e27b332762fc7bbd57932a5ab257e9ab0b4b87686d3696e32b13b2826",
+      "rgba": "362c334aeee788a942f49cca6d3297e9ef6ca4fa538b82bc14fa6f8600e0e7e1",
+      "thumb": {
+        "file": "39f51ca6dd4da3ab32bd6c16.webp",
+        "w": 360,
+        "h": 299,
+        "sha256": "39f51ca6dd4da3ab32bd6c16e4ca9f45082f313525ce381be83b2e19e34d439d"
+      },
+      "large": {
+        "file": "f3a8834bf58a45f88e5e081a.webp",
+        "w": 928,
+        "h": 770,
+        "sha256": "f3a8834bf58a45f88e5e081ab2ac27b922d91e0febd787c9a4a09cb32d33ca24"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "928x770+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000294",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110624035314id_/http://www.msi.com:80/product/mb/Z68A-GD55--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2416_20110615164222.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 USB（2 蓝色）、光纤及同轴 S/PDIF、HDMI、VGA、DVI、网口、6 音频孔。",
+      "file": "a5739a4bde14f71e92034387324e8ccea41ada32769a3bbf392f0472ee9fddb2.jpeg",
+      "original": "a5739a4bde14f71e92034387324e8ccea41ada32769a3bbf392f0472ee9fddb2",
+      "rgba": "3abe7e4ad7ce689cb52c5afaae864b2db7ac4352caf7fe42ae76f432750b6cc4",
+      "thumb": {
+        "file": "aef8db1103d67b0863c472bb.webp",
+        "w": 360,
+        "h": 92,
+        "sha256": "aef8db1103d67b0863c472bbc19194f5ed3df56ab3e464f18962b30c9777daf0"
+      },
+      "large": {
+        "file": "b738c87c28349d878ebc4b49.webp",
+        "w": 904,
+        "h": 232,
+        "sha256": "b738c87c28349d878ebc4b4913c143004b0ee08029cd32108e900c952c86d39b"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "904x232+60+292",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000295",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111009164512id_/http://www.msi.com:80/product/mb/Z68A-GD55--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2437_20110714103730.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD55 (G3)，4 DIMM、2 蓝色长槽、3 短槽、2 PCI。",
+      "file": "5e514484660bb3c0523e7cbdc46eaf4413cb060f1ec6877f1cdb8c6878d719bf.jpeg",
+      "original": "5e514484660bb3c0523e7cbdc46eaf4413cb060f1ec6877f1cdb8c6878d719bf",
+      "rgba": "54857991a2f90a64df4bb49e444ac593a876385415cf1db154b2a0456899fbcc",
+      "thumb": {
+        "file": "5d4240f01410da8b8106ae95.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "5d4240f01410da8b8106ae9559408cac464b326bcf51cd245383b8f41f528ba4"
+      },
+      "large": {
+        "file": "b3c29e3325d67ed176bc6147.webp",
+        "w": 936,
+        "h": 784,
+        "sha256": "b3c29e3325d67ed176bc61478747004a7bf31de6eef81dbccf447e292ce3f1ad"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x784+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000295",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111009164512id_/http://www.msi.com:80/product/mb/Z68A-GD55--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2437_20110714103730_3.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、4 黑色和 2 蓝色 USB、HDMI、VGA、DVI、光纤/同轴数字音频、网口及 6 音频孔。",
+      "file": "16de35ffd67f3952d11188f09e5eb7f6ec28bd36ee49b806a08c1f3e6552e7b2.jpeg",
+      "original": "16de35ffd67f3952d11188f09e5eb7f6ec28bd36ee49b806a08c1f3e6552e7b2",
+      "rgba": "96e77c77c545e0794c1fdc2247aaed08f8ddea4dfdd50f91f6c3dc80ddc47d07",
+      "thumb": {
+        "file": "6061aea38c60ed9c769879e8.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "6061aea38c60ed9c769879e8578eb1c787335f81156b6d1a58abe774449c82a3"
+      },
+      "large": {
+        "file": "06acc6a7db96191fcb4a7553.webp",
+        "w": 918,
+        "h": 248,
+        "sha256": "06acc6a7db96191fcb4a7553775f540c5154574da685344d24a8c8287a1cc3b5"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "918x248+52+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000296",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110603062839id_/http://www.msi.com:80/product/mb/Z68A-GD65--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2407_20110520171829.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD65 (B3)，4 DIMM、2 蓝色长槽、3 短槽、2 PCI、8 SATA。",
+      "file": "c594967ccde0a79199c7770b0fa6c026644721167120a57ef4d57f4271a39988.jpeg",
+      "original": "c594967ccde0a79199c7770b0fa6c026644721167120a57ef4d57f4271a39988",
+      "rgba": "e1846b0137d434c4af2e28e1afba703847c3899d759a9d2c496852a770c08309",
+      "thumb": {
+        "file": "7d5c6b02fbbea4b897358209.webp",
+        "w": 360,
+        "h": 295,
+        "sha256": "7d5c6b02fbbea4b89735820918f268bc361d0dde7e9bcb60512635faaa79da6b"
+      },
+      "large": {
+        "file": "d4f9c3ad12fc778dd00ac737.webp",
+        "w": 936,
+        "h": 768,
+        "sha256": "d4f9c3ad12fc778dd00ac737ca67534e26a38b9d6cc887ca4e7e9d95ac42224d"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x768+44+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000296",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110603062839id_/http://www.msi.com:80/product/mb/Z68A-GD65--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2407_20110520171845.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 USB（2 蓝色）、光纤及同轴 S/PDIF、HDMI、VGA、DVI、网口、6 音频孔。",
+      "file": "50502f9a8893fc04292d4c34ad7ce75b76deb2ff3d2ca41f3ee9a2e2c083859e.jpeg",
+      "original": "50502f9a8893fc04292d4c34ad7ce75b76deb2ff3d2ca41f3ee9a2e2c083859e",
+      "rgba": "f091a3acaeb65589ec9af7e8b5d5593a74060a14fdfefce2c70b57d544439db2",
+      "thumb": {
+        "file": "824ee665aa710f8adb55cacf.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "824ee665aa710f8adb55cacf23006847d25cb9628cf0aa9efdf58886da387dea"
+      },
+      "large": {
+        "file": "6caf897bac40eecd5e07293a.webp",
+        "w": 920,
+        "h": 232,
+        "sha256": "6caf897bac40eecd5e07293a5da7d6083a4f59c26862a73ab76c399977d98f38"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x232+52+292",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000297",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110709025238id_/http://www.msi.com:80/product/mb/Z68A-GD65--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2428_20110705103040.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD65 (G3)，4 DIMM、2 蓝色长槽、3 短槽、2 PCI、8 SATA。",
+      "file": "b4b1dfb6fe5b45a59bbf670113bb3ae863a79f36e6eb62993b4da6d7aa0afdef.jpeg",
+      "original": "b4b1dfb6fe5b45a59bbf670113bb3ae863a79f36e6eb62993b4da6d7aa0afdef",
+      "rgba": "593cd70b8b30ac0b1de324d4746dee21f0ce4b9fe0d65e41e83550d8b8802497",
+      "thumb": {
+        "file": "fc9e1dde5c8c98697928af7a.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "fc9e1dde5c8c98697928af7a3664dcb3e5d3ad2ce8fe04c4a4afee7d93c69c4c"
+      },
+      "large": {
+        "file": "394bc13b9312e99ddae700ee.webp",
+        "w": 936,
+        "h": 784,
+        "sha256": "394bc13b9312e99ddae700eed58faea2a24ccf0ae5bda132f8b5350a51b1c98c"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x784+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000297",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110709025238id_/http://www.msi.com:80/product/mb/Z68A-GD65--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2428_20110705103101.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 USB（2 蓝色）、光纤及同轴 S/PDIF、HDMI、VGA、DVI、网口、6 音频孔。",
+      "file": "6fb6d2771fd1af5364d8582f924664d804ff9e771f849673feeb601db3406aa3.jpeg",
+      "original": "6fb6d2771fd1af5364d8582f924664d804ff9e771f849673feeb601db3406aa3",
+      "rgba": "e8f7c141a824e7c04866f3e49d826c393648a09644f7d1c6e702da929d45c53c",
+      "thumb": {
+        "file": "7983fb1ada8eaccb8e8ec18b.webp",
+        "w": 360,
+        "h": 95,
+        "sha256": "7983fb1ada8eaccb8e8ec18b3af517c049a1f9ba30c4bb93ca95e53fcf9d5d9b"
+      },
+      "large": {
+        "file": "c369976e5d972b07db328be2.webp",
+        "w": 912,
+        "h": 240,
+        "sha256": "c369976e5d972b07db328be230edc3ceaeee7252f1a7a0bff3e6120d030fccde"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "912x240+60+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000298",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110514173142id_/http://www.msi.com:80/product/mb/Z68A-GD80--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2365_20110318145155.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD80 (B3)，4 DIMM、3 蓝色长槽、蓝黑大型散热片。",
+      "file": "c2f380dda9696118661cb6becf97c1bc7015b47a21be73d134418cdbe51d6e14.jpeg",
+      "original": "c2f380dda9696118661cb6becf97c1bc7015b47a21be73d134418cdbe51d6e14",
+      "rgba": "df35f1dba733b057e530f51226e78483d8ec165ec5559c119acab38a70e2df66",
+      "thumb": {
+        "file": "e3eeb1af8a6d936581537bfe.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "e3eeb1af8a6d936581537bfe417499e124d38c92f6d9ca03452a751f5101fbeb"
+      },
+      "large": {
+        "file": "563ba0da3322dad0e247b31c.webp",
+        "w": 936,
+        "h": 784,
+        "sha256": "563ba0da3322dad0e247b31c22e3b2462ded30ed61af6a526adee40f13cc03c4"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x784+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000298",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110514173142id_/http://www.msi.com:80/product/mb/Z68A-GD80--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2365_20110318145221.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、光纤、IEEE 1394、eSATA/USB 组合口、双网口、DVI-I、HDMI、6 音频孔。",
+      "file": "8c18475dac2b04a7e2e2a680e6994eb06a957cc41ec0fe6166e53b698f062316.jpeg",
+      "original": "8c18475dac2b04a7e2e2a680e6994eb06a957cc41ec0fe6166e53b698f062316",
+      "rgba": "72882dcdeed4f6fec986c70de6a4c864cb3012d7706582caf98838dfa614c057",
+      "thumb": {
+        "file": "87a9627415fa0a60f15dead0.webp",
+        "w": 360,
+        "h": 90,
+        "sha256": "87a9627415fa0a60f15dead00bfcadead07fbccab3a3396312772c81b1e03cae"
+      },
+      "large": {
+        "file": "bf037da08772fdaaf4b7d0b7.webp",
+        "w": 920,
+        "h": 231,
+        "sha256": "bf037da08772fdaaf4b7d0b7cb7c3fe9697dd124224b67288eb840c71898012b"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x231+52+293",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000299",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20110708112746id_/http://www.msi.com:80/product/mb/Z68A-GD80--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2427_20110705102956.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68A-GD80 (G3)，4 DIMM、3 蓝色长槽、蓝黑散热片。",
+      "file": "ea9146cc61991101c77839aeccab3dfecdd9c99ed8d234b9df626611de422221.jpeg",
+      "original": "ea9146cc61991101c77839aeccab3dfecdd9c99ed8d234b9df626611de422221",
+      "rgba": "e469fb2bc30ffcc2a107831fd56d6c4d5d201fe897cf8180f96a39d4938f0cbf",
+      "thumb": {
+        "file": "4bd4fd08be3bbc0fa7969c8e.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "4bd4fd08be3bbc0fa7969c8e88399dbadf9dd3f0a3aec2147ebcab2f3e0c21fd"
+      },
+      "large": {
+        "file": "ee692bb719613bc9339782f6.webp",
+        "w": 936,
+        "h": 784,
+        "sha256": "ee692bb719613bc9339782f66d03a8768b0876ff116c3a582370efd787a587f7"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "936x784+44+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000299",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110708112746id_/http://www.msi.com:80/product/mb/Z68A-GD80--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2427_20110705103011.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "光纤、PS/2、IEEE 1394、eSATA/USB 组合口、双网口、DVI-I、HDMI、6 音频孔。",
+      "file": "cb4912abe0450105860f5ee4622da5c7a6aee9db01e98aa9a951bcf8402ad029.jpeg",
+      "original": "cb4912abe0450105860f5ee4622da5c7a6aee9db01e98aa9a951bcf8402ad029",
+      "rgba": "88e0c53f5e44d0cd16f7e1a7f1f146cf58251befff0e0158e5fbfdbaaf34f746",
+      "thumb": {
+        "file": "67e4f050abb92c035b601dab.webp",
+        "w": 360,
+        "h": 99,
+        "sha256": "67e4f050abb92c035b601dab22c88c2ef4be441d5e9e2f86dea8e2f9c59bc3df"
+      },
+      "large": {
+        "file": "a4aaf977d6cdc2d4259f422c.webp",
+        "w": 904,
+        "h": 248,
+        "sha256": "a4aaf977d6cdc2d4259f422cda8dfc393629049261fc2037294cf71b76e3b71b"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "904x248+60+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000300",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140625014639id_/http://www.msi.com:80/product/mb/Z68MAED55_B3.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures1_2399_20110518092546.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68MA-ED55 (B3)，蓝黑 4 DIMM、2 长槽、2 短槽、6 SATA。",
+      "file": "2f9ad79a0ad06369d2f7aa5196f55195616b784e1829364e3da962583e50a131.jpeg",
+      "original": "2f9ad79a0ad06369d2f7aa5196f55195616b784e1829364e3da962583e50a131",
+      "rgba": "bda9d349c7ec6eaf8d36ccf8e0892cad2ab1c0ff1e9bab35ca994790e2041662",
+      "thumb": {
+        "file": "b131546b88f2986af0481647.webp",
+        "w": 327,
+        "h": 320,
+        "sha256": "b131546b88f2986af048164747b6e986bb2c17d4c5deec35263091d9398adbfd"
+      },
+      "large": {
+        "file": "0e37bd62d16c76d9bacb2240.webp",
+        "w": 792,
+        "h": 776,
+        "sha256": "0e37bd62d16c76d9bacb224055c92997d9e35d8e3ad83d021013cfac0bb35c30"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "792x776+116+20",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000301",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111028172158id_/http://www.msi.com:80/product/mb/Z68MA-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2472_20111025163054.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68MA-G43 (G3)，4 DIMM、2 蓝色长槽、2 短槽、6 SATA。",
+      "file": "cc0d5ad0dd0c73b560cf2b3436cfc96ac50a7ee17580b5dfb6dc6885a4bef4df.jpeg",
+      "original": "cc0d5ad0dd0c73b560cf2b3436cfc96ac50a7ee17580b5dfb6dc6885a4bef4df",
+      "rgba": "61cdb8ae7af6583277477787bdff00a6e57f6c49a224c7301f101f08b7287190",
+      "thumb": {
+        "file": "4667cfa60fbeea0a041f840e.webp",
+        "w": 314,
+        "h": 320,
+        "sha256": "4667cfa60fbeea0a041f840e5ecf99c61d6772654fa5ac2a53bfc62534ee86ce"
+      },
+      "large": {
+        "file": "a669ec7c9fa9451e5cbbf4fa.webp",
+        "w": 746,
+        "h": 760,
+        "sha256": "a669ec7c9fa9451e5cbbf4faea62fbc987cabcad64658fea4be82dc9984e33f0"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "746x760+140+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000301",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111028172158id_/http://www.msi.com:80/product/mb/Z68MA-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2472_20111025163054.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 黑色及 2 蓝色 USB、HDMI、VGA、DVI-D、网口、6 音频孔。",
+      "file": "0d958955ee49b7e645c90588fa4bdcb01747ffa8db8590b2c232a0e312836377.jpeg",
+      "original": "0d958955ee49b7e645c90588fa4bdcb01747ffa8db8590b2c232a0e312836377",
+      "rgba": "ba9646eb4692533719f9583a00fd166607e7f170ecfa9d729b80cd3e717f50fa",
+      "thumb": {
+        "file": "046c3e3d555394c009fc22e1.webp",
+        "w": 360,
+        "h": 103,
+        "sha256": "046c3e3d555394c009fc22e1e64d1424e4191b454097c895846a757785428554"
+      },
+      "large": {
+        "file": "5f2f7b89d3d439f07319526b.webp",
+        "w": 920,
+        "h": 262,
+        "sha256": "5f2f7b89d3d439f07319526bb9538316d5c493c77864840045149d53997cea5e"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x262+52+281",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000302",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20140521024930id_/http://www.msi.com:80/product/mb/Z68MAG45_B3.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures6_2419_20110920095345.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68MA-G45 (B3)，4 DIMM、2 蓝色长槽、2 黑色短槽、6 SATA。",
+      "file": "e6587cd039956dfacd01be2f094d3023cf38d338561088fd0317b535cffca69a.jpeg",
+      "original": "e6587cd039956dfacd01be2f094d3023cf38d338561088fd0317b535cffca69a",
+      "rgba": "dc13eb2415131b0b88a759af8705b4608315fff00b73557e89e2e49a39d9f9dd",
+      "thumb": {
+        "file": "684616412ecad306842204db.webp",
+        "w": 310,
+        "h": 320,
+        "sha256": "684616412ecad306842204db3eafabceefe5844f69e36486d98854c6fc5103f8"
+      },
+      "large": {
+        "file": "0b3f02f050592eee7b25a733.webp",
+        "w": 754,
+        "h": 779,
+        "sha256": "0b3f02f050592eee7b25a7331cf7efca66c286dcbaf38d3eb63bb5aa52d77b6e"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "754x779+130+17",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000302",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20110630110055id_/http://www.msi.com:80/product/mb/Z68MA-G45--B3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures4_2419_20110622154839.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 黑色及 2 蓝色 USB、HDMI、VGA、DVI、网口和 6 音频孔。",
+      "file": "75cfd8866b5881e77a4aa5a25954aa8ec5541ad859ce263bf824335eaee34adf.jpeg",
+      "original": "75cfd8866b5881e77a4aa5a25954aa8ec5541ad859ce263bf824335eaee34adf",
+      "rgba": "b93e598035f84088b900b43f7234e92aac08391c21072d488000d356387f36bd",
+      "thumb": {
+        "file": "ebc85230aeb4cc722c9729e1.webp",
+        "w": 360,
+        "h": 91,
+        "sha256": "ebc85230aeb4cc722c9729e1aaf5e4c52266245bff67fb02415b1a5fd5cc4443"
+      },
+      "large": {
+        "file": "b660c6d0b48a4d0ed884b4cc.webp",
+        "w": 920,
+        "h": 232,
+        "sha256": "b660c6d0b48a4d0ed884b4cc9185f5d8f7e62daf6bf1bba68fbed980cbe6074e"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x232+52+292",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000303",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111009171008id_/http://www.msi.com:80/product/mb/Z68MA-G45--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2466_20110927111357.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "Z68MA-G45 (G3) 丝印、4 DIMM、2 个蓝色长槽、2 短槽。",
+      "file": "25d25f5e172bb2405d43464ef3337fbb40b4417d95e518cb777235302a06d1c7.jpeg",
+      "original": "25d25f5e172bb2405d43464ef3337fbb40b4417d95e518cb777235302a06d1c7",
+      "rgba": "57ed9dcb4b4786c94e56c420fdaf1c2c151952e9842a5a08c6bde35940df416f",
+      "thumb": {
+        "file": "9b2a253ca729aa146fc2de56.webp",
+        "w": 311,
+        "h": 320,
+        "sha256": "9b2a253ca729aa146fc2de56eb11514ba377a810949db5303e9c95e7b2e89dea"
+      },
+      "large": {
+        "file": "07732e1a89230f0338f49f9b.webp",
+        "w": 746,
+        "h": 768,
+        "sha256": "07732e1a89230f0338f49f9be9f1882231914c68a28d164beb3e15cd426475aa"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "746x768+140+28",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000303",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111009171008id_/http://www.msi.com:80/product/mb/Z68MA-G45--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2466_20110927111357.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "PS/2、6 黑色及 2 蓝色 USB、HDMI、VGA、DVI、网口和 6 音频孔。",
+      "file": "bee6e28f134a45531a227f9a1fe0afb4f0cf7fb2c55139efc3c73514050adcac.jpeg",
+      "original": "bee6e28f134a45531a227f9a1fe0afb4f0cf7fb2c55139efc3c73514050adcac",
+      "rgba": "6694574ba1fefee0cbe775cb7001668047adc4d28439543775b5379bfd14e101",
+      "thumb": {
+        "file": "2ada9e3552da8dfc5e16d7a3.webp",
+        "w": 360,
+        "h": 97,
+        "sha256": "2ada9e3552da8dfc5e16d7a3502bbb8368ae148d11f3bf3f16cd3bf351859ab2"
+      },
+      "large": {
+        "file": "69d1f555e506c682ab84368a.webp",
+        "w": 920,
+        "h": 248,
+        "sha256": "69d1f555e506c682ab84368a74d0dce4b8fc2c04939878e136dfc69de38be7b0"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "920x248+52+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000304",
+      "role": "board",
+      "ref": "https://web.archive.org/web/20111009171019id_/http://www.msi.com:80/product/mb/Z68S-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures2_2467_20110928115335.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "丝印 Z68S-G43 (G3)，4 DIMM、2 蓝色长槽、2 短槽、3 PCI、6 SATA。",
+      "file": "254f3371ccecee024f3ba2a2a458c6a91b71380acc629b8e65bee037ab16626d.jpeg",
+      "original": "254f3371ccecee024f3ba2a2a458c6a91b71380acc629b8e65bee037ab16626d",
+      "rgba": "7400df381a5de39be196d2eb8dbce6aff3bdf3f627bd20b8342d7680b77d802b",
+      "thumb": {
+        "file": "940906614f6fa0ef198b6d58.webp",
+        "w": 360,
+        "h": 270,
+        "sha256": "940906614f6fa0ef198b6d585bd1e05ad9eedd6e10f88028939134528fb28fad"
+      },
+      "large": {
+        "file": "f6fb6aada55c0756abd4b732.webp",
+        "w": 938,
+        "h": 704,
+        "sha256": "f6fb6aada55c0756abd4b73261fc5b8a6b66fef71517d46f78e883ea54229a97"
+      },
+      "width": 1024,
+      "height": 819,
+      "crop": "938x704+44+60",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000304",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20111009171019id_/http://www.msi.com:80/product/mb/Z68S-G43--G3-.html",
+      "evidence": "https://asset.msi.com/resize/image/global/product/five_pictures5_2467_20110928115335.jpg62405b38c58fe0f07fcef2367d8a9ba1/1024.png",
+      "reason": "双 PS/2、6 黑色 USB、VGA、DVI-D、网口、3 音频孔，与 Z68S 专属规格一致。",
+      "file": "b21b7f92720d434a79abc1dc6a9107681cb4682b7db84edef5a18adecabe8e1e.jpeg",
+      "original": "b21b7f92720d434a79abc1dc6a9107681cb4682b7db84edef5a18adecabe8e1e",
+      "rgba": "b178f687dd158aa3339dfa9b5bdcbb5d85c32ee9b75bfb1b4b2063076cbf6bd1",
+      "thumb": {
+        "file": "3720deec26270d0301f125d4.webp",
+        "w": 360,
+        "h": 100,
+        "sha256": "3720deec26270d0301f125d40c18d3190a8a3a54efc04ad9d6dde49f15ff42be"
+      },
+      "large": {
+        "file": "d0e8140e3be231d016bd8250.webp",
+        "w": 920,
+        "h": 256,
+        "sha256": "d0e8140e3be231d016bd8250753386ce43d0f9a4c9e53a23f04d7eedaf175d76"
+      },
+      "width": 1024,
+      "height": 823,
+      "crop": "920x256+52+284",
+      "rotate": 0
+    }
+  ],
+  "omitted": [
+    {
+      "target": "lga1155-000001",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000001",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000002",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000002",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000003",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000003",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000004",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000004",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000005",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000005",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000006",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000006",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000007",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000007",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000008",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000008",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000009",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000009",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000010",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000010",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000011",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000011",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000012",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000012",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000013",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000013",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000014",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000014",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000015",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000015",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000016",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000016",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000017",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000017",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000018",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000018",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000019",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000019",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000020",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000020",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000021",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000021",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000022",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000022",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000023",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000023",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000024",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000024",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000025",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000025",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000026",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000026",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000027",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000027",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000028",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000028",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000029",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000029",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000030",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000030",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000031",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000031",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000032",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000032",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000033",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000033",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000034",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000034",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000035",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000035",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000036",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000036",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000037",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000037",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000038",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000038",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000039",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000039",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000040",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000040",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000041",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000041",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000042",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000042",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000043",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000043",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000044",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000044",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000045",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000045",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000046",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000046",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000047",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000047",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000048",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000048",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000049",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000049",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000050",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000050",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000051",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000051",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000052",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000052",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000053",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000053",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000054",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000054",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000055",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000055",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000056",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000056",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000057",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000057",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000058",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000058",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000059",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000059",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000060",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000060",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000061",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000061",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000062",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000062",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000063",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000063",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000064",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000064",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000065",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000065",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000066",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000066",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000067",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000067",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000068",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000068",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000069",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000069",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000070",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000070",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000071",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000071",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000072",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000072",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000073",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000073",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000074",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000074",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000075",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000075",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000076",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000076",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000077",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000077",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000078",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000078",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000079",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000079",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000080",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000080",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000081",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000081",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000082",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000082",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000083",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000083",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000084",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000084",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000085",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000085",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000086",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000086",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000087",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000087",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000088",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000088",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000089",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000089",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000090",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000090",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000091",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000091",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000092",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000092",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000093",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000093",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000094",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000094",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000095",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000095",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000096",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000096",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000097",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000097",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000099",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000099",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000100",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000100",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000101",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000101",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000102",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000102",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000103",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000103",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000104",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000104",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000105",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000105",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000106",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000106",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000107",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000107",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000113",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000113",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000114",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000114",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000115",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000115",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000116",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000116",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000117",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000117",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000118",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000118",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000119",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000119",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000120",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000120",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000121",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000121",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000122",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000122",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000123",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000123",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000124",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000127",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000128",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000130",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000131",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000131",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000132",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000132",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000133",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000133",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000134",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000134",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000135",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000135",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000136",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000136",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000137",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000137",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000138",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000138",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000139",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000139",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000140",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000140",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000142",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000143",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000143",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000144",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000144",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000145",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000145",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000146",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000146",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000147",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000147",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000148",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000148",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000165",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000165",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000166",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000166",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000167",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000167",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000168",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000168",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000169",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000169",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000170",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000170",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000171",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000171",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000174",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000174",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000175",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000175",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000176",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000176",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000177",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000178",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000179",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000179",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000180",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000180",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000181",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000181",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000182",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000182",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000183",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000183",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000185",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000185",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000186",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000186",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000187",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000187",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000188",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000188",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000189",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000189",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000190",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000190",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000191",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000191",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000192",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000192",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000193",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000193",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000194",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000194",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000195",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000195",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000196",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000196",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000197",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000197",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000198",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000198",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000199",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000200",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000200",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000201",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000201",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000202",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000202",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000204",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000204",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000205",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000205",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000206",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000206",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000207",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000207",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000208",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000208",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000209",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000209",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000210",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000210",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000211",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000211",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000212",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000212",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000213",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000213",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000214",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000214",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000215",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000215",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000216",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000216",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000217",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000217",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000218",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000218",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000219",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000219",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000220",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000220",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000221",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000221",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000222",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000222",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000223",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000223",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000224",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000224",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000225",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000225",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000226",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000226",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000228",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000228",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000229",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000229",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000230",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000230",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000231",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000231",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000232",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000232",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000233",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000233",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000234",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000234",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000240",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000240",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000241",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000241",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000242",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000242",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000243",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000243",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000244",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000244",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000245",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000245",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000246",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000246",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000247",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000247",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000248",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000248",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000249",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000249",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000250",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000250",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000251",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000251",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000252",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000252",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000253",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000253",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000254",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000254",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000255",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000255",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000256",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000256",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000257",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000257",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000258",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000258",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000259",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000259",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000260",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000260",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000262",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000262",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000264",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000264",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000266",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000266",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000269",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000269",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000270",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000270",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000273",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000273",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000275",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000275",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000276",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000276",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000277",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000277",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000278",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000278",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000280",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000280",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000281",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000281",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000283",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000283",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000284",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000284",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000285",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000285",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000286",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000286",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000287",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000287",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000288",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000288",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000289",
+      "role": "board",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000289",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    },
+    {
+      "target": "lga1155-000300",
+      "role": "rear_io",
+      "reason": "厂商现行官网没有可用图片，暂未收录。"
+    }
+  ]
+}
