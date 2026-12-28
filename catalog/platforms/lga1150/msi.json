@@ -1113,14 +1113,15 @@
     "cpu_power_connectors": "1x 8-pin",
     "clear_cmos": "跳线",
     "debug_indicators": "两位数码管",
-    "spdif": "X",
+    "spdif": "后置光纤",
     "front_usb_c": "X",
     "product_page": "https://www.msi.com/product/mb/Z97A-GAMING-6.html?utm_source=EDM&utm_medium=content&utm_campaign=msi-pro-talk",
     "notes": {
       "sata_count": "6 个 SATA 6Gb/s。另有 SATA Express 接口，其中两个 SATA 口已计入总数。",
       "m2_layout": "安装 M.2 模块后 SATA5、SATA6 不可用。",
       "pcie_x16_bandwidth": "三长槽联动模式为 x16、x8/x8 或 x8/x4/x4。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "spdif": "微星规格页未列出光纤口，按代理商规格和后置接口图补正。"
     },
     "sources": [
       "https://web.archive.org/web/20150514150623/http://www.msi.com:80/product/mb/Z97A-GAMING-6.html?utm_source=EDM&utm_medium=content&utm_campaign=msi-pro-talk"

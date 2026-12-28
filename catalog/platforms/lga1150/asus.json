@@ -2076,6 +2076,7 @@
     "clear_cmos": "跳线",
     "product_page": "https://www.asus.com/supportonly/h97m-plus/helpdesk_manual/",
     "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1150/H97M-PLUS/C9011_H97M-PLUS.pdf",
+    "spdif": "板载接针",
     "notes": {
       "sata_count": "6 个 SATA 6Gb/s。",
       "m2_layout": "M.2 与 SATA_5/6 共享带宽。",
@@ -2969,6 +2970,7 @@
     "cpu_power_connectors": "1x 8-pin",
     "product_page": "https://www.asus.com/supportonly/z87-k/helpdesk_manual/",
     "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1150/Z87-K/C8191_Z87-K.pdf",
+    "spdif": "板载接针",
     "notes": {
       "sata_count": "6 个 SATA 6Gb/s。",
       "rear_usb_total": "另有 PS/2 键鼠接口。"

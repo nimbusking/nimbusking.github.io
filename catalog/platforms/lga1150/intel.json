@@ -253,6 +253,9 @@
     "rear_usb_total": "6A0C",
     "manual_en": "https://www.intel.com/content/dam/support/us/en/documents/motherboards/desktop/dq87pg/dq87pg_techprodspec04.pdf",
     "pcie_x16_bandwidth": "x16",
+    "vga": "1× VGA + 1× DVI-D",
+    "hdmi": 0,
+    "displayport": 1,
     "notes": {
       "sata_count": "6 个 SATA 6Gb/s，0 个 SATA 3Gb/s。"
     },

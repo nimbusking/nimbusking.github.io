@@ -21,6 +21,7 @@ const galleries = {
   onda: ['www.onda.cn'],
   soyo: ['www.soyocn.net'],
   intel: [],
+  foxconn: [],
   supermicro: [],
   zotac: [],
   sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
@@ -42,11 +43,23 @@ const reprints = {
   'Hardware Info': ['hardware.info'],
   'Tech-America': ['www.tech-america.com'],
   'ASK': ['www.ask-corp.jp', 'static.ask-corp.jp'],
+  'Multitronic': ['www.multitronic.fi', 'cdn.multitronic.fi'],
+  'Pangoly': ['pangoly.com', 'media.pangoly.com'],
+  'Paradigit': ['www.paradigit.nl', 'images.paradigit.nl'],
+  'iXBT': ['www.ixbt.com'],
+  'Inventus': ['inventus.com.tr'],
+  'Help Tech': ['helptechco.com'],
+  'Expert Komputer': ['expertkomputer.com'],
+  'PC Builder': ['pc-builder.io'],
+  'OICP': ['www.oicp.fr'],
+  'Scan': ['www.scan.co.uk'],
+  'Hardwareluxx': ['www.hardwareluxx.ru'],
 }
 // 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
 const manuals = {
-  intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de'],
-  msi: ['gzhls.at'],
+  intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de', 'gzhls.at'],
+  msi: ['gzhls.at', 'cdn.inet.se', 'cdn-reichelt.de', 'helptechco.com'],
+  supermicro: ['gzhls.at', 'images-na.ssl-images-amazon.com'],
 }
 function hosts(brand, caption = '') {
   const site = /^厂商宣传图，转自 (.+?)。/.exec(caption)?.[1]

@@ -1907,7 +1907,7 @@
     "rear_usb_a_5g": 6,
     "rear_usb_a_480m": 0,
     "hdmi": 1,
-    "displayport": 0,
+    "displayport": 2,
     "vga": "1× VGA + 1× DVI-D",
     "audio_jacks": "6x",
     "audio_codec_dac": "Realtek ALC1150",
@@ -1926,6 +1926,7 @@
       "sata_count": "8 个 SATA 6Gb/s。SATA Express 复用的 SATA 接口已计入。",
       "pcie_x16_bandwidth": "PCIEX8 插卡时主槽降为 x8；PCIEX4 插卡时 PCIEX16/PCIEX8 分别降至 x8/x4。",
       "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "displayport": "两口为 Mini-DisplayPort/Thunderbolt，MDP2 使用时 DVI-D 停用。",
       "model": "涵盖版本及别名：Rev. 1.0"
     },
     "sources": [
@@ -7580,7 +7581,7 @@
     "vga": "0",
     "audio_jacks": "5x",
     "audio_codec_dac": "Realtek ALC898",
-    "spdif": "后置光纤",
+    "spdif": "后置光纤 + 板载接针",
     "usb2_9pin": "2x",
     "usb_19pin": "1x",
     "fan_headers": "4x",

@@ -2539,7 +2539,7 @@
     "rear_usb_total": "6A0C",
     "wifi": "OPT · Mini PCIe",
     "ethernet": "1× Intel I217V 1GbE\n1× Intel I211AT 1GbE",
-    "pcie_layout": "PCIe 2.0 x1\nPCIE2 PCIe 3.0 x16\nPCIE4 PCIe 3.0 x16（x8）\nPCIE5 PCIe 3.0 x16（x4）\nPCI1 PCI\nPCI2 PCI",
+    "pcie_layout": "PCIe 2.0 x1\nPCIE2 PCIe 3.0 x16\nPCIE3 PCIe 3.0 x16（x8）\nPCIE4 PCIe 3.0 x16（x4）\nPCI1 PCI\nPCI2 PCI",
     "pcie_x16_bandwidth": "x16 / x8 / x4",
     "pcie_x16_generations": "3× PCIe 3.0",
     "pcie2_x1": "1x",
@@ -2570,7 +2570,8 @@
       "sata_count": "10 个 SATA 6Gb/s（6 个原生、4 个 ASMedia），eSATA 与 SATA3_A4 共用。",
       "pcie_x16_bandwidth": "三个 Gen3 长槽双卡为 x8/x8，三卡为 x8/x4/x4。",
       "rear_usb_total": "另有 PS/2 和 eSATA；板载 Type-A 与附带 USB 面板/挡板未计入固定背板。",
-      "hdmi": "另有 HDMI 输入接口。"
+      "hdmi": "另有 HDMI 输入接口。",
+      "pcie_layout": "官网规格把后两条长槽写作 PCIE4、PCIE5，此处按主板丝印标注。"
     },
     "sources": [
       "https://web.archive.org/web/20130611052427/http://www.asrock.com:80/mb/Intel/Z87%20Extreme6/index.us.asp?cat=Specifications"

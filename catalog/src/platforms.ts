@@ -19,7 +19,7 @@ export const info: Record<string,Platform> = {
   lga1150: {
     vendor:'Intel', socket:'LGA1150', released:'2013-06', cpu:'酷睿 4 / 5 代', memory:'DDR3', unit:'款',
     tiers:[['Z97','Z87'],['H97','H87','B85'],['H81'],['Q87','C226']],
-    processors:{4:'4 代',5:'5 代'}, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
+    processors:{4:'4 代',5:'5 代'}, reprints:true, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
     notice:'5 代酷睿型号很少，主要由 Z97、H97 主板支持，部分要先更新 BIOS，以“处理器”一栏和批注为准。'
   },
   lga1151: {

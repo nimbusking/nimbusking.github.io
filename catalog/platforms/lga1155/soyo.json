@@ -23,7 +23,8 @@
     "notes": {
       "rear_usb_total": "另有 PS/2。",
       "sata_count": "1 个 SATA 6Gb/s，1 个 SATA 3Gb/s。",
-      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。"
+      "cpu_support": "按官方插槽及芯片组归类支持第3代酷睿；其他代际请核对 CPU 支持清单。",
+      "pcie_layout": "官网规格只写 1 条显卡插槽。官网照片中旁边另有一个短槽，规格未说明用途。"
     },
     "sources": [],
     "core": {
