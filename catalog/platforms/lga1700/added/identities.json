@@ -732,5 +732,8 @@
   ":msi/b760mbomberwifiddr4": 1210,
   ":msi/b760mpower": 1211,
   ":msi/prob760mxii": 1212,
-  ":msi/z790mgamingpluswifi": 1213
+  ":msi/z790mgamingpluswifi": 1213,
+  ":gigabyte/b760md2hxlitesi/10": 1214,
+  ":gigabyte/b760md3hxsi/10": 1215,
+  ":asrock/b760prorsd4gen5": 1216
 }

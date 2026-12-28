@@ -36557,5 +36557,161 @@
     "height": 800,
     "crop": "863x261+68+269",
     "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760md2hxlitesi/10",
+    "role": "board",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-D2HX-LITE-SI-rev-10",
+    "evidence": "https://www.gigabyte.cn/Image/485d21aa9702cdd5270156b2102a7cc6/Product/39487/png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "4aa29de0ee62cec09ec4b163dd9292907f222d90f63516b5478f73993fbd5426.png",
+    "original": "4aa29de0ee62cec09ec4b163dd9292907f222d90f63516b5478f73993fbd5426",
+    "rgba": "8c417e655015cbc795aca1e50f217031a412e917e97fa9ab61e2b19803fc3561",
+    "thumb": {
+      "file": "80a7c31845a1d028a2033d6b.webp",
+      "w": 308,
+      "h": 320,
+      "sha256": "80a7c31845a1d028a2033d6bbdc2758605678632791af275194b9de49e5cd702"
+    },
+    "large": {
+      "file": "f8ce50cea86f53abcb7883cf.webp",
+      "w": 1743,
+      "h": 1808,
+      "sha256": "f8ce50cea86f53abcb7883cfe8b4ca2ea51c40975ed30542208c84284d7d4a7e"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1743x1808+130+96",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760md2hxlitesi/10",
+    "role": "rear_io",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-D2HX-LITE-SI-rev-10",
+    "evidence": "https://www.gigabyte.cn/Image/b940046ac87dc27c12d53dc03dee9c35/Product/39490/png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "facb51f89796525b95b05ba9fb28655ab58a7579211937bde69d3f2817b38298.png",
+    "original": "facb51f89796525b95b05ba9fb28655ab58a7579211937bde69d3f2817b38298",
+    "rgba": "db4ae6216e96a6b4fa5f6eed4702bf928412aace31b9265965c303fae7ebd3d6",
+    "thumb": {
+      "file": "d753cc4f8244b185c748e2cc.webp",
+      "w": 360,
+      "h": 84,
+      "sha256": "d753cc4f8244b185c748e2cc0191a17185fcad4093d0ba12c78b692fa4c0a96c"
+    },
+    "large": {
+      "file": "6285c552a69c02d55c50da2f.webp",
+      "w": 1965,
+      "h": 456,
+      "sha256": "6285c552a69c02d55c50da2fa52bc8bf12d89d821f264ed5c8c5bbb22e2d5136"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1965x456+19+774",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760md3hxsi/10",
+    "role": "board",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-D3HX-SI-rev-10",
+    "evidence": "https://www.gigabyte.cn/Image/cce46ca967e43349a2bb2a73907b1be8/Product/38961/png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "36a73f0d8c94951e301f7927152a9aecb01fabf6efb9f1bbd400c9171bfd97fd.png",
+    "original": "36a73f0d8c94951e301f7927152a9aecb01fabf6efb9f1bbd400c9171bfd97fd",
+    "rgba": "b65dd9f82c6067078df1646ae73b4e061ff84801c0b126339651032e5d95345a",
+    "thumb": {
+      "file": "6e5e584a80b0e5999d332b35.webp",
+      "w": 333,
+      "h": 320,
+      "sha256": "6e5e584a80b0e5999d332b35b4499d25ed1451239d8e7cfdc8bc2a73f62d6122"
+    },
+    "large": {
+      "file": "e280191739f9d154bd9f94e0.webp",
+      "w": 1919,
+      "h": 1846,
+      "sha256": "e280191739f9d154bd9f94e0b779f550b3fe7eba668134356270ff9b1d654d05"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1919x1846+35+95",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760md3hxsi/10",
+    "role": "rear_io",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-D3HX-SI-rev-10",
+    "evidence": "https://www.gigabyte.cn/Image/c17b22b2968921503b3308039ebcf6e9/Product/38964/png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "51f908c91443aa551669596df26ce93b318ca19e645dbca10209ae87b340e183.png",
+    "original": "51f908c91443aa551669596df26ce93b318ca19e645dbca10209ae87b340e183",
+    "rgba": "f439bd82579cfbdde381290405273279c9f996551ccdeac5a09e8ce339144a9d",
+    "thumb": {
+      "file": "4b8c8df939fe103d20790923.webp",
+      "w": 360,
+      "h": 85,
+      "sha256": "4b8c8df939fe103d20790923277519c1a8d4a4f0c4a037a865647edec21cad2c"
+    },
+    "large": {
+      "file": "8edf6be979a517261d1dae17.webp",
+      "w": 1926,
+      "h": 456,
+      "sha256": "8edf6be979a517261d1dae17116f0f47ecc6851b5d942dab471e8eed922c7c7b"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1926x456+37+772",
+    "rotate": 0
+  },
+  {
+    "target": "asrock/b760prorsd4gen5",
+    "role": "board",
+    "ref": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20Gen5/index.asp",
+    "evidence": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20Gen5/index.asp",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "a8c503af4071c37f88413126c1bfbee75abf196e509ea806396cbe92014888fc.png",
+    "original": "a8c503af4071c37f88413126c1bfbee75abf196e509ea806396cbe92014888fc",
+    "rgba": "5518a28e7fb5b4bca33ce8edb68faeb20f5105bf2a23be857614c5612c81911b",
+    "thumb": {
+      "file": "5dae75af169bbe845db82796.webp",
+      "w": 271,
+      "h": 320,
+      "sha256": "5dae75af169bbe845db82796e21eb2a884a5a235591bae6585f458335ad58810"
+    },
+    "large": {
+      "file": "43ce5e675ea2cd8903b2c162.webp",
+      "w": 613,
+      "h": 723,
+      "sha256": "43ce5e675ea2cd8903b2c162eb290fa3c393ed0d02440ee786a26b8c3dd9bf7b"
+    },
+    "width": 936,
+    "height": 725,
+    "crop": "613x723+182+2",
+    "rotate": 0
+  },
+  {
+    "target": "asrock/b760prorsd4gen5",
+    "role": "rear_io",
+    "ref": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20Gen5/index.asp",
+    "evidence": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20Gen5/index.asp",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "de4071c11ac23f7f6600242e0ad85d83cc775e894cb62775f64d91f2468d6280.jpeg",
+    "original": "de4071c11ac23f7f6600242e0ad85d83cc775e894cb62775f64d91f2468d6280",
+    "rgba": "a703a089c5a19ed6b7fdfd5d845c7604cabd6e0bdf89c00dc8144d9c38067e5a",
+    "thumb": {
+      "file": "af6c90e6600e3cbb3ea0f3a3.webp",
+      "w": 360,
+      "h": 166,
+      "sha256": "af6c90e6600e3cbb3ea0f3a34fc4095313024e53b9302e8774765b0314722cb3"
+    },
+    "large": {
+      "file": "a3773307db23cd3644725277.webp",
+      "w": 1305,
+      "h": 600,
+      "sha256": "a3773307db23cd36447252771af24ee738c9659ca71844bf50fed82a47ef52b3"
+    },
+    "width": 1500,
+    "height": 600,
+    "crop": "1305x600+92+0",
+    "rotate": 0
   }
 ]

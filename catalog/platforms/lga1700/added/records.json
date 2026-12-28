@@ -48599,5 +48599,222 @@
         "sata_count": "SATA_A1_A2 不支持 RAID。"
       }
     }
+  },
+  "gigabyte/b760md2hxlitesi/10": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "m2": 2,
+      "sata": 4,
+      "wifi": "none",
+      "usb_c": 0,
+      "dimm": 2,
+      "x16": 1,
+      "usb_a": 6,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1214
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.gigabyte.cn/Motherboard/B760M-D2HX-LITE-SI-rev-10/sp",
+      "sources": [
+        "https://www.gigabyte.cn/Motherboard/B760M-D2HX-LITE-SI-rev-10"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "wifi": "NONE",
+      "rear_usb_c": "X",
+      "cpu_power_connectors": "1x 8-pin",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "3x",
+      "usb_19pin": "1x",
+      "bios_count": "1x",
+      "flash_bios": "Q-Flash Plus",
+      "clear_cmos": "跳线",
+      "brand": "Gigabyte",
+      "model": "B760M D2HX LITE SI (Rev. 1.0)",
+      "dimm_slots": 2,
+      "board_size": "244 × 225 mm",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1\nPCIe 3.0 x1",
+      "pcie3_x1": "2x",
+      "ethernet": "1x Realtek 2.5GbE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "vga": "1x VGA",
+      "usb2_9pin": "3x",
+      "fan_headers": "3x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "actual_phases": "6+2+1",
+      "spdif": "板载接针",
+      "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "gigabyte/b760md3hxsi/10": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "m2": 2,
+      "sata": 4,
+      "wifi": "none",
+      "usb_c": 0,
+      "dimm": 4,
+      "x16": 2,
+      "usb_a": 5,
+      "lan": [
+        1.0
+      ]
+    },
+    "ids": {
+      "": 1215
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.gigabyte.cn/Motherboard/B760M-D3HX-SI-rev-10/sp",
+      "sources": [
+        "https://www.gigabyte.cn/Motherboard/B760M-D3HX-SI-rev-10"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "wifi": "NONE",
+      "rear_usb_c": "X",
+      "cpu_power_connectors": "1x 8-pin",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "3x",
+      "usb_19pin": "1x",
+      "bios_count": "1x",
+      "flash_bios": "Q-Flash Plus",
+      "clear_cmos": "跳线",
+      "brand": "Gigabyte",
+      "model": "B760M D3HX SI (Rev. 1.0)",
+      "dimm_slots": 4,
+      "board_size": "244 × 244 mm",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x16（x4）",
+      "ethernet": "1x Realtek 1GbE",
+      "rear_usb_total": "5A0C",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "displayport": "1x DP",
+      "usb2_9pin": "1x",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "actual_phases": "6+1+1",
+      "thunderbolt_header": "2x 雷电接针",
+      "spdif": "板载接针",
+      "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 22110/2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asrock/b760prorsd4gen5": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "ATX",
+      "memory": "DDR4",
+      "dimm": 4,
+      "m2": 3,
+      "sata": 4,
+      "x16": 2,
+      "wifi": "optional",
+      "usb_a": 7,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1216
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20Gen5/index.asp",
+      "manual_en": "https://download.asrock.com/Manual/B760%20Pro%20RSD4%20Gen5.pdf",
+      "manual_zh_cn": "https://download.asrock.com/Manual/B760%20Pro%20RSD4%20Gen5_CN.pdf",
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR4",
+      "dimm_slots": 4,
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "actual_phases": "8+1+1",
+      "vcore_mosfet": "DrMOS",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x16（x4）",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "OPT · M.2 Key E",
+      "audio_codec_dac": "Realtek ALC897",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 5G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 5,
+      "rear_usb_a_480m": 2,
+      "front_usb_c": "1x 10G",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "fan_headers": "6x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "brand": "ASRock",
+      "model": "B760 Pro RS/D4 Gen5",
+      "notes": {}
+    }
   }
 }
