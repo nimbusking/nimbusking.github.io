@@ -46430,7 +46430,9 @@
       "wifi": "optional",
       "usb_a": 6,
       "usb_c": 0,
-      "lan": null
+      "lan": [
+        1.0
+      ]
     },
     "ids": {
       "": 1185
@@ -46456,7 +46458,7 @@
       "cpu_power_connectors": "1x 8-pin",
       "fan_headers": "3x",
       "usb_19pin": "1x",
-      "usb2_9pin": "1x",
+      "usb2_9pin": "2x",
       "front_usb_c": "X",
       "clear_cmos": "跳线",
       "spdif": "板载接针",
@@ -46470,14 +46472,18 @@
       "pcie4_x4": "0x",
       "brand": "ASUS",
       "model": "B760M-P R2.0",
-      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-r2-0/",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-r2-0/techspec/",
       "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-P_R2.0/C23402_B760M-P_R2.0_QSG_WEB.pdf",
       "form_factor": "M-ATX",
       "notes": {
-        "usb2_9pin": "一个完整 USB 2.0 接针，另有一个单接口 USB 2.0 接针。",
-        "ethernet": "官网规格页未能读取，网口速率未确认。",
-        "rear_usb_total": "另有 PS/2 键鼠接口。"
-      }
+        "usb2_9pin": "两个 USB 2.0 接针合计仅扩展三个接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。",
+        "wifi": "官网规格表未列出，板上印有 M.2(WIFI) 插槽，快速指南也有标注；无线网卡需另购。"
+      },
+      "ethernet": "1x Realtek 1GbE",
+      "board_size": "244 × 211 mm",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）"
     }
   },
   "asus/b760mpd4r20": {
