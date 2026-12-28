@@ -66,6 +66,20 @@ test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字
   assert.throws(check, /未登记的转载网站/)
   m.items[0].caption = '厂商宣传图，转自 価格.com。'
   check()
+  // 带水印的图和存档图片只对七彩虹放开。
+  const swap = brand => m.items.find(p => api.byId.get(p.target).normalized.brand === brand)
+  const other = { ...m.items[0] }, own = swap('colorful'), kept = { ...own }
+  Object.assign(own, { ref: 'https://detail.zol.com.cn/a.shtml', evidence: 'https://2f.zol-img.com.cn/a.jpg', caption: '图片转自中关村在线，带该站水印。' })
+  check()
+  Object.assign(own, { ref: 'https://web.archive.org/web/20240608014155id_/https://www.colorful.cn/a', evidence: 'https://web.archive.org/web/20240608014155id_/https://www.colorful.cn/a.jpg', caption: '图片取自网页存档中的厂商官网。' })
+  check()
+  own.evidence = 'https://web.archive.org/web/20240608014155id_/https://example.com/a.jpg'
+  assert.throws(check)
+  Object.assign(own, kept)
+  Object.assign(m.items[0], { ref: 'https://detail.zol.com.cn/a.shtml', evidence: 'https://2f.zol-img.com.cn/a.jpg', caption: '图片转自中关村在线，带该站水印。' })
+  assert.throws(check, /未登记的带水印来源/)
+  Object.assign(m.items[0], other)
+  check()
 })
 
 test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => {

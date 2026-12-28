@@ -1,5 +1,5 @@
 {
-  "sha256": "f48bbb0e78661106a13d19a1647dd44697e9da473fcdd71200f6c05bb08552aa",
+  "sha256": "b5974bf1ba50cd492faffe887f3aa66cb2efa1b1c87868371f76f5929ef8c101",
   "items": [
     {
       "target": "lga1155-000001",
@@ -6143,6 +6143,60 @@
       "width": 1280,
       "height": 960,
       "crop": "898x936+196+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000145",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1200/index11998149_551_p362171.shtml",
+      "evidence": "https://2d.zol-img.com.cn/product/119/149/cesUNXIfzXf6I.jpg",
+      "reason": "战斧 C.B75AK V26 图库的整板印有 CF-B75-AX V26 和战斧标识，可见 4 条内存槽、红色长槽、两条短槽和两条传统 PCI。",
+      "file": "d415ca23d7185758f7f7af10c396b6a8d4d1d7ab895db22ee83eead858e11864.jpeg",
+      "original": "d415ca23d7185758f7f7af10c396b6a8d4d1d7ab895db22ee83eead858e11864",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0ce7171c2db468c6f626e84b9efaa09e9488128ffab1b525bd13e34f210bd29a",
+      "thumb": {
+        "file": "80bc9335ce05f346e4076f03.webp",
+        "w": 360,
+        "h": 274,
+        "sha256": "80bc9335ce05f346e4076f03c6d52bb26ce65410d42641bd69beb62ceb8e8551"
+      },
+      "large": {
+        "file": "086942b6f57b7cdfd0ac2216.webp",
+        "w": 769,
+        "h": 585,
+        "sha256": "086942b6f57b7cdfd0ac221667425ed079a2914718484ef94e380655107307b0"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "769x585+11+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1155-000145",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1200/index11998150_554_p362171.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/119/150/cezKG9VhUF3Rk.jpg",
+      "reason": "战斧 C.B75AK V26 同组接口正视图可见双 PS/2、HDMI、DVI 叠 VGA、2 蓝 2 黑 USB、单网口和三孔音频，与整板相符。",
+      "file": "22de085e8fb19935645d540910591f769dea161ccc33aecc5b2c71d0120c2603.jpeg",
+      "original": "22de085e8fb19935645d540910591f769dea161ccc33aecc5b2c71d0120c2603",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "07e56827c5cc9e48a7e6c696b94666c6399b4744260e829cc2b0156a981e258e",
+      "thumb": {
+        "file": "600e2b206e96b1fb45c1e5be.webp",
+        "w": 360,
+        "h": 174,
+        "sha256": "600e2b206e96b1fb45c1e5be4d3616755390e07a79e012ad255446ffcd75de33"
+      },
+      "large": {
+        "file": "75f4f4474ead8876c7186fd8.webp",
+        "w": 776,
+        "h": 376,
+        "sha256": "75f4f4474ead8876c7186fd88bbae8e29bac69a56fa30408de12f0898df2ed25"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "776x376+12+172",
       "rotate": 0
     },
     {
@@ -13986,16 +14040,6 @@
     },
     {
       "target": "lga1155-000144",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000145",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1155-000145",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },

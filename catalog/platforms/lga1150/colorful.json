@@ -156,6 +156,7 @@
     "audio_codec_dac": "Realtek ALC892",
     "product_page": "https://www.colorful.cn/home/product?id=160&mid=84",
     "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/9%20Series/ZF%20C.Z97%20X5%20MYB%20V20.pdf",
+    "spdif": "后置光纤",
     "notes": {
       "cpu_support": "5 代支持未确认。CPU TDP 上限 95 W。",
       "sata_count": "5 个 SATA 6Gb/s。",
@@ -210,7 +211,7 @@
     "hdmi": 1,
     "displayport": 1,
     "vga": "1× VGA + 1× DVI",
-    "audio_jacks": "6x",
+    "audio_jacks": "5x",
     "usb2_9pin": "2x",
     "usb_19pin": "1x",
     "ethernet": "1× Realtek RTL8111AS 1GbE",
@@ -218,11 +219,13 @@
     "audio_codec_dac": "Realtek ALC1150",
     "product_page": "https://www.colorful.cn/home/product?id=161&mid=84",
     "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/ZQC.Z97%20X5MYB%20V20.pdf",
+    "spdif": "后置光纤",
     "notes": {
       "cpu_support": "CPU TDP 上限 125 W。BIOS 1004N 新增第 5 代支持。",
       "sata_count": "6 个 SATA 6Gb/s。",
       "rear_usb_total": "另有 PS/2 键鼠接口。",
-      "pcie_x16_bandwidth": "两条长槽同时使用时为 x8 / x8。"
+      "pcie_x16_bandwidth": "两条长槽同时使用时为 x8 / x8。",
+      "audio_jacks": "官网写 6 个音频接口，实物图为 5 个音频孔加 1 个光纤口。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=161",
@@ -340,7 +343,8 @@
     "notes": {
       "cpu_support": "5 代支持未确认。CPU TDP 上限 84 W。",
       "sata_count": "6 个 SATA 6Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=164",
@@ -996,7 +1000,7 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "4 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。官网写 4 个 USB，图中有 6 个，多出 2 个 USB 2.0。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=118",
@@ -1883,7 +1887,8 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=137",
@@ -2001,7 +2006,8 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=139",
@@ -2234,7 +2240,8 @@
     "product_page": "https://www.colorful.cn/home/product?id=135&mid=84",
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=135",
@@ -2354,7 +2361,8 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。另有串口。另有并口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=138",
@@ -2415,7 +2423,8 @@
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
       "rear_usb_total": "另有 PS/2 键鼠接口。",
-      "pcie_x16_generations": "厂商标称 PCIe 3.0/2.0 x16，实际工作代际未确认。"
+      "pcie_x16_generations": "厂商标称 PCIe 3.0/2.0 x16，实际工作代际未确认。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=146",
@@ -2473,7 +2482,8 @@
     "manual_zh_cn": "https://download.colorful.cn/MotherBroard/manual/intel/HJ%20C.H81M-K%20JLB%20V25A.pdf",
     "notes": {
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=154",
@@ -2532,7 +2542,8 @@
     "notes": {
       "cpu_support": "支持 LGA1150 全系列，TDP 最高 125W。BIOS 1004N BATA 新增第 5 代支持。",
       "sata_count": "8 个 SATA 6Gb/s，支持 RAID 0/1/5/0+1。超出 Z97 原生 6 口的 2 个为额外接口，第三方控制器型号未明确。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。",
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=159",

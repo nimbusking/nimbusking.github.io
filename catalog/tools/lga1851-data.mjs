@@ -55,6 +55,10 @@ const reprints = {
   'Scan': ['www.scan.co.uk'],
   'Hardwareluxx': ['www.hardwareluxx.ru'],
 }
+// 七彩虹官网已停用旧产品页，可收中关村在线图库里带站点水印的图，图注须写明。
+const marked = {
+  colorful: { '中关村在线': ['detail.zol.com.cn', ...'abcdef'].map((h, i) => i ? `2${h}.zol-img.com.cn` : h) },
+}
 // 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
 const manuals = {
   intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de', 'gzhls.at'],
@@ -66,6 +70,11 @@ function hosts(brand, caption = '') {
   if (site) {
     assert(Object.hasOwn(reprints, site), '未登记的转载网站 ' + site)
     return reprints[site]
+  }
+  const mark = /^图片转自(.+?)，带该站水印。/.exec(caption)?.[1]
+  if (mark) {
+    assert(marked[brand]?.[mark], '未登记的带水印来源 ' + mark)
+    return marked[brand][mark]
   }
   return /^图片(?:取自|为)官方手册/.test(caption) ? [...galleries[brand], ...(manuals[brand] || [])] : galleries[brand]
 }
@@ -91,7 +100,10 @@ export function check1851Images(media, boards, version, safe) {
     const allowed = hosts(brand, p.caption)
     const page = original(p.ref)
     if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)
-    for (const url of page ? [p.evidence] : [p.ref, p.evidence]) {
+    // 只有七彩虹收存档图片，原址须是厂商官网。
+    const archived = brand === 'colorful' && p.caption?.startsWith('图片取自网页存档中的厂商官网。') && original(p.evidence)
+    if (archived) assert(page && galleries[brand].includes(new URL(archived).hostname), p.target)
+    for (const url of archived ? [] : page ? [p.evidence] : [p.ref, p.evidence]) {
       assert(url.startsWith('https://') || plain.includes(new URL(url).hostname), p.target)
       safe(url, allowed)
     }

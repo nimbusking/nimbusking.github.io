@@ -1,5 +1,5 @@
 {
-  "sha256": "7b4f2a84baffb98282b267f6b8b7ca6eedabb412d0a9f66c4981d83ffb58b319",
+  "sha256": "5ce8ac2cafce88f1fe5764c6ad4f38593cbe4b30e64fad04c0547e83401f9858",
   "items": [
     {
       "target": "lga1150-000001",
@@ -14598,6 +14598,1167 @@
       "width": 800,
       "height": 800,
       "crop": "778x192+7+326",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000302",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1434/index14337779_551_p391304.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/143/779/ce6hpMKMaoc6.jpg",
+      "reason": "战斧 C.Z97 X3 魔音版 V20 图库的整板标签可读 X3、V20，四条内存槽、两长两短 PCIe 和两条 PCI 与规格相符。",
+      "file": "a2e2522761073dce7d51364fc7bd19c5336996e957f52f6875d2be7c6679747a.jpeg",
+      "original": "a2e2522761073dce7d51364fc7bd19c5336996e957f52f6875d2be7c6679747a",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "c92ad4f6f2dc361370bd1f279a77d6698c86d309e7a9750090f54e208437c378",
+      "thumb": {
+        "file": "bd1b27ba8c703b3b2758807f.webp",
+        "w": 360,
+        "h": 263,
+        "sha256": "bd1b27ba8c703b3b2758807f6f1a6094fb621077d8263886d21e26ba3fe63a31"
+      },
+      "large": {
+        "file": "d26296a07426c14dcfb93488.webp",
+        "w": 1238,
+        "h": 904,
+        "sha256": "d26296a07426c14dcfb93488846c613721b95e7580b5e5fd8510f874120b4014"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1238x904+18+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000302",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1434/index14337796_554_p391304.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/143/796/ce0CR5BgSxWvo.jpg",
+      "reason": "战斧 C.Z97 X3 魔音版 V20 同组面板正视图可见单 PS/2、HDMI、VGA、DVI、六个 USB、单网口和六个音频孔。",
+      "file": "b90116f36d15bc4dd5c7acb46c1ea20da0913188c3f01d538b931c60656beeaa.jpeg",
+      "original": "b90116f36d15bc4dd5c7acb46c1ea20da0913188c3f01d538b931c60656beeaa",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "e789838cbb2ca2f251a94a6bdcfa8f9ecb63ac814e58bc75694c0975b7b6959e",
+      "thumb": {
+        "file": "ff2ddc88d709ed656b024d92.webp",
+        "w": 360,
+        "h": 188,
+        "sha256": "ff2ddc88d709ed656b024d92378cc3bc5bb794331a003976e7b852b7f26ec793"
+      },
+      "large": {
+        "file": "5a9fd65e0023af9351d02971.webp",
+        "w": 1200,
+        "h": 628,
+        "sha256": "5a9fd65e0023af9351d029716d8dd841fff471f2b4cbbff3a9f6709d0451941b"
+      },
+      "width": 1200,
+      "height": 800,
+      "crop": "1200x628+0+172",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000303",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1351/index13504949_0_p380958.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/135/949/ceanFN9H9WDc.jpg",
+      "reason": "战斧 C.Z97 X5 魔音版 V20 图库整板印有战斧和 CF-P9-AX Series 2.0，四条内存槽、两条红色长槽、一条短槽及两条 PCI 与 X5 相符。",
+      "file": "a8a6fadbce95416a9ecd06ddc2d2c2fa90fd33d5de42073b00c4d6d7076d4191.jpeg",
+      "original": "a8a6fadbce95416a9ecd06ddc2d2c2fa90fd33d5de42073b00c4d6d7076d4191",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "03e0c84983dc3dd12b4edacdb840399dc6c769515dee4ea4679da676ff5b7d41",
+      "thumb": {
+        "file": "8fecbae2d62889ba1d6b6a56.webp",
+        "w": 360,
+        "h": 274,
+        "sha256": "8fecbae2d62889ba1d6b6a56eac6336d085f2d6ef6a0154c1e517d0f603b57fe"
+      },
+      "large": {
+        "file": "cdf6569ab00b9aa5ca1cbc11.webp",
+        "w": 1178,
+        "h": 896,
+        "sha256": "cdf6569ab00b9aa5ca1cbc11e7673c3eca15906ba7f5825c2d3a008b3595b293"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1178x896+58+36",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000303",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1351/index13504832_0_p380958.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/135/832/cen21sBCR8Vug.jpg",
+      "reason": "战斧 C.Z97 X5 魔音版 V20 图库正视图有双 PS/2、光纤、VGA、DVI、HDMI、六个 USB、单网口和六个音频孔，区别于带 DP 的战旗版。",
+      "file": "a045e5acc03ee797e5cf81806ca72e1dac2e8a9e2e42448f287d9128a98185db.jpeg",
+      "original": "a045e5acc03ee797e5cf81806ca72e1dac2e8a9e2e42448f287d9128a98185db",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "8c90a089b2616e1542ab546475576bbb2de839300fd3820d0e1fba418ac5d093",
+      "thumb": {
+        "file": "cee5a5917975e41802cd9763.webp",
+        "w": 360,
+        "h": 170,
+        "sha256": "cee5a5917975e41802cd9763b3fca2c0938afe435bea16068b1e6a1201258dfe"
+      },
+      "large": {
+        "file": "8252ed991385cbcacae18a91.webp",
+        "w": 1236,
+        "h": 584,
+        "sha256": "8252ed991385cbcacae18a9106fbb5c3dbf133842208230cd416d683a2cebc12"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1236x584+44+284",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000304",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1443/index14427940_0_p391203.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/144/940/ce4kkWYhelciU.jpg",
+      "reason": "战旗 C.Z97 X5 魔音版 V20 图库整板印有 Series 2.0、NVIDIA SLI 和旗字标识，四条内存槽、两长两短 PCIe 及两条 PCI 与战旗版一致。",
+      "file": "14320d0729e4db5161bc2ca4f3ec38744f6a4883d4cf6eb471f07239ae63b6fe.jpeg",
+      "original": "14320d0729e4db5161bc2ca4f3ec38744f6a4883d4cf6eb471f07239ae63b6fe",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "df81f0b0df554bdf5a8bde84072d1e7c546e36126de4e226a3e4667fa6c880c8",
+      "thumb": {
+        "file": "ef181ca798012ef584685aa2.webp",
+        "w": 360,
+        "h": 300,
+        "sha256": "ef181ca798012ef584685aa2edf2d512e68f7d224d8e36b0a844fec5314dcaa7"
+      },
+      "large": {
+        "file": "876cedacaceef4a84d78f650.webp",
+        "w": 1114,
+        "h": 928,
+        "sha256": "876cedacaceef4a84d78f65081c3e14176e99c446c738bad6a509058f94308ca"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1114x928+91+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000304",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1434/index14332531_554_p391203.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/143/531/ceOEPvQEfBIc.jpg",
+      "reason": "战旗 C.Z97 X5 魔音版 V20 图库的正视图有 DP、HDMI、VGA、DVI、六个 USB 及单网口，音频区布局与同组斜视图一致。",
+      "file": "d2eff75cc4074940a4d0e6313f458e280b994ef2bb150e801ba865ae944058c4.jpeg",
+      "original": "d2eff75cc4074940a4d0e6313f458e280b994ef2bb150e801ba865ae944058c4",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0dc97621aadeacce2553a75cb7b098f86c56e4b8811a90d10b2a1c31ff6db809",
+      "thumb": {
+        "file": "2a444f05648c411f0842c472.webp",
+        "w": 360,
+        "h": 180,
+        "sha256": "2a444f05648c411f0842c472fa30ce782e824f29da72c95cf6e258ffa9dc9760"
+      },
+      "large": {
+        "file": "0a7d3987ba5858d381008c8d.webp",
+        "w": 800,
+        "h": 399,
+        "sha256": "0a7d3987ba5858d381008c8da90e6d1def764d9d19e1f0289e9bc12694d40cad"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "800x399+0+149",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000306",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1698/index16975052_551_p1137724.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/169/52/ceprzOz69nNkM.jpg",
+      "reason": "战斧 C.H97M-E 魔音版 V20 图库的整板标签标明 H97M-E 和 V20，四条内存槽、一条 PCIe 长槽和两条短槽清楚可见。",
+      "file": "75e84c34c509c7173ac909fd05780513cceeb01a206af7c73bee450a17ced3b4.jpeg",
+      "original": "75e84c34c509c7173ac909fd05780513cceeb01a206af7c73bee450a17ced3b4",
+      "caption": "图片转自中关村在线，带该站水印。产品标签及图库标为战斧 C.H97M-E 魔音版 V20，板上另有 CF-G8-PRO V21 丝印。",
+      "rgba": "4f2e1263e6d42008c660836a87690150399ada4c39bedc329da7b4c81f342d32",
+      "thumb": {
+        "file": "f562a76b6e445edb7e95f7df.webp",
+        "w": 358,
+        "h": 320,
+        "sha256": "f562a76b6e445edb7e95f7df1a3d71aff662009d65906e5fc6364317f02d284a"
+      },
+      "large": {
+        "file": "774b830607161cadbf0acd22.webp",
+        "w": 672,
+        "h": 600,
+        "sha256": "774b830607161cadbf0acd225d02b14587a1c6b361efa37723bfb441be4766a8"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "672x600+76+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000306",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1698/index16975058_554_p1137724.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/169/58/ceGsXmV4cKLgw.jpg",
+      "reason": "战斧 C.H97M-E 魔音版 V20 同组面板正视图有 VGA、DVI、HDMI、四黑两蓝 USB、单网口和三个音频孔。",
+      "file": "51267d54e1f370913a378ce179d9d5058de3cbd620c15f67efdeaf83c27903c9.jpeg",
+      "original": "51267d54e1f370913a378ce179d9d5058de3cbd620c15f67efdeaf83c27903c9",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "54eab5734c95b89a0a3eaaa7678fdd0cd3f91083253267fd905898d394d9e187",
+      "thumb": {
+        "file": "219f068f395e7e3950f74813.webp",
+        "w": 360,
+        "h": 162,
+        "sha256": "219f068f395e7e3950f74813e607b109ba6518fd275560983a0dcdb1f1bcbb0e"
+      },
+      "large": {
+        "file": "7ba1ccc13b2413a84623c376.webp",
+        "w": 800,
+        "h": 360,
+        "sha256": "7ba1ccc13b2413a84623c3767f354b8b8f705af8c892c30e32f152e50adea729"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "800x360+0+188",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000311",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1265/index12641803_551_p368529.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/126/803/cetB9elJBv4tc.jpg",
+      "reason": "战斧 C.B85AK V21 图库的整板贴有 B85AK V21 标签，CF-P8-AX Series 2.1、四条红黑内存槽、一长三短 PCIe 和两条 PCI 均可见。",
+      "file": "b613b1bc8f941018344c71e95c40d19975156b6161bf8b677c21b073e352f252.jpeg",
+      "original": "b613b1bc8f941018344c71e95c40d19975156b6161bf8b677c21b073e352f252",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0b6672569a394ba40e3ab09d1d3d46d801b2eaffb874bc8f61a397bddcf611f2",
+      "thumb": {
+        "file": "e2b39be7b53dce2b3bc84172.webp",
+        "w": 326,
+        "h": 320,
+        "sha256": "e2b39be7b53dce2b3bc84172e8acb1ef29c8553576d1b7a27e0a48111d366843"
+      },
+      "large": {
+        "file": "9ad569397134c9bd4e694eb6.webp",
+        "w": 873,
+        "h": 858,
+        "sha256": "9ad569397134c9bd4e694eb63891b51d349e97b0f1af7681f6ea88d8051c6117"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "873x858+315+59",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000311",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1265/index12641805_551_p368529.shtml",
+      "evidence": "https://2d.zol-img.com.cn/product/126/805/ceIKAUQSqgug.jpg",
+      "reason": "战斧 C.B85AK V21 同组面板正视图有双 PS/2、DVI、VGA、HDMI、两蓝两黑 USB、单网口及三个音频孔，符合普通版。",
+      "file": "11c82c6bcbb7286ad1ed4b1e3d0d15aaf22d4bfca3c81048ea31e192df165c98.jpeg",
+      "original": "11c82c6bcbb7286ad1ed4b1e3d0d15aaf22d4bfca3c81048ea31e192df165c98",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "41e4f05ce6d1f89c1e840e3bf63c723afdf5058fad1495d212e4825797a4bfd0",
+      "thumb": {
+        "file": "b2b7fc6690072c53b8827dad.webp",
+        "w": 360,
+        "h": 162,
+        "sha256": "b2b7fc6690072c53b8827dad28705a60e8afeb92993b097864c879db5653f16e"
+      },
+      "large": {
+        "file": "2e047dced163712f6b44fec3.webp",
+        "w": 1194,
+        "h": 536,
+        "sha256": "2e047dced163712f6b44fec37aded4143ff84a619910df8ee037c071f7e37122"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1194x536+43+332",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000312",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276149_551_p401165.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/152/149/ceJkAaUKoxXy6.jpg",
+      "reason": "战斧 C.B85AK 魔音版 V21B 图库的整板可见战斧标识、CF-P8-AX 及 V21B 字样，四条黑灰内存槽、一长三短 PCIe 与两条 PCI 均吻合。",
+      "file": "e30e2a0edfdb18972900cf2d453b9336dfa2bad5fd3b64b49ad28384a278d879.jpeg",
+      "original": "e30e2a0edfdb18972900cf2d453b9336dfa2bad5fd3b64b49ad28384a278d879",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "d534f808f134d030b0cf34b377c78d3b0968d809dd1a556874c7f6186da97478",
+      "thumb": {
+        "file": "7082cb731d090ddd99bbfd46.webp",
+        "w": 360,
+        "h": 271,
+        "sha256": "7082cb731d090ddd99bbfd467de00c0d2b6cdf86e41672791c61675ad0cfcc3d"
+      },
+      "large": {
+        "file": "8656522d2182cfec476c1ec9.webp",
+        "w": 777,
+        "h": 585,
+        "sha256": "8656522d2182cfec476c1ec927cb3e90a56849f8c44bf5ade58af1f22acb435d"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "777x585+11+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000312",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276151_554_p401165.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/152/151/ceEj9vdNuxKw.jpg",
+      "reason": "战斧 C.B85AK 魔音版 V21B 图库正视图有单 PS/2、六个 USB、DVI、VGA、HDMI、单网口和三个音频孔，区别于四个 USB 的 V21。",
+      "file": "0cd41ba356a80765695378d4c39969c0ea9d632ca0912bf1750ae830a13782a0.jpeg",
+      "original": "0cd41ba356a80765695378d4c39969c0ea9d632ca0912bf1750ae830a13782a0",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "4972ea2a964dc67d44b2ed0cc72c0ed5e49d8c3b5afe220d716bbb2496c1e7e1",
+      "thumb": {
+        "file": "525daad57ea1c2abae654f8b.webp",
+        "w": 360,
+        "h": 174,
+        "sha256": "525daad57ea1c2abae654f8b4d94e29d97c6b560e159eabf0eb0939960e9c61c"
+      },
+      "large": {
+        "file": "738a5d9a9db1aafdf070ed48.webp",
+        "w": 712,
+        "h": 344,
+        "sha256": "738a5d9a9db1aafdf070ed488fd55fd4d90363ded2fbb8ce80f5b64d7a608cd1"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "712x344+44+204",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000315",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532468_551_p401171.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/155/468/ceQhybdMjV0Gk.jpg",
+      "reason": "战斧 C.B85K-HD 魔音版 V22 图库整板可见战斧标识和 CF-G8-HD V22 丝印，两条内存槽、一条长槽及一条短槽与规格吻合。",
+      "file": "f7d90e0c7c152fa50ceca6fa7c58230c45aaaf7d3716855c9bf7711f064c8760.jpeg",
+      "original": "f7d90e0c7c152fa50ceca6fa7c58230c45aaaf7d3716855c9bf7711f064c8760",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b3d5daec36f8f191e87f04ecb559f19305dc0e9abaa1d6abe86245ba9bae5fdf",
+      "thumb": {
+        "file": "c2de02ea4b7480d8bf11c1c1.webp",
+        "w": 310,
+        "h": 320,
+        "sha256": "c2de02ea4b7480d8bf11c1c16ca12ccb1bc4b38b34c06a8e7a6aed7ac0afd958"
+      },
+      "large": {
+        "file": "62366eb29414bb53536be7e3.webp",
+        "w": 745,
+        "h": 768,
+        "sha256": "62366eb29414bb53536be7e3e08a0b91a58f72256dfdd07ce4752bbb3a4c5b2f"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "745x768+187+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000315",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276167_554_p401171.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/152/167/ce1nHSBYVqH3I.jpg",
+      "reason": "战斧 C.B85K-HD 魔音版 V22 同组面板正视图可见双 PS/2、横排 VGA、DVI 和 HDMI、四个 USB、单网口及三个音频孔。",
+      "file": "86bd622e730bc7e36e23efb7c0b6dfcd4eb7b557d163c7f55301cc3185256378.jpeg",
+      "original": "86bd622e730bc7e36e23efb7c0b6dfcd4eb7b557d163c7f55301cc3185256378",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "767f052acbc8aaa001f6b8080dbf38ed32c82f3f990d10dcc3c69ccbd56b8bc2",
+      "thumb": {
+        "file": "f1a9914c365d1d85bd081418.webp",
+        "w": 360,
+        "h": 170,
+        "sha256": "f1a9914c365d1d85bd08141821637debc23949a1450f7cea2a987181fc727365"
+      },
+      "large": {
+        "file": "5ff797aa7dcb38857b0f5cab.webp",
+        "w": 761,
+        "h": 360,
+        "sha256": "5ff797aa7dcb38857b0f5cab389b59665311ec3a7164d10c6b926991a3c8e7a3"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "761x360+12+188",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000316",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1253/index12520994_551_p367445.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/125/994/cene9ExQ0MGGo.jpg",
+      "reason": "战斧 C.B85K-PH V21 图库整板可见战斧、CF-G8-MX Series 2.1 和 COM_LPT 丝印，两条内存槽、一长一短 PCIe 加一条 PCI 与 PH 版一致。",
+      "file": "1d3dedfcecb78e8484f0971c6d813c18baf766f5d65e624f3790832e46284392.jpeg",
+      "original": "1d3dedfcecb78e8484f0971c6d813c18baf766f5d65e624f3790832e46284392",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "fa425b8964c4fbf10a25b9896aa43594763d0db463b84896e739502acb9b69bf",
+      "thumb": {
+        "file": "6b996d90c159ffa63295aa0d.webp",
+        "w": 360,
+        "h": 282,
+        "sha256": "6b996d90c159ffa63295aa0d1cefe1ca22417683272e579fc86ed2e673a86187"
+      },
+      "large": {
+        "file": "a5d0faffbf2e25c2df14acab.webp",
+        "w": 993,
+        "h": 779,
+        "sha256": "a5d0faffbf2e25c2df14acabc489406e77264db4814fb0fe52b891dac469732b"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "993x779+195+90",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000316",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1253/index12521045_551_p367445.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/125/45/ce5r596vbAIo.jpg",
+      "reason": "战斧 C.B85K-PH V21 图库面板正视图的并口和串口与整板丝印一致，并有 VGA、HDMI、四个 USB、一个网口及三个音频孔。",
+      "file": "5da0640da1d43073f6b6ef7a54b15b85d14847ed385f6dd583269876de432dc7.jpeg",
+      "original": "5da0640da1d43073f6b6ef7a54b15b85d14847ed385f6dd583269876de432dc7",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b9971a356a58c6a9248335f253c24afa8f8b7585beba2f410b7767ad215808ce",
+      "thumb": {
+        "file": "af6d4285647bac3159043db4.webp",
+        "w": 360,
+        "h": 164,
+        "sha256": "af6d4285647bac3159043db4ffa4aa4f93ba735962db7ece36c53d6969054978"
+      },
+      "large": {
+        "file": "1690082b4d9247d5bfc1e987.webp",
+        "w": 865,
+        "h": 393,
+        "sha256": "1690082b4d9247d5bfc1e9877d137332cd5f5b4dbfd631f5d96f6f89417fa5e5"
+      },
+      "width": 1000,
+      "height": 750,
+      "crop": "865x393+68+267",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000317",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532651_551_p404870.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/155/651/ceumdynealBIc.jpg",
+      "reason": "战斧 C.B85M-G V20 图库的整板标签为战斧 C.B85M-G V20，另有 CF-G8-PRO V20 丝印、四条内存槽和一长两短 PCIe。",
+      "file": "4182ff6c0ff71c5a389a15ec44c67d45df1f092e8f9af4cf97f867fa9208ed62.jpeg",
+      "original": "4182ff6c0ff71c5a389a15ec44c67d45df1f092e8f9af4cf97f867fa9208ed62",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "98c77a7f9a034394326422b87424ed58d58e728370c1fef3a42c22d25395b19a",
+      "thumb": {
+        "file": "6102c67a6bd41aaa85b53ad6.webp",
+        "w": 354,
+        "h": 320,
+        "sha256": "6102c67a6bd41aaa85b53ad61bed5169b980f4e6f3f315370518ee454e85ef3f"
+      },
+      "large": {
+        "file": "bb875d844754f35be8f4b5f0.webp",
+        "w": 849,
+        "h": 768,
+        "sha256": "bb875d844754f35be8f4b5f0167b3d3982453ad74e0ea243ab91c904f1aa938b"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "849x768+107+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000317",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532752_554_p404870.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/155/752/ce6SUC4PQ4dg.jpg",
+      "reason": "战斧 C.B85M-G V20 图库的面板与同组 V20 整板接口布局一致，可见 VGA、DVI、HDMI、单网口、六个 USB 和三个音频孔。",
+      "file": "d4d60e59ffafdf53ae7aa6f78c0b4ada174ed4efcf2901370ee12e6dd17763ef.jpeg",
+      "original": "d4d60e59ffafdf53ae7aa6f78c0b4ada174ed4efcf2901370ee12e6dd17763ef",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "e50185d7771cf8ab2249a798d9e5e7ceb9988e6289095e37e85d348d7efae43e",
+      "thumb": {
+        "file": "f6837438099682a4c3d4b5cf.webp",
+        "w": 360,
+        "h": 192,
+        "sha256": "f6837438099682a4c3d4b5cf8326aec84d1c100d0cbd760c2ff2d2a1a38c2280"
+      },
+      "large": {
+        "file": "02362ab563492c0889164706.webp",
+        "w": 1024,
+        "h": 546,
+        "sha256": "02362ab563492c088916470629c9f99a57c5a6f1c1f90f489cd07329c6199daf"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "1024x546+0+130",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000318",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532576_551_p401173.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/155/576/ce21XA3Pdriq.jpg",
+      "reason": "战斧 C.B85M-G 魔音版 V21 图库整板标签明确写有 B85M-G 魔音版 V21，CF-G8-PRO V21 丝印、四条内存槽和一长两短 PCIe 清晰可见。",
+      "file": "37ee3a708d5cef1b095a87f83593f65cabcb522e6d7ec9326f778a5b7a764884.jpeg",
+      "original": "37ee3a708d5cef1b095a87f83593f65cabcb522e6d7ec9326f778a5b7a764884",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "408a4d020773bf70d4e88ea30a555346aeec74e59cc50131255c1bdd349cf87e",
+      "thumb": {
+        "file": "5587dc466057bf316f22aa4b.webp",
+        "w": 324,
+        "h": 320,
+        "sha256": "5587dc466057bf316f22aa4bc49e3b0099ca58477eb3dfc695bd47e4fd51754b"
+      },
+      "large": {
+        "file": "dd92fa1a0af56de6235a603a.webp",
+        "w": 777,
+        "h": 768,
+        "sha256": "dd92fa1a0af56de6235a603aee1972f5d2e9abd49ecbce924563d3744759db8a"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "777x768+155+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000318",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276178_554_p401173.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/152/178/ceDnxLvGcx3wU.jpg",
+      "reason": "战斧 C.B85M-G 魔音版 V21 图库面板正视图有单 PS/2、VGA、DVI、HDMI、四黑两蓝 USB、单网口及三个音频孔。",
+      "file": "7ef76101aea6c58fc7e7fa07872cb68b4a55478172e70cbf1d3b62a21c5e4b83.jpeg",
+      "original": "7ef76101aea6c58fc7e7fa07872cb68b4a55478172e70cbf1d3b62a21c5e4b83",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "2c58fff3df2f0eeeba23ae59271a11c864a7ac16dc0730acaddb43ff5401c9b8",
+      "thumb": {
+        "file": "86fe28f2c4ccf09391bac3a6.webp",
+        "w": 360,
+        "h": 170,
+        "sha256": "86fe28f2c4ccf09391bac3a61a2737a4ba95e2480974fc226cd2d4ba4a3f18ed"
+      },
+      "large": {
+        "file": "3459e16649debfe077ea1bec.webp",
+        "w": 712,
+        "h": 336,
+        "sha256": "3459e16649debfe077ea1bec69bef073f3a0caca49d9cb757585b24d9815f811"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "712x336+44+212",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000321",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1288/index12874711_551_p371148.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/128/711/ceovR84A7MXw.jpg",
+      "reason": "网驰 B85AK V21 图库整板带网驰标志和 B85AK V21 标签，四条红黑内存槽、一长三短 PCIe、两条 PCI 及串口均吻合。",
+      "file": "9727c3df6e25cb24e9ce76b66584067186a0e1f7bc9986cfd0e06e4b25d66ea3.jpeg",
+      "original": "9727c3df6e25cb24e9ce76b66584067186a0e1f7bc9986cfd0e06e4b25d66ea3",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "5b0f221d270eb21b114a4808c83393d3be13d41c50428baaec72700daab0397d",
+      "thumb": {
+        "file": "a17cc63d7c28c062864ad0ed.webp",
+        "w": 360,
+        "h": 271,
+        "sha256": "a17cc63d7c28c062864ad0ed0b23440fad5e2b3998c28236f7b4035d834ca54c"
+      },
+      "large": {
+        "file": "5ddaa06e090d9b3d2fa0c3c8.webp",
+        "w": 1225,
+        "h": 921,
+        "sha256": "5ddaa06e090d9b3d2fa0c3c8d7382c06755dcdd39c0e7f31e3f3ae3cba4e02b1"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1225x921+28+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000321",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1288/index12874717_554_p371148.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/128/717/ce0mQtoPTetsg.jpg",
+      "reason": "网驰 B85AK V21 同组面板正视图可见双 PS/2、DVI、VGA、九针串口、两蓝两黑 USB、单网口和三个音频孔，没有 HDMI。",
+      "file": "cacca284cc0d3192f5badcfe5c5e4c42374b0884ff5dd5976ecca3cb2ac5c1d9.jpeg",
+      "original": "cacca284cc0d3192f5badcfe5c5e4c42374b0884ff5dd5976ecca3cb2ac5c1d9",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b19883feab42b4da3cd5d994516fcc6e951b15a2ffd3de7d3b35ee1266d0184d",
+      "thumb": {
+        "file": "d62b51d6e1783629a291dbb8.webp",
+        "w": 360,
+        "h": 158,
+        "sha256": "d62b51d6e1783629a291dbb8c30f9344eac3e2149703fb44b16e8708b00a85ae"
+      },
+      "large": {
+        "file": "e7516b3794a1ce9511a88582.webp",
+        "w": 969,
+        "h": 424,
+        "sha256": "e7516b3794a1ce9511a88582694df7f5dbdd03800d8fc57bd2f8a2422a697371"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "969x424+27+252",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000322",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15275845_551_p401162.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/152/845/cenOX8OTxXAg.jpg",
+      "reason": "网驰 B85AK-PRO V21B 图库的整板有网驰标志及 B85AK PRO V21B 标签，四条黑色内存槽、一长三短 PCIe 和两条 PCI 与规格一致。",
+      "file": "7123f4bc00bd551bd6a432ad5db4eb3caae1e86cfbe79866ac6312b24f5dde99.jpeg",
+      "original": "7123f4bc00bd551bd6a432ad5db4eb3caae1e86cfbe79866ac6312b24f5dde99",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "0dc542acfa48b18016cc55d5f3bf5088500167b7fcdfde74eeff30eed0bfccfa",
+      "thumb": {
+        "file": "2233d532cb3723b72140099b.webp",
+        "w": 360,
+        "h": 271,
+        "sha256": "2233d532cb3723b72140099b2fa06ce08bd80f473e67fb070e4452675c20af99"
+      },
+      "large": {
+        "file": "f94ef72bb14112ca37b627d5.webp",
+        "w": 761,
+        "h": 572,
+        "sha256": "f94ef72bb14112ca37b627d5fe6c1ca66f0cc2bf26b392832d033519b09c3a89"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "761x572+27+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000322",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15275848_554_p401162.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/152/848/cend7IfyZ2DE.jpg",
+      "reason": "网驰 B85AK-PRO V21B 同组面板正视图有单 PS/2、六个 USB、DVI、VGA、串口、单网口和三个音频孔，区别于四个 USB 的普通版。",
+      "file": "9d5f6d75dd6d5349db902b4d5c34e34b0b3b651af6b8d260555cd6d44bf0ac15.jpeg",
+      "original": "9d5f6d75dd6d5349db902b4d5c34e34b0b3b651af6b8d260555cd6d44bf0ac15",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "cc4aa16f56d481ec6a47073c704a4cd1db2ef6e6ed202566db7a1f8a991dd95e",
+      "thumb": {
+        "file": "f3f2a8870b3b684dc3a40a2e.webp",
+        "w": 360,
+        "h": 167,
+        "sha256": "f3f2a8870b3b684dc3a40a2e1b8c053cc2defc6f127868b00c3fef5278db54a5"
+      },
+      "large": {
+        "file": "b0f2d2df61434485d5ac08e1.webp",
+        "w": 776,
+        "h": 360,
+        "sha256": "b0f2d2df61434485d5ac08e18f0985c18a56ea2615f26b7f17f4c26b4c504c98"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "776x360+12+188",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000326",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276181_551_p401175.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/152/181/ceD3k67zM5wlQ.jpg",
+      "reason": "网驰 B85M-D PRO V21 图库正面图的型号贴纸和 CF-G8-PD V21 丝印清晰，双内存槽、1 长 1 短 PCIe 和 2 条 PCI 均吻合。",
+      "file": "6d77d1434a28546f18859c7ff25039bd0f5ae71eb1d2b38b1bdf9936a77fdfb8.jpeg",
+      "original": "6d77d1434a28546f18859c7ff25039bd0f5ae71eb1d2b38b1bdf9936a77fdfb8",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b099d02648efddf9af64f722fae0b0a328257b49d68b9c8250172ba8650f45ef",
+      "thumb": {
+        "file": "9288aa28091890ef23c49649.webp",
+        "w": 360,
+        "h": 277,
+        "sha256": "9288aa28091890ef23c49649fd0de103ab9611e4f11e8a5642fafd5a1c69d27c"
+      },
+      "large": {
+        "file": "bf7c45d3a5d4b3e5dba2fc3b.webp",
+        "w": 776,
+        "h": 597,
+        "sha256": "bf7c45d3a5d4b3e5dba2fc3bdc4b32daa028f316d890d7f6246caeb868e7d114"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "776x597+12+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000326",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276182_554_p401175.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/152/182/ceDB4enahFVu2.jpg",
+      "reason": "与贴有网驰 B85M-D PRO V21 标签的整板同组，正视可见双 PS/2、DVI 叠 VGA、6 个 USB、单网口和 3 个音频孔。",
+      "file": "4eedcac685eb455702ede280771b218f3ee43400a9481db9a940ef6453b79543.jpeg",
+      "original": "4eedcac685eb455702ede280771b218f3ee43400a9481db9a940ef6453b79543",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "a48675bac84e522b942f1dfa88efb8116069ffea43b4f98fef50772b50dfd348",
+      "thumb": {
+        "file": "72b4c62fb8523ddaf63c13e4.webp",
+        "w": 360,
+        "h": 168,
+        "sha256": "72b4c62fb8523ddaf63c13e4e0460cca93dfe0e96ec6c051f3821a44d5d18822"
+      },
+      "large": {
+        "file": "7af3182f8bf915ea34c85f29.webp",
+        "w": 736,
+        "h": 344,
+        "sha256": "7af3182f8bf915ea34c85f2932464f8dfe12f7ccb3877d50f74c1e3eaa083e9e"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "736x344+28+204",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000328",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276159_551_p401168.shtml",
+      "evidence": "https://2d.zol-img.com.cn/product/152/159/cercI2ulIXJes.jpg",
+      "reason": "网驰 B85M-G PRO V21 图库与板上型号标签、CF-G8-PRO V21 丝印相符，整板可见 4 条内存槽及 1 长 2 短 PCIe。",
+      "file": "557b62438b6791a5404463b3702f3dc435019921e961bdc709e9189be1236d5f.jpeg",
+      "original": "557b62438b6791a5404463b3702f3dc435019921e961bdc709e9189be1236d5f",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "b60e6ecb48a38667d222cffd2dc73ed4c8bdbea8bed4b867885841e8438b0b5b",
+      "thumb": {
+        "file": "75611028902afba66efccd28.webp",
+        "w": 360,
+        "h": 313,
+        "sha256": "75611028902afba66efccd283b98db5fa2563641240167ebb8d8a60086f91e89"
+      },
+      "large": {
+        "file": "e5b2a3669173dabed254bbe7.webp",
+        "w": 672,
+        "h": 585,
+        "sha256": "e5b2a3669173dabed254bbe7cbdb06b37d1b9e7f33eaad36b65e6d97024f1eef"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "672x585+76+11",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000328",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1528/index15276160_554_p401168.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/152/160/cexwoXA4XDTc.jpg",
+      "reason": "网驰 B85M-G PRO V21 同组正视图可见 VGA 叠 DVI、串口、6 个 USB、单网口和 3 个音频孔，与整板接口位置一致。",
+      "file": "f6468c3a5a033b46b814b5892dfaa99324cddda2c94cbe6f187b7c658c0c3837.jpeg",
+      "original": "f6468c3a5a033b46b814b5892dfaa99324cddda2c94cbe6f187b7c658c0c3837",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "6b94b3aa4e7bab7017c5e8962fac823d01e27a00cae895ed7b600c643f3fec6f",
+      "thumb": {
+        "file": "653abf9551d922750962b036.webp",
+        "w": 360,
+        "h": 178,
+        "sha256": "653abf9551d922750962b036f4a328e5eda0ad35435b753cf423974279fc3530"
+      },
+      "large": {
+        "file": "4f36c8bc06b80f687aa0fb80.webp",
+        "w": 712,
+        "h": 352,
+        "sha256": "4f36c8bc06b80f687aa0fb8003e42b582b4c1addb3b62c5d466958ab44d01aff"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "712x352+44+196",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000329",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1972/index19713200_15640_p1266019.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/197/200/ceuoPXJVFbaK.jpg",
+      "reason": "C.H81-DS 全固态版 V20 图库整板丝印 CF-H81-DS V20，2 条内存槽、1 长 1 短 PCIe 及 VGA、HDMI 布局吻合。",
+      "file": "a6cb125cdec0136e16798a9651c079ae23df6db8bddb02a946dd7f080bd79826.jpeg",
+      "original": "a6cb125cdec0136e16798a9651c079ae23df6db8bddb02a946dd7f080bd79826",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "ab207195baacf7daf82d4e08e091715ec3d21381de6050833368e4c0dca5efb3",
+      "thumb": {
+        "file": "e69932391aba047c6b7c6b38.webp",
+        "w": 360,
+        "h": 301,
+        "sha256": "e69932391aba047c6b7c6b38f22dd815555d6c738302d166f8cfa079ea6d7b27"
+      },
+      "large": {
+        "file": "1a9824a27264e70f74c8639b.webp",
+        "w": 816,
+        "h": 682,
+        "sha256": "1a9824a27264e70f74c8639bd46af2d24c8142bf08b82886aa6e1f702e553e56"
+      },
+      "width": 1067,
+      "height": 800,
+      "crop": "816x682+156+43",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000329",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1972/index19713203_15640_p1266019.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/197/203/cee4IFAoOg2DY.jpg",
+      "reason": "与 CF-H81-DS V20 整板同属 C.H81-DS 全固态版图库，面板正视可见 HDMI、VGA、4 个黑色 USB、单网口及 3 个音频孔。",
+      "file": "7e5357afd856d75e8ea958f673c165233039262a9d089ddb8af9defe7dc7e2af.jpeg",
+      "original": "7e5357afd856d75e8ea958f673c165233039262a9d089ddb8af9defe7dc7e2af",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "14545c562ea19636e880974e460e933b464576a5b528fc055ba1c82861a9163e",
+      "thumb": {
+        "file": "b7ab4683701cbd2b1206ce1b.webp",
+        "w": 360,
+        "h": 170,
+        "sha256": "b7ab4683701cbd2b1206ce1bb1bca1fecd37bf5bd3db598de07dd03b5a85130d"
+      },
+      "large": {
+        "file": "cd89790dd098f0fc50f27706.webp",
+        "w": 832,
+        "h": 392,
+        "sha256": "cd89790dd098f0fc50f27706946e7b16c95f3b5f3db124e900e8ac87c209afab"
+      },
+      "width": 1067,
+      "height": 800,
+      "crop": "832x392+140+316",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000332",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1373/index13725104_551_p384870.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/137/104/ce4yEFwYU3TE.jpg",
+      "reason": "C.H81K-HD 全固态版 V21 图库的 CF-G8-HD Series 2.1 整板与官网缩略图相符，可见红黑双内存槽、全固态电容和 VGA、DVI、HDMI。",
+      "file": "f6961bb7bb33233c5d6abbcce863eb1323e9c7186b718abde1d8a28ca8654d80.jpeg",
+      "original": "f6961bb7bb33233c5d6abbcce863eb1323e9c7186b718abde1d8a28ca8654d80",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "ba7af5b02d85368592c8553bcfa988a82e76f3a6e0bb608220f388f4d99a9086",
+      "thumb": {
+        "file": "33c00bede613ba4a3b076665.webp",
+        "w": 346,
+        "h": 320,
+        "sha256": "33c00bede613ba4a3b0766651ca1775e0ac76b9c622eb1a4f23f802688b62a7f"
+      },
+      "large": {
+        "file": "00d66b84de66793ad27d9364.webp",
+        "w": 812,
+        "h": 750,
+        "sha256": "00d66b84de66793ad27d9364bcedff69a6c5bfb7ffb78b1521f15ca3a2bfd2c6"
+      },
+      "width": 1000,
+      "height": 750,
+      "crop": "812x750+96+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000334",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1307/index13068192_551_p374579.shtml",
+      "evidence": "https://2a.zol-img.com.cn/product/130/192/ceVxvo3olkHU.jpg",
+      "reason": "C.H81M-HD V21 图库与板上型号标签相符，CF-G8-HD Series 2.1 整板有红黑双内存槽、红色长槽及 VGA、DVI、HDMI。",
+      "file": "7b7e8e643717d8ad18c2192ab7a8fe027f143a963d728a54c7defe7b28562c00.jpeg",
+      "original": "7b7e8e643717d8ad18c2192ab7a8fe027f143a963d728a54c7defe7b28562c00",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "8ded7bac9d884ae585d94251521809f62ce0479bf4c8027d467f05f44274e7b7",
+      "thumb": {
+        "file": "749caf10215ca65dc562cbf6.webp",
+        "w": 347,
+        "h": 320,
+        "sha256": "749caf10215ca65dc562cbf613e1a7a239582302632d2754e8442bc9e709fce4"
+      },
+      "large": {
+        "file": "b7c3f19fba6a285417ad3dd7.webp",
+        "w": 813,
+        "h": 750,
+        "sha256": "b7c3f19fba6a285417ad3dd74e1af479bb1352435b93048f7a459c96a7b3e907"
+      },
+      "width": 1000,
+      "height": 750,
+      "crop": "813x750+95+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000334",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1307/index13068194_554_p374579.shtml",
+      "evidence": "https://2c.zol-img.com.cn/product/130/194/ceUDSjYTCAyQg.jpg",
+      "reason": "与贴有 C.H81M-HD V21 标签的整板同组，面板正视图依次可见双 PS/2、VGA、DVI、HDMI、4 个黑色 USB、单网口和三孔音频。",
+      "file": "0f7773c031588ba701558b08598a1c1fad754616e2317a32478a6ebb7c950fdc.jpeg",
+      "original": "0f7773c031588ba701558b08598a1c1fad754616e2317a32478a6ebb7c950fdc",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "a0b48f31ea668516fc8b7ddffa5fa6a0b38f245876927b1e955d7347e73dffde",
+      "thumb": {
+        "file": "c0709662ab2157981aff0527.webp",
+        "w": 360,
+        "h": 243,
+        "sha256": "c0709662ab2157981aff05272ac725cc8b1a227c670d2705d79592765ba70cfa"
+      },
+      "large": {
+        "file": "a17a1d37ba056be91641d88b.webp",
+        "w": 800,
+        "h": 541,
+        "sha256": "a17a1d37ba056be91641d88bf8b1122bc12506949581b344c25b5302f1cf8717"
+      },
+      "width": 800,
+      "height": 600,
+      "crop": "800x541+0+35",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000337",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20240608014155id_/https://www.colorful.cn/home/Product?id=140&mid=84",
+      "evidence": "https://web.archive.org/web/20240608014200id_/https://www.colorful.cn/Resource/2014/01/201401161551167776.JPG",
+      "reason": "七彩虹 C.H81T V20 存档页直接列出此图，接口正视可见双 PS/2、HDMI、VGA、4 个黑色 USB、独立网口和三孔音频。",
+      "file": "77b9ed2165acce344231be5998859302529d83402acb896c8778cb12f8efa82f.jpeg",
+      "original": "77b9ed2165acce344231be5998859302529d83402acb896c8778cb12f8efa82f",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "e2a2cba0e8c300ce6ab9515d9ec60105d4187fbec18b45e3165c5277c400cf71",
+      "thumb": {
+        "file": "5944b6c605f6bab1e5d808fe.webp",
+        "w": 360,
+        "h": 244,
+        "sha256": "5944b6c605f6bab1e5d808fefb4a1b6d67b007d53de2cc506f14e9207f9367e9"
+      },
+      "large": {
+        "file": "c446adaa12db1023de03c6a9.webp",
+        "w": 800,
+        "h": 542,
+        "sha256": "c446adaa12db1023de03c6a993a8ea554f995c3b73f88e5c4bd3d0a6b2336680"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x542+0+137",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000338",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1222/index12210007_0_p362582.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/122/7/ceqIk6TECwFQ.jpg",
+      "reason": "战斧 C.H81K V20 图库正面可辨战斧、CF-P8-MX Series 2.0 字样，红黑散热片、双内存槽和扩展槽位置与官网存档斜视图一致。",
+      "file": "b733c7c4b893f3422f9d102e8b45dd5f676fe9513e2b2fef74ab4ffdcb737f65.jpeg",
+      "original": "b733c7c4b893f3422f9d102e8b45dd5f676fe9513e2b2fef74ab4ffdcb737f65",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "2177ace5b655e0dfcba38a0c31be95eb3f586a89fd50898f20bd292f942d6dc0",
+      "thumb": {
+        "file": "97bc0db84b70ab7dc440a281.webp",
+        "w": 360,
+        "h": 309,
+        "sha256": "97bc0db84b70ab7dc440a28183ed5028295fda7b617cad7102342688be5b7340"
+      },
+      "large": {
+        "file": "57b2974a888e90fd95edab53.webp",
+        "w": 1072,
+        "h": 921,
+        "sha256": "57b2974a888e90fd95edab5357267fa2b79a8bcfce14b8ca55fe471448d9d5bd"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1072x921+116+12",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000338",
+      "role": "rear_io",
+      "ref": "https://web.archive.org/web/20240608014152id_/https://www.colorful.cn/home/Product?id=135&mid=84",
+      "evidence": "https://web.archive.org/web/20240608014159id_/https://www.colorful.cn/Resource/2013/09/201309271451047830.JPG",
+      "reason": "战斧 C.H81K V20 官网存档同组 CF-P8-MX 板图与此面板对应，正视可见 DVI、VGA、HDMI、4 个黑色 USB、单网口和三孔音频。",
+      "file": "046bd16f7a2d82f2e82a5c45794be36564092da5fa723c084946e6734fa19a73.jpeg",
+      "original": "046bd16f7a2d82f2e82a5c45794be36564092da5fa723c084946e6734fa19a73",
+      "caption": "图片取自网页存档中的厂商官网。",
+      "rgba": "9f7ad045b13e977a3dc35ecfc3d0a98767e2bc675aa32573b53c4e5de5a0b6d1",
+      "thumb": {
+        "file": "d7dd7b164676efc2a79e5ce1.webp",
+        "w": 360,
+        "h": 256,
+        "sha256": "d7dd7b164676efc2a79e5ce151b28dbc6c90fd38afaa00ca813ec7bfa2273bd7"
+      },
+      "large": {
+        "file": "df96f8bf6981f7b9eb761387.webp",
+        "w": 800,
+        "h": 569,
+        "sha256": "df96f8bf6981f7b9eb761387a77c62d4e74a423ff0b9bacc89e4561a8eab8a3c"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x569+0+144",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000340",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1265/index12641851_551_p368530.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/126/851/ceGa7FLlqAQlg.jpg",
+      "reason": "战斧 C.H81K-PH V21 图库与型号贴纸相符，CF-G8-MX Series 2.1 整板有战斧标识、红黑双内存槽和醒目的紫色并口，与官网小图相符。",
+      "file": "0710599db85aa0505f445f86cbaef4d4aa969714bdb5f01bcf57d1d5b59ab034.jpeg",
+      "original": "0710599db85aa0505f445f86cbaef4d4aa969714bdb5f01bcf57d1d5b59ab034",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "8bc625f262654944e2564c1df44f2b61d890e285c4301d20ff93771441cfa8ce",
+      "thumb": {
+        "file": "c32b9350903bb4ba73cd936f.webp",
+        "w": 360,
+        "h": 292,
+        "sha256": "c32b9350903bb4ba73cd936f36083a672c28b02beca9d77227524bd9459550e9"
+      },
+      "large": {
+        "file": "7629b508bd2610a26145ad11.webp",
+        "w": 1017,
+        "h": 825,
+        "sha256": "7629b508bd2610a26145ad110a4f7659ac34c922a2d7636cb18a51f9b5a474e3"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1017x825+171+59",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000340",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1265/index12641854_551_p368530.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/126/854/ceEwG1rrC6e86.jpg",
+      "reason": "战斧 C.H81K-PH V21 同组面板的紫色并口及串口与整板吻合，可见 VGA、HDMI、4 个 USB、单网口及三孔音频。",
+      "file": "f9346add0b3af3e6ce94faa742cac9485234ab8b4d8f4c974588ea4f00d4b450.jpeg",
+      "original": "f9346add0b3af3e6ce94faa742cac9485234ab8b4d8f4c974588ea4f00d4b450",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "7eb169aed6147020229f0c537683b46bd901dd551252b0f73c1b04f5ee0d3cc9",
+      "thumb": {
+        "file": "443762344cdd122d69ffadf6.webp",
+        "w": 360,
+        "h": 164,
+        "sha256": "443762344cdd122d69ffadf67448c26ab1acb1c7505bdd3f359cb8df2394e570"
+      },
+      "large": {
+        "file": "86e96c3abe0c90b32cd31f5b.webp",
+        "w": 1209,
+        "h": 552,
+        "sha256": "86e96c3abe0c90b32cd31f5b65222c645492bbce55f558b2df5ae45e766470b4"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1209x552+28+316",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000341",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532673_551_p404873.shtml",
+      "evidence": "https://2f.zol-img.com.cn/product/155/673/cePDlXbZqYkw.jpg",
+      "reason": "战斧 C.H81M-P V20 标签与图库标题吻合，CF-G8-PD V20 整板可见战斧标识、双内存槽和一长一短 PCIe 及两条 PCI。",
+      "file": "742e0169947fcfa155253d2194e8c016b47b0cf2796be83b8019ba88ef4c572e.jpeg",
+      "original": "742e0169947fcfa155253d2194e8c016b47b0cf2796be83b8019ba88ef4c572e",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "206dc15dc402ff02c9e58274d1083f89e1137564966a9c38f09db133d6c97216",
+      "thumb": {
+        "file": "a6e395c15baf68732bf4cdc4.webp",
+        "w": 360,
+        "h": 275,
+        "sha256": "a6e395c15baf68732bf4cdc4a1ee3b2c88deded41ccf3830a3f6aa32d41ea265"
+      },
+      "large": {
+        "file": "3ca7650c896fd79f9147c1f0.webp",
+        "w": 1000,
+        "h": 764,
+        "sha256": "3ca7650c896fd79f9147c1f04e8db1ec057bbdd65ebf3dfcec3f37ec8e8c079b"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "1000x764+12+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000341",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1554/index15532753_554_p404873.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/155/753/ceSKeJebqq9H2.jpg",
+      "reason": "战斧 C.H81M-P V20 同组独立正视图可见双 PS/2、DVI 叠 VGA、6 个黑色 USB、单网口和三孔音频，与整板布局相符。",
+      "file": "b81211d58938437e1c8b1f859284b1e1805f584594380bff3af9775b7eff210c.jpeg",
+      "original": "b81211d58938437e1c8b1f859284b1e1805f584594380bff3af9775b7eff210c",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "74fa50fe4ea6842d4c3343ddbdf27a19eaf9ec469e02c944cd5adc1ec3372238",
+      "thumb": {
+        "file": "2e533ca5c39bad7c78f23971.webp",
+        "w": 360,
+        "h": 158,
+        "sha256": "2e533ca5c39bad7c78f2397170859a1fd0a4b28de46628356b9e89373392736b"
+      },
+      "large": {
+        "file": "33922b29672ce31906d900a9.webp",
+        "w": 1024,
+        "h": 448,
+        "sha256": "33922b29672ce31906d900a9e1ef6a0b8c12405777ed7f94abeae281daae205f"
+      },
+      "width": 1024,
+      "height": 768,
+      "crop": "1024x448+0+228",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000342",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1734/index17335857_551_p1145204.shtml",
+      "evidence": "https://2d.zol-img.com.cn/product/173/857/ceJycebh7EY82.jpg",
+      "reason": "型号贴纸明确为虹军 C.H81M-K 纪念版 V25A，与图库和 CF-G8-MX V25A 丝印一致，整板可见双黑色内存槽、VGA 和 DVI。",
+      "file": "eb0711a86123f10bc717b6ede14dfe00ef55f973d90c1ef7e9c38e00da7851ef.jpeg",
+      "original": "eb0711a86123f10bc717b6ede14dfe00ef55f973d90c1ef7e9c38e00da7851ef",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "226fc79aea249495a02ddc7d770e593857ea2306dc757e9f701478838413981d",
+      "thumb": {
+        "file": "22d0efcf73704a6a1ca8a02e.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "22d0efcf73704a6a1ca8a02e79bdfbd93b7b6ba05ae54144bd3847ae5816e3f4"
+      },
+      "large": {
+        "file": "f0b56323123b30da1ba9b1be.webp",
+        "w": 1081,
+        "h": 906,
+        "sha256": "f0b56323123b30da1ba9b1be45357d966c8bcc46a1f7b81e8c5451c6fe3b1d24"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1081x906+107+27",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000343",
+      "role": "board",
+      "ref": "https://detail.zol.com.cn/picture_index_1382/index13813168_0_p382465.shtml",
+      "evidence": "https://2e.zol-img.com.cn/product/138/168/cehRZAerybf32.jpg",
+      "reason": "iGame Z97 烈焰战神X 图库正面图丝印 iGame-Z97-X，红黑散热片、4 条内存槽、3 条长槽和板载诊断数码管均与官网小图相符。",
+      "file": "ab2bff2df6b371e1b856f436f1b7dbe0e88d535c9cf6de15f0265b1afe002be3.jpeg",
+      "original": "ab2bff2df6b371e1b856f436f1b7dbe0e88d535c9cf6de15f0265b1afe002be3",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "a283b742be6ac254ecc9440f95567d6e18ed65bf2d03c21feb741b9fc22777c9",
+      "thumb": {
+        "file": "8a94c6f945176b49f6506838.webp",
+        "w": 360,
+        "h": 302,
+        "sha256": "8a94c6f945176b49f65068383ff205bb07c2c31cfc2ad04210e6b54e97300bc0"
+      },
+      "large": {
+        "file": "63cb7e785a2ed6e3377a8242.webp",
+        "w": 1081,
+        "h": 906,
+        "sha256": "63cb7e785a2ed6e3377a8242ed42284af3a0e24fa684e020a6c470cd3c5e6641"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1081x906+107+27",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000343",
+      "role": "rear_io",
+      "ref": "https://detail.zol.com.cn/picture_index_1382/index13813201_0_p382465.shtml",
+      "evidence": "https://2b.zol-img.com.cn/product/138/201/cemFmR4pEH1s.jpg",
+      "reason": "iGame Z97 烈焰战神X 专属图库接口正视图可见 DP、HDMI、VGA、DVI、8 个 USB、红色网口、5 个音频孔及光纤口。",
+      "file": "c5ee18306b04729d6026cd3c016c3d20f9183c738855f8d4c1ca8ecd9ca9f48f.jpeg",
+      "original": "c5ee18306b04729d6026cd3c016c3d20f9183c738855f8d4c1ca8ecd9ca9f48f",
+      "caption": "图片转自中关村在线，带该站水印。",
+      "rgba": "16f8a61b7d41ed8a49df393f4eb2676214b4cd51da47cc29c1b208ece03d139c",
+      "thumb": {
+        "file": "0a5d88aab079a38f8350de30.webp",
+        "w": 360,
+        "h": 162,
+        "sha256": "0a5d88aab079a38f8350de3048a6bf72e01623568db78749ab21292048e1519e"
+      },
+      "large": {
+        "file": "381dbe58be4a102e4c76f345.webp",
+        "w": 1260,
+        "h": 568,
+        "sha256": "381dbe58be4a102e4c76f345d3fe0ffaf24209ed95af06e703e5cab555dc4f60"
+      },
+      "width": 1280,
+      "height": 960,
+      "crop": "1260x568+20+300",
       "rotate": 0
     },
     {
@@ -30208,52 +31369,12 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000302",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000302",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000303",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000303",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000304",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000304",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000305",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
       "target": "lga1150-000305",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000306",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000306",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -30298,26 +31419,6 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000311",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000311",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000312",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000312",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000313",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
@@ -30338,46 +31439,6 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000315",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000315",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000316",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000316",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000317",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000317",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000318",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000318",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000319",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
@@ -30394,26 +31455,6 @@
     },
     {
       "target": "lga1150-000320",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000321",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000321",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000322",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000322",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -30448,42 +31489,12 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000326",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000326",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000327",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
       "target": "lga1150-000327",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000328",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000328",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000329",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000329",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -30509,11 +31520,6 @@
     },
     {
       "target": "lga1150-000332",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000332",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -30524,16 +31530,6 @@
     },
     {
       "target": "lga1150-000333",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000334",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000334",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -30563,21 +31559,6 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000337",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000338",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000338",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000339",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
@@ -30588,42 +31569,7 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000340",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000340",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000341",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000341",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000342",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000342",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000343",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000343",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },

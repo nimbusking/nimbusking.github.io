@@ -147,7 +147,7 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 100 W。",
       "rear_usb_total": "另有 PS/2 键鼠接口。",
-      "pcie_layout": "官网规格只列出显卡插槽，其他槽位未说明。"
+      "pcie_layout": "官网规格只列出显卡插槽，其他槽位见图片。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=304",
