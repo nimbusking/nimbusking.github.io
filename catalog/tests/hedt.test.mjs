@@ -99,3 +99,9 @@ test('每张大图都已上传并从公开地址核对', () => {
   const done = JSON.parse(fs.readFileSync('hedt/uploaded.json', 'utf8'))
   for (const i of JSON.parse(fs.readFileSync('hedt/media.json', 'utf8'))) assert(done[i.large.sha256], i.id)
 })
+test('用到网页存档的主板都有标注，其他主板没有', () => {
+  for (const { boards } of Object.values(pages)) for (const b of boards) {
+    assert.equal(!!b.archived, b.sources.some((u) => new URL(u).hostname === 'web.archive.org'), b.id)
+    assert(Object.values(b.links).every((l) => !l.url.includes('web.archive.org')), b.id)
+  }
+})

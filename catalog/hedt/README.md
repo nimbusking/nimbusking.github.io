@@ -5,22 +5,25 @@ X99、X299、线程撕裂者、至强 W 四个查询页，数据和程序独立�
 ## 数据规则
 
 - 参数和图片只用厂商官网与手册。官网查不到本型号规格的不收录，不用第三方资料代替。
+- 官网已撤下的页面可用互联网档案馆保存的原页补参数，不用其中的图片。用到存档的型号带 `archived`，详情和对比表头注明可能不准。
 - 官方没写的项目留空，页面显示“未确认”。处理器只写“支持 LGA2011-3”之类时，具体系列也记为未确认。
 - 国产 X99 主板的芯片组按厂商原文显示，筛选时归入 X99、C612、8 系列、5 系列和未写明五组。
 - SATA 数量只计 SATA 3.0，SATA Express 占用的接口计入。只有 SATA 2.0 的主板单独注明。
 - 随附的扩展卡不计入板载网口、M.2 和 USB 数量，写在批注里。
 
-2026-12-27 整理：清单 291 款，收录 253 款。有主板图和接口图的 167 款，只有其中一种的 37 款，没有图片的 49 款。没有图片的多为技嘉，官网相册拒绝程序访问。
+2026-12-28 整理：清单 291 款，收录 276 款。有主板图和接口图的 198 款，只有其中一种的 6 款，没有图片的 72 款。没有图片的多为技嘉和 EVGA。
+
+2026-12-28 补录 23 款，其中 13 款的部分参数取自网页存档。EVGA 9 款和技嘉 GA-X99-Ultra Gaming 用的是官网仍可下载的手册。原始资料在 `.work/old/hedt/`，导入时一并读取。
 
 核心参数由另一轮独立读取厂商原文后比对，不一致的回到原文裁定。最后补回的 5 款技嘉主板没有做这轮比对，由验收时单独核对。
 
 ## 没有收录的型号
 
-- 官网和手册站都没找到本型号规格（17 款）：永擎 TRX40D8-2N2T、技嘉 X299 AORUS Gaming 3 Pro、技嘉 X299 AORUS Gaming 7 Pro、华擎 Fatal1ty X99 Killer、华擎 Fatal1ty X99 Killer/3.1、华硕 RAMPAGE V EXTREME/U3.1、华硕 X99-A/USB 3.1、华硕 X99-DELUXE/U3.1、华硕 X99-E WS/USB 3.1、华硕 X99-M WS/SE、华硕 X99-PRO/USB 3.1、华硕 X99-WS/IPMI、技嘉 GA-X99-Gaming 7 WIFI、技嘉 GA-X99-UD3P、技嘉 GA-X99-Ultra Gaming、技嘉 MW54-HP0、技嘉 MW94-RP0
+- 官网打不开、存档里也没有可用页面（2 款）：华擎 Fatal1ty X99 Killer、华擎 Fatal1ty X99 Killer/3.1
+- 无法确认型号是否存在（1 款）：华硕 X99-M WS/SE
 - 官网没有该颜色版的规格（2 款）：七彩虹 iGame X299 Vulcan X Black、七彩虹 iGame X299 Vulcan X White
-- 官网页面跳回首页，取不到资料（9 款）：EVGA X299 DARK、EVGA X299 FTW K、EVGA X299 Micro、EVGA X299 Micro ATX 2、EVGA X99 Classified、EVGA X99 FTW、EVGA X99 FTW K、EVGA X99 Micro、EVGA X99 Micro 2
 - 双路主板，不在范围内（2 款）：精粤 X99-9D3、精粤 X99-9D4
-- 官网没写芯片组或基本规格（8 款）：精粤 X99 GAMING9、精粤 X99M-H D3、精粤 X99M-H D4、精粤 X99M-PLUS D3、精粤 X99M-PLUS D4、精粤 X99M-PLUS-V2、精粤 X99M PRO D3、精粤 X99M PRO D4
+- 官网和存档都没写芯片组（8 款）：精粤 X99 GAMING9、精粤 X99M-H D3、精粤 X99M-H D4、精粤 X99M-PLUS D3、精粤 X99M-PLUS D4、精粤 X99M-PLUS-V2、精粤 X99M PRO D3、精粤 X99M PRO D4
 
 ## 更新步骤
 

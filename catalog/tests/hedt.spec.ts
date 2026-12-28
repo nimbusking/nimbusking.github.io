@@ -71,3 +71,11 @@ test('首页分区能进入 HEDT，数量一致', async ({ page }) => {
     await expect(page.locator('[data-count]')).toContainText('共 ' + n + ' 款')
   }
 })
+test('用到网页存档的主板在详情表头注明可能不准', async ({ page }) => {
+  const note = page.locator('.mb-specs thead').getByText(/网页存档里的官网旧页面，可能不准/)
+  await open(page, '/hedt/x99/?v=1&view=detail&id=x99-000139')
+  await expect(note).toBeVisible()
+  await open(page, '/hedt/x99/?v=1&view=detail&id=x99-000133')
+  await expect(page.locator('.mb-specs thead')).toBeVisible()
+  await expect(note).toHaveCount(0)
+})

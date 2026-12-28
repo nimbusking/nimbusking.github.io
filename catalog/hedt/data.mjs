@@ -64,7 +64,7 @@ export function pageData(slug) {
       normalized, issues: {},
       notes: Object.fromEntries(Object.entries(b.notes).map(([k, text]) => [k, [{ text, cell: '规格' }]])),
       links: Object.fromEntries(Object.entries(b.links).map(([k, url]) => [k, { url, source: 'vendor' }])),
-      sources: b.sources,
+      sources: b.sources, ...(b.archived && { archived: true }),
       ...(pics && { media: Object.fromEntries(['board', 'rear_io'].filter((r) => pics[r]).map((r) => [r, {
         alt: brands[b.brand] + ' ' + b.model + ' ' + name[r], ...(pics[r].caption && { caption: pics[r].caption }),
         thumb: { file: pics[r].thumb.file, w: pics[r].thumb.w, h: pics[r].thumb.h },

@@ -14,6 +14,7 @@ export type Board = {
   notes: Record<string, { text: string; cell: string }[]>
   links: Record<string, { url: string; source: string }>
   sources: string[]
+  archived?: boolean
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean }>
   runs?: Record<string, { text: string; strike: boolean }[]>

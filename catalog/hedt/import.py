@@ -34,8 +34,9 @@ rulings = {}
 for rule in rows(WORK / 'rulings.jsonl'):
     rulings.setdefault(rule['key'], []).append(rule)
 pages, skip = {}, {r['key'] for r in rows(WORK / 'rejected.jsonl')}
-for line in sorted((WORK / 'lines').iterdir()):
-    urls = {e['eid']: from_url(e['url']) for e in rows(line / 'evidence.jsonl') if e.get('kind') != 'image'}
+# 第二批在 old/hedt，用了网页存档里的官网旧页面。
+for line in [*sorted((WORK / 'lines').iterdir()), *sorted((WORK.parent / 'old/hedt/lines').glob('*'))]:
+    urls = {e['eid']: re.sub(r'(/web/\d+)id_/', r'\1/', from_url(e['url'])) for e in rows(line / 'evidence.jsonl') if e.get('kind') != 'image'}
     for r in rows(line / 'records.jsonl'):
         if r['key'] in skip:
             continue
@@ -55,6 +56,7 @@ for line in sorted((WORK / 'lines').iterdir()):
             'chipset': chipset(r['core']['chipset'])[1],
             'values': {k: v[k].strip() for k in ORDER if k in v and k not in LINKS},
             'links': links, 'sources': sources,
+            **({'archived': True} if any('//web.archive.org/' in urls[e] for e in used) else {}),
             'notes': {k: r['notes'][k] for k in ORDER if r.get('notes', {}).get(k)},
         })
 assert not set(rulings) - skip, f'裁定没有对应的记录 {list(rulings)}'
