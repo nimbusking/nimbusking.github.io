@@ -4,7 +4,7 @@ import { buildData, buildOriginal, read, platformJsonLimit } from '../tools/data
 import { project, valid, engine, initial, csv } from '../src/catalog.ts'
 import { info } from '../src/platforms.ts'
 
-for (const [slug, total] of Object.entries({ am5: 606, lga1700: 737, lga1851: 21 })) {
+for (const [slug, total] of Object.entries({ am5: 606, lga1700: 740, lga1851: 21 })) {
   const get = (name) => read('platforms/' + slug + '/added/' + name)
   const data = valid(JSON.parse(buildData(slug, true, new Map(), 'remote')), slug, true)
   const old = JSON.parse(buildOriginal(slug, true, new Map(), 'remote'))

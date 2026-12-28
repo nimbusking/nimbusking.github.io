@@ -36713,5 +36713,161 @@
     "height": 600,
     "crop": "1305x600+92+0",
     "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760maoruseliteaxp",
+    "role": "board",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-AORUS-ELITE-AX-P",
+    "evidence": "https://www.gigabyte.cn/Image/f4011ae11b26081bed46b3c2c5c3c6ff/Product/39918/png/1000",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "5d6b75957dfbc6b2790c898f3626e02df486d7d9e60f255b497eb17b8b927fb0.png",
+    "original": "5d6b75957dfbc6b2790c898f3626e02df486d7d9e60f255b497eb17b8b927fb0",
+    "rgba": "833fcb95ddecba306b243fdd4c8894129c6a7d17dfe5b74a5fc98ecf679e3f8d",
+    "thumb": {
+      "file": "68a992d88eb329d547083a0c.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "68a992d88eb329d547083a0ceb66f1d7e8ca0504e2acdac29482408c8b921311"
+    },
+    "large": {
+      "file": "89795c54c407a191193636c0.webp",
+      "w": 912,
+      "h": 893,
+      "sha256": "89795c54c407a191193636c0f0072800656995502821dd2284833c6693eb6f2c"
+    },
+    "width": 1000,
+    "height": 1000,
+    "crop": "912x893+32+44",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760maoruseliteaxp",
+    "role": "rear_io",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-AORUS-ELITE-AX-P",
+    "evidence": "https://www.gigabyte.cn/Image/a1d5ac570331cb4d4a27a4d7b5643c82/Product/39922/png/2000",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "ddfe3506c9cd207b1d3d4b9c9b95b0b1077413074284eab27b82bb161fcc4e35.png",
+    "original": "ddfe3506c9cd207b1d3d4b9c9b95b0b1077413074284eab27b82bb161fcc4e35",
+    "rgba": "a11c8e44e0696c14798c6e73a611f48412d035b7cbb40ce5db821f0112223745",
+    "thumb": {
+      "file": "c78a93674666972870362e5c.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "c78a93674666972870362e5c1619ddd9a8d42f3f17c4c6d92ffac6d498a517d4"
+    },
+    "large": {
+      "file": "d97918d8f26f9ff6e37979fe.webp",
+      "w": 1829,
+      "h": 561,
+      "sha256": "d97918d8f26f9ff6e37979fe62743c1e32d7c6a2012f61925988816a28c89bd2"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1829x561+91+718",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760mgamingwifiplus/11",
+    "role": "board",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-GAMING-WIFI-PLUS-rev-11",
+    "evidence": "https://www.gigabyte.cn/Image/d586da2b1c86b984a6fea548cb530a42/Product/39506/png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "f54a0d75c1ef84ff3f16354a3b577f7aa599c2564820605b08912be90622065b.png",
+    "original": "f54a0d75c1ef84ff3f16354a3b577f7aa599c2564820605b08912be90622065b",
+    "rgba": "8e22edc7fea12424b64939daeeca1e3e9fbbd35acef08c4bdd8be799240f8049",
+    "thumb": {
+      "file": "15be1f0c19ee3eaffd41dbc4.webp",
+      "w": 303,
+      "h": 320,
+      "sha256": "15be1f0c19ee3eaffd41dbc4800f9908e3665f8fc5f64f5071ac1563361bc169"
+    },
+    "large": {
+      "file": "8975f77d37f8788ccd558253.webp",
+      "w": 1690,
+      "h": 1786,
+      "sha256": "8975f77d37f8788ccd5582538d1b7f95d7418c22257c85a335a26037da23b563"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1690x1786+151+92",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760mgamingwifiplus/11",
+    "role": "rear_io",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-GAMING-WIFI-PLUS-rev-11",
+    "evidence": "https://www.gigabyte.cn/Image/4e65026c5142c334d95adfb112b22668/Product/39510/png/1000",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "1841d6522a23547f8de81ca29887462238c1e4979875a8b8246c2c6a54516639.png",
+    "original": "1841d6522a23547f8de81ca29887462238c1e4979875a8b8246c2c6a54516639",
+    "rgba": "af41364037625a154677a4064700aaa347e380e0df3f2e18319e40ad92cfb3f6",
+    "thumb": {
+      "file": "c089e755c3bd7e394cdde9ba.webp",
+      "w": 360,
+      "h": 112,
+      "sha256": "c089e755c3bd7e394cdde9ba2b1e4ac9f0b50519998c18cda1190ad06a4acd63"
+    },
+    "large": {
+      "file": "a98214a2477d245479767986.webp",
+      "w": 929,
+      "h": 289,
+      "sha256": "a98214a2477d245479767986d5c2445fe2d9ae36da278dc025229fbd1870c91b"
+    },
+    "width": 1000,
+    "height": 1000,
+    "crop": "929x289+41+358",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760mytpioneerwifiplus",
+    "role": "board",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-PLUS",
+    "evidence": "https://www.gigabyte.cn/Image/5f6dfeb4ef2b31d71ababdc7fff67c8d/Product/39933/png/1000",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "6629ef578a72eaf6e5a815e544d8bed83ae8109813b4c38e83a824e35b30745b.png",
+    "original": "6629ef578a72eaf6e5a815e544d8bed83ae8109813b4c38e83a824e35b30745b",
+    "rgba": "36bb242fbb26f60b7d69908f0cc55a7254493d9d087ec46f660c00b583c3e3be",
+    "thumb": {
+      "file": "1d00a90dfcbf43dbaf452c1d.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "1d00a90dfcbf43dbaf452c1d249fad9ba213ff40020ab77d9d101974ade39a95"
+    },
+    "large": {
+      "file": "4f43fcc1f5f4f170a69c32f9.webp",
+      "w": 947,
+      "h": 928,
+      "sha256": "4f43fcc1f5f4f170a69c32f93125145bf9d5e9252783fe503c43966ff647ffcf"
+    },
+    "width": 1000,
+    "height": 1000,
+    "crop": "947x928+22+35",
+    "rotate": 0
+  },
+  {
+    "target": "gigabyte/b760mytpioneerwifiplus",
+    "role": "rear_io",
+    "ref": "https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-PLUS",
+    "evidence": "https://www.gigabyte.cn/Image/debd9efb58d8954c9a919abc279bb301/Product/39935/png/2000",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "932bd0ce2e391e83770292655897147e7f05748d45b862eced3e32924f959892.png",
+    "original": "932bd0ce2e391e83770292655897147e7f05748d45b862eced3e32924f959892",
+    "rgba": "d68080a73181eed19e44194eee5d6ce50a3a5ce451fe3331c9ef2c762b7988ba",
+    "thumb": {
+      "file": "5887fd6002f62fac878c39ff.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "5887fd6002f62fac878c39ffc642af16189d59a66eab9e3d97d44a66d5d140cc"
+    },
+    "large": {
+      "file": "f5da3e716e89aeb98c27b5a5.webp",
+      "w": 1900,
+      "h": 585,
+      "sha256": "f5da3e716e89aeb98c27b5a5b99583ca4444369c294c47ea21ccb5ddccf3e3b8"
+    },
+    "width": 2000,
+    "height": 2000,
+    "crop": "1900x585+62+719",
+    "rotate": 0
   }
 ]

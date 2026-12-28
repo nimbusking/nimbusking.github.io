@@ -48816,5 +48816,230 @@
       "model": "B760 Pro RS/D4 Gen5",
       "notes": {}
     }
+  },
+  "gigabyte/b760maoruseliteaxp": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "m2": 2,
+      "sata": 4,
+      "wifi": "onboard",
+      "usb_c": 1,
+      "dimm": 4,
+      "x16": 2,
+      "usb_a": 8,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1217
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.gigabyte.cn/Motherboard/B760M-AORUS-ELITE-AX-P/sp",
+      "sources": [
+        "https://www.gigabyte.cn/Motherboard/B760M-AORUS-ELITE-AX-P"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "wifi": "Intel Wi-Fi 6E AX211（PCB rev. 1.0）\nRealtek Wi-Fi 6E RTL8852CE（PCB rev. 1.1）",
+      "rear_usb_c": "1x 20G",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "2x",
+      "usb_19pin": "1x",
+      "bios_count": "1x",
+      "flash_bios": "Q-Flash Plus",
+      "clear_cmos": "跳线",
+      "brand": "Gigabyte",
+      "model": "B760M AORUS ELITE AX-P",
+      "spdif": "后置光纤",
+      "displayport": "1x DP",
+      "usb2_9pin": "2x",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "ethernet": "1x Intel 2.5GbE",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 3,
+      "rear_usb_a_480m": 4,
+      "rear_usb_total": "8A1C",
+      "dimm_slots": 4,
+      "board_size": "244 × 244 mm",
+      "pcb_layers": 6,
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x16（x4）",
+      "front_usb_c": "1x 10G",
+      "thunderbolt_header": "2x 雷电接针",
+      "actual_phases": "12+1+1",
+      "vcore_mosfet": "60A DrMOS",
+      "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 22110/2280",
+      "notes": {}
+    }
+  },
+  "gigabyte/b760mgamingwifiplus/11": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "m2": 2,
+      "sata": 4,
+      "wifi": "onboard",
+      "usb_c": 1,
+      "dimm": 2,
+      "x16": 1,
+      "usb_a": 5,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1218
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.gigabyte.cn/Motherboard/B760M-GAMING-WIFI-PLUS-rev-11/sp",
+      "sources": [
+        "https://www.gigabyte.cn/Motherboard/B760M-GAMING-WIFI-PLUS-rev-11"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "wifi": "Intel Wi-Fi Wireless-AC 9560（PCB rev. 1.1）",
+      "rear_usb_c": "1x 5G",
+      "cpu_power_connectors": "1x 8-pin",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "3x",
+      "usb_19pin": "1x",
+      "bios_count": "1x",
+      "flash_bios": "Q-Flash Plus",
+      "clear_cmos": "跳线",
+      "brand": "Gigabyte",
+      "model": "B760M GAMING WIFI PLUS (Rev. 1.1)",
+      "spdif": "板载接针",
+      "displayport": "1x DP",
+      "usb2_9pin": "2x",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "ethernet": "1x Realtek 2.5GbE",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 3,
+      "rear_usb_a_480m": 2,
+      "rear_usb_total": "5A1C",
+      "dimm_slots": 2,
+      "board_size": "244 × 225 mm",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie3_x1": "1x",
+      "vga": "1x VGA",
+      "actual_phases": "6+2+1",
+      "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "gigabyte/b760mytpioneerwifiplus": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "m2": 2,
+      "sata": 4,
+      "wifi": "onboard",
+      "usb_c": 1,
+      "dimm": 4,
+      "x16": 1,
+      "usb_a": 5,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1219
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "product_page": "https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-PLUS/sp",
+      "sources": [
+        "https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-PLUS"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "wifi": "Intel Wi-Fi 6E AX211",
+      "rear_usb_c": "1x 10G",
+      "cpu_power_connectors": "1x 8-pin",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "3x",
+      "usb_19pin": "1x",
+      "bios_count": "1x",
+      "flash_bios": "Q-Flash Plus",
+      "clear_cmos": "跳线",
+      "brand": "Gigabyte",
+      "model": "B760M YT PIONEER WIFI PLUS",
+      "spdif": "板载接针",
+      "displayport": "X",
+      "usb2_9pin": "2x",
+      "fan_headers": "4x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "ethernet": "1x Realtek 2.5GbE",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 3,
+      "rear_usb_a_480m": 2,
+      "rear_usb_total": "5A1C",
+      "dimm_slots": 4,
+      "board_size": "244 × 244 mm",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie3_x1": "1x",
+      "actual_phases": "6+2+1",
+      "m2_layout": "M2A_CPU PCIe 4.0 x4/x2 · 2280\nM2P_SB PCIe 4.0 x4/x2 · 2280",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。",
+        "pcie_x16_bandwidth": "官网注明该长槽仅支持显卡或 NVMe 固态硬盘。"
+      }
+    }
   }
 }
