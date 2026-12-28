@@ -62,14 +62,14 @@ async function directory(page: Page, script = true) {
   const counts = await area.locator('.mb-table:not(.mb-hedt) th b').allTextContents()
   expect(counts).toHaveLength(7)
   await expect(area.locator('[data-total]')).toHaveText(String(counts.reduce((n, x) => n + Number(x), 0)))
-  await expect(area.locator('p').first()).toContainText('共收录 7 个主流平台、5215 款主板，另有 发烧 / 工作站平台 4 个')
+  await expect(area.locator('p').first()).toContainText('共收录 7 个主流平台、5263 款主板，另有 发烧 / 工作站平台 4 个')
   const extra = await area.locator('.mb-table.mb-hedt th b').allTextContents()
   expect(extra.map(Number)).toEqual(hedt.map(p => p.count))
   await expect(area.locator('[data-hedt-total]')).toHaveText(String(hedt.reduce((n, p) => n + p.count, 0)))
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual([...list.map(h=>home+h), ...hedtHrefs])
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1151/')
-    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1176 款','B760 447','744 款','374 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
+    for (const phrase of ['LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1213 款','B760 469','755 款','374 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。

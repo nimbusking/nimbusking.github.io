@@ -30321,5 +30321,499 @@
     "height": 570,
     "crop": "199x570+0+0",
     "rotate": -90
+  },
+  {
+    "target": "asus/txgamingb650emwifiw",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b650em-wifi-w/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/1193181e-006e-462e-af55-1d4f3cd50c8a",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "0ee6f5caec3bdc84b8572604f1b0fe2d563d8159669d7d552d84c03693be2b0e.png",
+    "original": "0ee6f5caec3bdc84b8572604f1b0fe2d563d8159669d7d552d84c03693be2b0e",
+    "rgba": "dbd7983babc5968a3300ccd97524c5eb92d1e8feb0c9e0c7ad999e49f00b2d72",
+    "thumb": {
+      "file": "c0d4baddbec257115c61d056.webp",
+      "w": 300,
+      "h": 320,
+      "sha256": "c0d4baddbec257115c61d05683c25a554fa0c7511605b0794aebc0b823a94dde"
+    },
+    "large": {
+      "file": "66cfbecc940c68fc2f750cbe.webp",
+      "w": 1913,
+      "h": 2042,
+      "sha256": "66cfbecc940c68fc2f750cbed0414e9abc208e9f8690ea8bf4bcb332e7e21ef5"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1913x2042+197+155",
+    "rotate": 0
+  },
+  {
+    "target": "asus/txgamingb650emwifiw",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b650em-wifi-w/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/9168c257-6a7f-49e4-aff4-c9e7d045bb6a",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "d41a5325456261a523d01070a77510578b95921a11541d17941f36e62b33a52c.png",
+    "original": "d41a5325456261a523d01070a77510578b95921a11541d17941f36e62b33a52c",
+    "rgba": "51461b25c0f27276c7310c610a0706d30262157e661d884402c7440963c3b519",
+    "thumb": {
+      "file": "dd61dfab131492a3e8d3db79.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "dd61dfab131492a3e8d3db79becaeb73178aae63b679ab0803cb06b55c375898"
+    },
+    "large": {
+      "file": "83c1763e9318394a84d8595a.webp",
+      "w": 2048,
+      "h": 631,
+      "sha256": "83c1763e9318394a84d8595ad1a6adc2750208f5cf05e5c28ba3f71e4aa4dd05"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2143x660+126+872",
+    "rotate": 0
+  },
+  {
+    "target": "asus/txgamingb850mwifiw",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b850m-wifi-w/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/c0fbd16f-3efc-4883-901d-c40a5b3c8474",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "ec362d2b2af1603cbdf2016a96b279202f0cf3a8897692d9fa50391c1b4fc610.png",
+    "original": "ec362d2b2af1603cbdf2016a96b279202f0cf3a8897692d9fa50391c1b4fc610",
+    "rgba": "34363c1663e8e4d2a5e59e4835061c5692ecf565068514ac8648c8008bbc770a",
+    "thumb": {
+      "file": "7bec248e65445b9844dae506.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "7bec248e65445b9844dae506f95ce829c86bb93c4cfe0b0640f7b08c4fb9feca"
+    },
+    "large": {
+      "file": "f111e5c51d4df3426c2a6f1e.webp",
+      "w": 2048,
+      "h": 2002,
+      "sha256": "f111e5c51d4df3426c2a6f1ed894febde444acb99f0ea54d2972fd45f61afc59"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2083x2036+119+159",
+    "rotate": 0
+  },
+  {
+    "target": "asus/txgamingb850mwifis初音未来版",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b850m-wifi-s-hatsune-miku-edtion/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/563e6ca3-795a-4522-9d91-8a38c375b0a6",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "124d292031bafb5123bf4b9fa09d32b3f383effe8fe58efd6faec02ef3655f6a.png",
+    "original": "124d292031bafb5123bf4b9fa09d32b3f383effe8fe58efd6faec02ef3655f6a",
+    "rgba": "c2e12142579f36e29c3db66806f4fdce41710f799eb4a7706c1f7e4b172ffb46",
+    "thumb": {
+      "file": "ac6f417fe38b6f458dff3a38.webp",
+      "w": 323,
+      "h": 320,
+      "sha256": "ac6f417fe38b6f458dff3a385a24ec527a392e69b58f229b539402d772c2303a"
+    },
+    "large": {
+      "file": "afb72ededd178b9ceb37c553.webp",
+      "w": 1910,
+      "h": 1894,
+      "sha256": "afb72ededd178b9ceb37c5531ca152d8af0721c7d0c74d15aefc9555f3527229"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1910x1894+201+218",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b850mg",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b850m-g/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/1892bcd5-a3ff-4382-96a2-ef48503497c7",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "8bbfc0cbca2a4cb309b6280db5186ab02fffacfccecd6dbe5c791f902f6fb31f.png",
+    "original": "8bbfc0cbca2a4cb309b6280db5186ab02fffacfccecd6dbe5c791f902f6fb31f",
+    "rgba": "e5a2faac5981a6806f86d7bcc66b1c2ba5d289c8bdc29eb46a8f0616733855e6",
+    "thumb": {
+      "file": "e21667b432f8db9bb5a4e8a5.webp",
+      "w": 320,
+      "h": 320,
+      "sha256": "e21667b432f8db9bb5a4e8a5a54bc40d82efc2c119fc35bdf21256b42b40c4d5"
+    },
+    "large": {
+      "file": "0ba3390d4512adefe441b9f7.webp",
+      "w": 1847,
+      "h": 1848,
+      "sha256": "0ba3390d4512adefe441b9f7abacb8c53c1e944ea4881f9d4729ce3cebb09dff"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1847x1848+247+269",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixx870hgamingwifi7s",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870-h-gaming-wifi7-s/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/E8569447-1CD9-44C5-AC5B-2A95695C28D1",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "425fe2a8f20b9273799b2361f5f11abf194f20a0635400fa36f98cd526bbae7e.png",
+    "original": "425fe2a8f20b9273799b2361f5f11abf194f20a0635400fa36f98cd526bbae7e",
+    "rgba": "7b2a71a23e4e5be80b5038723d9d1f9418d8aab9e36cb2a82bb23f9c0b1a46dd",
+    "thumb": {
+      "file": "b07618f11ba6886971b3f135.webp",
+      "w": 259,
+      "h": 320,
+      "sha256": "b07618f11ba6886971b3f135c2b19711577b604196d7bb98628c90d4de78055f"
+    },
+    "large": {
+      "file": "22252cc448d428da81d8d4d4.webp",
+      "w": 1657,
+      "h": 2048,
+      "sha256": "22252cc448d428da81d8d4d40f5d906787357b7e1bcfca1579300ab8bfd0c6e9"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1669x2063+366+169",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixx870hgamingwifi7s",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870-h-gaming-wifi7-s/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/3AC0EB48-C5D6-49A7-BF22-D559F74F39D2",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "878e40bd2751457854ef94cc4d65ac038be178496cccbd52d71707aea6978405.png",
+    "original": "878e40bd2751457854ef94cc4d65ac038be178496cccbd52d71707aea6978405",
+    "rgba": "ca22da8fd9b057cfecb2584165c7aa6cefa3bdf2dfdbdfda993dbbcf4e61b5d8",
+    "thumb": {
+      "file": "9ec1c163e3daac5db33f742f.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "9ec1c163e3daac5db33f742f684e3ba0578a9356b683391a82525ccf5bab73c5"
+    },
+    "large": {
+      "file": "3b5b2a225476440de0178a8e.webp",
+      "w": 1984,
+      "h": 605,
+      "sha256": "3b5b2a225476440de0178a8e801e05e48c2054924beb8f4e3a44b3b7ce9a3355"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1984x605+208+897",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850agamingwifis",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi-s/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/FFAD3A81-049D-409F-9BB6-C503A102D470",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "e99045bfa6fc9ba9b2974c29a59a6582a516d4188814efc66f2372d65edc5436.png",
+    "original": "e99045bfa6fc9ba9b2974c29a59a6582a516d4188814efc66f2372d65edc5436",
+    "rgba": "7789278f1a7e298777e7ad03d438102dc887ffc37754f1da8dd40d130f3c645d",
+    "thumb": {
+      "file": "fe161fdb6fed3af39fe6237e.webp",
+      "w": 260,
+      "h": 320,
+      "sha256": "fe161fdb6fed3af39fe6237e71bd47c64372d01e3611f17c43a7fab956d77307"
+    },
+    "large": {
+      "file": "10872acce090f1c8ac248941.webp",
+      "w": 1662,
+      "h": 2048,
+      "sha256": "10872acce090f1c8ac2489418582374851f172d23bca965821d071a38eb01acf"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1733x2135+334+133",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850agamingwifis",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi-s/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/802AB576-93E1-4942-B7D3-48A9DA162B41",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "9da2b873eeca075e78763bd762178caa88f22bd44fcd6dfb2c7a07d1dc4b1d86.png",
+    "original": "9da2b873eeca075e78763bd762178caa88f22bd44fcd6dfb2c7a07d1dc4b1d86",
+    "rgba": "3e95a3ea282ba3892a292a163df809bcd87b7b26b0a60eef0559edbf9530a898",
+    "thumb": {
+      "file": "a06e3b778e4a991135b7a61d.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "a06e3b778e4a991135b7a61d15c038908a28d72307a92f99e457dbaab7c68c36"
+    },
+    "large": {
+      "file": "a66d043c4f4b716dd28d5df5.webp",
+      "w": 2048,
+      "h": 619,
+      "sha256": "a66d043c4f4b716dd28d5df55c51009f212ad8ebad67fb3d53c825a14e3a858d"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2146x649+127+875",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850agamingwifi7sneo",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi7-s-neo/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/7F9EA63F-4A89-48D6-A615-9A78087B8D57",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "34b22ef13ad59e186e6857d28636c6bef7dee7672f7cce09797ea78c4addcc6b.png",
+    "original": "34b22ef13ad59e186e6857d28636c6bef7dee7672f7cce09797ea78c4addcc6b",
+    "rgba": "cc0081d979456d751073dc4731c9dd21580042c42860826942f7dc1ed13292f2",
+    "thumb": {
+      "file": "edd22eba07c0c89dce5ef1f5.webp",
+      "w": 263,
+      "h": 320,
+      "sha256": "edd22eba07c0c89dce5ef1f580e05b80f06e8c51f9981e721ef64ae98d873a72"
+    },
+    "large": {
+      "file": "33764c0d7e75ed70b7f497e3.webp",
+      "w": 1554,
+      "h": 1890,
+      "sha256": "33764c0d7e75ed70b7f497e3e476e013d7ba706f64216f6ec86e491ba9ba4120"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1554x1890+423+255",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850agamingwifi7sneo",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi7-s-neo/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/A367F87A-98AF-4533-AB96-8CACB2D79B42",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "1bcb3b9441ccbef6175a76a9ac7fce61e728f4afad6627fbe1340183293f57e4.png",
+    "original": "1bcb3b9441ccbef6175a76a9ac7fce61e728f4afad6627fbe1340183293f57e4",
+    "rgba": "721e99acbc50263e6abd56c483b9f432333061086d4b848af6962f276fbbaafd",
+    "thumb": {
+      "file": "3bd0e7b437797d4a12b0be9f.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "3bd0e7b437797d4a12b0be9f0a9df682551edccd3bae8aad04f2f651b6ae0f02"
+    },
+    "large": {
+      "file": "d25f0b2c58d611c958ec334d.webp",
+      "w": 2048,
+      "h": 621,
+      "sha256": "d25f0b2c58d611c958ec334d2c97217fbf0214e99be04dd7147d7e15a1ad0c8b"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2071x628+165+886",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850ggamingwifis",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-g-gaming-wifi-s/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/947E9873-AD9B-4772-8F86-5F2324AA3B0B",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "5fa8c38d36c5d8ff65022ccb898795bb049450b219fee0f7d19d91d156034d85.png",
+    "original": "5fa8c38d36c5d8ff65022ccb898795bb049450b219fee0f7d19d91d156034d85",
+    "rgba": "fd9968508cb4a5e86f25cc09891f61b160cde46179650f6c43cdd8a6fe7cc2ee",
+    "thumb": {
+      "file": "5b944ec7f73ae1068fc4ab03.webp",
+      "w": 267,
+      "h": 320,
+      "sha256": "5b944ec7f73ae1068fc4ab033ba41041f001355866c2192fffc576003597320e"
+    },
+    "large": {
+      "file": "4f0c01f2321f0988c5794f74.webp",
+      "w": 1706,
+      "h": 2048,
+      "sha256": "4f0c01f2321f0988c5794f745ada6cc17833be5a1fb9382363442eaaf880fef8"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1782x2139+309+131",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb850ggamingwifis",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b850-g-gaming-wifi-s/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/89B2C099-3028-4C16-AC4D-E5F02C78278B",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "3a530ec15616799b1f4742451984c2a47c75337b8618c96221fac83478857d3b.png",
+    "original": "3a530ec15616799b1f4742451984c2a47c75337b8618c96221fac83478857d3b",
+    "rgba": "aaf3220332d852f0e0b3994d161b11a1ded71abb52b5db7d1b5477f8eaaa8cb4",
+    "thumb": {
+      "file": "de9a44e078108432be736edf.webp",
+      "w": 360,
+      "h": 108,
+      "sha256": "de9a44e078108432be736edf6357ffbba15ed858f60c02632fd3d7490877fc90"
+    },
+    "large": {
+      "file": "99b9015647f2d7d9ec0d4ac6.webp",
+      "w": 2028,
+      "h": 608,
+      "sha256": "99b9015647f2d7d9ec0d4ac6db3ee6ef00d93e027375c6d7eb3172e849e08e92"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2028x608+186+896",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixx870agamingwifis",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870-a-gaming-wifi-s/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/31DDF1C1-CE7D-4270-B8FC-6F47367A9060",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "f9d19af88db858a2e9ec3504abbb8966d1d4e8a94944703be3c46dcca77cd5a2.png",
+    "original": "f9d19af88db858a2e9ec3504abbb8966d1d4e8a94944703be3c46dcca77cd5a2",
+    "rgba": "e177d13f5c3dd8309d20991dc3f4e1141a0d1ec91e383dacd821b4b44fa376ad",
+    "thumb": {
+      "file": "0eac55504e0c4aa4ae2831a6.webp",
+      "w": 265,
+      "h": 320,
+      "sha256": "0eac55504e0c4aa4ae2831a69c5feb0fbc4d855c898a4942428746a8875281ec"
+    },
+    "large": {
+      "file": "ff6532978b8822a07a1c2cab.webp",
+      "w": 1693,
+      "h": 2048,
+      "sha256": "ff6532978b8822a07a1c2cabb2534784d28a52a2ab3c24cea2820a226dcb888b"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1832x2216+284+92",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixx870agamingwifis",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870-a-gaming-wifi-s/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/DAA03104-9992-4515-A5CF-4C9D3AF92FD2",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "b0215b356baf241a2c20b7dbe271151a733339bad77db5246e2b5edb96922a11.png",
+    "original": "b0215b356baf241a2c20b7dbe271151a733339bad77db5246e2b5edb96922a11",
+    "rgba": "6c022d4d554fdc5b9b66d3c5ac22fa9af3895772771764f4bdeb8aa8bbe0fb78",
+    "thumb": {
+      "file": "aa7a0bfbfd29f74316090c39.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "aa7a0bfbfd29f74316090c39ecceb45b0e44e2cab4b0583098e9a1ec78440f88"
+    },
+    "large": {
+      "file": "98ac5dfa967ed72edd1dc432.webp",
+      "w": 2048,
+      "h": 624,
+      "sha256": "98ac5dfa967ed72edd1dc432a2ca8c21264d234afd8d764eccee87cac3507a92"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2232x680+78+860",
+    "rotate": 0
+  },
+  {
+    "target": "biostar/a620mte20",
+    "role": "board",
+    "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1203",
+    "evidence": "https://www.biostar-europe.com/upload/Motherboard/bA620MT-E_2_jFbU.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "fab97c8bfccb0acf735d5d545efc17aaaa5df4255b594875ba1aa4def5e59b02.png",
+    "original": "fab97c8bfccb0acf735d5d545efc17aaaa5df4255b594875ba1aa4def5e59b02",
+    "rgba": "1eabf0fd74c00d2a81834623bf1a8423e097eb26356a9944035b5c8d0b97df58",
+    "thumb": {
+      "file": "7cfe91cd4046b877062add64.webp",
+      "w": 303,
+      "h": 320,
+      "sha256": "7cfe91cd4046b877062add64f027579cf3723347b6cbb87a104d5ca04da1ace5"
+    },
+    "large": {
+      "file": "d4e50d2f6c7d2192954295bd.webp",
+      "w": 816,
+      "h": 863,
+      "sha256": "d4e50d2f6c7d2192954295bd8faa3e755226d576bb6fa06114f40d16559cb811"
+    },
+    "width": 1920,
+    "height": 1080,
+    "crop": "816x863+542+102",
+    "rotate": 0
+  },
+  {
+    "target": "biostar/a620mte20",
+    "role": "rear_io",
+    "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1203",
+    "evidence": "https://www.biostar-europe.com/upload/Motherboard/bA620MT-E_2_Nlwt.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "afb243f444cca64d8dc3672380c6a00e38221ceb66478aee0a5fd4d1322ee9d5.png",
+    "original": "afb243f444cca64d8dc3672380c6a00e38221ceb66478aee0a5fd4d1322ee9d5",
+    "rgba": "7e49b60bcea3016ccc7ca000ae92bda436f526e7e9d8581b9a40daef60f9b11f",
+    "thumb": {
+      "file": "6142fd1eae35c7e592e9612e.webp",
+      "w": 360,
+      "h": 82,
+      "sha256": "6142fd1eae35c7e592e9612ed9b2492c6b8cb4f262f1009c83cb032e2687a4d5"
+    },
+    "large": {
+      "file": "fd82255ca49f0a2e207097ed.webp",
+      "w": 1920,
+      "h": 438,
+      "sha256": "fd82255ca49f0a2e207097ed48b9c4e8ad8b178aca78775c0416ff09d152eb70"
+    },
+    "width": 1920,
+    "height": 1080,
+    "crop": "1920x438+0+321",
+    "rotate": 0
+  },
+  {
+    "target": "biostar/b850mse",
+    "role": "board",
+    "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1208",
+    "evidence": "https://www.biostar-europe.com/upload/Motherboard/bB850MS-E-TOP_mYf9.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "c4e00a93001d8898526b12e2067637518ea3e26d87cfe7ed7cea97f59a682d4c.png",
+    "original": "c4e00a93001d8898526b12e2067637518ea3e26d87cfe7ed7cea97f59a682d4c",
+    "rgba": "159f0a5558dc2839e6809e0bbe72f479cb4f3490d83592dee2ae6ca50dafe97c",
+    "thumb": {
+      "file": "2830f449e211687b5ba931dd.webp",
+      "w": 320,
+      "h": 320,
+      "sha256": "2830f449e211687b5ba931ddf3779902ad61f43e767d5c650c92bebc1ead8dd8"
+    },
+    "large": {
+      "file": "a56c430752bec89c6a8f4623.webp",
+      "w": 941,
+      "h": 942,
+      "sha256": "a56c430752bec89c6a8f4623f33dd43679ef608beec37f0a6fa735bd2d104156"
+    },
+    "width": 1920,
+    "height": 1080,
+    "crop": "941x942+490+66",
+    "rotate": 0
+  },
+  {
+    "target": "biostar/b850mse",
+    "role": "rear_io",
+    "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1208",
+    "evidence": "https://www.biostar-europe.com/upload/Motherboard/bB850MS-E-IO_LB1o.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "fd9a89348427b03517c64f3857e4898de1b5a08aa0215e1512eda3bf63eb4fd4.png",
+    "original": "fd9a89348427b03517c64f3857e4898de1b5a08aa0215e1512eda3bf63eb4fd4",
+    "rgba": "72ab4591a3708c328f20e2d209a00eb8af41f8bdaa17ce236930d8814fec648f",
+    "thumb": {
+      "file": "3f512e82d76d21280cc13991.webp",
+      "w": 360,
+      "h": 92,
+      "sha256": "3f512e82d76d21280cc1399194a75c30b3be4d28c29aa118ea6f363c80392ddc"
+    },
+    "large": {
+      "file": "b046c133c204c777af1860ec.webp",
+      "w": 1480,
+      "h": 378,
+      "sha256": "b046c133c204c777af1860ecb3c328bdcc7f0580d6a09c98bc2883dd384caeef"
+    },
+    "width": 1920,
+    "height": 1080,
+    "crop": "1480x378+220+351",
+    "rotate": 0
   }
 ]

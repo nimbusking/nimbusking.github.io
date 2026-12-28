@@ -4,7 +4,7 @@ import { buildData, buildOriginal, read, platformJsonLimit } from '../tools/data
 import { project, valid, engine, initial, csv } from '../src/catalog.ts'
 import { info } from '../src/platforms.ts'
 
-for (const [slug, total] of Object.entries({ am5: 595, lga1700: 697, lga1851: 21 })) {
+for (const [slug, total] of Object.entries({ am5: 606, lga1700: 734, lga1851: 21 })) {
   const get = (name) => read('platforms/' + slug + '/added/' + name)
   const data = valid(JSON.parse(buildData(slug, true, new Map(), 'remote')), slug, true)
   const old = JSON.parse(buildOriginal(slug, true, new Map(), 'remote'))
@@ -104,6 +104,15 @@ for (const [slug, total] of Object.entries({ am5: 595, lga1700: 697, lga1851: 21
       assert.deepEqual(find('氮动 B650I'), ['NITRO+ B650I WIFI'])
       assert.equal(find('脉动').length, 6)
       assert.deepEqual(find('支持的处理器'), [])
+    })
+    test('华硕天选新款可按中文名和英文名搜索', () => {
+      const api = engine(project(data, 'raphael'))
+      const find = (q) => api.query({ ...initial('raphael'), q }).result.map((b) => b.raw.model)
+      for (const q of ['天选 B650EM', 'B650E 天选'])
+        assert.deepEqual(find(q), ['TX GAMING B650EM WIFI W'], q)
+      assert(find('TX GAMING B650EM').includes('TX GAMING B650EM WIFI W'))
+      assert.deepEqual(find('天选 初音'), ['TX GAMING B850M WIFI S 初音未来版'])
+      assert(find('TX GAMING B850M WIFI S').includes('TX GAMING B850M WIFI S 初音未来版'))
     })
   }
   if (slug === 'lga1700') {

@@ -34971,5 +34971,1591 @@
     "crop": "752x232+124+284",
     "rotate": 0,
     "replaces": "原表的接口图标注 2.5G，与此款 5G 网口不符，暂不展示接口图。"
+  },
+  {
+    "target": "asus/b760mgd4",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-g-d4/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/9e0679ab-1e5e-4364-a1cb-7b2c08d8b358",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "4474268bf98d4d8f06ae4441a280bbfa176b3ab325f0e5d4a75c2214da5e9a13.png",
+    "original": "4474268bf98d4d8f06ae4441a280bbfa176b3ab325f0e5d4a75c2214da5e9a13",
+    "rgba": "447b11b4fe1573cfc2ae92807dee33eaf6fcea32715ea9c5d3127fb1a9797e9b",
+    "thumb": {
+      "file": "6bf33c4dc7f5daaaa47a3792.webp",
+      "w": 288,
+      "h": 320,
+      "sha256": "6bf33c4dc7f5daaaa47a3792a6dfb2a2025ee50baf325f7b693c241bdde298ad"
+    },
+    "large": {
+      "file": "272177bc519c4b4f4b052b9b.webp",
+      "w": 1790,
+      "h": 1992,
+      "sha256": "272177bc519c4b4f4b052b9b473e1408a5c89efb2300956b7b0e83fe7c6b816e"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1790x1992+273+205",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mytclimber",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-yt-climber/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/adfe09e2-c18b-4e22-a303-32c28ed28e17",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "a81e65480c33fbc81a3c607f5971330e50b3f54eb93aa929b47d7b23e416e223.png",
+    "original": "a81e65480c33fbc81a3c607f5971330e50b3f54eb93aa929b47d7b23e416e223",
+    "rgba": "46ba61e68a9df85b205b36b10c10881665497b6029fc9cac40bb587b5bc67a75",
+    "thumb": {
+      "file": "dfc6c18cf79b572fa21f8153.webp",
+      "w": 281,
+      "h": 320,
+      "sha256": "dfc6c18cf79b572fa21f8153c4623a2416978f114065ac1246c3e99b6955aecf"
+    },
+    "large": {
+      "file": "ac668c122607821ded13f0c4.webp",
+      "w": 1754,
+      "h": 1994,
+      "sha256": "ac668c122607821ded13f0c4a2b6ca671df558b91838fee35cc313b220086c7d"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1754x1994+302+203",
+    "rotate": 0
+  },
+  {
+    "target": "asus/exb760mv7",
+    "role": "board",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b760m-v7/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/240d7a6d-3183-430b-9df3-a6a698b3556a",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "d8631ac80df5921cb8ec8e22e576c2abf8cb7077d7d6cbe9aa33636694042b5e.png",
+    "original": "d8631ac80df5921cb8ec8e22e576c2abf8cb7077d7d6cbe9aa33636694042b5e",
+    "rgba": "87428a59a7ada6050681b0ea4b1f02d85b2912a5293e31cf1d273f551b956992",
+    "thumb": {
+      "file": "93ef663c9088240e57568c95.webp",
+      "w": 285,
+      "h": 320,
+      "sha256": "93ef663c9088240e57568c9520c3a680e7b094559dd5231770b04092918a249a"
+    },
+    "large": {
+      "file": "f52d462beedcf6c7ae109bea.webp",
+      "w": 1640,
+      "h": 1839,
+      "sha256": "f52d462beedcf6c7ae109bead890aafc2749a96594b4fb9076c94cb3a3ced42e"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1640x1839+353+281",
+    "rotate": 0
+  },
+  {
+    "target": "asus/exb760mv7",
+    "role": "rear_io",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b760m-v7/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/fa1ffe07-e845-4ac8-9e3c-2b4f80997ef0",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "e756a167c05c3b809ec55b4a61ed8f046df32095ca4e81fcbee3ff2dd1930fef.png",
+    "original": "e756a167c05c3b809ec55b4a61ed8f046df32095ca4e81fcbee3ff2dd1930fef",
+    "rgba": "1e214d7ad38120b1ae6549b2ddaf5c4b5d36ecc284b67c65e952ff582b886716",
+    "thumb": {
+      "file": "813f039e33c3c83501af5a75.webp",
+      "w": 360,
+      "h": 92,
+      "sha256": "813f039e33c3c83501af5a754e88e0303e48ed5a85f85cf81e897b757e1b2d6b"
+    },
+    "large": {
+      "file": "12c32ee5d9eedf1755131e94.webp",
+      "w": 1833,
+      "h": 466,
+      "sha256": "12c32ee5d9eedf1755131e9471ff55ffdbf76aa6cc7f08b88b0a19a884386dfd"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1833x466+267+955",
+    "rotate": 0
+  },
+  {
+    "target": "asus/h610mgd4",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/h610m-g-d4/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/7fdd5422-50fc-4e35-b9b9-abd9fee84914",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "b4e87440105dc7a07b07cbbd21ecd917311afcad13f611dff69a1a120617c96e.png",
+    "original": "b4e87440105dc7a07b07cbbd21ecd917311afcad13f611dff69a1a120617c96e",
+    "rgba": "532766048f1424f90c6feb6acb7da73577c159123d6d952a6fe8439433e6e9fc",
+    "thumb": {
+      "file": "705681ccaa132fea2976540e.webp",
+      "w": 276,
+      "h": 320,
+      "sha256": "705681ccaa132fea2976540ef02449f5e7b6ed0f9033b6955a733c049595d274"
+    },
+    "large": {
+      "file": "f0078935767286c561490a8d.webp",
+      "w": 1714,
+      "h": 1987,
+      "sha256": "f0078935767286c561490a8de661b1fb5fdd6b89937a97744db1d35ec319141f"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1714x1987+315+208",
+    "rotate": 0
+  },
+  {
+    "target": "asus/tufgamingb760mplusii",
+    "role": "board",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-ii/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/397d23b5-189a-405f-8ede-ed8d4530f4f2",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "776616ccfb8e49455784a97a081ad78b9ae321d853b528097e4f32a139a5aa11.png",
+    "original": "776616ccfb8e49455784a97a081ad78b9ae321d853b528097e4f32a139a5aa11",
+    "rgba": "eececb78c62b5be564f4e0fd7a9f6bfc56d1b1b6234aced8be1ec38275269f59",
+    "thumb": {
+      "file": "37bff88346274bad55c4bbc4.webp",
+      "w": 316,
+      "h": 320,
+      "sha256": "37bff88346274bad55c4bbc44cafa6859e3a67d04cba0dc55a32f0af84e7e40a"
+    },
+    "large": {
+      "file": "c3ce8827574eeb1c15c9b38c.webp",
+      "w": 1886,
+      "h": 1911,
+      "sha256": "c3ce8827574eeb1c15c9b38c3a4936225794e266b9312b07f3be567b2e6e5fc2"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1886x1911+234+207",
+    "rotate": 0
+  },
+  {
+    "target": "asus/primeb760maax6",
+    "role": "board",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-ax6/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/67f530aa-1a37-4732-a1a7-d1b2943f2583",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "5bec3d813a06036a8c01ed4397d212fb4d7578ee3cdf23209e53ba6e56245772.png",
+    "original": "5bec3d813a06036a8c01ed4397d212fb4d7578ee3cdf23209e53ba6e56245772",
+    "rgba": "f619ff409ee97f68f35d9c01b5057706db068d274a392e503b1e647351cded9f",
+    "thumb": {
+      "file": "51eb8ca2136b6dce05fc518f.webp",
+      "w": 331,
+      "h": 320,
+      "sha256": "51eb8ca2136b6dce05fc518f92c8ff22b4052aa86eca75b0fa720fcdcdc80d2c"
+    },
+    "large": {
+      "file": "c22868b4ea2de406cb54c550.webp",
+      "w": 1881,
+      "h": 1817,
+      "sha256": "c22868b4ea2de406cb54c5503d8880396603dbf4625b231123c30df808b998c6"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1881x1817+257+283",
+    "rotate": 0
+  },
+  {
+    "target": "asus/primeb760maax6",
+    "role": "rear_io",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-ax6/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/6cfceb6e-4794-4770-a5db-b780d4f7c8e8",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "ee6fc1700259a36ffbea64f674a4de7f6c1dbdff24f6b0e757aeed7dd2b7f98c.png",
+    "original": "ee6fc1700259a36ffbea64f674a4de7f6c1dbdff24f6b0e757aeed7dd2b7f98c",
+    "rgba": "bff7c2ead25be45fa162b9090127f08440dfc49be85310eea013c5e342287a47",
+    "thumb": {
+      "file": "6fab932631a306550b69657c.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "6fab932631a306550b69657cbdf212c40a0cbb2a21ba3be3aa1a8e4d9a98fc6e"
+    },
+    "large": {
+      "file": "ea4a75407388ae917a78543d.webp",
+      "w": 1878,
+      "h": 483,
+      "sha256": "ea4a75407388ae917a78543d9b5e9a9337689cc1bd147404dd39fb68a3885684"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1878x483+268+945",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogmaximusz690extremeglacial",
+    "role": "board",
+    "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z690-extreme-glacial-model/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/AE686B33-4B37-4A5A-BDC4-06C4D3F63B15",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "4a3bd61e25cd0798d6ad4cd04198c0990eb8fb8d676b8245e5cbf55966faf701.png",
+    "original": "4a3bd61e25cd0798d6ad4cd04198c0990eb8fb8d676b8245e5cbf55966faf701",
+    "rgba": "e672460781518491ee7090605121d579fefe77bd1dd73436627953124150214e",
+    "thumb": {
+      "file": "b0506798a20bfc7410dfeea5.webp",
+      "w": 360,
+      "h": 312,
+      "sha256": "b0506798a20bfc7410dfeea547ee32b8fa937b3fd8dfe989cb56cd2e6fb957a5"
+    },
+    "large": {
+      "file": "a26b6fe8a56ead937e892bb6.webp",
+      "w": 1576,
+      "h": 1368,
+      "sha256": "a26b6fe8a56ead937e892bb6fa5e3b0890037d170e4c3bf76def116d6c918e9b"
+    },
+    "width": 2000,
+    "height": 1470,
+    "crop": "1576x1368+382+61",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb760ggamingwifis",
+    "role": "board",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b760-g-gaming-wifi-s/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/11A3469F-A91B-43A3-9DF4-22E2DE8C9959",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "612046db3edd7b974a5bdb34a418cd7f938632370af046a070ac65266a65d3be.png",
+    "original": "612046db3edd7b974a5bdb34a418cd7f938632370af046a070ac65266a65d3be",
+    "rgba": "271454f21c1df73ea2d6b6c3a3b01c68ae1a1a9134dc3f91848b08c0a495efb1",
+    "thumb": {
+      "file": "1e4d8e0d434ecf6711295770.webp",
+      "w": 325,
+      "h": 320,
+      "sha256": "1e4d8e0d434ecf6711295770954df0c82c94e368419df4d81a3242e6c52ccbd1"
+    },
+    "large": {
+      "file": "5ef7e38a1060080773de91a2.webp",
+      "w": 2048,
+      "h": 2018,
+      "sha256": "5ef7e38a1060080773de91a2c0391a0bf5b4eb710022da4a3ffb1354cb41c4f3"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2063x2033+168+183",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mpr20",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/533b2211-49db-473c-8390-f3c8b836e898",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "db4f3c46e9c658c06451a99714ee28a4240fe513bca5a0ddbda3891af40eb822.png",
+    "original": "db4f3c46e9c658c06451a99714ee28a4240fe513bca5a0ddbda3891af40eb822",
+    "rgba": "7c4833424eb3cb6b2ffff1decac62e7d6a2a91d9eb5a6b821e7017fde579bb7d",
+    "thumb": {
+      "file": "5ef954567c4a28ff84601e2b.webp",
+      "w": 283,
+      "h": 320,
+      "sha256": "5ef954567c4a28ff84601e2bc5eb703e0db50115c140cf1013b8a3b61f4e2846"
+    },
+    "large": {
+      "file": "837c5749589bed139f9bb645.webp",
+      "w": 1627,
+      "h": 1842,
+      "sha256": "837c5749589bed139f9bb6458825c67a18d608455172490e196ba9ea6c3ee400"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1627x1842+366+278",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mpd4r20",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/3c2b1274-1376-4154-a4a6-cc8bff2bf7d8",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "09049b38d8e3f969c318598a5696f8821d58bf0e62b77d37bc1742f714feb43f.png",
+    "original": "09049b38d8e3f969c318598a5696f8821d58bf0e62b77d37bc1742f714feb43f",
+    "rgba": "d01fe1d620633962cecf0f67bdb60dcc4f39488cbe63b67c87a981c61bd84f10",
+    "thumb": {
+      "file": "ab63798bbdc5c9d667a77eb0.webp",
+      "w": 284,
+      "h": 320,
+      "sha256": "ab63798bbdc5c9d667a77eb0d990ffc5c9071e687761f7730242346e0615d4c6"
+    },
+    "large": {
+      "file": "d42663bbff3d67a405fcb4d7.webp",
+      "w": 1631,
+      "h": 1838,
+      "sha256": "d42663bbff3d67a405fcb4d7a759e6881f7af2b97d36ae2885a4ff10298cdbd1"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1631x1838+361+280",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mpd4r30",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r3-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/ee530a37-e9c2-48b1-b539-2d9b4d760217",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "faeafe59158aa519dcde92ef1b865170f714ebd38c4f9a60d8368fbc96d32440.png",
+    "original": "faeafe59158aa519dcde92ef1b865170f714ebd38c4f9a60d8368fbc96d32440",
+    "rgba": "55fac73173c2ba7c8f2155481735ca5da206a3876d4894e8a4fb8ef0e96e604c",
+    "thumb": {
+      "file": "f5e5458bbcb562170a95ae3d.webp",
+      "w": 285,
+      "h": 320,
+      "sha256": "f5e5458bbcb562170a95ae3ddc5ec8593daf4b2bdb20680d32b55491e833f01f"
+    },
+    "large": {
+      "file": "03f1319a1c2c84e84c32bf95.webp",
+      "w": 1775,
+      "h": 1990,
+      "sha256": "03f1319a1c2c84e84c32bf95eb60f0cdde853d49e063c3f5ec6747051f500551"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1775x1990+283+207",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mtr20",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/99f9cd81-b074-4054-9e22-3b05c018002c",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "1a518152f7235fee5f998ff49a186b5a0ade0af2cf329ad2e16a7280185fc058.png",
+    "original": "1a518152f7235fee5f998ff49a186b5a0ade0af2cf329ad2e16a7280185fc058",
+    "rgba": "1d15ea439f977f4e1b2fad9dbcfe25d66777ef7ac492b443d8646de6261a888d",
+    "thumb": {
+      "file": "6578605165f45d1cc2ed0444.webp",
+      "w": 286,
+      "h": 320,
+      "sha256": "6578605165f45d1cc2ed0444975edefd27aa4121944508473dc2b76a0d3509d8"
+    },
+    "large": {
+      "file": "0291899dcb2115bb28495c38.webp",
+      "w": 1651,
+      "h": 1845,
+      "sha256": "0291899dcb2115bb28495c38f9031ad8e88e87f2618117c0ac4fbbcb0c554a3b"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1651x1845+344+276",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mtd4r20",
+    "role": "board",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-d4-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/1e9ccd54-d1a0-466f-9f38-8c4ebc864df3",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "d58624655f2bd4d793b7324955ce96b544677b535065b0db6e2d60059e5045a1.png",
+    "original": "d58624655f2bd4d793b7324955ce96b544677b535065b0db6e2d60059e5045a1",
+    "rgba": "57d3af63453a4c96b4961ac60fcc6fea7844508a5afefdb354cd1c47e0182345",
+    "thumb": {
+      "file": "1fdf74351f0c859eb85ec98d.webp",
+      "w": 287,
+      "h": 320,
+      "sha256": "1fdf74351f0c859eb85ec98d510a2bd5ee66bbbe6427d5aa7e5e7aa525aa51f1"
+    },
+    "large": {
+      "file": "ba86ad4bedd897d324ba091e.webp",
+      "w": 1648,
+      "h": 1839,
+      "sha256": "ba86ad4bedd897d324ba091ecfc3aeaabc7ff632b1be2231e01ce2af1b4c1637"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1648x1839+345+281",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb660mfprov20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=886",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202202091356124772.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "bcbde5fbddceabd0ee139e942545753dc4e966221d0f44bcb8a32a8e642ad2ba.jpeg",
+    "original": "bcbde5fbddceabd0ee139e942545753dc4e966221d0f44bcb8a32a8e642ad2ba",
+    "rgba": "cc060bf37327bf3b1804c181fae5aa43ccefb134ac68cbd2295e3c9b101544b5",
+    "thumb": {
+      "file": "9bda5e45215dd1d37fa71cae.webp",
+      "w": 307,
+      "h": 320,
+      "sha256": "9bda5e45215dd1d37fa71cae0c0c17d378ccbf5062eb9c785d3f19864a2669cc"
+    },
+    "large": {
+      "file": "f0d09e851dfadbcde793b652.webp",
+      "w": 761,
+      "h": 792,
+      "sha256": "f0d09e851dfadbcde793b652a5bd073d644cd0beb929a2943fc3274f436b9ba3"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "761x792+11+4",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb660mfprov20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=886",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202202091356135318.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "dd4f7513fee84b94c4b5e329dcce9fd2b9c4c8bc4fd49549c593ef31933a9242.jpeg",
+    "original": "dd4f7513fee84b94c4b5e329dcce9fd2b9c4c8bc4fd49549c593ef31933a9242",
+    "rgba": "24c43cff465ac13b47efe4706faeb2ef6622ba22c3ee1fc5d4d0cab841ff19cf",
+    "thumb": {
+      "file": "40a0c9fbc3c86b13653a166e.webp",
+      "w": 360,
+      "h": 96,
+      "sha256": "40a0c9fbc3c86b13653a166ed1a96a370090bbad578bd6f455149476c726d061"
+    },
+    "large": {
+      "file": "42ee28a08b7f462d5d6561ce.webp",
+      "w": 760,
+      "h": 202,
+      "sha256": "42ee28a08b7f462d5d6561ceb044b61320b9ed25190fb14aa225f91e8c15398c"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "760x202+12+347",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb660mhdgamingv20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=894",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204071613586368.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "023021d5e8d1bb694d87a53de00e60f3285c3705848bec0c6b84985efda2a1ed.jpeg",
+    "original": "023021d5e8d1bb694d87a53de00e60f3285c3705848bec0c6b84985efda2a1ed",
+    "rgba": "23aeab4522becf9e5bbec49f2df37c500651d08af27e5e73cf3b99c11422de52",
+    "thumb": {
+      "file": "01f7c63f9e511e1157408471.webp",
+      "w": 296,
+      "h": 320,
+      "sha256": "01f7c63f9e511e1157408471497da4969a0747d08d67287d70dd1c1728893a34"
+    },
+    "large": {
+      "file": "e9b9349a0def6b852f0a9908.webp",
+      "w": 729,
+      "h": 789,
+      "sha256": "e9b9349a0def6b852f0a990810510e68d7ac4386165db66d8608db20f7c22e25"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "729x789+27+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb660mhdgamingv20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=894",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204071613436225.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "7a12ea5f3c76974e013776e7732a3a22e0ef9f86b175d7f6d367d0d29821324e.jpeg",
+    "original": "7a12ea5f3c76974e013776e7732a3a22e0ef9f86b175d7f6d367d0d29821324e",
+    "rgba": "52e26e40a6465bc65fe0299c7363c951c105fe18fd961f515b15557fd8df6872",
+    "thumb": {
+      "file": "654a93e6b183dbf1c2212cc3.webp",
+      "w": 360,
+      "h": 94,
+      "sha256": "654a93e6b183dbf1c2212cc3c58b4f244a11381a1937c71b1fd0ba30417cd6f3"
+    },
+    "large": {
+      "file": "d222d5e19c21cdfc704f8020.webp",
+      "w": 777,
+      "h": 202,
+      "sha256": "d222d5e19c21cdfc704f8020531e62055ec83b0d34900cf4c2245fd189a6c3e0"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "777x202+11+331",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb760mhdprod5v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=928",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306071757036387.jpg",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "7b07854fc886d424da7377d33bdf87221d98803ed11fcce68b026289f871ea33.jpeg",
+    "original": "7b07854fc886d424da7377d33bdf87221d98803ed11fcce68b026289f871ea33",
+    "rgba": "2c0ec6a12db74bc91a9524150b281b09b77903d84227ac06bd7521544b958159",
+    "thumb": {
+      "file": "bd05e59792b6b07d4da6f7c0.webp",
+      "w": 292,
+      "h": 320,
+      "sha256": "bd05e59792b6b07d4da6f7c0c1c0bd80978f19b3823d9377ce044ec57a40b816"
+    },
+    "large": {
+      "file": "ad470c7297de69b444d4736c.webp",
+      "w": 665,
+      "h": 730,
+      "sha256": "ad470c7297de69b444d4736cf256826fbb01976704f31e18f042f3097b2b78e9"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "665x730+59+27",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb760mhdprod5v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=928",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306071757379614.jpg",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "1f2caa7a478644bb77d2566e092b059e0a4b9f604cc4751ae1260f988d7b71b4.jpeg",
+    "original": "1f2caa7a478644bb77d2566e092b059e0a4b9f604cc4751ae1260f988d7b71b4",
+    "rgba": "797c6128f70a3d02c324537e8c2e10af959e41161a5fac22400b436ce4196ebd",
+    "thumb": {
+      "file": "eb70b4e5966598fe3b3c5c47.webp",
+      "w": 360,
+      "h": 94,
+      "sha256": "eb70b4e5966598fe3b3c5c470f7fd0225df7b1597f04bc04729eb8bc4ccd5c6e"
+    },
+    "large": {
+      "file": "aee8bb4d572643bd8d6961cd.webp",
+      "w": 662,
+      "h": 172,
+      "sha256": "aee8bb4d572643bd8d6961cdbfa4df3e2cb6b561e62d5a72fb7d7778feebd3e0"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "662x172+76+313",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb760mpprov20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=926",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202305061652309182.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "11f3eacf20021c93baedcf751916ae77ebe9bdd3c3094624f1741b9530179c3f.jpeg",
+    "original": "11f3eacf20021c93baedcf751916ae77ebe9bdd3c3094624f1741b9530179c3f",
+    "rgba": "284f983b0eaa14d10f3ab0563d3c4011ff43b0239174f0fd2652b429d5ff28c9",
+    "thumb": {
+      "file": "282071176df7d235eed381a3.webp",
+      "w": 305,
+      "h": 320,
+      "sha256": "282071176df7d235eed381a301d70b5b968f5e0e8dff43f57720bd5af25fd007"
+    },
+    "large": {
+      "file": "12c22dbd5c802b3d47ea8261.webp",
+      "w": 762,
+      "h": 800,
+      "sha256": "12c22dbd5c802b3d47ea82613cbef6613f57825cf9f13515894ddafe0fea0238"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "762x800+11+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb760mpprov20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=926",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202305061652455277.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "c6a09d55aaf86836f0a8a936e14b877931f18762ee5be693e50f3546f811389b.jpeg",
+    "original": "c6a09d55aaf86836f0a8a936e14b877931f18762ee5be693e50f3546f811389b",
+    "rgba": "b98c407ba63008658c2a074db7d7755aa71ebf1b6701f6133fee3f3fb082a5a5",
+    "thumb": {
+      "file": "a66dde925c995b144b9eab08.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "a66dde925c995b144b9eab08de544b8645ee03dfc6d6e360808b52d22ac2788a"
+    },
+    "large": {
+      "file": "63927af7cfd2c8fd220642fb.webp",
+      "w": 777,
+      "h": 201,
+      "sha256": "63927af7cfd2c8fd220642fbefb9017d586a36de6c2bc7dfd031dffca3010188"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "777x201+11+332",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxh610mm2prov20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=898",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204071016573809.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "81a3df905abfbed6916b58ade352e1497ca13e3febc842f3b50ec8bc890aa80b.jpeg",
+    "original": "81a3df905abfbed6916b58ade352e1497ca13e3febc842f3b50ec8bc890aa80b",
+    "rgba": "47846843a7086065aedf3c64914b01997312a9227cf4a3ccf1cd1139388894d3",
+    "thumb": {
+      "file": "92d5b70157e421f1b96b2e9d.webp",
+      "w": 296,
+      "h": 320,
+      "sha256": "92d5b70157e421f1b96b2e9d0da15bdc1c022e8761d900fe163adc9bc11deffe"
+    },
+    "large": {
+      "file": "136dd84cb97e30cfee31adc7.webp",
+      "w": 727,
+      "h": 785,
+      "sha256": "136dd84cb97e30cfee31adc7733e92580352e9af0040130a6f44e1840262c866"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "727x785+27+4",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxh610mm2prov20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=898",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204071016464411.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "d9aab630c8b15313e4d3210fe4909411e70c5c7aa21c0c4a4a4967a9338b7306.jpeg",
+    "original": "d9aab630c8b15313e4d3210fe4909411e70c5c7aa21c0c4a4a4967a9338b7306",
+    "rgba": "c3065f8e92a8fb6129dc195c4d28e6b215ed99fdbe5e84d9c51530ed14fe21fd",
+    "thumb": {
+      "file": "5a0e669b4a9c858099f9f914.webp",
+      "w": 360,
+      "h": 247,
+      "sha256": "5a0e669b4a9c858099f9f914e200b18e6d0361c83c62941eb5c436caa42b256c"
+    },
+    "large": {
+      "file": "26b6e63c65863740f2a6801b.webp",
+      "w": 800,
+      "h": 549,
+      "sha256": "26b6e63c65863740f2a6801b72e804db3af7761942bd5c501be15a8389be3064"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "800x549+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxz790mprod5v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=9703463f-3eac-489d-bb92-920fa10ecaab",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202405/bc69d988-b417-41e8-b7ed-81c3ef76c364.jpg",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "2116fd9b0191153e594160593c2188bf4651f1f49fa8d759ce716c590ce4e4b7.jpeg",
+    "original": "2116fd9b0191153e594160593c2188bf4651f1f49fa8d759ce716c590ce4e4b7",
+    "rgba": "5485248c1345027a009a2ec7a2beba998d1f90b4bac5db7cbcd6a04994be52ce",
+    "thumb": {
+      "file": "624ccee35d8349f7ff66e5bc.webp",
+      "w": 324,
+      "h": 320,
+      "sha256": "624ccee35d8349f7ff66e5bc15029a94aaef76eb6db8e2840f812374a33706ea"
+    },
+    "large": {
+      "file": "186f2ebc5cdb36b339bc9705.webp",
+      "w": 729,
+      "h": 720,
+      "sha256": "186f2ebc5cdb36b339bc9705d44739f57495bec03ff7880a2736729580c71425"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "729x720+43+44",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxz790mprod5v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=9703463f-3eac-489d-bb92-920fa10ecaab",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202405/e9bfe828-75d9-48cc-92e3-b521b76fc65f.jpg",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "5b54e4797807c4c27637148dd264e8b5e51352669fcfd7460e8fb36ccf69444e.jpeg",
+    "original": "5b54e4797807c4c27637148dd264e8b5e51352669fcfd7460e8fb36ccf69444e",
+    "rgba": "5cb053d9ae9283890782613a3c4900e3070ea177b97eda6e82c3e62bf023e20f",
+    "thumb": {
+      "file": "506d666e7fadbe049108909f.webp",
+      "w": 360,
+      "h": 117,
+      "sha256": "506d666e7fadbe049108909f9598e4cdec4b13a56e8ed44b129a9093b5077e9b"
+    },
+    "large": {
+      "file": "48aaa615f2d3e810b36d9fc0.webp",
+      "w": 691,
+      "h": 225,
+      "sha256": "48aaa615f2d3e810b36d9fc0963e763249a6a9c184daf77b3ef66da192e7de08"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "691x225+59+276",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfulpcmb660mv10a",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=954",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202309181731120027.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "1c75be74e72d7024f64aa0ea587cced3479f57f8363da518a7d4659f85e7fc0d.jpeg",
+    "original": "1c75be74e72d7024f64aa0ea587cced3479f57f8363da518a7d4659f85e7fc0d",
+    "rgba": "0bfb78b3940f242a649372aeb151ab94879793b137930cec1252b5018dd01497",
+    "thumb": {
+      "file": "a0f5259dfd0613b2c5e85b5b.webp",
+      "w": 332,
+      "h": 320,
+      "sha256": "a0f5259dfd0613b2c5e85b5b2b4318a6e4074e5156727947dbe7d70b188adcc4"
+    },
+    "large": {
+      "file": "242332a7b061952d5c2ab03b.webp",
+      "w": 789,
+      "h": 761,
+      "sha256": "242332a7b061952d5c2ab03bc2b3c1b86cb5e217d9c51715c4f3147f8b614004"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "789x761+0+11",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfulpcmb660mv10a",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=954",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202309181731188799.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "0896694c5aeed85027b78f5f57b83df802c7ae241aebaf5acf1f3310f199087a.jpeg",
+    "original": "0896694c5aeed85027b78f5f57b83df802c7ae241aebaf5acf1f3310f199087a",
+    "rgba": "d9bdc7f09ddb8c29ecf97204d8a27eafe445f4792e50948f27804628199d2616",
+    "thumb": {
+      "file": "5f745894c8b812dca1ae5b7f.webp",
+      "w": 360,
+      "h": 112,
+      "sha256": "5f745894c8b812dca1ae5b7f10dcd83f66c5c02e267aad23137481da08cc1bb1"
+    },
+    "large": {
+      "file": "92b03086e99a4d19aa699783.webp",
+      "w": 789,
+      "h": 245,
+      "sha256": "92b03086e99a4d19aa699783bca76d9c954b22f267249117fda04e407304f6ea"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "789x245+0+304",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfulpcmh610mawifi",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=940",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306141503195902.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "10114ef7f373765cd98b46621cff46a1327143fcc0cdb996cd6025e6a3ecfe3a.jpeg",
+    "original": "10114ef7f373765cd98b46621cff46a1327143fcc0cdb996cd6025e6a3ecfe3a",
+    "rgba": "673337478d7fcbc0dc8ed224ccdaa8bb1da5ef153851f8480e2f808fad11cbf2",
+    "thumb": {
+      "file": "df53da95f3c739b80f977e39.webp",
+      "w": 292,
+      "h": 320,
+      "sha256": "df53da95f3c739b80f977e39a72df4f55a232e264ed311dde532cccd7f3d49f3"
+    },
+    "large": {
+      "file": "0789acb9736ed1fc1920e31e.webp",
+      "w": 729,
+      "h": 798,
+      "sha256": "0789acb9736ed1fc1920e31ecce5a8151c0940ed82084f07db7d7d5118ee95c0"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "729x798+27+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfulpcmh610mawifi",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=940",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306141503339166.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "d47f2ff632c23812b39767ed76906502299008200b7c77752d7d690b7f644bd9.jpeg",
+    "original": "d47f2ff632c23812b39767ed76906502299008200b7c77752d7d690b7f644bd9",
+    "rgba": "9ba57860535fcafc291015065ca0daea6254171d7ac24d22433b2f458bfa08d5",
+    "thumb": {
+      "file": "f10897562c4cac8b32142f6f.webp",
+      "w": 360,
+      "h": 97,
+      "sha256": "f10897562c4cac8b32142f6f80b325341db694ed1d62ab4d3652ec7d8c772b83"
+    },
+    "large": {
+      "file": "141574b36fa2c2a09c5bd7ee.webp",
+      "w": 777,
+      "h": 209,
+      "sha256": "141574b36fa2c2a09c5bd7eeae1760dbc18c794ad94acf4ac28d40e1764e9867"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "777x209+11+331",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/ecob760me1v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=37354adc-46b3-4bda-a372-04b2afd67d62",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202604/7c7172d1-5262-4e99-bf93-434d729e2a98.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "2d39c545b87393c87f12e53d4d58cf19ca0bfeefd7ac56093cf1617a5e9f6ee4.png",
+    "original": "2d39c545b87393c87f12e53d4d58cf19ca0bfeefd7ac56093cf1617a5e9f6ee4",
+    "rgba": "8f53e91cf825cdf95e117b77714dd31014a8fcbde82b499be9c8c7937aa51665",
+    "thumb": {
+      "file": "b126d6569c99b717184b12b1.webp",
+      "w": 290,
+      "h": 320,
+      "sha256": "b126d6569c99b717184b12b110002e3f575a50c1d655147f4831e09aa8ec9f39"
+    },
+    "large": {
+      "file": "6e3453a4c2992901071744f9.webp",
+      "w": 716,
+      "h": 790,
+      "sha256": "6e3453a4c2992901071744f968d149b7f0d78ed6dc44512b890fd41bf839fbdf"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "716x790+23+7",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/ecob760me1v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=37354adc-46b3-4bda-a372-04b2afd67d62",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202604/6aa0ff17-1ff9-4357-be91-a49076d1feb9.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "f5247ce5df0ec2c4b72d7dccb107524d6cce5aaa87751e01a2bd0bb05fbcd442.png",
+    "original": "f5247ce5df0ec2c4b72d7dccb107524d6cce5aaa87751e01a2bd0bb05fbcd442",
+    "rgba": "4a85b0170c4987ee2381e4f1640ed9181ebd66c39eec2d48e812316df089abaa",
+    "thumb": {
+      "file": "0303cea24cf6e5bad1f6aa37.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "0303cea24cf6e5bad1f6aa376a4aee67ac4bb41af263a2b90d855e344eb1edd4"
+    },
+    "large": {
+      "file": "eb30bbcfb77b4dd4f16fcd7f.webp",
+      "w": 776,
+      "h": 201,
+      "sha256": "eb30bbcfb77b4dd4f16fcd7f22c4525a60f4c46e82c460031513661f1febfb8d"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "776x201+11+294",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/ecoh610me1v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=7943d2de-4083-43ad-b121-536316c38a98",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202604/6719cba5-57ed-4c6e-ac25-f72a5e345c4f.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "416da8206655cc57c046eb9ef129f203e9cb2876d66b4286f1c292f671a78fc2.png",
+    "original": "416da8206655cc57c046eb9ef129f203e9cb2876d66b4286f1c292f671a78fc2",
+    "rgba": "de109eb451444467095d9d6680dfd38007057e31b6fb7b281263b43628526332",
+    "thumb": {
+      "file": "1daf57fa8d78b9a12cf135a6.webp",
+      "w": 276,
+      "h": 320,
+      "sha256": "1daf57fa8d78b9a12cf135a6600090b6667ec63be12660bfbd524f9899670767"
+    },
+    "large": {
+      "file": "99baa138a6b6eadd7bdfdf84.webp",
+      "w": 684,
+      "h": 792,
+      "sha256": "99baa138a6b6eadd7bdfdf84f2ff2e0f80625eaec8e633d4d90562c3279239fa"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "684x792+51+6",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/ecoh610me1v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=7943d2de-4083-43ad-b121-536316c38a98",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202604/1d5aeaec-8c21-4537-aa66-ead5ea203d2a.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "e8ff336cc2294e611fcc453e7cb5558ae7b04ec58c1e4cab11b7006796b03010.png",
+    "original": "e8ff336cc2294e611fcc453e7cb5558ae7b04ec58c1e4cab11b7006796b03010",
+    "rgba": "d5d357ad5f025418d0d29c3fac431215f6c288ed3b97d195643f9aee36dae476",
+    "thumb": {
+      "file": "ea32c8678d32bed25e75cadc.webp",
+      "w": 360,
+      "h": 94,
+      "sha256": "ea32c8678d32bed25e75cadc5b9710fa8db1979b7fc91f5c2b87de12f3fc23b8"
+    },
+    "large": {
+      "file": "8fa0e86f85a14e19283f79ff.webp",
+      "w": 784,
+      "h": 204,
+      "sha256": "8fa0e86f85a14e19283f79ff16712be9c261e2eb4e3c77df7c67a98e063cfe3a"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "784x204+6+297",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/h610mfevov20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=6c7511bd-82f3-4d42-9b47-76782c92d3d9",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202404/f0171be5-48e8-446f-b729-5cf4401632df.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "50485470bca9589f376fd43b6a118b7f1378f57907b4ed5d22c8459afbd3f6e9.png",
+    "original": "50485470bca9589f376fd43b6a118b7f1378f57907b4ed5d22c8459afbd3f6e9",
+    "rgba": "970efe82e4e337bf0ab9c18bfea5430561700768beba4b22d773f701cb4096b0",
+    "thumb": {
+      "file": "5062843f1c5561b6bb84e7dd.webp",
+      "w": 274,
+      "h": 320,
+      "sha256": "5062843f1c5561b6bb84e7dde14af977f04671a200684edc435728d596e4b6b8"
+    },
+    "large": {
+      "file": "e9dfe0d6bfdf085fc4dc3422.webp",
+      "w": 676,
+      "h": 790,
+      "sha256": "e9dfe0d6bfdf085fc4dc34228b9571cf4218eee0e07e80eb4d051c3c7a328fdc"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "676x790+52+4",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/h610mfevov20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=6c7511bd-82f3-4d42-9b47-76782c92d3d9",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202404/bf5d52db-f716-4c7f-ad8f-d38898fbb3cb.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "3df6c9f5ae2b0f9f2cd65c419f5d794e56ac25a80110cf9564e687586d1b1261.png",
+    "original": "3df6c9f5ae2b0f9f2cd65c419f5d794e56ac25a80110cf9564e687586d1b1261",
+    "rgba": "fe75adf794f35ac0f342fb11f88a5653d5febaaaf4f88a61057a43fb3223530b",
+    "thumb": {
+      "file": "f2884c231d5e8936b5df4f79.webp",
+      "w": 360,
+      "h": 89,
+      "sha256": "f2884c231d5e8936b5df4f79ca2dcd62aa36cfd00b2bae54ac4b3c8fe30c4444"
+    },
+    "large": {
+      "file": "3550a03b7d158c053039737e.webp",
+      "w": 782,
+      "h": 193,
+      "sha256": "3550a03b7d158c053039737e2301311452054e8575f8ba9bf5851465f717400d"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "782x193+9+334",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/h610mtevov20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=946",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202307181747492972.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "094a025aa9f787405d28dab1c158be28f145bb34fa38d4926cd739469fba1120.jpeg",
+    "original": "094a025aa9f787405d28dab1c158be28f145bb34fa38d4926cd739469fba1120",
+    "rgba": "07c327bf29e810bb4fe942c82d3926efe2d58d5409f6976d5434cd0faaf79801",
+    "thumb": {
+      "file": "0d5a93d7d4c41d0550d5aec0.webp",
+      "w": 292,
+      "h": 320,
+      "sha256": "0d5a93d7d4c41d0550d5aec0d652bb29ce6d74810f092c6a24c1917398416b7b"
+    },
+    "large": {
+      "file": "7e8b5c8c66c5514f278082b8.webp",
+      "w": 729,
+      "h": 800,
+      "sha256": "7e8b5c8c66c5514f278082b8720daae89e7e0effbbd3b536bed5eea12b62103a"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "729x800+27+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/h610mtevov20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=946",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202307181747558268.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "9d20a22218eb9889374688176a72f40a2588471ddb5ff43b578da21355e048a7.jpeg",
+    "original": "9d20a22218eb9889374688176a72f40a2588471ddb5ff43b578da21355e048a7",
+    "rgba": "db0bcbe4b694d45cb04d0c9ae2623eb23cc00f3b640387f96bb04b5291de745a",
+    "thumb": {
+      "file": "e3f767cd9776568204c6673c.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "e3f767cd9776568204c6673c11550bffc74b0640f20487da556b31e51eb9560c"
+    },
+    "large": {
+      "file": "bee71a84975541dad1c986f5.webp",
+      "w": 777,
+      "h": 201,
+      "sha256": "bee71a84975541dad1c986f553e9faf31777634cbf76e878b97d7cda48efd18d"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "777x201+12+332",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b660mgdeluxev20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=903",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204181716162292.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "9802a81b913502254d30b322b3e8abe7f1579c9347f2bef947e37e7f5cf57468.jpeg",
+    "original": "9802a81b913502254d30b322b3e8abe7f1579c9347f2bef947e37e7f5cf57468",
+    "rgba": "e037163aa8b6406ee7b9415422d0fa67f48c085e49c22e834dcf97da88e40c3a",
+    "thumb": {
+      "file": "8c76ab2fc2e73af476ef4891.webp",
+      "w": 295,
+      "h": 320,
+      "sha256": "8c76ab2fc2e73af476ef48916ef6c9cd5f4c2b0c453a701b3e51247f6909aa82"
+    },
+    "large": {
+      "file": "cc975f4d7f0502dfb2a5e36c.webp",
+      "w": 736,
+      "h": 798,
+      "sha256": "cc975f4d7f0502dfb2a5e36c5d96b3c825f92dfc040c04e7cb67ddd0fd2ba45b"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "736x798+20+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b660mgdeluxev20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=903",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202204181715514892.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "c7353b0a6bd8316d8b0f998cdf383c3b98057b189f2abc01f622f5de82e9d2c1.jpeg",
+    "original": "c7353b0a6bd8316d8b0f998cdf383c3b98057b189f2abc01f622f5de82e9d2c1",
+    "rgba": "88abd3baa20cad98dbc6e1945e424a1380278b0b4e585d8fc3da74ad396a33ef",
+    "thumb": {
+      "file": "852cbbe09e0336ea15e7b5aa.webp",
+      "w": 360,
+      "h": 95,
+      "sha256": "852cbbe09e0336ea15e7b5aa4659028035b17272369edefdf19b11154a08e9ff"
+    },
+    "large": {
+      "file": "ba6a40775f7b853ebe0caf9a.webp",
+      "w": 762,
+      "h": 201,
+      "sha256": "ba6a40775f7b853ebe0caf9a4a2d61fc954bd6903b977b03780e33611e5d5879"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "762x201+27+332",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgd5v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=d03a4fea-b53d-4c14-b31b-a96b37baeabd",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202310/09dc93d2-56de-4669-9043-c01e24c48d45.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "d9668cc257a43b48f07a39eb5ff735288f82854d5805d92b9fa0c87cdc9a4e44.jpeg",
+    "original": "d9668cc257a43b48f07a39eb5ff735288f82854d5805d92b9fa0c87cdc9a4e44",
+    "rgba": "0b9d1a80d769313f32aec17aa505438fda7be734f0fd5906c8730a51dcf9860a",
+    "thumb": {
+      "file": "39372d9b8e938f3f365be6a8.webp",
+      "w": 307,
+      "h": 320,
+      "sha256": "39372d9b8e938f3f365be6a8d53631489b97169a6ac57c5155d53620e0015c06"
+    },
+    "large": {
+      "file": "a5d8a59e1ee081e3eae9bd0a.webp",
+      "w": 768,
+      "h": 800,
+      "sha256": "a5d8a59e1ee081e3eae9bd0ae2117474eb5d9bc768528fc00397462e2ca817c0"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "768x800+12+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgd5v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=d03a4fea-b53d-4c14-b31b-a96b37baeabd",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202310/2f43ed11-48e5-4807-9339-c681fc28ad03.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "a152cdb4e71a6a05dfae8baee6601f3aba534181600ee00a63ca7a34d9e654ea.jpeg",
+    "original": "a152cdb4e71a6a05dfae8baee6601f3aba534181600ee00a63ca7a34d9e654ea",
+    "rgba": "7299a5782cc2cbad2f6fd5efd53366434a15908dfa655ce3d66d5a32d3a1c067",
+    "thumb": {
+      "file": "e25bd8428b5910cb172d1cd5.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "e25bd8428b5910cb172d1cd5e1e50e9599929fa22b6cb54cfdfc2f8ebc234c5a"
+    },
+    "large": {
+      "file": "df7ff5a2a7dccf9f28059998.webp",
+      "w": 792,
+      "h": 200,
+      "sha256": "df7ff5a2a7dccf9f2805999812f5946876731b885828cb6fd7fdeb470ec0ed5a"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "792x200+4+324",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgdeluxed5v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=b2c59368-e85d-4599-a9b5-0481b1574bff",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202407/7ced58de-acbf-4d3b-a430-9d9dff1d8de2.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "d4ef1fd606fc29a0d08c20663aa6290a694f7ab0007fe74b7fabdcfba402033a.png",
+    "original": "d4ef1fd606fc29a0d08c20663aa6290a694f7ab0007fe74b7fabdcfba402033a",
+    "rgba": "2e0764c99b6634f978d613efb134c87f0048246fb6b8d0a1f279ddf27dcfccc4",
+    "thumb": {
+      "file": "b52135316ec20f8dce09b65b.webp",
+      "w": 296,
+      "h": 320,
+      "sha256": "b52135316ec20f8dce09b65bf7d921d0192f6e5daddb4ec016516254dec144c2"
+    },
+    "large": {
+      "file": "e61a6f87d0100a2e817d81ad.webp",
+      "w": 727,
+      "h": 787,
+      "sha256": "e61a6f87d0100a2e817d81ad63ef18f0ddd2f0b5e25fc20e9f2a0c2ac798ed9a"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "727x787+34+4",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgdeluxed5v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=b2c59368-e85d-4599-a9b5-0481b1574bff",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202407/4920efc0-d153-4b39-ae19-cb22a6478a68.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "0cbab36e9f0db693305ec21925984a87e0ffb282ad424b840a8a22d733c56ea1.png",
+    "original": "0cbab36e9f0db693305ec21925984a87e0ffb282ad424b840a8a22d733c56ea1",
+    "rgba": "1e8f330380396e64b19287a86d65ee4b27959ab880c375055fb31f5a9f837166",
+    "thumb": {
+      "file": "196d4eb9a98e01f5adcdd388.webp",
+      "w": 360,
+      "h": 96,
+      "sha256": "196d4eb9a98e01f5adcdd388526ea03da52d934771d83be4b50461703ed02446"
+    },
+    "large": {
+      "file": "da439ec13ab6cd19a07c76b1.webp",
+      "w": 760,
+      "h": 203,
+      "sha256": "da439ec13ab6cd19a07c76b1013cf405ebe4f7017bfec474bedb4e47c1f1b631"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "760x203+21+294",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgdeluxev20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=924",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202303081605022407.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "349134de751d54c92e67c55e3b0361556889558448eebd145d8d3cd75e2d45ec.jpeg",
+    "original": "349134de751d54c92e67c55e3b0361556889558448eebd145d8d3cd75e2d45ec",
+    "rgba": "8e77ce5323f03a50a440581ed855e2792c233b5bb44d7c6b7afdab5c49345388",
+    "thumb": {
+      "file": "f38d019eafd07461c046ea89.webp",
+      "w": 288,
+      "h": 320,
+      "sha256": "f38d019eafd07461c046ea89ec1f78ef94e1779996eee9e0e2ce3549688740e9"
+    },
+    "large": {
+      "file": "b36025f5e2c89c1cca65a2e7.webp",
+      "w": 721,
+      "h": 800,
+      "sha256": "b36025f5e2c89c1cca65a2e7e2b790bf812153630e76f51f8a946e49b68a1726"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "721x800+27+0",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mgdeluxev20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=924",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202303081605067367.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "b46a33657f945d27cc44cbbcd4483c95a8e53f89b820d8a5d85875308623c655.jpeg",
+    "original": "b46a33657f945d27cc44cbbcd4483c95a8e53f89b820d8a5d85875308623c655",
+    "rgba": "df844218f34550007cdfd67154310f64b5f4ee5c7d4d3f1eed66c726c2a9ef6e",
+    "thumb": {
+      "file": "5c0dadb4e30a4d4cbf6cba85.webp",
+      "w": 360,
+      "h": 97,
+      "sha256": "5c0dadb4e30a4d4cbf6cba85aa2654d6b5177135776e05195996ac031c6a9551"
+    },
+    "large": {
+      "file": "37745c856143f84910b8d9a9.webp",
+      "w": 776,
+      "h": 209,
+      "sha256": "37745c856143f84910b8d9a9bbc484bb909c0bebddc7426ba32d6ab70316c66b"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "776x209+12+340",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mplusmaxd5v20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=a94a4860-4162-40bc-acb3-ff5b1bad6745",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202406/406ab932-0b55-4cb1-88e9-bec325889489.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "1b38d8599f519a774872473af88cc8e6ecffcfb8870dd4ca1de34b373def7fe5.png",
+    "original": "1b38d8599f519a774872473af88cc8e6ecffcfb8870dd4ca1de34b373def7fe5",
+    "rgba": "f3ad1b0c199f8147d82e85897d2215c92866b311ea9b3dabf620ead8d82e303b",
+    "thumb": {
+      "file": "f82aaa719285e1ba5b0d556a.webp",
+      "w": 327,
+      "h": 320,
+      "sha256": "f82aaa719285e1ba5b0d556af799231378a97cad16d4f78dba9bfd89c9e1513a"
+    },
+    "large": {
+      "file": "d6d6889624e30cec7d79bc3d.webp",
+      "w": 789,
+      "h": 772,
+      "sha256": "d6d6889624e30cec7d79bc3db266c3c0c09976dbe859c829ae4f3a866dd79942"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "789x772+5+12",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/网驰b760mplusmaxd5v20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=a94a4860-4162-40bc-acb3-ff5b1bad6745",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202406/87f0afbf-f8df-4e22-acff-aa6a1947be09.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "457a06d1a63e71cd86df19f0cc55f8e6228b569462539a806bd86e787f7568b6.png",
+    "original": "457a06d1a63e71cd86df19f0cc55f8e6228b569462539a806bd86e787f7568b6",
+    "rgba": "2276d1fb7e7371dcbc58437260b88cdf0b17d68db165210dc369cfaacfee74ba",
+    "thumb": {
+      "file": "584074a9c20a7a0f16f28eda.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "584074a9c20a7a0f16f28eda7372b2614939e7c09c4d85802f351d5c85dddedc"
+    },
+    "large": {
+      "file": "ce00a19082e94ca9b284efd2.webp",
+      "w": 778,
+      "h": 202,
+      "sha256": "ce00a19082e94ca9b284efd21a4f0cedfd64537ca8a9ad25fdfcf8b746eb06cc"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "778x202+11+322",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfireb760mmeowwifid5暗影紫",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=953",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202310/d6b78aa1-374b-433c-9606-b8b176f83292.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "e407f3386079a9828213562812bf989125b3a36519a65dbd46fa1e0d1dabc172.jpeg",
+    "original": "e407f3386079a9828213562812bf989125b3a36519a65dbd46fa1e0d1dabc172",
+    "rgba": "48ac69b343117a5a147f23d0864326affc17fe14d0cf7010d1a55930517d46ea",
+    "thumb": {
+      "file": "4d08b48075f3b585e88a2375.webp",
+      "w": 324,
+      "h": 320,
+      "sha256": "4d08b48075f3b585e88a23753f9fa066f84083956ac8abbbd6399ebb75bae4ce"
+    },
+    "large": {
+      "file": "4c25a5adc97abd253a1412db.webp",
+      "w": 800,
+      "h": 791,
+      "sha256": "4c25a5adc97abd253a1412dbc0c58d6096cd779bfa5da3786c04b58b554aa969"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "800x791+0+5",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/colorfireb760mmeowwifid5暗影紫",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=953",
+    "evidence": "https://www.colorful.cn/content/upload/form/84/202310/8f174c50-f4ba-4977-8d3f-b94d2f22387f.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "8b70b0f869e96508417874b27ecde637353f218e03fc5ea6547fb8fe3fc2f451.jpeg",
+    "original": "8b70b0f869e96508417874b27ecde637353f218e03fc5ea6547fb8fe3fc2f451",
+    "rgba": "727b8b8737c9c9683e3d4865a40da55cc193f75ad4c14033fe45f467e1ced947",
+    "thumb": {
+      "file": "6b5bb32b427b18e7e01c3e3a.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "6b5bb32b427b18e7e01c3e3a78728eb7a0b29f03404a7ea4e42b9d7cb4dd8a55"
+    },
+    "large": {
+      "file": "c91bd85a75c4959fd57a93fd.webp",
+      "w": 792,
+      "h": 240,
+      "sha256": "c91bd85a75c4959fd57a93fd68f9d14fb1377e5e604f06be352204a44cbbd8c1"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "792x240+4+276",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/cvnb660ifrozenv20",
+    "role": "board",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=939",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306010956219288.JPG",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "9b887aa2918205a4ef20daa7f610bda56a528d4e73c3fd4d01c8ebf2e28b7d6b.jpeg",
+    "original": "9b887aa2918205a4ef20daa7f610bda56a528d4e73c3fd4d01c8ebf2e28b7d6b",
+    "rgba": "9c7e6c713a1bddf28be471fbe8e2d084567cabfbaaf0d055a93a735533cc1677",
+    "thumb": {
+      "file": "a0c44bb692a37ed559675364.webp",
+      "w": 320,
+      "h": 320,
+      "sha256": "a0c44bb692a37ed559675364d502c8a2ec98e92c4936ce3719e5fd6b0be46145"
+    },
+    "large": {
+      "file": "e63a4192ab3d93ba70bee1c0.webp",
+      "w": 777,
+      "h": 776,
+      "sha256": "e63a4192ab3d93ba70bee1c035ba61b5778b802846fd8692d5243d27215c63cb"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "777x776+11+12",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/cvnb660ifrozenv20",
+    "role": "rear_io",
+    "ref": "https://www.colorful.cn/home/product?mid=84&id=939",
+    "evidence": "https://www.colorful.cn/uploads/AttachFile/202306010956354179.JPG",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "3c17b19cbee7f5401d047c24d52eca822b3494253c4ddaf40bbd6b0df5dafa91.jpeg",
+    "original": "3c17b19cbee7f5401d047c24d52eca822b3494253c4ddaf40bbd6b0df5dafa91",
+    "rgba": "d91b0d5085e6736f3a08ce3aaf72ebd44e6c946927677df285287d642fba0a03",
+    "thumb": {
+      "file": "f630b2e4c710a0e8369e252b.webp",
+      "w": 360,
+      "h": 114,
+      "sha256": "f630b2e4c710a0e8369e252bf621999182c18d69488ce23fd7695c57b0a31aa8"
+    },
+    "large": {
+      "file": "354ce0af4123630e0bb89c01.webp",
+      "w": 773,
+      "h": 245,
+      "sha256": "354ce0af4123630e0bb89c01b07f7708855e2d680affd58ea3b4d021a076b841"
+    },
+    "width": 800,
+    "height": 800,
+    "crop": "773x245+27+288",
+    "rotate": 0
+  },
+  {
+    "target": "msi/b760mbomberwifiddr4",
+    "role": "board",
+    "ref": "https://www.msi.cn/Motherboard/B760M-BOMBER-WIFI-DDR4/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_1701328467a189326b8de7ca5f5bfc7870e479c605.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "111f2e193efcb420242c88838288ef247cc8a79eca71b138cff4587d1c586019.png",
+    "original": "111f2e193efcb420242c88838288ef247cc8a79eca71b138cff4587d1c586019",
+    "rgba": "15cf98e645301b3d5404b986ef204a6609881d31f11fb8ff23c18d3eed3312f5",
+    "thumb": {
+      "file": "d7b83fea95b4b75de6ec64b4.webp",
+      "w": 305,
+      "h": 320,
+      "sha256": "d7b83fea95b4b75de6ec64b40b0d53a584eee4c7cb746197101107b987874881"
+    },
+    "large": {
+      "file": "eeff75c896757b7c2bb36699.webp",
+      "w": 698,
+      "h": 732,
+      "sha256": "eeff75c896757b7c2bb366994a9f63a3c21b17c37f43d886d35c1b879939975e"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "698x732+151+34",
+    "rotate": 0
+  },
+  {
+    "target": "msi/b760mbomberwifiddr4",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/B760M-BOMBER-WIFI-DDR4/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_1701328472f396bcdd1391e151cb1a1226e748e8de.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "ee5d746d774bf92e4541dc42a69fafd14fe30cb33a5e313652dcc930e4fe4c30.png",
+    "original": "ee5d746d774bf92e4541dc42a69fafd14fe30cb33a5e313652dcc930e4fe4c30",
+    "rgba": "95989c88f05b7343228f7925c091b7152f97556715d22968da3258d7171f0aba",
+    "thumb": {
+      "file": "122c10d7c790e226ae8421fc.webp",
+      "w": 360,
+      "h": 86,
+      "sha256": "122c10d7c790e226ae8421fc097f00b1a1e3cc7507851faa3c8a1c0b1dc493c4"
+    },
+    "large": {
+      "file": "35c784eef0e3cf200ac15d94.webp",
+      "w": 888,
+      "h": 212,
+      "sha256": "35c784eef0e3cf200ac15d94d68da19be3f146df52144ef897bf3fcf2df1f303"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "888x212+56+294",
+    "rotate": 0
+  },
+  {
+    "target": "msi/b760mpower",
+    "role": "board",
+    "ref": "https://www.msi.cn/Motherboard/B760MPOWER/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_176180289021d274babd10fe6666df4cc9d349d350.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "5f2018bdead6fc5ca7761495f9cb99ed43674a7dafcd59a14cb4d41ce80e105c.png",
+    "original": "5f2018bdead6fc5ca7761495f9cb99ed43674a7dafcd59a14cb4d41ce80e105c",
+    "rgba": "051a1c18776d0cae5e09c13cbcd0bf38e9a8a3ec3b4e2f4fc428710278c0fe95",
+    "thumb": {
+      "file": "b619fbf80c039c4f8256ac18.webp",
+      "w": 313,
+      "h": 320,
+      "sha256": "b619fbf80c039c4f8256ac18cc574a8cca95de003cc8cc2cce32017502c32b3a"
+    },
+    "large": {
+      "file": "b5dd53187b9a6e0e1353e364.webp",
+      "w": 634,
+      "h": 648,
+      "sha256": "b5dd53187b9a6e0e1353e364f57909974b2f8113d641a4b9e713ae1b48782707"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "634x648+183+76",
+    "rotate": 0
+  },
+  {
+    "target": "msi/b760mpower",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/B760MPOWER/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_17618028912d84ea696e629ec8291a61720cb30893.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "29d91eb626072667a3bb23b67c50ccfb9964075ee87af38c19f3171410e08860.png",
+    "original": "29d91eb626072667a3bb23b67c50ccfb9964075ee87af38c19f3171410e08860",
+    "rgba": "695dea33df36c44a04403ada69aecef843306632a7fa1b45e2f34a3526d0a913",
+    "thumb": {
+      "file": "feb2186a353676913c4c45d3.webp",
+      "w": 360,
+      "h": 110,
+      "sha256": "feb2186a353676913c4c45d3f35c74d6d1be5d092bbaa58508967bd6e1411bc2"
+    },
+    "large": {
+      "file": "99bfd4c981306514a16c08e6.webp",
+      "w": 804,
+      "h": 245,
+      "sha256": "99bfd4c981306514a16c08e6b86b451da51b43e0129db72a6581ba3230805faf"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "804x245+98+278",
+    "rotate": 0
+  },
+  {
+    "target": "msi/prob760mxii",
+    "role": "board",
+    "ref": "https://www.msi.cn/Motherboard/PRO-B760M-X-II/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_1710382554e75fe4f94a670ebaaad42557d2b339fd.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "98025606728bbc397282a2b2cf2e3be7418e1be70cc4ebb3b6ab3a10cee5292c.png",
+    "original": "98025606728bbc397282a2b2cf2e3be7418e1be70cc4ebb3b6ab3a10cee5292c",
+    "rgba": "a570cc07d3e27be68911c3c9f4c2f1eb0f7d494c39e784f692b5b0476adb65ad",
+    "thumb": {
+      "file": "a7a97a7f3f0211df5deec72a.webp",
+      "w": 300,
+      "h": 320,
+      "sha256": "a7a97a7f3f0211df5deec72a46100ca7aa99fd323a60c3ac0e109ccaaca1c582"
+    },
+    "large": {
+      "file": "3fcfb5ace01fdb2a1476a1d4.webp",
+      "w": 626,
+      "h": 667,
+      "sha256": "3fcfb5ace01fdb2a1476a1d4e0b7da2609cfbcd3ec3cf6558a08654a28710113"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "626x667+187+66",
+    "rotate": 0
+  },
+  {
+    "target": "msi/prob760mxii",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/PRO-B760M-X-II/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_17103825491d75c0d833dc3701fd31c7b2c2db0bda.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "de00760436bb0b783caf374bffde35a30b7bfbfc8b7003f09355c34dc598868e.png",
+    "original": "de00760436bb0b783caf374bffde35a30b7bfbfc8b7003f09355c34dc598868e",
+    "rgba": "47c92abfd323b3b3d81b6b957a3d6b124b907a9eec1038ec106b2d5be4addd02",
+    "thumb": {
+      "file": "743f94296e5dbafc5e2cd942.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "743f94296e5dbafc5e2cd942541f6617d27dcb127ef64fc5e10f89412186a7ee"
+    },
+    "large": {
+      "file": "db01897229c290f5b36d0077.webp",
+      "w": 658,
+      "h": 170,
+      "sha256": "db01897229c290f5b36d007774070b1ae37e51ef66baf247376f701e8d68e0ed"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "658x170+171+315",
+    "rotate": 0
+  },
+  {
+    "target": "msi/z790mgamingpluswifi",
+    "role": "board",
+    "ref": "https://www.msi.cn/Motherboard/Z790M-GAMING-PLUS-WIFI/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_17524768658118fd0ebb050e5d6137648fa534643e.png",
+    "reason": "官网本型号主板图，外观、丝印和插槽与本型号相符。",
+    "file": "041fd8f5b725d41b039af27503472307262a175fdd754bb08154992d42e20dc7.png",
+    "original": "041fd8f5b725d41b039af27503472307262a175fdd754bb08154992d42e20dc7",
+    "rgba": "ecc8d141a72f26ff98fc1cdc358a95d25502555ae0ae7d12f9a4f2993fcdbca1",
+    "thumb": {
+      "file": "4f1f30d0d853e6ee2b824b1e.webp",
+      "w": 318,
+      "h": 320,
+      "sha256": "4f1f30d0d853e6ee2b824b1e17d54ec1e9c1db4b9c1fa97b85ee26261bb2d605"
+    },
+    "large": {
+      "file": "51d5a93ac7072d0cd66ff951.webp",
+      "w": 685,
+      "h": 690,
+      "sha256": "51d5a93ac7072d0cd66ff9516ac08ee30c03a243fa8e310e39e998b763983098"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "685x690+157+55",
+    "rotate": 0
+  },
+  {
+    "target": "msi/z790mgamingpluswifi",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/Z790M-GAMING-PLUS-WIFI/Gallery",
+    "evidence": "https://storage-asset.msi.cn/global/picture/product/product_1752476850e4f513e41fcc33c38c16ddabb9052b42.png",
+    "reason": "官网本型号后置接口图，接口数量与规格一致。",
+    "file": "188d49238197ec612612fb3d87653fba42b6195e309a61ed64aa8333fbff589b.png",
+    "original": "188d49238197ec612612fb3d87653fba42b6195e309a61ed64aa8333fbff589b",
+    "rgba": "769a5381ea9d39450d748e5a5542bba0b168a5c03b5167b4460d61a79cc9d017",
+    "thumb": {
+      "file": "1b7766cda7260c8e9afa931a.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "1b7766cda7260c8e9afa931a27c83a81f1dc5e540d66c2ba8022d2d45a803026"
+    },
+    "large": {
+      "file": "6a136c9435c958f591fa50c5.webp",
+      "w": 863,
+      "h": 261,
+      "sha256": "6a136c9435c958f591fa50c58c4596ee7ffc5a1ee9db739c1e49ea8b7eb11806"
+    },
+    "width": 1000,
+    "height": 800,
+    "crop": "863x261+68+269",
+    "rotate": 0
   }
 ]

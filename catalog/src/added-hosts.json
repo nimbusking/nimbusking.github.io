@@ -11,7 +11,8 @@
       "dlcdnets.asus.com",
       "rog.asus.com",
       "rog.asus.com.cn",
-      "www.asus.com"
+      "www.asus.com",
+      "www.asus.com.cn"
     ],
     "biostar": [
       "www.biostar-europe.com"
@@ -77,8 +78,11 @@
     ],
     "asus": [
       "dlcdnets.asus.com",
+      "dlcdnets.asus.com.cn",
       "rog.asus.com",
-      "www.asus.com"
+      "rog.asus.com.cn",
+      "www.asus.com",
+      "www.asus.com.cn"
     ],
     "biostar": [
       "www.biostar-europe.com"

@@ -45829,5 +45829,2775 @@
         "rear_usb_total": "另有 1 个 COM 接口。"
       }
     }
+  },
+  "asus/b760mgd4": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1177
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "brand": "ASUS",
+      "model": "B760M-G D4",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-G_D4/C27153_B760M-G_D4_EM_WEB.pdf",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-g-d4/",
+      "notes": {
+        "hdmi": "另有 1 个 DVI-D 接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asus/b760mytclimber": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 2,
+      "lan": [
+        2.5
+      ],
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1178
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "2x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 2.5GbE",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "displayport": "1x DP 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "rgb_5v": "2x",
+      "vrm_cooling": "VRM 散热片",
+      "brand": "ASUS",
+      "model": "B760M-YT CLIMBER",
+      "manual_zh_cn": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/LGA1700/B760M-YT_CLIMBER/C23772_B760M-YT_CLIMBER_UM_WEB.pdf?model=B760M-YT+CLIMBER",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-yt-climber/",
+      "notes": {}
+    }
+  },
+  "asus/exb760mv7": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "form": "M-ATX",
+      "dimm": 2,
+      "memory": "DDR5",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1179
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "form_factor": "M-ATX",
+      "dimm_slots": 2,
+      "memory_type": "DDR5",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "rear_usb_c": "X",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "audio_jacks": "3x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "3x",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "X",
+      "brand": "ASUS",
+      "model": "EX-B760M-V7",
+      "product_page": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b760m-v7/techspec/",
+      "actual_phases": "10",
+      "notes": {
+        "usb2_9pin": "两个 USB 2.0 接针合计仅扩展三个接口。"
+      }
+    }
+  },
+  "asus/h610mgd4": {
+    "core": {
+      "cpu": {
+        "12": "partial",
+        "13": "partial",
+        "14": "partial"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 1,
+      "sata": 2,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1180
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代（部分）、13 代（部分）、14 代（部分）",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "226 × 188 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "1x",
+      "sata_count": "2x",
+      "m2_layout": "M2_1 PCIe 3.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "2x",
+      "cpu_power_connectors": "1x 4-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "brand": "ASUS",
+      "model": "H610M-G D4",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/H610M-G_D4/C27151_H610M-G_D4_EM_WEB.pdf",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/h610m-g-d4/",
+      "notes": {
+        "cpu_support": "仅支持最高 65W 的英特尔处理器。"
+      }
+    }
+  },
+  "asus/tufgamingb760mplusii": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR5",
+      "x16": 1,
+      "m2": 3,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1181
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "form_factor": "M-ATX",
+      "dimm_slots": 4,
+      "memory_type": "DDR5",
+      "board_size": "244 × 244 mm",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x1\nPCIe 4.0 x4",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "m2_count": "3x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280\nM2_3 PCIe 4.0 x2 · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "rear_usb_c": "1x 20G",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "audio_jacks": "5x",
+      "spdif": "后置光纤",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "usb_19pin": "1x",
+      "usb2_9pin": "3x",
+      "rgb_5v": "3x",
+      "thunderbolt_header": "1x 雷电接针",
+      "cpu_power_connectors": "2x 8-pin",
+      "fan_headers": "6x",
+      "vrm_cooling": "VRM 散热片",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 10G",
+      "brand": "ASUS",
+      "model": "TUF GAMING B760M-PLUS II",
+      "product_page": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-ii/techspec/",
+      "actual_phases": "12+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "notes": {}
+    }
+  },
+  "asus/primeb760maax6": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR5",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "lan": [
+        1.0
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1182
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "form_factor": "M-ATX",
+      "dimm_slots": 4,
+      "memory_type": "DDR5",
+      "board_size": "244 × 244 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x16（x1）\nPCIe 4.0 x16（x1）\nPCIe 4.0 x16（x4）",
+      "pcie_x16_count": "4x",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "4x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280\nM2_3 PCIe 3.0 x2 · 2242/2260/2280",
+      "ethernet": "1x 1GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_10g": 2,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "rear_usb_c": "X",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "audio_jacks": "3x",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "usb_19pin": "2x",
+      "usb2_9pin": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "6x",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "2x 5G",
+      "brand": "ASUS",
+      "model": "PRIME B760M-A AX6",
+      "product_page": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-ax6/techspec/",
+      "notes": {}
+    }
+  },
+  "asus/rogmaximusz690extremeglacial": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "Z690",
+      "form": "E-ATX",
+      "dimm": 4,
+      "memory": "DDR5",
+      "x16": 2,
+      "m2": 5,
+      "sata": 6,
+      "lan": [
+        10.0,
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 3
+    },
+    "ids": {
+      "": 1183
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "Z690",
+      "form_factor": "E-ATX",
+      "dimm_slots": 4,
+      "memory_type": "DDR5",
+      "board_size": "305 × 277 mm",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 5.0 x16（x8）\nPCIe 3.0 x1",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x8",
+      "pcie_x16_generations": "2x PCIe 5.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "5x",
+      "sata_count": "6x",
+      "ethernet": "1x 10GbE\n1x 2.5GbE",
+      "wifi": "Wi-Fi 6E",
+      "rear_usb_total": "7A3C",
+      "rear_usb_a_10g": 7,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 0,
+      "rear_usb_c": "1x 40G + 1x 20G + 1x 10G",
+      "hdmi": "1x HDMI",
+      "audio_jacks": "5x",
+      "spdif": "后置光纤",
+      "flash_bios": "背板按钮",
+      "clear_cmos": "背板按钮",
+      "audio_codec_dac": "Realtek ALC4082",
+      "usb_19pin": "2x",
+      "usb2_9pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "cpu_power_connectors": "2x 8-pin",
+      "fan_headers": "6x",
+      "vrm_cooling": "VRM 散热片",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 40G + 1x 20G",
+      "brand": "ASUS",
+      "model": "ROG MAXIMUS Z690 EXTREME GLACIAL",
+      "product_page": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z690-extreme-glacial-model/spec/",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2242/2260/2280/22110\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x4 / SATA · 2280\nDIMM.2_1 PCIe 4.0 x4 · 2242/2260/2280/22110\nDIMM.2_2 PCIe 4.0 x4 · 2242/2260/2280/22110",
+      "notes": {
+        "m2_layout": "使用 M2_1 时第二个长槽停用；两个 DIMM.2 插槽需配合附带的扩展模块使用。",
+        "sata_count": "SATA6G_E1、E2 不支持 RAID，也不能作启动盘。",
+        "pcie_x16_bandwidth": "两个 CPU 长槽支持 x16 或 x8/x8 模式。M2_1 启用时第二个长槽停用。"
+      }
+    }
+  },
+  "asus/rogstrixb760ggamingwifis": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "form": "M-ATX",
+      "dimm": 4,
+      "memory": "DDR5",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 2
+    },
+    "ids": {
+      "": 1184
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "form_factor": "M-ATX",
+      "dimm_slots": 4,
+      "memory_type": "DDR5",
+      "board_size": "244 × 244 mm",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1\nPCIe 4.0 x16（x4）",
+      "pcie_x16_count": "2x",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6E",
+      "rear_usb_total": "7A2C",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "rear_usb_c": "1x 20G + 1x 5G",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "audio_jacks": "5x",
+      "flash_bios": "背板按钮",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "audio_codec_dac": "Realtek S1220A",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "thunderbolt_header": "1x 雷电接针",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "fan_headers": "5x",
+      "debug_indicators": "诊断灯",
+      "front_usb_c": "1x 10G",
+      "brand": "ASUS",
+      "model": "ROG STRIX B760-G GAMING WIFI S",
+      "product_page": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b760-g-gaming-wifi-s/spec/",
+      "notes": {
+        "model": "中文名称 · B760-G 小吹雪 S"
+      }
+    }
+  },
+  "asus/b760mpr20": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": null
+    },
+    "ids": {
+      "": 1185
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI",
+      "cpu_power_connectors": "1x 8-pin",
+      "fan_headers": "3x",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "brand": "ASUS",
+      "model": "B760M-P R2.0",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-r2-0/",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-P_R2.0/C23402_B760M-P_R2.0_QSG_WEB.pdf",
+      "form_factor": "M-ATX",
+      "notes": {
+        "usb2_9pin": "一个完整 USB 2.0 接针，另有一个单接口 USB 2.0 接针。",
+        "ethernet": "官网规格页未能读取，网口速率未确认。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asus/b760mpd4r20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 1,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1186
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 1GbE",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "brand": "ASUS",
+      "model": "B760M-P D4 R2.0",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-P_D4_R2.0/C23292_B760M-P_D4_R2.0_UM_WEB.pdf?model=B760M-P+D4+R2.0",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r2-0/",
+      "notes": {
+        "usb2_9pin": "两个 USB 2.0 接针合计仅扩展三个接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asus/b760mpd4r30": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 1,
+      "sata": 4,
+      "lan": [
+        2.5
+      ],
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1187
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 2.5GbE",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "brand": "ASUS",
+      "model": "B760M-P D4 R3.0",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-P_D4_R3.0/C28088_B760M-P_D4_R3.0_EM_WEB.pdf",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r3-0/",
+      "notes": {
+        "usb2_9pin": "两个 USB 2.0 接针合计仅扩展三个接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asus/b760mtr20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1188
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "brand": "ASUS",
+      "model": "B760M-T R2.0",
+      "manual_zh_cn": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/B760M-T_R2.0/C23362_B760M-T_R2.0_UM_WEB.pdf",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-r2-0/",
+      "notes": {
+        "hdmi": "另有 1 个 DVI-D 接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asus/b760mtd4r20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1189
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x1",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x Realtek 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "hdmi": "1x HDMI 1.4",
+      "audio_jacks": "3x",
+      "audio_codec_dac": "Realtek（型号未注明）",
+      "fan_headers": "2x",
+      "cpu_power_connectors": "1x 8-pin",
+      "usb_19pin": "1x",
+      "usb2_9pin": "2x",
+      "front_usb_c": "X",
+      "clear_cmos": "跳线",
+      "spdif": "板载接针",
+      "brand": "ASUS",
+      "model": "B760M-T D4 R2.0",
+      "manual_zh_cn": "https://dlcdnets.asus.com.cn/pub/ASUS/mb/LGA1700/PRIME_H610T5-CSM_D4/C23246_B760M-T_D4_R2.0_UM_WEB.pdf?model=B760M-T+D4+R2.0",
+      "product_page": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-d4-r2-0/",
+      "notes": {
+        "hdmi": "另有 1 个 DVI-D 接口。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxb660mfprov20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B660",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1190
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX B660M-F PRO V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=886",
+        "https://www.colorful.cn/home/product?mid=84&id=886"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B660",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "230 × 210 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2242/2260/2280\nM2_2 PCIe 4.0 x4 / SATA · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=886",
+      "actual_phases": "8+1",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxb660mhdgamingv20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B660",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1191
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX B660M-HD GAMING V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=894",
+        "https://www.colorful.cn/home/product?mid=84&id=894"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B660",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "235 × 207 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 3.0 x4 / SATA\nM2_2 PCIe 4.0 x4",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "3x",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=894",
+      "actual_phases": "8+1",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxb760mhdprod5v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1192
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX B760M-HD PRO D5 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=928",
+        "https://www.colorful.cn/home/product?mid=84&id=928"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 210 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 / SATA · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=928",
+      "actual_phases": "8+1+1",
+      "vcore_mosfet": "55A DrMOS",
+      "debug_indicators": "诊断灯",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "m2_layout": "使用 SATA 协议的 M.2 SSD 时，SATA2 接口停用。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxb760mpprov20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1193
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX B760M-P PRO V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=926",
+        "https://www.colorful.cn/home/product?mid=84&id=926"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "230 × 210 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2280\nM2_2 [芯片组] PCIe 4.0 x4 / SATA · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=926",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "m2_layout": "使用 SATA 协议的 M.2 SSD 时，SATA1 接口停用。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxh610mm2prov20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1194
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX H610M-M.2 PRO V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=898",
+        "https://www.colorful.cn/home/product?mid=84&id=898"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "235 × 207 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M.2 PCIe 3.0 x4 / SATA · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "4x",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=898",
+      "actual_phases": "8+1",
+      "vcore_mosfet": "55A DrMOS",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/battleaxz790mprod5v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "Z790",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "m2": 3,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "optional",
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1195
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "BATTLE-AX Z790M-PRO D5 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=9703463f-3eac-489d-bb92-920fa10ecaab",
+        "https://www.colorful.cn/home/product?mid=84&id=9703463f-3eac-489d-bb92-920fa10ecaab"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "Z790",
+      "memory_type": "DDR5",
+      "dimm_slots": 4,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "m2_count": "3x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2260/2280\nM2_3 [芯片组] PCIe 4.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 1,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "5x",
+      "front_usb_c": "1x 10G",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=9703463f-3eac-489d-bb92-920fa10ecaab",
+      "vrm_cooling": "VRM 散热装甲",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "wifi": "预留 CNVi Wi-Fi/BT 插槽，可自行扩展无线网卡。"
+      }
+    }
+  },
+  "colorful/colorfulpcmb660mv10a": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B660",
+      "memory": "DDR4",
+      "dimm": 4,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1196
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "Colorful PCM B660M V10A",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=954",
+        "https://www.colorful.cn/home/product?mid=84&id=954"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B660",
+      "memory_type": "DDR4",
+      "dimm_slots": 4,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 / SATA · 2242/2260/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 1.4",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "6x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "5x",
+      "clear_cmos": "跳线",
+      "flash_bios": "背板按钮",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=954",
+      "actual_phases": "14+1+1",
+      "vrm_cooling": "VRM 散热装甲",
+      "pcie_x16_reinforced": "1x",
+      "notes": {}
+    }
+  },
+  "colorful/colorfulpcmh610mawifi": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "unknown"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 4,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1197
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "Colorful PCM H610M-A WIFI",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=940",
+        "https://www.colorful.cn/home/product?mid=84&id=940"
+      ],
+      "cpu_support": "12 代、13 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "225 × 194 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M.2 [芯片组] PCIe 3.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "Wi-Fi 5",
+      "rear_usb_total": "4A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "4x",
+      "clear_cmos": "跳线",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=940",
+      "audio_codec_dac": "Realtek ALC897",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "cpu_support": "官网只写 12 代、13 代，14 代未确认。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/ecob760me1v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1198
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "ECO B760M-E1 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=37354adc-46b3-4bda-a372-04b2afd67d62",
+        "https://www.colorful.cn/home/product?mid=84&id=37354adc-46b3-4bda-a372-04b2afd67d62"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "225 × 190 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "MediaTek Wi-Fi 6E MT7902",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "fan_headers": "3x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=37354adc-46b3-4bda-a372-04b2afd67d62",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {}
+    }
+  },
+  "colorful/ecoh610me1v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "onboard",
+      "usb_a": 5,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1199
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "ECO H610M-E1 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=7943d2de-4083-43ad-b121-536316c38a98",
+        "https://www.colorful.cn/home/product?mid=84&id=7943d2de-4083-43ad-b121-536316c38a98"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "225 × 180 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M.2 [芯片组] PCIe 3.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "MediaTek Wi-Fi 6E MT7902",
+      "rear_usb_total": "5A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "2x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=7943d2de-4083-43ad-b121-536316c38a98",
+      "cpu_power_connectors": "1x 8-pin",
+      "notes": {}
+    }
+  },
+  "colorful/h610mfevov20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1200
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "H610M-F EVO V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=6c7511bd-82f3-4d42-9b47-76782c92d3d9",
+        "https://www.colorful.cn/home/product?mid=84&id=6c7511bd-82f3-4d42-9b47-76782c92d3d9"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "226 × 185 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [芯片组] PCIe 3.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "2x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=6c7511bd-82f3-4d42-9b47-76782c92d3d9",
+      "actual_phases": "5+1+1",
+      "cpu_power_connectors": "1x 8-pin",
+      "notes": {
+        "m2_layout": "规格表只写 PCIe，介绍图写也支持 SATA，两处不一致。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/h610mfm2v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1201
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "H610M-F M.2 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=aad91c7a-c67e-423c-b91e-d10bdef6e995",
+        "https://www.colorful.cn/home/product?mid=84&id=aad91c7a-c67e-423c-b91e-d10bdef6e995"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "226 × 201 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [芯片组] PCIe 3.0 x4 · 2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 1.4",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "2x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=aad91c7a-c67e-423c-b91e-d10bdef6e995",
+      "notes": {}
+    }
+  },
+  "colorful/h610mtevov20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "H610",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 1,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        1
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1202
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "H610M-T EVO V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=946",
+        "https://www.colorful.cn/home/product?mid=84&id=946"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "H610",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "226 × 195 mm",
+      "m2_count": "1x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [芯片组] PCIe 3.0 x4 / SATA · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 1GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "fan_headers": "2x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=946",
+      "actual_phases": "5+1+1",
+      "cpu_power_connectors": "1x 8-pin",
+      "notes": {
+        "m2_layout": "使用 SATA 协议的 M.2 SSD 时，SATA1 接口停用。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/网驰b660mgdeluxev20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "unknown",
+        "14": "unknown"
+      },
+      "chipset": "B660",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1203
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "网驰 B660M-G DELUXE V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=903",
+        "https://www.colorful.cn/home/product?mid=84&id=903"
+      ],
+      "cpu_support": "12 代",
+      "chipset": "B660",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 210 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 PCIe 4.0 x4\nM2_2 PCIe 4.0 x4",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=903",
+      "actual_phases": "8+1",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "cpu_support": "官网只写 12 代，13 代、14 代未确认。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/网驰b760mgd5v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1204
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "网驰 B760M-G D5 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=d03a4fea-b53d-4c14-b31b-a96b37baeabd",
+        "https://www.colorful.cn/home/product?mid=84&id=d03a4fea-b53d-4c14-b31b-a96b37baeabd"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "240 × 220 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "fan_headers": "4x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=d03a4fea-b53d-4c14-b31b-a96b37baeabd",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {
+        "pcie_layout": "短槽按规格表写 PCIe 3.0 x4，板上丝印为 PCIe 4.0 x4。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/网驰b760mgdeluxed5v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1205
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "网驰 B760M-G DELUXE D5 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=b2c59368-e85d-4599-a9b5-0481b1574bff",
+        "https://www.colorful.cn/home/product?mid=84&id=b2c59368-e85d-4599-a9b5-0481b1574bff"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "244 × 220 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2260/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "1x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "2x HDMI",
+      "displayport": "1x DP 1.4",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=b2c59368-e85d-4599-a9b5-0481b1574bff",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/网驰b760mgdeluxev20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1206
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "网驰 B760M-G DELUXE V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=924",
+        "https://www.colorful.cn/home/product?mid=84&id=924"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "M-ATX",
+      "board_size": "240 × 207 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "fan_headers": "4x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=924",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "colorful/网驰b760mplusmaxd5v20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        10,
+        2.5
+      ],
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1207
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "网驰 B760M-PLUS MAX D5 V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=a94a4860-4162-40bc-acb3-ff5b1bad6745",
+        "https://www.colorful.cn/home/product?mid=84&id=a94a4860-4162-40bc-acb3-ff5b1bad6745"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 4,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [芯片组] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2260/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 10GbE\n1x 2.5GbE",
+      "wifi": "NONE",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "5x",
+      "clear_cmos": "跳线",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=a94a4860-4162-40bc-acb3-ff5b1bad6745",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "pcie_x16_reinforced": "1x",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {
+        "ethernet": "万兆接口为 SFP+ 光纤接口，另有 2.5GbE RJ45。"
+      }
+    }
+  },
+  "colorful/colorfireb760mmeowwifid5暗影紫": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "chipset": "B760",
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "m2": 3,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1208
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "COLORFIRE B760M-MEOW WIFI D5 暗影紫",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=953",
+        "https://www.colorful.cn/home/product?mid=84&id=953"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "chipset": "B760",
+      "memory_type": "DDR5",
+      "dimm_slots": 4,
+      "form_factor": "M-ATX",
+      "board_size": "245 × 245 mm",
+      "m2_count": "3x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2260/2280\nM2_3 [芯片组] PCIe 4.0 x4 · 2242/2260/2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "Wi-Fi 6",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 2.0",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "5x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "跳线",
+      "flash_bios": "背板按钮",
+      "audio_codec_dac": "Realtek ALC897",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=953",
+      "actual_phases": "12+1+1",
+      "vcore_mosfet": "55A DrMOS",
+      "vrm_cooling": "VRM 散热装甲",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {}
+    }
+  },
+  "colorful/cvnb660ifrozenv20": {
+    "core": {
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "unknown"
+      },
+      "chipset": "B660",
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "Mini-ITX",
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "lan": [
+        2.5
+      ],
+      "wifi": "optional",
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1209
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Colorful",
+      "model": "CVN B660I FROZEN V20",
+      "sources": [
+        "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=939",
+        "https://www.colorful.cn/home/product?mid=84&id=939"
+      ],
+      "cpu_support": "12 代、13 代",
+      "chipset": "B660",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "form_factor": "Mini-ITX",
+      "board_size": "170 × 170 mm",
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "m2_layout": "M2_1 [芯片组] PCIe 4.0 x4 / SATA · 2280\nM2_2 [芯片组] PCIe 3.0 x4 · 2280",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "ethernet": "1x 2.5GbE",
+      "wifi": "OPT · M.2 Key E",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 5G",
+      "rear_usb_a_480m": 4,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_10g": 0,
+      "hdmi": "1x HDMI 1.4",
+      "displayport": "1x DP 1.2",
+      "audio_jacks": "3x",
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "1x",
+      "fan_headers": "3x",
+      "front_usb_c": "1x 5G",
+      "clear_cmos": "背板按钮",
+      "product_page": "https://www.colorful.cn/home/product?mid=84&id=939",
+      "vrm_cooling": "VRM 散热装甲",
+      "cpu_power_connectors": "1x 8-pin",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "cpu_support": "官网只写 12 代、13 代，14 代未确认。",
+        "m2_layout": "使用 SATA 协议的 M.2 SSD 时，SATA1 接口停用。",
+        "wifi": "背板预留天线孔，支持自行扩展 CNVi Wi-Fi/BT 模块。"
+      }
+    }
+  },
+  "msi/b760mbomberwifiddr4": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR4",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1210
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "MSI",
+      "model": "B760M BOMBER WIFI DDR4",
+      "product_page": "https://www.msi.cn/Motherboard/B760M-BOMBER-WIFI-DDR4/Specification",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "form_factor": "M-ATX",
+      "board_size": "220 × 243.84 mm",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 4.0 x1",
+      "pcie_x16_bandwidth": "未注明",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 / SATA · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "rear_usb_c": "X",
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI 2.1",
+      "displayport": "1x DP",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "wifi": "Wi-Fi 6E",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "debug_indicators": "4x EZ Debug LED",
+      "vga": "1x VGA",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B760M-BOMBER-WIFI-DDR4"
+      ],
+      "pcie_x16_reinforced": "1x",
+      "clear_cmos": "跳线",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {
+        "m2_layout": "M2_2 安装 SATA SSD 时 SATA7 不可用。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "msi/b760mpower": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 6,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 7,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1211
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "MSI",
+      "model": "B760MPOWER",
+      "product_page": "https://www.msi.cn/Motherboard/B760MPOWER/Specification",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "form_factor": "M-ATX",
+      "board_size": "243.84 × 243.84 mm",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "m2_count": "2x",
+      "sata_count": "6x",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x1\nPCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 / SATA · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "rear_usb_c": "1x 20G",
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI 2.1",
+      "displayport": "1x DP",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "wifi": "NONE",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "debug_indicators": "4x EZ Debug LED",
+      "front_usb_c": "1x 10G",
+      "spdif": "后置光纤",
+      "audio_jacks": "5x",
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/B760MPOWER"
+      ],
+      "actual_phases": "12+1+1",
+      "pcb_layers": 6,
+      "vrm_cooling": "加大型 VRM 散热片、导热垫",
+      "vcore_mosfet": "75A DrMOS",
+      "pcie_x16_reinforced": "1x",
+      "notes": {}
+    }
+  },
+  "msi/prob760mxii": {
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 2,
+      "wifi": "none",
+      "usb_a": 6,
+      "usb_c": 0,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1212
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "MSI",
+      "model": "PRO B760M-X II",
+      "product_page": "https://www.msi.cn/Motherboard/PRO-B760M-X-II/Specification",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "form_factor": "M-ATX",
+      "board_size": "220 × 243.84 mm",
+      "memory_type": "DDR5",
+      "dimm_slots": 2,
+      "m2_count": "2x",
+      "sata_count": "4x",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 4.0 x16\nPCIe 4.0 x1\nPCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2242/2260/2280",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "rear_usb_c": "X",
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI 2.1",
+      "displayport": "1x DP",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "wifi": "NONE",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "debug_indicators": "4x EZ Debug LED",
+      "audio_jacks": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/PRO-B760M-X-II"
+      ],
+      "pcie_x16_reinforced": "1x",
+      "clear_cmos": "跳线",
+      "vrm_cooling": "VRM 散热片",
+      "notes": {}
+    }
+  },
+  "msi/z790mgamingpluswifi": {
+    "core": {
+      "chipset": "Z790",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": "M-ATX",
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 3,
+      "sata": 6,
+      "x16": 1,
+      "wifi": "onboard",
+      "usb_a": 7,
+      "usb_c": 1,
+      "lan": [
+        2.5
+      ]
+    },
+    "ids": {
+      "": 1213
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "MSI",
+      "model": "Z790M GAMING PLUS WIFI",
+      "product_page": "https://www.msi.cn/Motherboard/Z790M-GAMING-PLUS-WIFI/Specification",
+      "chipset": "Z790",
+      "cpu_support": "12 代、13 代、14 代",
+      "form_factor": "M-ATX",
+      "board_size": "243.84 × 243.84 mm",
+      "memory_type": "DDR5",
+      "dimm_slots": 4,
+      "m2_count": "3x",
+      "sata_count": "6x",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 3.0 x4",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 5.0",
+      "m2_layout": "M2_1 [CPU] PCIe 4.0 x4 · 2242/2260/2280\nM2_2 [芯片组] PCIe 4.0 x4 · 2260/2280\nM2_3 [芯片组] PCIe 4.0 x4 / SATA · 2280",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_a_10g": 3,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 4,
+      "rear_usb_c": "1x 20G",
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "hdmi": "1x HDMI 2.1",
+      "displayport": "1x DP",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "wifi": "Wi-Fi 6E",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "1x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "debug_indicators": "4x EZ Debug LED",
+      "front_usb_c": "1x 10G",
+      "spdif": "后置光纤",
+      "clear_cmos": "背板按钮",
+      "audio_jacks": "5x",
+      "cpu_power_connectors": "2x 8-pin",
+      "sources": [
+        "https://www.msi.cn/Motherboard/Z790M-GAMING-PLUS-WIFI"
+      ],
+      "actual_phases": "12+1+1",
+      "pcb_layers": 6,
+      "vrm_cooling": "加大型 VRM 散热片、导热垫",
+      "pcie_x16_reinforced": "1x",
+      "notes": {
+        "m2_layout": "M2_3 安装 SATA SSD 时 SATA8 不可用。",
+        "sata_count": "SATA_A1_A2 不支持 RAID。"
+      }
+    }
   }
 }
