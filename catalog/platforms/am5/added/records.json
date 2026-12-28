@@ -54417,5 +54417,928 @@
         "wifi": "无线网卡需另购。"
       }
     }
+  },
+  "asrock/a620mtw": {
+    "archived": true,
+    "core": {
+      "chipset": "A620",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2148,
+      "phoenix1": 2149,
+      "phoenix2": 2150
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 7200 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "A620M TW",
+      "chipset": "A620",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 2,
+      "memory_frequency": "7200",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 226 mm",
+      "actual_phases": "6+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "4A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "fan_headers": "5x",
+      "cpu_power_connectors": "1x 8-pin",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/AMD/A620M%20TW/index.asp",
+        "https://web.archive.org/web/20250912123857/https://asrock.com/MB/AMD/A620M%20TW/index.asp"
+      ],
+      "notes": {}
+    }
+  },
+  "asrock/b650tw": {
+    "archived": true,
+    "core": {
+      "chipset": "B650",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 2,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        1
+      ],
+      "usb_a": 9,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2151,
+      "phoenix1": 2152,
+      "phoenix2": 2153
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 6200 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B650 TW",
+      "chipset": "B650",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "memory_frequency": "6200",
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "pcb_layers": 8,
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x2）\nPCIE4 PCIe 4.0 x1",
+      "pcie_x16_bandwidth": "x16 / x2",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "2x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 4.0 x2 · 2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "9A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 5,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "2x 8-pin",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/AMD/B650%20TW/index.asp",
+        "https://web.archive.org/web/20250912122213/https://asrock.com/MB/AMD/B650%20TW/index.asp"
+      ],
+      "notes": {}
+    }
+  },
+  "asrock/b650mcw": {
+    "archived": true,
+    "core": {
+      "chipset": "B650",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2154,
+      "phoenix1": 2155,
+      "phoenix2": 2156
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 6200 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B650M-CW",
+      "chipset": "B650",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "memory_frequency": "6200",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 244 mm",
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x2 / SATA · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 5",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "5x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "thunderbolt_header": "1x 雷电接针",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://www.asrock.com/MB/AMD/B650M-CW/index.us.asp",
+        "https://web.archive.org/web/20240909153722/https://www.asrock.com/MB/AMD/B650M-CW/index.us.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B650M-CW.pdf",
+      "notes": {
+        "m2_layout": "M2_3 与 SATA3_3/4 共用通道，使用其中之一会禁用另一方。"
+      }
+    }
+  },
+  "asrock/b650mcx": {
+    "archived": true,
+    "core": {
+      "chipset": "B650",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "unknown",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2157,
+      "phoenix1": 2158,
+      "phoenix2": 2159
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 6200 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B650M-CX",
+      "chipset": "B650",
+      "cpu_support": "锐龙 7000、锐龙 8000",
+      "dimm_slots": 4,
+      "memory_frequency": "6200",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 244 mm",
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 3.0 x2 / SATA · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "5x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "thunderbolt_header": "1x 雷电接针",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://www.asrock.com/MB/AMD/B650M-CX/index.us.asp",
+        "https://web.archive.org/web/20240626062317/https://www.asrock.com/MB/AMD/B650M-CX/index.us.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B650M-CX.pdf",
+      "notes": {
+        "cpu_support": "当时的官网页面只写锐龙 7000、8000 系列，9000 系列未确认。",
+        "m2_layout": "M2_3 与 SATA3_3/4 共用通道，使用其中之一会禁用另一方。"
+      }
+    }
+  },
+  "asrock/b650mcxr20": {
+    "archived": true,
+    "core": {
+      "chipset": "B650",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2160,
+      "phoenix1": 2161,
+      "phoenix2": 2162
+    },
+    "phoenix1": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x8 / x1 / x1 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "phoenix2": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x2）",
+      "pcie_x16_bandwidth": "x4 / x1 / x1 / x2",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B650M-CX R2.0",
+      "chipset": "B650",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "memory_frequency": "8000",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 244 mm",
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/AMD/B650M-CX%20R2.0/index.us.asp",
+        "https://web.archive.org/web/20250710140837/https://asrock.com/MB/AMD/B650M-CX%20R2.0/index.us.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B650M-CX%20R2.0.pdf",
+      "notes": {
+        "m2_layout": "安装 SATA 型 M.2 固态硬盘时，将禁用 SATA3_3/4。"
+      }
+    }
+  },
+  "asrock/b850mcw": {
+    "archived": true,
+    "core": {
+      "chipset": "B850",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2163,
+      "phoenix1": 2164,
+      "phoenix2": 2165
+    },
+    "phoenix1": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x8 / x1 / x1 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "phoenix2": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x2）",
+      "pcie_x16_bandwidth": "x4 / x1 / x1 / x2",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B850M-CW",
+      "chipset": "B850",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "memory_frequency": "8000",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 244 mm",
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://www.asrock.com/MB/AMD/B850M-CW/index.us.asp",
+        "https://web.archive.org/web/20250420073716/https://www.asrock.com/MB/AMD/B850M-CW/index.us.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B850M-CW.pdf",
+      "notes": {
+        "m2_layout": "安装 SATA 型 M.2 固态硬盘时，将禁用 SATA3_3/4。"
+      }
+    }
+  },
+  "gigabyte/a620amc": {
+    "archived": true,
+    "core": {
+      "chipset": "A620A",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "form": null,
+      "memory": "DDR5",
+      "dimm": 4,
+      "m2": 4,
+      "x16": 4,
+      "sata": null,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2166,
+      "phoenix1": 2167,
+      "phoenix2": 2168
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "Gigabyte",
+      "model": "A620AM C",
+      "sources": [
+        "https://www.gigabyte.com/Motherboard/A620AM-C",
+        "https://web.archive.org/web/20251121203117/https://www.gigabyte.com/Motherboard/A620AM-C"
+      ],
+      "chipset": "A620A",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "m2_count": "4x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明\nM.2 PCIe 3.0 · 带宽未注明",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIe 4.0 x16（实际带宽未注明）\nPCIe 3.0 x16（x1）\nPCIe 3.0 x16（x1）\nPCIe 3.0 x16（x1）",
+      "pcie_x16_generations": "1x PCIe 4.0 + 3x PCIe 3.0",
+      "pcie_x16_bandwidth": "未注明 / x1 / x1 / x1",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 5G",
+      "rear_usb_a_10g": 1,
+      "actual_phases": "6+2+2",
+      "vcore_mosfet": "DrMOS",
+      "rgb_5v": "1x",
+      "rgb_12v": "3x",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "flash_bios": "Q-Flash Plus",
+      "fan_headers": "4x",
+      "memory_frequency": "8000",
+      "audio_jacks": "3x",
+      "notes": {
+        "m2_layout": "两个 PCIe 3.0 M.2 插槽位于背面。",
+        "form_factor": "存档的官网页面没有写板型。"
+      }
+    }
+  },
+  "gigabyte/b850mforcewifi6ev2": {
+    "archived": true,
+    "core": {
+      "chipset": "B850",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "form": null,
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 3,
+      "x16": 2,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 5,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2169,
+      "phoenix1": 2170,
+      "phoenix2": 2171
+    },
+    "phoenix1": {},
+    "phoenix2": {},
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 9600 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "Gigabyte",
+      "model": "B850M FORCE WIFI6E V2",
+      "sources": [
+        "https://www.gigabyte.com/Motherboard/B850M-FORCE-WIFI6E-V2",
+        "https://web.archive.org/web/20251012220618/https://www.gigabyte.com/Motherboard/B850M-FORCE-WIFI6E-V2"
+      ],
+      "chipset": "B850",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 2,
+      "m2_count": "3x",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "5A1C",
+      "rear_usb_a_480m": 2,
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_c": "1x 5G",
+      "actual_phases": "8+2+2",
+      "fan_headers": "4x",
+      "cpu_power_connectors": "1x 8-pin",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "flash_bios": "Q-Flash Plus",
+      "front_usb_c": "1x 5G",
+      "debug_indicators": "诊断灯",
+      "vrm_cooling": "VRM 散热装甲",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "audio_jacks": "3x",
+      "m2_layout": "M.2 PCIe 5.0 x4\nM.2 PCIe 4.0 · 带宽未注明\nM.2 PCIe 4.0 · 带宽未注明",
+      "memory_frequency": "9600",
+      "notes": {
+        "form_factor": "存档的官网页面没有写板型。"
+      }
+    }
+  },
+  "asrock/a620amtw": {
+    "archived": true,
+    "core": {
+      "chipset": "A620A",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 2,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 4,
+      "usb_c": 0
+    },
+    "ids": {
+      "raphael": 2172,
+      "phoenix1": 2173,
+      "phoenix2": 2174
+    },
+    "phoenix1": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x8",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "pcie3_x1": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "phoenix2": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x4",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x2 · 2260/2280",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8200 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "A620AM TW",
+      "chipset": "A620A",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 2,
+      "memory_frequency": "8200",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 226 mm",
+      "actual_phases": "6+1+1",
+      "vcore_mosfet": "DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "4A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "1x 8-pin",
+      "front_usb_c": "1x 5G",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/AMD/A620AM%20TW/index.asp",
+        "https://web.archive.org/web/20250912122302/https://asrock.com/MB/AMD/A620AM%20TW/index.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/A620AM%20TW.pdf",
+      "notes": {}
+    }
+  },
+  "asrock/b850mc": {
+    "archived": true,
+    "core": {
+      "chipset": "B850",
+      "cpu": {
+        "R7000": "yes",
+        "R9000": "yes",
+        "R8000G1": "yes",
+        "R8000G2": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "M-ATX",
+      "x16": 4,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "raphael": 2175,
+      "phoenix1": 2176,
+      "phoenix2": 2177
+    },
+    "phoenix1": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x8）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x8 / x1 / x1 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "phoenix2": {
+      "pcie_layout": "PCIE1 PCIe 4.0 x16（x4）\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x2）",
+      "pcie_x16_bandwidth": "x4 / x1 / x1 / x2",
+      "pcie_x16_generations": "2x PCIe 4.0 + 2x PCIe 3.0",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x"
+    },
+    "displayNotes": {
+      "raphael": {
+        "memory_frequency": "超频频率 8000 MHz"
+      },
+      "phoenix1": {},
+      "phoenix2": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B850M-C",
+      "chipset": "B850",
+      "cpu_support": "锐龙 7000、锐龙 8000、锐龙 9000",
+      "dimm_slots": 4,
+      "memory_frequency": "8000",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 244 mm",
+      "actual_phases": "12+2+1",
+      "vcore_mosfet": "DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "4x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x16（x1）\nPCIE3 PCIe 3.0 x16（x1）\nPCIE4 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x1 / x1 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0 + 2x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2280\nM2_3 PCIe 3.0 x2 / SATA · 2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 1,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 4,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "flash_bios": "背板按钮",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS/FRL 8G",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://www.asrock.com/MB/AMD/B850M-C/index.us.asp",
+        "https://web.archive.org/web/20250618013709/https://www.asrock.com/MB/AMD/B850M-C/index.us.asp"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B850M-C.pdf",
+      "notes": {
+        "m2_layout": "安装 SATA 型 M.2 固态硬盘时，将禁用 SATA3_3/4。"
+      }
+    }
   }
 }

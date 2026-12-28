@@ -67,7 +67,7 @@ test.beforeEach(async ({ page }) => {
 const count = (page: Page, n: number) => expect(page.locator('[data-count]')).toHaveText('共 ' + n + ' 款')
 const go = async (page: Page) => {
   await page.goto(home)
-  await count(page, 1219)
+  await count(page, 1225)
 }
 const click = (page: Page, key: string) => page.locator('[data-filter="' + key + '"]').click()
 test('组合筛选、中文输入、导出、分页、显示列与性能', async ({ page, browser }) => {
@@ -97,7 +97,7 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
     el.dispatchEvent(new InputEvent('input', { isComposing: true }))
   })
   await page.waitForTimeout(220)
-  await count(page, 1219)
+  await count(page, 1225)
   await input.dispatchEvent('compositionend')
   await input.fill('AX211')
   await expect(page.locator('[data-row="12"]')).toBeVisible()
@@ -105,19 +105,19 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
   await count(page, 0)
   await expect(page.getByText('导出 CSV')).toBeDisabled()
   await input.fill('')
-  await count(page, 1219)
-  await page.getByLabel('页码').selectOption('61')
-  await expect(page.locator('[data-row]')).toHaveCount(19)
+  await count(page, 1225)
+  await page.getByLabel('页码').selectOption('62')
+  await expect(page.locator('[data-row]')).toHaveCount(5)
   await click(page, 'chipset-B760')
-  await count(page, 475)
+  await count(page, 479)
   const downloaded = page.waitForEvent('download')
   await page.getByText('导出 CSV').click()
   const content = fs.readFileSync(await (await downloaded).path(), 'utf8')
   expect(content.charCodeAt(0)).toBe(65279)
-  expect(content.split('\r\n').length).toBe(477)
+  expect(content.split('\r\n').length).toBe(481)
   for (const [key, n] of [
-    ['memory-DDR5', 239],
-    ['form-matx', 192],
+    ['memory-DDR5', 241],
+    ['form-matx', 193],
     ['slots-4', 96],
     ['brand-asus', 20],
   ] as const) {
@@ -222,7 +222,7 @@ test('存储损坏、禁用、超额与分享降级', async ({ page }) => {
   })
   await go(page)
   await click(page, 'chipset-B760')
-  await count(page, 475)
+  await count(page, 479)
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', {
       get() {
@@ -242,7 +242,7 @@ test('数据失败、重试、脚本禁用', async ({ page, browser }) => {
     await expect(page.locator('[data-count]')).toHaveCount(0)
     await page.getByText('重试', { exact: true }).click()
   }
-  await count(page, 1219)
+  await count(page, 1225)
   const other = await browser.newPage({ javaScriptEnabled: false })
   await isolate(other)
   await other.goto(page.url())
@@ -284,7 +284,7 @@ test('首页后的主板菜单直达原目录，关于正文不再放入口', as
   await expect(page).toHaveURL('/motherboard/')
   await expect(link).toHaveClass(/menu-item-active/)
   await page.locator('.mb-table a[href="' + home + '"]').click()
-  await count(page, 1219)
+  await count(page, 1225)
   await expect(link).toHaveClass(/menu-item-active/)
 
   await page.goto('/about/')
@@ -667,7 +667,7 @@ test('LGA1851 查询、来源、对比、分享和导出只依赖本平台数据
   const url = '/motherboard/lga1851/'
   const app = page.locator('#mb-catalog')
   await page.goto(url)
-  await expect(app.locator('[data-count]')).toHaveText('共 374 条')
+  await expect(app.locator('[data-count]')).toHaveText('共 376 条')
   await expect(app).not.toContainText(/停更|原表/)
   expect(requests.filter(isPhoto)).toEqual([])
   await app.getByLabel('搜索主板').fill('微星 B860 迫击炮')
@@ -933,7 +933,7 @@ test('AM4 和 AM5 各自还原处理器筛选与本地收藏',async ({page})=>{
   await expect(app.locator('[data-count]')).toHaveText('共 746 款')
   await favorite.click()
   await page.goto(am5)
-  await expect(app.locator('[data-count]')).toContainText('共 755 ')
+  await expect(app.locator('[data-count]')).toContainText('共 765 ')
   await expect(app.getByText('★ 收藏 0')).toBeVisible()
   await favorite.click()
   await page.goto(am4)

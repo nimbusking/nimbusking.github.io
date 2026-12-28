@@ -41,7 +41,10 @@ export function validateAdded(b: Board, slug: string, fields: Field[]) {
   )
     throw Error('补录记录不完整 ' + b.id)
   for (const url of [...Object.values(b.links).map((l) => l.url), ...(b.sources ?? [])]) {
-    const u = new URL(url)
+    // 网页存档里的官网旧页面按原址核对，且只能作为出处，并须标注。
+    const old = /^https:\/\/web\.archive\.org\/web\/\d{14}\/(https?:\/\/.+)$/.exec(url)
+    if (old && !(b.archived && b.sources?.includes(url))) throw Error('补录链接异常 ' + url)
+    const u = new URL(old?.[1] ?? url)
     if (
       !hosts[slug][brand].includes(u.host) ||
       u.username ||

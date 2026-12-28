@@ -586,5 +586,137 @@
       }
     },
     "vendorIndex": 0
+  },
+  "gigabyte/b860md2h": {
+    "archived": true,
+    "core": {
+      "chipset": "B860",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "form": null,
+      "memory": "DDR5",
+      "dimm": 2,
+      "m2": 2,
+      "x16": 2,
+      "sata": 4,
+      "wifi": null,
+      "lan": [
+        2.5
+      ],
+      "usb_a": 6,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 375
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "Gigabyte",
+      "model": "B860M D2H",
+      "sources": [
+        "https://www.gigabyte.com/Motherboard/B860M-D2H",
+        "https://web.archive.org/web/20250122145630/https://www.gigabyte.com/Motherboard/B860M-D2H"
+      ],
+      "chipset": "B860",
+      "cpu_support": "Core Ultra 200S",
+      "dimm_slots": 2,
+      "m2_count": "2x",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIe 5.0 x16\nPCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "sata_count": "4x",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "6A0C",
+      "rear_usb_a_480m": 3,
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 3,
+      "rear_usb_c": "X",
+      "actual_phases": "6+1+2",
+      "cpu_power_connectors": "1x 8-pin",
+      "rgb_5v": "3x",
+      "hdmi": "1x HDMI",
+      "displayport": "1x DP",
+      "front_usb_c": "1x 5G",
+      "debug_indicators": "诊断灯",
+      "vrm_cooling": "VRM 散热片",
+      "pcb_layers": 6,
+      "audio_jacks": "3x",
+      "m2_layout": "M.2 PCIe 4.0 x4\nM.2 PCIe 4.0 x4",
+      "notes": {
+        "form_factor": "存档的官网页面没有写板型。"
+      }
+    }
+  },
+  "asrock/z890plus": {
+    "archived": true,
+    "core": {
+      "chipset": "Z890",
+      "cpu": {
+        "U200S": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        10
+      ],
+      "usb_a": 6,
+      "usb_c": 2
+    },
+    "ids": {
+      "": 376
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "Z890-Plus",
+      "chipset": "Z890",
+      "cpu_support": "Core Ultra 200S",
+      "dimm_slots": 4,
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "pcie_x16_count": "3x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 4.0 x16（x4）\nPCIE3 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 2x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 5.0 x4 · 2280\nM2_2 PCIe 4.0 x4 · 2242/2260/2280\nM2_3 PCIe 4.0 x4 · 2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 10GbE",
+      "rear_usb_total": "6A2C",
+      "rear_usb_c": "2x 40G",
+      "rear_usb_a_10g": 2,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 0,
+      "front_usb_c": "1x 20G",
+      "audio_jacks": "5x",
+      "spdif": "后置光纤",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "usb_c_video": "2x USB4",
+      "audio_codec_dac": "Realtek ALC1220",
+      "sources": [
+        "https://www.asrock.com/MB/Intel/Z890-Plus/index.asp",
+        "https://web.archive.org/web/20250922060422/https://www.asrock.com/MB/Intel/Z890-Plus/index.asp"
+      ],
+      "notes": {
+        "pcie_layout": "首个长槽可用转接卡拆分为 x8/x8 或 x8/x4/x4。"
+      }
+    }
   }
 }

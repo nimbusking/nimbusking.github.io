@@ -9,9 +9,9 @@ description: 筛选主板型号，查看接口、供电、扩展槽和规格说�
 
 {% raw %}
 <link rel="stylesheet" href="/motherboard/static/assets/main-yEeiPJHk.css">
-<div id="mb-catalog" data-platform="lga1851" data-src="/motherboard/static/data/lga1851.8e0b6e83dee1ad51.json">
+<div id="mb-catalog" data-platform="lga1851" data-src="/motherboard/static/data/lga1851.36decc9eb8991215.json">
   Intel LGA1851 主板参数查询 · 厂商公开规格与手册<br>整理于 2026-12-14。 厂商资料补录来自各厂商官网和手册，核对于 2026-12-26。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/motherboard/static/assets/main-BjSbjwh_.js"></script>
+<script type="module" src="/motherboard/static/assets/main-DcrFqgyq.js"></script>
 {% endraw %}

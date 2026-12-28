@@ -120,6 +120,7 @@ export function appendAdded(data, get) {
         links,
         issues: {},
         ...(sources && { sources }),
+        ...(item.archived && { archived: true }),
         normalized: normalize(brand, core, raw, notes, profile),
       }
       validateAdded(b, s, fields)

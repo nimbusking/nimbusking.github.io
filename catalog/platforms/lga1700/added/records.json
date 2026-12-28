@@ -49050,5 +49050,464 @@
         "pcie_x16_bandwidth": "官网注明该长槽仅支持显卡或 NVMe 固态硬盘。"
       }
     }
+  },
+  "asrock/b760prorsd4gen5wifi": {
+    "archived": true,
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "memory": "DDR4",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 2,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1220
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B760 Pro RS/D4 Gen5 WiFi",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "dimm_slots": 4,
+      "memory_type": "DDR4",
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "actual_phases": "8+1+1",
+      "vcore_mosfet": "DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 3.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 5G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 5,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "6x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 10G",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://www.asrock.com/MB/Intel/B760%20Pro%20RSD4%20Gen5%20WiFi/",
+        "https://web.archive.org/web/20261223143714/https://www.asrock.com/MB/Intel/B760%20Pro%20RSD4%20Gen5%20WiFi/"
+      ],
+      "notes": {}
+    }
+  },
+  "asrock/b760prorsd4wifiwhite": {
+    "archived": true,
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "memory": "DDR4",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 3,
+      "m2": 3,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 7,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1221
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B760 Pro RS/D4 WiFi White",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "dimm_slots": 4,
+      "memory_type": "DDR4",
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "actual_phases": "7+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "3x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 4.0 x16（x4）\nPCIE4 PCIe 3.0 x16（x1）",
+      "pcie_x16_bandwidth": "x16 / x4 / x1",
+      "pcie_x16_generations": "2x PCIe 4.0 + 1x PCIe 3.0",
+      "pcie3_x1": "1x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "3x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x2 · 2260/2280\nM2_3 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 6E",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "7A1C",
+      "rear_usb_c": "1x 5G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 5,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "1x",
+      "usb_19pin": "1x",
+      "rgb_5v": "2x",
+      "rgb_12v": "2x",
+      "fan_headers": "7x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 10G",
+      "thunderbolt_header": "1x 雷电接针",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/mb/intel/B760%20Pro%20RSD4%20WiFi%20White/",
+        "https://web.archive.org/web/20250807163804/https://asrock.com/mb/intel/B760%20Pro%20RSD4%20WiFi%20White/"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/B760%20Pro%20RSD4%20WiFi%20White.pdf",
+      "notes": {}
+    }
+  },
+  "asrock/h610mac": {
+    "archived": true,
+    "core": {
+      "chipset": "H610",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "partial"
+      },
+      "memory": "DDR4",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 1,
+      "m2": 1,
+      "sata": 4,
+      "wifi": "onboard",
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 0
+    },
+    "ids": {
+      "": 1222
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "H610M/ac",
+      "chipset": "H610",
+      "cpu_support": "12 代、13 代、14 代（部分）",
+      "dimm_slots": 2,
+      "memory_type": "DDR4",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 201 mm",
+      "actual_phases": "6",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "2x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "1x",
+      "m2_layout": "M2_2 PCIe 3.0 x4 / SATA · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "Wi-Fi 5",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "4A0C",
+      "rear_usb_c": "X",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "fan_headers": "4x",
+      "cpu_power_connectors": "1x 8-pin",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "vga": "1x VGA",
+      "audio_codec_dac": "Realtek ALC897/887",
+      "sources": [
+        "https://www.asrock.com/MB/Intel/H610Mac/",
+        "https://www.asrock.com/mb/intel/H610Mac/bios.html",
+        "https://web.archive.org/web/20220831013016/https://www.asrock.com/MB/Intel/H610Mac/",
+        "https://web.archive.org/web/20250805202409/https://www.asrock.com/mb/intel/H610Mac/bios.html"
+      ],
+      "manual_en": "https://download.asrock.com/Manual/H610Mac.pdf",
+      "notes": {
+        "cpu_support": "13 代需 BIOS 10.01 或更新版本。14 代官网没有单列，只在 BIOS 18.01 的说明里提到 14 代 K 系列，购买前请先核对。",
+        "m2_layout": "安装 SATA 型 M.2 固态硬盘时，将禁用 SATA3_3。",
+        "rear_usb_total": "另有 PS/2 键鼠接口。"
+      }
+    }
+  },
+  "asrock/z790pglightningse": {
+    "archived": true,
+    "core": {
+      "chipset": "Z790",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 4,
+      "form": "ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        2.5
+      ],
+      "usb_a": 6,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1223
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "Z790 PG Lightning SE",
+      "chipset": "Z790",
+      "cpu_support": "12 代、13 代、14 代",
+      "dimm_slots": 4,
+      "memory_type": "DDR5",
+      "form_factor": "ATX",
+      "board_size": "305 × 244 mm",
+      "actual_phases": "14+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "debug_indicators": "诊断灯",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIE1 PCIe 5.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x1\nPCIE4 PCIe 4.0 x16（x4）\nPCIE5 PCIe 3.0 x1",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "1x PCIe 5.0 + 1x PCIe 4.0",
+      "pcie3_x1": "3x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_3 PCIe 4.0 x4 / SATA · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 2.5GbE",
+      "rear_usb_total": "6A1C",
+      "rear_usb_c": "1x 20G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "rgb_5v": "3x",
+      "rgb_12v": "1x",
+      "fan_headers": "7x",
+      "cpu_power_connectors": "2x 8-pin",
+      "front_usb_c": "1x 5G",
+      "thunderbolt_header": "1x 雷电接针",
+      "audio_jacks": "5x",
+      "spdif": "后置光纤",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://pg.asrock.com/mb/Intel/Z790%20PG%20Lightning%20SE/index.us.asp",
+        "https://web.archive.org/web/20250321165918/https://pg.asrock.com/mb/Intel/Z790%20PG%20Lightning%20SE/index.us.asp"
+      ],
+      "notes": {}
+    }
+  },
+  "asrock/b760mr20": {
+    "archived": true,
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "M-ATX",
+      "x16": 2,
+      "m2": 2,
+      "sata": 4,
+      "wifi": "optional",
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1224
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B760M R2.0",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "dimm_slots": 2,
+      "memory_type": "DDR5",
+      "form_factor": "M-ATX",
+      "board_size": "244 × 211 mm",
+      "actual_phases": "5+1+1",
+      "pcie_x16_count": "2x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16\nPCIE2 PCIe 4.0 x1\nPCIE3 PCIe 4.0 x16（x4）",
+      "pcie_x16_bandwidth": "x16 / x4",
+      "pcie_x16_generations": "2x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "1x",
+      "pcie4_x4": "0x",
+      "m2_count": "2x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2260/2280\nM2_2 PCIe 4.0 x4 · 2260/2280",
+      "sata_count": "4x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "4A1C",
+      "rear_usb_c": "1x 20G",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 2,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "2x",
+      "fan_headers": "4x",
+      "cpu_power_connectors": "1x 8-pin + 1x 4-pin",
+      "front_usb_c": "1x 5G",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/Intel/B760M%20R2.0/index.asp",
+        "https://web.archive.org/web/20250912122436/https://asrock.com/MB/Intel/B760M%20R2.0/index.asp"
+      ],
+      "notes": {}
+    }
+  },
+  "asrock/b760mitxr20": {
+    "archived": true,
+    "core": {
+      "chipset": "B760",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "memory": "DDR5",
+      "dimm": 2,
+      "form": "Mini-ITX",
+      "x16": 1,
+      "m2": 1,
+      "sata": 2,
+      "wifi": "optional",
+      "lan": [
+        1
+      ],
+      "usb_a": 4,
+      "usb_c": 1
+    },
+    "ids": {
+      "": 1225
+    },
+    "displayNotes": {
+      "": {}
+    },
+    "values": {
+      "brand": "ASRock",
+      "model": "B760M-ITX R2.0",
+      "chipset": "B760",
+      "cpu_support": "12 代、13 代、14 代",
+      "dimm_slots": 2,
+      "memory_type": "DDR5",
+      "form_factor": "Mini-ITX",
+      "board_size": "170 × 170 mm",
+      "pcb_layers": 8,
+      "actual_phases": "5+1+1",
+      "vcore_mosfet": "50A DrMOS",
+      "pcie_x16_count": "1x",
+      "pcie_layout": "PCIE1 PCIe 4.0 x16",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie3_x1": "0x",
+      "pcie3_x4": "0x",
+      "pcie4_x1": "0x",
+      "pcie4_x4": "0x",
+      "m2_count": "1x",
+      "m2_layout": "M2_1 PCIe 4.0 x4 · 2280",
+      "sata_count": "2x",
+      "wifi": "OPT · M.2 Key E",
+      "ethernet": "1x 1GbE",
+      "rear_usb_total": "4A1C",
+      "rear_usb_c": "1x 10G",
+      "rear_usb_a_10g": 2,
+      "rear_usb_a_5g": 0,
+      "rear_usb_a_480m": 2,
+      "usb2_9pin": "2x",
+      "usb_19pin": "1x",
+      "rgb_5v": "1x",
+      "rgb_12v": "1x",
+      "fan_headers": "3x",
+      "cpu_power_connectors": "1x 8-pin",
+      "front_usb_c": "1x 5G",
+      "audio_jacks": "3x",
+      "hdmi": "1x HDMI 2.1 TMDS",
+      "displayport": "1x DP 1.4 DSC",
+      "audio_codec_dac": "Realtek ALC897",
+      "sources": [
+        "https://asrock.com/MB/Intel/B760M-ITX%20R2.0/index.asp",
+        "https://web.archive.org/web/20250912130300/https://asrock.com/MB/Intel/B760M-ITX%20R2.0/index.asp"
+      ],
+      "notes": {}
+    }
   }
 }

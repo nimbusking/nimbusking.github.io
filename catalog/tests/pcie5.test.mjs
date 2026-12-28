@@ -23,9 +23,9 @@ test('PCIe 5.0 只算显卡长槽，区分单槽、双槽、通道不明和资�
 })
 
 for (const [slug, cpu, want] of [
-  ['lga1700', , { x16: 437, dual: 54, unsure: 16, none: 607, unknown: 105 }],
-  ['am5', 'raphael', { x16: 356, dual: 45, unsure: 25, none: 325, unknown: 4 }],
-  ['lga1851', , { x16: 299, dual: 29, none: 44, unknown: 2 }],
+  ['lga1700', , { x16: 439, dual: 54, unsure: 16, none: 611, unknown: 105 }],
+  ['am5', 'raphael', { x16: 360, dual: 45, unsure: 25, none: 331, unknown: 4 }],
+  ['lga1851', , { x16: 301, dual: 29, none: 44, unknown: 2 }],
 ]) test([slug, cpu].filter(Boolean).join(' ') + ' PCIe 5.0 筛选、计数和分享链接', () => {
   const api = engine(load(slug, cpu))
   assert.deepEqual({ ...api.query(initial(cpu)).counts.pcie5 }, want)
