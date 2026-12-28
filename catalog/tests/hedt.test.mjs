@@ -53,6 +53,11 @@ test('处理器筛选不含不支持和未确认的主板，勾选后才包含�
   assert(run(api, 'processor=TR7000').every((b) => ['TRX50', 'WRX90'].includes(b.raw.chipset)))
   assert(run(api, 'processor=TR2000').every((b) => b.raw.chipset === 'X399'))
 })
+test('中英文连写与加空格的搜索结果相同', () => {
+  const api = engine(pages.x299), find = (q) => run(api, 'q=' + encodeURIComponent(q)).map((b) => b.id)
+  assert(find('华硕 X299').length)
+  assert.deepEqual(find('华硕X299'), find('华硕 X299'))
+})
 test('分享链接往返，失效条件被忽略', () => {
   const api = engine(pages.x299)
   const [a, b] = pages.x299.boards

@@ -145,6 +145,10 @@ export function publicQuery(params: URLSearchParams) {
 }
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')
+// “rog吹雪”“b850吹雪”这类连写按中英文边界拆开；不含字母的“13代”“锐龙9000”保持整体。
+const split = (q: string, whole: (t: string) => boolean) => fold(q).split(' ')
+  .flatMap((t) => whole(t) ? [t] : t.replace(/[^\p{Script=Han}]*[a-z][^\p{Script=Han}]*/gu, ' $& ').split(' '))
+  .filter(Boolean)
 const number = (b: Board, k: string) => {
   const n = b.normalized[k]
   return typeof n === 'object' && !Array.isArray(n) ? n.value : null
@@ -190,7 +194,7 @@ export function engine(data: Data) {
     return brief || !['lan', 'bmc', 'wifi'].includes(k) ? text : labels[k] + ' ' + text
   }
   function query(s: State, favorites?: Set<string>) {
-    const terms = fold(s.q).split(' ').filter(Boolean).map((t) => ({ brand: brandKeys.get(t), term: compact(t) }))
+    const terms = split(s.q, (t) => brandKeys.has(t)).map((t) => ({ brand: brandKeys.get(t), term: compact(t) }))
     const active = Object.entries(s.filters).filter(([, a]) => a.length)
     const counts: Record<string, Record<string, number>> = Object.fromEntries(Object.keys(options).map((k) => [k, {}]))
     const result: Board[] = []

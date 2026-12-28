@@ -435,6 +435,10 @@ function validateBoards(data: Data, hosts: string[]) {
 }
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')
+// “rog吹雪”“b850吹雪”这类连写按中英文边界拆开；不含字母的“13代”“锐龙9000”保持整体。
+const split = (q: string, whole: (t: string) => boolean) => fold(q).split(' ')
+  .flatMap((t) => whole(t) ? [t] : t.replace(/[^\p{Script=Han}]*[a-z][^\p{Script=Han}]*/gu, ' $& ').split(' '))
+  .filter(Boolean)
 export function engine(data: Data) {
   const filterLabels: Record<string, string> = data.profile ? { ...labels, m2Min: '原表 M.2 基础数' } : labels
   const byId = new Map(data.boards.map((b) => [b.id, b]))
@@ -539,9 +543,7 @@ export function engine(data: Data) {
     return typeof n === 'object' ? n.value : null
   }
   function query(s: State, favorites?: Set<string>) {
-    const terms = fold(s.q)
-      .split(' ')
-      .filter(Boolean)
+    const terms = split(s.q, (t) => brands.has(t))
       .map((t) => ({ brand: brands.get(t), term: compact(t) }))
     const active = Object.entries(s.filters).filter(([, a]) => a.length)
     const counts: Record<string, Record<string, number>> = {}

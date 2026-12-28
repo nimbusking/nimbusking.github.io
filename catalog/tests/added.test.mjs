@@ -105,6 +105,15 @@ for (const [slug, total] of Object.entries({ am5: 606, lga1700: 740, lga1851: 21
       assert.equal(find('脉动').length, 6)
       assert.deepEqual(find('支持的处理器'), [])
     })
+    test('中英文连写可搜索，不含字母的词保持整体', () => {
+      const api = engine(project(data, 'raphael'))
+      const find = (q) => api.query({ ...initial('raphael'), q }).result.map((b) => b.raw.model)
+      const snow = find('B850 吹雪')
+      assert.equal(snow.length, 3)
+      for (const q of ['b850吹雪', 'B850 rog吹雪', 'ROG吹雪 B850', '吹雪B850', '华硕B850吹雪']) assert.deepEqual(find(q), snow, q)
+      assert.deepEqual(find('天选B650EM'), find('天选 B650EM'))
+      assert.deepEqual(find('锐龙90001吹雪'), [])
+    })
     test('华硕天选新款可按中文名和英文名搜索', () => {
       const api = engine(project(data, 'raphael'))
       const find = (q) => api.query({ ...initial('raphael'), q }).result.map((b) => b.raw.model)
