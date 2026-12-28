@@ -7,12 +7,13 @@ type Platform = {
   vendor:string; socket:string; released:string; cpu:string; memory:string; unit:string
   tiers:string[][]; profile?:string; workbook?:boolean; local?:boolean
   processors?:Record<string,string>; notice?:string; related?:{slug:string; label:string; suffix?:string}; asOf?:string; http?:string[]
+  reprints?:boolean // 有图片转自第三方网站
 }
 export const info: Record<string,Platform> = {
   lga1155: {
     vendor:'Intel', socket:'LGA1155', released:'2011-01', cpu:'酷睿 2 / 3 代', memory:'DDR3', unit:'款',
     tiers:[['Z77','Z68'],['H77','B75'],[],[]],
-    processors:{2:'2 代',3:'3 代'}, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
+    processors:{2:'2 代',3:'3 代'}, reprints:true, asOf:'2026-12-28', http:['www.onda.cn','jetway.com.tw','www.jetway.com.tw','www.foxconnchannel.com','foxconnchannel.com','hkftp.zotac.com','dl.msi.com'],
     notice:'这页只收 Z77、Z68、H77、B75 主板。部分主板要先更新 BIOS 才支持 3 代酷睿，以“处理器”一栏和批注为准。'
   },
   lga1150: {

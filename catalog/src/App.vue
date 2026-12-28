@@ -295,7 +295,7 @@ function download() {
       <div v-else-if="vendor" class="mb-muted">
         收录 {{ data.boards.length }} {{ unit }}（含修订版） · {{ data.source.attribution }} · {{ data.source.asOf }} 整理
         <div>点击型号查看规格和厂商链接。“{{ config.processors ? '未确认' : '未提供' }}”表示资料不足，不能据此判断主板缺少该功能。</div>
-        <div v-if="hasMedia">图片来自厂商官网，点击图片可放大查看。不同批次的外观与接口可能有差异。</div>
+        <div v-if="hasMedia">{{ config.reprints ? '图片来自厂商官网、手册或第三方网站转载的厂商宣传图，转载来源见图注。' : '图片来自厂商官网，' }}点击图片可放大查看。不同批次的外观与接口可能有差异。</div>
       </div>
       <div v-else class="mb-muted">
         收录 {{ data.boards.length }} 款 · {{ data.source.attribution }}

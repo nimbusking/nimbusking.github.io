@@ -56,6 +56,16 @@ test('LGA1851 图片、厂商依据和缺图原因逐项匹配，不改变文字
   m.omitted.push(missing)
   m.items[0].evidence = 'https://example.com/other.webp'
   assert.throws(check, /未核准地址/)
+  // 转载图须写明网站，且地址与图注里的网站一致。
+  m.items[0].ref = 'https://kakaku.com/item/K0000358788/'
+  m.items[0].evidence = 'https://img1.kakaku.k-img.com/images/productimage/fullscale/K0000358788.jpg'
+  assert.throws(check, /未核准地址/)
+  m.items[0].caption = '厂商宣传图，转自 TEKWIND。'
+  assert.throws(check, /未核准地址/)
+  m.items[0].caption = '厂商宣传图，转自 某论坛。'
+  assert.throws(check, /未登记的转载网站/)
+  m.items[0].caption = '厂商宣传图，转自 価格.com。'
+  check()
 })
 
 test('LGA1851 目录、交叉筛选和中文别名均指向当前平台', () => {

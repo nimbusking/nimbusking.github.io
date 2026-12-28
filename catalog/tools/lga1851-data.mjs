@@ -6,8 +6,9 @@ const galleries = {
   asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
     'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com', 'dlcdnets.asus.com'],
   msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'storage-asset.msi.com',
-    'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'download-2.msi.com'],
-  gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com'],
+    'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'mx.msi.com', 'download.msi.com', 'download-2.msi.com'],
+  gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com',
+    'download.gigabyte.com', 'download1.gigabyte.com'],
   asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
   colorful: ['www.colorful.cn', 'www.colorfulgroup.com', 'test.colorful.cn'],
   maxsun: ['www.maxsun.com', 'www.maxsun.com.cn', 'cdn.shopify.com', 'download.maxsun.com.cn'],
@@ -19,7 +20,41 @@ const galleries = {
   huananzhi: ['www.huananzhi.com'],
   onda: ['www.onda.cn'],
   soyo: ['www.soyocn.net'],
+  intel: [],
+  supermicro: [],
+  zotac: [],
   sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
+}
+// 第三方网站转载的厂商宣传图，图注须写明转自哪个网站，域名与站名对应。
+const reprints = {
+  'TEKWIND': ['www.tekwind.co.jp'],
+  '価格.com': ['kakaku.com', 'img1.kakaku.k-img.com'],
+  'MotherboardDB': ['motherboarddb.com', 'www.motherboarddb.com'],
+  'Hinta.fi': ['hinta.fi'],
+  'GECID.com': ['ru.gecid.com'],
+  'Computer Alliance': ['www.computeralliance.com.au'],
+  'PC Upgrade': ['www.pcupgrade.co.uk'],
+  'Morele.net': ['www.morele.net', 'images.morele.net'],
+  'TechSpot': ['www.techspot.com'],
+  'Tejar.pk': ['www.tejar.pk'],
+  'Nivo': ['nivo.co.za'],
+  'Mini-Box.com': ['resources.mini-box.com'],
+  'Hardware Info': ['hardware.info'],
+  'Tech-America': ['www.tech-america.com'],
+  'ASK': ['www.ask-corp.jp', 'static.ask-corp.jp'],
+}
+// 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
+const manuals = {
+  intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de'],
+  msi: ['gzhls.at'],
+}
+function hosts(brand, caption = '') {
+  const site = /^厂商宣传图，转自 (.+?)。/.exec(caption)?.[1]
+  if (site) {
+    assert(Object.hasOwn(reprints, site), '未登记的转载网站 ' + site)
+    return reprints[site]
+  }
+  return /^图片(?:取自|为)官方手册/.test(caption) ? [...galleries[brand], ...(manuals[brand] || [])] : galleries[brand]
 }
 // 昂达官网没有 https。
 const plain = ['www.onda.cn']
@@ -40,11 +75,12 @@ export function check1851Images(media, boards, version, safe) {
   for (const p of media.items) {
     const brand = boards.get(p.target).normalized.brand
     assert(galleries[brand], p.target)
+    const allowed = hosts(brand, p.caption)
     const page = original(p.ref)
     if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)
     for (const url of page ? [p.evidence] : [p.ref, p.evidence]) {
       assert(url.startsWith('https://') || plain.includes(new URL(url).hostname), p.target)
-      safe(url, galleries[brand])
+      safe(url, allowed)
     }
     assert(digest.test(p.original) && digest.test(p.rgba) &&
       /^[a-f0-9]{64}\.(png|jpeg|webp)$/.test(p.file) && p.file.startsWith(p.original), p.target)
