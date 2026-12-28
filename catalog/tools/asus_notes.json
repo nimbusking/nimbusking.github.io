@@ -2515,7 +2515,7 @@
     "model": "ROG STRIX X870E-E GAMING WIFI7 NEO 影之刃零版",
     "field": "rear_usb_c",
     "before": "官网产品概述列 2 个 USB4 及 2 个 20Gbps USB-C 后置，另有 6 个后置 USB 2.0。",
-    "after": "华硕两张官方页面写法不一致。产品概述逐项列出后置 2 x USB4 40Gbps、2 x USB-C 20Gbps、6 x USB 2.0，本表按此填写。规格页摘要写双 USB4、1 个后置 10Gbps Type-C，另有 10 个 10Gbps 端口。选购前请以实物为准。",
+    "after": "按官网侧视图的接口数量与速率标注填写，并与规格页相符。产品概述另写 2 x USB-C 20Gbps、6 x USB 2.0，与图片不一致。选购前请以实物为准。",
     "quotes": [
       "Dual USB4",
       "One USB 10Gbps Type-C",

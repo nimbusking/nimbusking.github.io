@@ -184,6 +184,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000084",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b360-h-gaming-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/75B3BDC4-E9E4-4C8A-8947-90FD41D0AADF/",
+      "reason": "面板可辨PS/2、2黑A、2蓝A、2红A、DVI-D、HDMI、1网口、5音频孔及光纤。",
+      "file": "64baef45f1141b2c61d4a28f970238ee113800e319c75f60530af6a66d625e99.png",
+      "original": "64baef45f1141b2c61d4a28f970238ee113800e319c75f60530af6a66d625e99",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "292c962603040d5a2aabe5d401e4042cdf19625ba98be89d99b44843d0d6ef3f",
+      "thumb": {
+        "file": "758fa23fc04be81586cb6443.webp",
+        "w": 360,
+        "h": 190,
+        "sha256": "758fa23fc04be81586cb6443606a8ec24b0c2f94b9f7500150058247e7e8bbd7"
+      },
+      "large": {
+        "file": "a7fa926bf8c20fc2fc16a56f.webp",
+        "w": 894,
+        "h": 472,
+        "sha256": "a7fa926bf8c20fc2fc16a56fbb24af494c53c02a1f6296bcb44d41a014464c0d"
+      },
+      "width": 900,
+      "height": 480,
+      "crop": "894x472+6+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000085",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b360-h-gaming-optane-model/",
@@ -702,6 +729,33 @@
       "width": 2000,
       "height": 2000,
       "crop": "1432x1795+271+114",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000106",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b365-f-gaming-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/C43543E0-04A0-4975-8488-566FF3C0E2A6/",
+      "reason": "接口面板：4黑A、1蓝A、2红A及1C、DVI-D、DP、HDMI、PS/2、1网口、5音频孔、光纤。",
+      "file": "41ab6908044644c615ebf74c8d49b0b2aec8efffb3cf2d3be65e7542fc556a22.png",
+      "original": "41ab6908044644c615ebf74c8d49b0b2aec8efffb3cf2d3be65e7542fc556a22",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "b61256713152133fddd57e8e5704193db0eb7b503854e18288a2a4651de422cb",
+      "thumb": {
+        "file": "e84a070195fb20d4cfa976e3.webp",
+        "w": 360,
+        "h": 215,
+        "sha256": "e84a070195fb20d4cfa976e37c94f25fe6576bed3ebd508579be23f3ebce3c6a"
+      },
+      "large": {
+        "file": "d9b0c0eeab0b91632e502601.webp",
+        "w": 674,
+        "h": 402,
+        "sha256": "d9b0c0eeab0b91632e502601f6485f5d01866f954539f93decbe0cca09162a71"
+      },
+      "width": 680,
+      "height": 410,
+      "crop": "674x402+6+0",
       "rotate": 0
     },
     {
@@ -1261,6 +1315,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000145",
+      "role": "rear_io",
+      "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h310m-f/helpdesk_cpu?model2Name=PRIME-H310M-F",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/036357de-2bf6-4e1a-a1ff-ed5a73f1d318/",
+      "reason": "主板接口堆叠完整：双PS/2、VGA、2蓝A和4黑A、1网口、3音频孔。",
+      "file": "88d320a4e1020400ec7605403a3152d25dd8c1d0f61dffca0a074fb00d365dc5.png",
+      "original": "88d320a4e1020400ec7605403a3152d25dd8c1d0f61dffca0a074fb00d365dc5",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "27d7676507ce5c3edcf4560fc6ec9f2ef812eaf7f7dbf93609fea357ed009561",
+      "thumb": {
+        "file": "43de19dba3daa9968d5e2f9e.webp",
+        "w": 360,
+        "h": 111,
+        "sha256": "43de19dba3daa9968d5e2f9e973ff6ccf0959301c131b09d4cc2d2d2a6bd98b2"
+      },
+      "large": {
+        "file": "1a1125afe8b1cfbce822ff21.webp",
+        "w": 1511,
+        "h": 464,
+        "sha256": "1a1125afe8b1cfbce822ff211b5e6cbd56a9afe74895ce3250d3ab188a2380ad"
+      },
+      "width": 1515,
+      "height": 480,
+      "crop": "1511x464+4+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000146",
       "role": "board",
       "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-h310m-f-r2-0/",
@@ -1652,6 +1733,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000165",
+      "role": "rear_io",
+      "ref": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/ROG_STRIX-H370-F_GAMING/E13589_ROG_STRIX_H370-F_GAMING_UM_WEB.pdf#page=49",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/ROG_STRIX-H370-F_GAMING/E13589_ROG_STRIX_H370-F_GAMING_UM_WEB.pdf",
+      "reason": "手册型号专属线图：4黑A、2红A及1个10G C，DVI-D、DP、HDMI、PS/2、1网口、5音频孔及光纤。；PDF第49页，原PDF已保留为 a766d4b68641add293971f8df71bb742ff7ea4ffbc148362ad7bdc1eccacb7c8.pdf。",
+      "file": "7b0e0eda9edd02a76e38b3f141f149f27141128a3e9f624d15b27e8737d7ea58.png",
+      "original": "7b0e0eda9edd02a76e38b3f141f149f27141128a3e9f624d15b27e8737d7ea58",
+      "caption": "官方手册线图。",
+      "rgba": "c2b5b849ddeffeddb8bbb21910a5c13a4f3e3145bce018bb4eda05d0e872a310",
+      "thumb": {
+        "file": "50d3b36a10e6e3495c3610b6.webp",
+        "w": 360,
+        "h": 158,
+        "sha256": "50d3b36a10e6e3495c3610b69938b4520add2ebdce8a0ea868db58045482dc30"
+      },
+      "large": {
+        "file": "b9a602480076299759245b14.webp",
+        "w": 1112,
+        "h": 489,
+        "sha256": "b9a602480076299759245b14f8f90c6bf7f2026881e10492a3e47f5575aed3de"
+      },
+      "width": 1147,
+      "height": 514,
+      "crop": "1112x489+20+21",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000166",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-h370-i-gaming-model/",
@@ -1675,6 +1783,32 @@
       "width": 2000,
       "height": 2000,
       "crop": "1721x1638+204+205",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000166",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-h370-i-gaming-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/CEEA2A3B-E118-45AD-B8D6-69ABAA4A08E4/",
+      "reason": "官方后置I/O特写：3蓝A、2红A、1个5G C，DP、HDMI、双网口、双天线、5音频孔及光纤。",
+      "file": "97cc0d063ef4a80f68c71034354716ebbed8be5c95a197d213681c9739fc4a84.png",
+      "original": "97cc0d063ef4a80f68c71034354716ebbed8be5c95a197d213681c9739fc4a84",
+      "rgba": "0b913b47ee897b5314e70d87277badd62508fcae1f14742c7e9e72778cc2f13b",
+      "thumb": {
+        "file": "2721c91f19572ced940cd092.webp",
+        "w": 360,
+        "h": 155,
+        "sha256": "2721c91f19572ced940cd0920930fa55295e271aa4545ec4aea874288b54e090"
+      },
+      "large": {
+        "file": "817809444e60315edb038cd0.webp",
+        "w": 1546,
+        "h": 664,
+        "sha256": "817809444e60315edb038cd01fcee2d5417f4000e6faf5e536c3da9842e1ff7c"
+      },
+      "width": 2000,
+      "height": 2000,
+      "crop": "1546x664+227+668",
       "rotate": 0
     },
     {
@@ -2068,6 +2202,32 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000176",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-x-code-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/2B8B29E7-B890-488D-875A-A18AEDDBC139/",
+      "reason": "官方接口特写：4黑A、4蓝A、1红A及1个10G C，DP、HDMI、1网口、双天线、5音频孔、光纤、BIOS/CMOS按钮。",
+      "file": "ae19a9ba73b0eaa1461d6d6ca95ce399d22902a5d33b86940656fe08de4b2261.png",
+      "original": "ae19a9ba73b0eaa1461d6d6ca95ce399d22902a5d33b86940656fe08de4b2261",
+      "rgba": "bb9fd665734276e9a748df715eb98a9a9ba560f4f588ee3767f2f25cacc24fb9",
+      "thumb": {
+        "file": "9a47853a11ac35d4c656ef4e.webp",
+        "w": 360,
+        "h": 94,
+        "sha256": "9a47853a11ac35d4c656ef4ef26f56aae878d1ad7c005a229fbc2b7bd674061f"
+      },
+      "large": {
+        "file": "f358e91bca51d9a20ca556f7.webp",
+        "w": 1682,
+        "h": 438,
+        "sha256": "f358e91bca51d9a20ca556f7c9fe02a7b2bdbb22ea638ba161ca711f4cbc973b"
+      },
+      "width": 2000,
+      "height": 2000,
+      "crop": "1682x438+156+823",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000177",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-x-formula-model/",
@@ -2408,6 +2568,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000183",
+      "role": "rear_io",
+      "ref": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/ROG_STRIX_Z370-G_GAMING_WI-FI_AC/E13613b_ROG_STRIX_Z370-G_GAMING_WI-FI_AC_UM_v2_WEB.pdf#page=47",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/ROG_STRIX_Z370-G_GAMING_WI-FI_AC/E13613b_ROG_STRIX_Z370-G_GAMING_WI-FI_AC_UM_v2_WEB.pdf",
+      "reason": "专属型号手册线图：2红A、2黑A、4蓝A、DP、HDMI、PS/2、双天线、1网口、5音频孔、光纤。；PDF第47页，原PDF已保留为 fa3cb8cd4e4f7a9c1391c3294acf921c11139aca5292fa00186729ccda69a6fd.pdf。",
+      "file": "9a9581529d5311c059d080ef8d74c7de3f5a3ad15229090ba332c06f67427c37.png",
+      "original": "9a9581529d5311c059d080ef8d74c7de3f5a3ad15229090ba332c06f67427c37",
+      "caption": "官方手册线图。",
+      "rgba": "249f0a551442f227df8edd18fac6479a9de39525bd8e23f2531b1bcb3c9d094f",
+      "thumb": {
+        "file": "0d20241784febc0edc608ad6.webp",
+        "w": 360,
+        "h": 148,
+        "sha256": "0d20241784febc0edc608ad60fab44f2608e5821df261d4367f5475d89ba816c"
+      },
+      "large": {
+        "file": "eea53d357f957c594973d8b1.webp",
+        "w": 1195,
+        "h": 490,
+        "sha256": "eea53d357f957c594973d8b1e8fae70f63eb0a1f4069f5dd9535e63a73d722cd"
+      },
+      "width": 1214,
+      "height": 511,
+      "crop": "1195x490+8+14",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000184",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z370-h-gaming-model/",
@@ -2692,6 +2879,33 @@
       "width": 2000,
       "height": 2000,
       "crop": "1520x1807+237+98",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000190",
+      "role": "rear_io",
+      "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-z390-a-h10/helpdesk_cpu?model2Name=PRIME-Z390-A-H10",
+      "evidence": "https://www.asus.com/media/global/gallery/fuwnscsjbvx1taba_setting_xxx_0_90_end_2000.png",
+      "reason": "本型号官网含H10模块的侧视图：2黑、2蓝、3青色A及1 C，DP、HDMI、PS/2、1网口、5音频孔和光纤。",
+      "file": "cf102e4d0b6491ccee971081f2e289482c1e9a4f648f5bcb90f6f02bed35b6e5.png",
+      "original": "cf102e4d0b6491ccee971081f2e289482c1e9a4f648f5bcb90f6f02bed35b6e5",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "9743594dcdf8f217b23057fab7f08dae25a9aedd01f4fc440d091e4c79e60c6f",
+      "thumb": {
+        "file": "10a6688cb777d75dd24c8d01.webp",
+        "w": 360,
+        "h": 168,
+        "sha256": "10a6688cb777d75dd24c8d01dbc9981ce1f31b72776e007377ba99718e292534"
+      },
+      "large": {
+        "file": "322b1939c96c472542ba8508.webp",
+        "w": 985,
+        "h": 460,
+        "sha256": "322b1939c96c472542ba8508bdbddd97f257dee6ca191cb0475dea043d90f654"
+      },
+      "width": 990,
+      "height": 465,
+      "crop": "985x460+5+0",
       "rotate": 0
     },
     {
@@ -15368,6 +15582,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000569",
+      "role": "rear_io",
+      "ref": "https://www.msi.cn/Motherboard/Z370M-MORTAR/Specification",
+      "evidence": "https://download-2.msi.com/archive/mnu_exe/E7B54v1.0.zip",
+      "reason": "6 USB-A（2 USB2、4 USB3）、DP、HDMI、DVI-D、单 LAN、5 音频孔及光纤、PS/2。",
+      "file": "8d7a36c1296f181668ace85f46bce75feb410e2e236ef4ef31b84c59cd9f035c.png",
+      "original": "8d7a36c1296f181668ace85f46bce75feb410e2e236ef4ef31b84c59cd9f035c",
+      "caption": "官方手册线图。",
+      "rgba": "9599174ca3986bd404b2b1fd1240b6698e34a5225b0b9e72468431c1d710031d",
+      "thumb": {
+        "file": "79122f87fcb0192dba6a55c5.webp",
+        "w": 360,
+        "h": 158,
+        "sha256": "79122f87fcb0192dba6a55c572c270e33144d37da735f4b20058056f54d9b3e7"
+      },
+      "large": {
+        "file": "75bf4eea07e7c117b0d0788d.webp",
+        "w": 1298,
+        "h": 569,
+        "sha256": "75bf4eea07e7c117b0d0788d48d1d8cf58587f62ce0db8992108ae150b5df7f9"
+      },
+      "width": 1330,
+      "height": 610,
+      "crop": "1298x569+19+15",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000570",
       "role": "board",
       "ref": "https://www.msi.cn/Motherboard/MAG-Z390-TOMAHAWK/Gallery",
@@ -16070,6 +16311,33 @@
       "width": 1600,
       "height": 1600,
       "crop": "1242x1480+171+36",
+      "rotate": 0
+    },
+    {
+      "target": "lga1151-300-000584",
+      "role": "rear_io",
+      "ref": "https://support.nzxt.com/hc/en-us/articles/35878964607899-N7-Z390-Downloads",
+      "evidence": "https://cdn-g.nzxt.com/dl/1621349350-n7-z390-webmanual-english-120419.pdf#page=8",
+      "reason": "6 个 USB-A、HDMI、单 LAN、5 音频孔、光纤、双天线；手册标明 4 个 USB Gen2 和 2 个 Gen1。",
+      "file": "f67fb31041fc1aecf2be0d03550860e034603aede91664054a980432a45d8de1.png",
+      "original": "f67fb31041fc1aecf2be0d03550860e034603aede91664054a980432a45d8de1",
+      "caption": "官方手册线图。",
+      "rgba": "5a453ac6a80f814267225434efc332d2384d4119f5a2afef58055bf6ae9b2f6b",
+      "thumb": {
+        "file": "f650d89e9bc7f14ac6632616.webp",
+        "w": 360,
+        "h": 198,
+        "sha256": "f650d89e9bc7f14ac6632616a855a1445e01c1c459b06f287be0b98e3fc30e02"
+      },
+      "large": {
+        "file": "0e273864e324c79faff8e4ea.webp",
+        "w": 1167,
+        "h": 643,
+        "sha256": "0e273864e324c79faff8e4ea858761b68213eeed98441337aa0138161fa5fe3a"
+      },
+      "width": 1183,
+      "height": 659,
+      "crop": "1167x643+8+8",
       "rotate": 0
     },
     {
@@ -16950,11 +17218,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000084",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000085",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -17060,11 +17323,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000106",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000111",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -17315,11 +17573,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000145",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000149",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -17410,16 +17663,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000165",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1151-300-000166",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000172",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -17440,27 +17683,12 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000176",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1151-300-000183",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000187",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
       "target": "lga1151-300-000187",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1151-300-000190",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
@@ -18665,22 +18893,12 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1151-300-000569",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1151-300-000583",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
       "target": "lga1151-300-000583",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1151-300-000584",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },

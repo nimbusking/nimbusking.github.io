@@ -979,5 +979,193 @@
     "height": 1440,
     "crop": "1724x398+38+490",
     "rotate": 0
+  },
+  {
+    "target": "lga1851-000046",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-hero-btf/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/3BA181A7-50CC-49AE-9F36-0C31F7E3E7CC/",
+    "reason": "背板完整可辨4蓝A、4红A、3个C（2雷电4及1个10G），HDMI、2.5G与5G双网口、双天线、2音频孔及光纤。",
+    "file": "50f1c24310b601c846d5f4a9e5ee643a2d3297f29c40326a8b760682d49b646b.png",
+    "original": "50f1c24310b601c846d5f4a9e5ee643a2d3297f29c40326a8b760682d49b646b",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "9e1c37b80795a0b3aa7994ceffbad5d28d264152892d18b484db981a73536500",
+    "thumb": {
+      "file": "9fb87806898e0949bb84387c.webp",
+      "w": 360,
+      "h": 259,
+      "sha256": "9fb87806898e0949bb84387c52491c35ecd410b56b785ca57e9d8b2c14a9a058"
+    },
+    "large": {
+      "file": "22baf5db7fb203a25fa10d6b.webp",
+      "w": 770,
+      "h": 553,
+      "sha256": "22baf5db7fb203a25fa10d6b034f0f2ae4e67242c4733e75784d79161b5f0c0c"
+    },
+    "width": 780,
+    "height": 560,
+    "crop": "770x553+10+0",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000050",
+    "role": "rear_io",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-z890-ace-se/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/f8bce2cd-2b8f-45c0-a47f-04d8b02c9d95/",
+    "reason": "完整接口堆叠：6青色10G A、2个C（雷电4及20G）、3个网口（管理口、10G、2.5G）、VGA、HDMI、2音频孔、BIOS/清除CMOS按钮。",
+    "file": "991c061c74be4068beda4fdef68d694ced99e94e26bab00c015c7130d7e70bc1.png",
+    "original": "991c061c74be4068beda4fdef68d694ced99e94e26bab00c015c7130d7e70bc1",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "ae6d1f562a749689a396e1d62f6835e9b36d11bdb6b0c621f452eff6750b992f",
+    "thumb": {
+      "file": "8d08497eac2dc7d9c08205e5.webp",
+      "w": 360,
+      "h": 131,
+      "sha256": "8d08497eac2dc7d9c08205e59a510a7efdf795d66005a8a6ad1874e9491f8e65"
+    },
+    "large": {
+      "file": "c5b94fe777268b5fa988f6c7.webp",
+      "w": 1084,
+      "h": 394,
+      "sha256": "c5b94fe777268b5fa988f6c7cb06d654903f77529f313d6b5ad77f48627d5cf6"
+    },
+    "width": 1085,
+    "height": 410,
+    "crop": "1084x394+1+0",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000063",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-extreme/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/E7D56D65-D889-4348-9A5D-D8DC00E54972/",
+    "reason": "侧视面板及罩壳可见5个10G A、5个C（2雷电5、1个20G及2个10G）、HDMI、10G和2.5G网口、双天线、2音频孔及光纤。",
+    "file": "3ce42afab530b9a23aadb891c12cfea5051ec2fa6cc17cbfe92e17240e3ca121.png",
+    "original": "3ce42afab530b9a23aadb891c12cfea5051ec2fa6cc17cbfe92e17240e3ca121",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "44618bf05ad8f6672d634cbffeccb0b43bc8e7d281c5f72029a33c57b23ab8a8",
+    "thumb": {
+      "file": "c58e43d475da6d066eb4b370.webp",
+      "w": 360,
+      "h": 195,
+      "sha256": "c58e43d475da6d066eb4b370ec2c4da999a0bce432cb60793f5862930b400c9f"
+    },
+    "large": {
+      "file": "fbfb9e42224a257217dd3455.webp",
+      "w": 1248,
+      "h": 677,
+      "sha256": "fbfb9e42224a257217dd34553c2ea922ef63897e070a71ef012eb678d36d65d3"
+    },
+    "width": 1260,
+    "height": 690,
+    "crop": "1248x677+12+0",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000096",
+    "role": "rear_io",
+    "ref": "https://storage-asset.msi.cn/datasheet/mb/global/PRO-Z890-S-WIFI6E-W.pdf",
+    "evidence": "https://storage-asset.msi.cn/datasheet/mb/global/PRO-Z890-S-WIFI6E-W.pdf",
+    "reason": "6 USB-A、1 USB-C、DP、HDMI、单 LAN、3 音频孔、双天线。",
+    "file": "fddc3e2330d5e66007ef750627b9c67bbad8c1cb97ce7291be4f0372d03e7165.png",
+    "original": "fddc3e2330d5e66007ef750627b9c67bbad8c1cb97ce7291be4f0372d03e7165",
+    "caption": "官方数据表标注图。",
+    "rgba": "3868120b92567313902f39daa78e8bf62b63969cb786b86481552272e99b2ada",
+    "thumb": {
+      "file": "96513483ee6d5b3d2d16baa8.webp",
+      "w": 360,
+      "h": 168,
+      "sha256": "96513483ee6d5b3d2d16baa87e846385cd29724677b412a97be8efe1813c55c5"
+    },
+    "large": {
+      "file": "89c7fa25ce3147737b5cdf99.webp",
+      "w": 500,
+      "h": 233,
+      "sha256": "89c7fa25ce3147737b5cdf9937803aac48fa357c7e1cf069999b96fdfa4319af"
+    },
+    "width": 500,
+    "height": 290,
+    "crop": "500x233+0+27",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000307",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com/products/icraft-b860m-cross",
+    "evidence": "https://download.maxsun.com.cn:8443/mb/bios/MS-iCraftB860MCROSS/MSiCraftB860MCROSS_S.pdf",
+    "reason": "8蓝USB-A、1 USB-C 40G、DP、HDMI、1 5GbE RJ45、2天线、5音频孔和光纤。 官方本型号手册第8页独立接口原嵌图（第11页标注核对）。",
+    "file": "80ebfbb33bd841f55e3902c5d81275058122d5415c2fa0a5b296420e25617e9d.png",
+    "original": "80ebfbb33bd841f55e3902c5d81275058122d5415c2fa0a5b296420e25617e9d",
+    "caption": "官方原图较小。",
+    "rgba": "0bbc30119d603534505f5cb1c4461b85ea9a7dbb816de1fa51d5fe9f0a1ad156",
+    "thumb": {
+      "file": "8a38fb2503030502ddc4f9ce.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "8a38fb2503030502ddc4f9ce24a33877ede62ddd1176bad443373c81b7a6ed37"
+    },
+    "large": {
+      "file": "6e0b5ed2cfc482f21c2dc508.webp",
+      "w": 869,
+      "h": 269,
+      "sha256": "6e0b5ed2cfc482f21c2dc5087925072a59ee6f0df0ece2da88e01168551feca5"
+    },
+    "width": 873,
+    "height": 273,
+    "crop": "869x269+4+0",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000319",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com/products/challenger-h810itx-wifi-1",
+    "evidence": "https://download.maxsun.com.cn:8443/mb/bios/MS-ChallengerH810ITXWIFI/MS-ChallengerH810ITXWIFI_S.pdf",
+    "reason": "6蓝2黑USB-A、2 DP、HDMI、1 RJ45、2天线、3音频孔。 官方本型号手册第8页独立接口原嵌图（第11页标注核对）。",
+    "file": "10a22de7943deae33088209585a2db0af89e6b24580c05e6d1e0961a92539a5b.png",
+    "original": "10a22de7943deae33088209585a2db0af89e6b24580c05e6d1e0961a92539a5b",
+    "caption": "官方原图较小。",
+    "rgba": "da60de4ef233f9e831a74d6645abc486770d4184ed4652fcb35f8f6cc4c98ec0",
+    "thumb": {
+      "file": "9daaa10e23523bc10b1713b8.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "9daaa10e23523bc10b1713b80cd4e64c549483c551abac9bffebe541ed200136"
+    },
+    "large": {
+      "file": "0aad9e25d40f96bd68b9742a.webp",
+      "w": 1184,
+      "h": 364,
+      "sha256": "0aad9e25d40f96bd68b9742a10ffcccea625024412060046f5b4a82824b8625b"
+    },
+    "width": 1184,
+    "height": 376,
+    "crop": "1184x364+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "lga1851-000322",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com.cn/2025/0909/6569.html",
+    "evidence": "https://download.maxsun.com.cn:8443/mb/bios/INTEL800/MS-ChallengerH810M-F/MS-ChallengerH810M_V1.0.pdf",
+    "reason": "2蓝4黑USB-A、DP、HDMI、1 RJ45、3音频孔、清CMOS按键；本型号官方规格书第2页独立原嵌图。",
+    "file": "65b180ba8a1cd809707e02fcd5aefb53ea0a171441a0cf72e01c870eb02abea4.png",
+    "original": "65b180ba8a1cd809707e02fcd5aefb53ea0a171441a0cf72e01c870eb02abea4",
+    "rgba": "78c1d07f82f3d5b7a18250a6df08b07602ec41c67abaffedba53662994cb9bbb",
+    "thumb": {
+      "file": "88fd93a6c6f9e9d776aed2de.webp",
+      "w": 360,
+      "h": 87,
+      "sha256": "88fd93a6c6f9e9d776aed2de2697fdee6af195b97e6097c6fb5b6462f27732f9"
+    },
+    "large": {
+      "file": "b6f326dd0e6448ee71890b69.webp",
+      "w": 2048,
+      "h": 494,
+      "sha256": "b6f326dd0e6448ee71890b69a13cb5697b3250b10eba12553360d56a4ab1318b"
+    },
+    "width": 2957,
+    "height": 713,
+    "crop": "2957x713+0+0",
+    "rotate": 0
   }
 ]

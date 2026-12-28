@@ -446,10 +446,10 @@ test('窄屏图片浏览可收藏、对比并恢复列表', async ({ page }) => 
 })
 test('只有一张参考图时不借用其他版本，保留替代说明', async ({ page }) => {
   test.skip(!media, '无图版本')
-  await page.goto(home + '?v=1&view=compare&ids=lga1700-000054&ids=lga1700-000212')
+  await page.goto(home + '?v=1&view=compare&ids=lga1700-000054&ids=lga1700-000941')
   await expect(page.locator('.mb-photo')).toHaveCount(2)
   await expect(page.locator('.mb-photo.mb-ports img')).toHaveAttribute('alt', /Z690 Edge Ti WiFi 后置接口/)
-  await expect(page.locator('.mb-photo:not(.mb-ports) img')).toHaveAttribute('alt', /ProArt B760-Creator 主板外观/)
+  await expect(page.locator('.mb-photo:not(.mb-ports) img')).toHaveAttribute('alt', /B660M-GAMING 主板外观/)
   await expect(page.getByText('暂未收录图片', { exact: true })).toHaveCount(2)
   await expect(page.getByText(/E65 原表批注/)).toBeVisible()
   await page.locator('.mb-photo.mb-ports').click()
@@ -703,7 +703,7 @@ test('LGA1851 画廊按需加载，放大、切换图种和缺图降级', async 
   }
   await expect(app.locator('.mb-card')).toHaveCount(20)
   await click(page, 'images-both')
-  await expect(app.locator('[data-count]')).toHaveText('共 296 条')
+  await expect(app.locator('[data-count]')).toHaveText('共 303 条')
   await page.reload()
   await expect(app.locator('[data-filter="images-both"]')).toHaveAttribute('aria-pressed', 'true')
   const front = app.locator('#mb-card-lga1851-000001-board')

@@ -14,7 +14,11 @@ for (const [slug, total] of Object.entries({ am5: 606, lga1700: 740, lga1851: 21
   test(slug + ' 原始数据逐条一致，补录永久编号唯一，普通 JSON 容量合规', () => {
     // 后补图片的原表主板只有图片不同，参数仍须一致。
     const later = new Set(get('media').map((p) => p.target).filter((t) => !Object.hasOwn(records, t)))
-    assert.deepEqual([...later], slug === 'lga1700' ? ['lga1700-000075'] : [])
+    const expected = {
+      lga1700: ['000075', '000212'],
+      lga1851: ['000046', '000050', '000063', '000096', '000307', '000319', '000322'],
+    }
+    assert.deepEqual([...later], (expected[slug] ?? []).map((n) => slug + '-' + n))
     const plain = (b) => (later.has(b.id) ? { ...b, media: undefined } : b)
     assert.deepEqual(data.boards.slice(0, old.boards.length).map(plain), old.boards.map(plain))
     assert.equal(Object.keys(records).length, total)

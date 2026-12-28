@@ -29,12 +29,12 @@
 
 ## 图片浏览
 
-[查看图集](https://nimbusk.cc/motherboard/lga1851/?v=1&gallery=1)或[只看两张图都齐全的主板](https://nimbusk.cc/motherboard/lga1851/?v=1&gallery=1&images=both)。按型号和修订版计，280 条有主板图和独立后置接口图，7 条只有主板图，66 条暂缺。567 处引用对应 525 张不同的 WebP 大图，厂商共用的图片附有图注。
+[查看图集](https://nimbusk.cc/motherboard/lga1851/?v=1&gallery=1)或[只看两张图都齐全的主板](https://nimbusk.cc/motherboard/lga1851/?v=1&gallery=1&images=both)。按型号和修订版计，287 条有主板图和后置接口图，66 条暂缺，厂商共用的图片附有图注。其中 7 条的后置接口图于 2026-12-28 补入，登记在[补录图片清单](platforms/lga1851/added/media.json)。
 
 - 每张图片在[图集清单](platforms/lga1851/media.json)中保留目标编号、图种、厂商页面 `ref`、图片链接 `evidence`、核对说明、原件及两个成品的摘要。例如[微星型号相册](https://www.msi.com/Motherboard/MEG-Z890-GODLIKE/Gallery)、[华擎产品页](https://www.asrockchina.com.cn/mb/Intel/Z890%20Pro%20RS/index.asp)及[技嘉修订版图集](https://www.aorus.com/motherboards/b860-ds3h-wifi6e-rev-13/gallery)。
-- 主板优先用正面俯视图，少数为斜拍图。后置接口单独选图。没有使用包装、主板背面、手册线稿或其他型号图片填空。[映泰 B860MT-E PRO](https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1166)的官网标 Ver. 6.1，厂商相册里的样板丝印为 Ver. 6.0，详情中单独标明。
+- 主板优先用正面俯视图，少数为斜拍图。后置接口单独选图。没有使用包装、主板背面或其他型号图片填空。[映泰 B860MT-E PRO](https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1166)的官网标 Ver. 6.1，厂商相册里的样板丝印为 Ver. 6.0，详情中单独标明。
 - [待补图记录](https://nimbusk.cc/motherboard/lga1851/?v=1&images=none)包括技嘉 51 条、精英 8 条、ASRock Rack 6 条和华擎 B860M-HDVP。精英产品指南只有低清缩图，其他记录未取得能可靠对应型号或修订版的公开产品照片。部分地区站点或图片直链会限制访问。
-- [只有主板图的记录](https://nimbusk.cc/motherboard/lga1851/?v=1&gallery=1&images=board)包括华硕 3 条、微星 1 条和铭瑄 3 条。只有挡板、带编号引线或与主板拼版的接口示意图均暂未采用。
+- 官网没有独立背板图时，从官方侧视图裁出接口一侧，或采用官网标注图、手册配图。图注写明来源，参数仍以规格页和手册为准。
 
 ## 资料核对
 

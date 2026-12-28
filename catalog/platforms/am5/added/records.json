@@ -52482,7 +52482,7 @@
       "dimm": 4,
       "sata": null,
       "x16": 2,
-      "usb_a": 6
+      "usb_a": 9
     },
     "ids": {
       "raphael": 2084,
@@ -52508,11 +52508,11 @@
       "audio_codec_dac": "Realtek ALC4080",
       "product_page": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/spec/",
       "dimm_slots": 4,
-      "rear_usb_total": "6A4C",
-      "rear_usb_c": "2x 40G + 2x 20G",
-      "rear_usb_a_10g": 0,
+      "rear_usb_total": "9A4C",
+      "rear_usb_c": "2x 40G + 2x 10G",
+      "rear_usb_a_10g": 9,
       "rear_usb_a_5g": 0,
-      "rear_usb_a_480m": 6,
+      "rear_usb_a_480m": 0,
       "pcb_layers": 8,
       "memory_frequency": "9600",
       "cpu_power_connectors": "2x 8-pin",
@@ -52523,15 +52523,18 @@
       "model": "ROG STRIX X870E-E GAMING WIFI7 NEO 影之刃零版",
       "notes": {
         "m2_layout": "产品页明示 2 个 PCIe 5.0、3 个 PCIe 4.0 M.2，逐槽带宽未注明。",
-        "rear_usb_c": "华硕两张官方页面写法不一致。产品概述逐项列出后置 2 x USB4 40Gbps、2 x USB-C 20Gbps、6 x USB 2.0，本表按此填写。规格页摘要写双 USB4、1 个后置 10Gbps Type-C，另有 10 个 10Gbps 端口。选购前请以实物为准。",
-        "pcie_layout": "官网主显卡槽标 PCIe 5.0 x16，第二长槽电气规格未注明；图中可见两条长槽。",
-        "hdmi": "无登记背板图，按官方文字。"
+        "rear_usb_c": "按官网侧视图的接口数量与速率标注填写，并与规格页相符。产品概述另写 2 x USB-C 20Gbps、6 x USB 2.0，与图片不一致。选购前请以实物为准。",
+        "pcie_layout": "官网主显卡槽标 PCIe 5.0 x16，第二长槽电气规格未注明；图中可见两条长槽。"
       },
       "vrm_cooling": "VRM 散热装甲、导热垫",
       "sources": [
         "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/"
       ],
-      "vcore_mosfet": "每相 110A"
+      "vcore_mosfet": "每相 110A",
+      "flash_bios": "背板按钮",
+      "clear_cmos": "背板按钮",
+      "spdif": "后置光纤",
+      "audio_jacks": "2x"
     }
   },
   "sapphire/nitro+b850awifi": {

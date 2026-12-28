@@ -70,7 +70,7 @@ def main():
     for j, m in done:
         note = j.get('caption') or ''
         # 只留提醒读者的说明，“某型号主板正面”之类不显示。
-        note = note if re.search('共用|相同|不同|版本|修订|批次|渲染|颜色|差异', note) else ''
+        note = note if re.search('共用|相同|不同|版本|修订|批次|渲染|颜色|差异|裁切|标注图|线图|原图较小', note) else ''
         caption = note or ('厂商为多个型号使用相同的图片，请核对实物版本。' if shared[m['large']['sha256']] > 1 else '')
         t, g = m['thumb'], m['large']
         items.append({'id': ids[j['key']], 'role': j['role'], **({'caption': caption} if caption else {}),

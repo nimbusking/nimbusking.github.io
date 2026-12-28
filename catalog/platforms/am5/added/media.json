@@ -30815,5 +30815,164 @@
     "height": 1080,
     "crop": "1480x378+220+351",
     "rotate": 0
+  },
+  {
+    "target": "asus/txgamingb850mwifiw",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b850m-wifi-w/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/bb83c111-c21c-40c7-ab79-ab57b63a987a/",
+    "reason": "标注清楚：4个USB 2.0 A、2个10G A、1个5G A、1个20G C，DP、HDMI、2.5G网口、双天线、3音频孔。",
+    "file": "fdef5027d04c835a5d2fc1da87c633700791de3549a33311fc9938d55b950630.png",
+    "original": "fdef5027d04c835a5d2fc1da87c633700791de3549a33311fc9938d55b950630",
+    "rgba": "5cae71b785525de91f5a8a48aa0474bfa34af29c299cb6913695096ec3386384",
+    "thumb": {
+      "file": "c47b38d5e292e3aad1225149.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "c47b38d5e292e3aad122514938a4760642d7d810d5b2aa248e31b870c6594b07"
+    },
+    "large": {
+      "file": "64e820b5a68bbc6bfbfb733b.webp",
+      "w": 2048,
+      "h": 630,
+      "sha256": "64e820b5a68bbc6bfbfb733ba1172011e0f886837fb20282c86e752ca4d82658"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2142x659+127+872",
+    "rotate": 0
+  },
+  {
+    "target": "asus/txgamingb850mwifis初音未来版",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b850m-wifi-s-hatsune-miku-edtion/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/ae3ef4cd-b7e3-4006-aeb1-993e3357d8ca/",
+    "reason": "初音未来版专属斜视近照：4个USB 2.0 A、4个5G A、3个10G A、1个20G C、DP、HDMI、2.5G网口、双天线、3音频孔。",
+    "file": "5300b75796c0e56f5dbcc9c1c44125133bdd9badb395329381a168edcc83d70c.png",
+    "original": "5300b75796c0e56f5dbcc9c1c44125133bdd9badb395329381a168edcc83d70c",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "381d760e88ab4e505998f6106145526f6ead66fe3b55c7323acdcfdcad172d8e",
+    "thumb": {
+      "file": "c0f15cdad420d5f4239ff32c.webp",
+      "w": 360,
+      "h": 197,
+      "sha256": "c0f15cdad420d5f4239ff32c68fbceabce43fc16c5fc3920428d44b046ee701f"
+    },
+    "large": {
+      "file": "6d8bded7376ae0c7a3ba6f73.webp",
+      "w": 1320,
+      "h": 723,
+      "sha256": "6d8bded7376ae0c7a3ba6f73a3c4949c99cce07b6509589a6bb9935643263af8"
+    },
+    "width": 1330,
+    "height": 735,
+    "crop": "1320x723+10+0",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b850mg",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b850m-g/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/937e81b3-6218-4d66-a0d0-35c0d94880b6/",
+    "reason": "官方接口正视图：4黑A、2蓝A，无C，HDMI、1网口、3音频孔及小型按钮。",
+    "file": "cbec94a25c7e35a4384d9e907270f94e8ebea69cfbf6d9ebd37d982774bd2213.png",
+    "original": "cbec94a25c7e35a4384d9e907270f94e8ebea69cfbf6d9ebd37d982774bd2213",
+    "rgba": "abdd0d38092fa54c45d005c6fe8168000e24384e4856067ff064ae211501c0fd",
+    "thumb": {
+      "file": "9b338eb7aa047c0aff4a9269.webp",
+      "w": 360,
+      "h": 92,
+      "sha256": "9b338eb7aa047c0aff4a926993957981cf3dd9a63ddfbb6aab5786e75995ccf3"
+    },
+    "large": {
+      "file": "c353db0fed390980b0a05889.webp",
+      "w": 1892,
+      "h": 481,
+      "sha256": "c353db0fed390980b0a05889e1ba20acd6c2e2a6b49fceaeaf27fb74d3c27e66"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1892x481+254+968",
+    "rotate": 0
+  },
+  {
+    "target": "ecs/pro600am5m5v10",
+    "role": "rear_io",
+    "ref": "https://www.ecs.com.tw/en/product/Motherboard/PRO600AM5-M5/gallery",
+    "evidence": "https://campaign.ecs.com.tw/images/products/gallery/PRO600AM5-M5_1000-3.jpg",
+    "reason": "官方产品页明确标 v1.0；3 USB-A（1 蓝、2 黑）、1 USB-C、DP、HDMI、VGA、单 LAN、3 音频孔及双 PS/2。",
+    "file": "9b259049ce0de7b7990272ddd608f8018b4653210d727b0a68de53ffef39a5e9.png",
+    "original": "9b259049ce0de7b7990272ddd608f8018b4653210d727b0a68de53ffef39a5e9",
+    "rgba": "744f86a3b1082b289f438ed6bb1e061b5506772ce9db88a8453259f77d8f28f8",
+    "thumb": {
+      "file": "6ef9bb173db480d95d14b3b1.webp",
+      "w": 360,
+      "h": 62,
+      "sha256": "6ef9bb173db480d95d14b3b1864aaf2f438bf7ff9a5ecee158191a0b445b366c"
+    },
+    "large": {
+      "file": "5650fe372027b973f9af0110.webp",
+      "w": 976,
+      "h": 168,
+      "sha256": "5650fe372027b973f9af0110c5446194127fca3f8de56b2d033e8515f7862964"
+    },
+    "width": 980,
+    "height": 179,
+    "crop": "976x168+2+7",
+    "rotate": 0
+  },
+  {
+    "target": "msi/a620mgaming",
+    "role": "rear_io",
+    "ref": "https://storage-asset.msi.cn/datasheet/mb/global/A620M-GAMING.pdf",
+    "evidence": "https://storage-asset.msi.cn/datasheet/mb/global/A620M-GAMING.pdf",
+    "reason": "5 USB-A、1 USB-C、DP、HDMI、单 LAN、3 音频孔。",
+    "file": "af4f61771038c9760425970d0b6b6a445d52b641f5b461f1bc281ce273b222da.png",
+    "original": "af4f61771038c9760425970d0b6b6a445d52b641f5b461f1bc281ce273b222da",
+    "caption": "官方数据表标注图。",
+    "rgba": "7513aaa8c9cda40f887d64a5191f2350529df1adff3f7a9b4e3614ac5c5e30f1",
+    "thumb": {
+      "file": "a52d65f12a71248bdb481f6d.webp",
+      "w": 360,
+      "h": 193,
+      "sha256": "a52d65f12a71248bdb481f6df9a3e03b4bf10b55b2c95dba19904242b0b72975"
+    },
+    "large": {
+      "file": "f7a706b43d189f53db69f78c.webp",
+      "w": 600,
+      "h": 321,
+      "sha256": "f7a706b43d189f53db69f78c6bf09d5f35944340d6fa2fa529436769507ec642"
+    },
+    "width": 600,
+    "height": 347,
+    "crop": "600x321+0+13",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixx870eegamingwifi7neo影之刃零版",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-x870e-e-gaming-wifi7-neo-phantom-blade-zero-edition/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/FED9D2E9-E61D-43A3-A4BE-A3FB5EBE2E78",
+    "reason": "官方侧视图，9 个标 10G 的 USB-A（2+3+3+1）、4 个 Type-C、HDMI、5G 网口、双音频孔与光纤。",
+    "file": "95c4752e0f8f8ab55e322a1d55109fea6d98fd164f1e4bbfaff3a6c5b18a251d.png",
+    "original": "95c4752e0f8f8ab55e322a1d55109fea6d98fd164f1e4bbfaff3a6c5b18a251d",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "797311eee604a664cb9d69de8a45a5aa57f1a68b64b277db5e00b7721f54820d",
+    "thumb": {
+      "file": "9e017e2e523f84339e5d9b87.webp",
+      "w": 360,
+      "h": 122,
+      "sha256": "9e017e2e523f84339e5d9b8742105522f6a008f1f642ac1384fb6503ae63b310"
+    },
+    "large": {
+      "file": "ac5c041b5b20c43746aca86b.webp",
+      "w": 1080,
+      "h": 365,
+      "sha256": "ac5c041b5b20c43746aca86b61aeb7dc653476cfb86a5b6d883b8d3e1ba74425"
+    },
+    "width": 1080,
+    "height": 399,
+    "crop": "1080x365+0+0",
+    "rotate": 0
   }
 ]

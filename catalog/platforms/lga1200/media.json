@@ -2010,6 +2010,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000143",
+      "role": "rear_io",
+      "ref": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/PRIME_Z490-P/E17043_PRIME_Z490-P_UM_V3_WEB.pdf#page=48",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/PRIME_Z490-P/E17043_PRIME_Z490-P_UM_V3_WEB.pdf",
+      "reason": "手册后置接口线图：2黑A、2蓝A、2青A，无C；DP、HDMI、PS/2、1网口、5音频孔及光纤。；PDF第48页，原PDF已保留为 c51d5c75f43d0c0678d729d3f9d944785d481d1c1c8a2c3c129710080e5d6648.pdf。",
+      "file": "f8920b4edb9960d375f17e6d8a73dbb78924bd749550f2edd24febe32a187fec.png",
+      "original": "f8920b4edb9960d375f17e6d8a73dbb78924bd749550f2edd24febe32a187fec",
+      "caption": "官方手册线图。",
+      "rgba": "0edaeb30b5f55409c44614ced632ce86ea0b2239627b96da9312ce55b6b53d38",
+      "thumb": {
+        "file": "0650bf4a24ab167b28cdd5c4.webp",
+        "w": 360,
+        "h": 135,
+        "sha256": "0650bf4a24ab167b28cdd5c4a1cb07605092667499364c6a8a4a02dc6bd5e2b1"
+      },
+      "large": {
+        "file": "454eec47020bde941d5cba29.webp",
+        "w": 1133,
+        "h": 426,
+        "sha256": "454eec47020bde941d5cba2969f3f4d62d2cf606838ee2d0d6538fa99a3e5f71"
+      },
+      "width": 1149,
+      "height": 442,
+      "crop": "1133x426+8+8",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000145",
       "role": "board",
       "ref": "https://www.asus.com/motherboards-components/motherboards/prime/prime-z590-a/",
@@ -2293,6 +2320,33 @@
       "width": 500,
       "height": 750,
       "crop": "410x498+40+134",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000150",
+      "role": "rear_io",
+      "ref": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/ProArt_Z490-CREATOR_10G/E16641_ProArt_Z490-CREATOR_10G_UM_V2_WEB.pdf",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/ProArt_Z490-CREATOR_10G/E16641_ProArt_Z490-CREATOR_10G_UM_V2_WEB.pdf",
+      "reason": "本型号手册 2-19 页后置接口图，6 个 USB-A、2 个 Type-C、HDMI、2 个 DP 输入、网口、五音频孔与光纤。",
+      "file": "a398d5874a587ef5eb7e64a0373db1419080efcd42bbc46c5164312c8b6fe985.png",
+      "original": "a398d5874a587ef5eb7e64a0373db1419080efcd42bbc46c5164312c8b6fe985",
+      "caption": "官方手册线图。",
+      "rgba": "c264bf832bb0716454ed6a846fb4b3f5300ed5c2cf5b70ea6203661b17de2676",
+      "thumb": {
+        "file": "53f143345b43f42d8c1b9cd7.webp",
+        "w": 360,
+        "h": 144,
+        "sha256": "53f143345b43f42d8c1b9cd77afcaffdf1d7bd11c858c83dba1470464d324dfd"
+      },
+      "large": {
+        "file": "f4d1a5eaea84af68fd223991.webp",
+        "w": 1066,
+        "h": 427,
+        "sha256": "f4d1a5eaea84af68fd22399187a7c21c8e234f50c7ee4ce422cddfe3a4bbc1ec"
+      },
+      "width": 1095,
+      "height": 442,
+      "crop": "1066x427+11+12",
       "rotate": 0
     },
     {
@@ -2738,6 +2792,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000171",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b460-f-gaming-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/8D9DD00A-0DAF-4B9B-A1EB-18B7B2A040A9/",
+      "reason": "接口面板可见6蓝A，1个20G C和1音频C，DP和HDMI各一，1网口、5音频孔、FlashBack按钮。",
+      "file": "5bfca21fd694ade919a6800a87e83c47f89e07dc557667ae3e4d88725cb9f36b.png",
+      "original": "5bfca21fd694ade919a6800a87e83c47f89e07dc557667ae3e4d88725cb9f36b",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "516351806d8a69ab7e8db7f111e7a85a14a064c6210c6bc2d2352a5ac1ba2bac",
+      "thumb": {
+        "file": "02d28b0f7f1f57bbf8103eef.webp",
+        "w": 360,
+        "h": 213,
+        "sha256": "02d28b0f7f1f57bbf8103eefdc2296d108e2c3e33bca599ec4977860bb722c4a"
+      },
+      "large": {
+        "file": "5137485f2f47b7be8b8ae82d.webp",
+        "w": 640,
+        "h": 379,
+        "sha256": "5137485f2f47b7be8b8ae82d4017d97133d7a33ae59d1cc94d72d6a889c067aa"
+      },
+      "width": 640,
+      "height": 385,
+      "crop": "640x379+0+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000172",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b460-g-gaming-model/",
@@ -2868,6 +2949,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000174",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b460-i-gaming-model/",
+      "evidence": "https://dlcdnimgs.asus.com/websites/global/products/mtivvjvgkkeyuwyq/img/z490/spec/img-2.jpg",
+      "reason": "官方接口引线照片：6个5G A、20G C和音频C、DP、HDMI、单网口、双天线、5音频孔。",
+      "file": "4fce511b464a5a4abc8dfec32657b80d39cb65a9a7d5f179b93ca68ab2f1b5d8.png",
+      "original": "4fce511b464a5a4abc8dfec32657b80d39cb65a9a7d5f179b93ca68ab2f1b5d8",
+      "caption": "由官网标注图裁切。",
+      "rgba": "c72793bbc111f5b3d659eea7e03c9c9e7fe9616fdc76c8d974319fb8845862e3",
+      "thumb": {
+        "file": "beddeaf951a4f4fd3d86557b.webp",
+        "w": 360,
+        "h": 74,
+        "sha256": "beddeaf951a4f4fd3d86557b1ff0eb73a980092a6e0bfe739168d51801afc675"
+      },
+      "large": {
+        "file": "89048f5e63a07f1cb9f24048.webp",
+        "w": 728,
+        "h": 150,
+        "sha256": "89048f5e63a07f1cb9f24048245222cb6d62c00643b63b1837724104c8f80ddf"
+      },
+      "width": 735,
+      "height": 150,
+      "crop": "728x150+5+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000175",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b560-a-gaming-wifi-model/",
@@ -2946,6 +3054,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000176",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b560-e-gaming-wifi-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/F7681ACB-8975-4C1F-ADBD-BF2C8EE85A8F/",
+      "reason": "完整后置面板：4个黑色A、2个蓝色A、2个红色A、20G C及音频C各1，DP、HDMI、单网口、双天线、5个音频孔。",
+      "file": "a4fc12a66665b412bd374a94b6938058ec3f2ae5d90d9e6b0509271452eb69cf.png",
+      "original": "a4fc12a66665b412bd374a94b6938058ec3f2ae5d90d9e6b0509271452eb69cf",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "3ba82ac636b55b3577094a8d43831802b58e970c94cead5b6d0d9909c3838526",
+      "thumb": {
+        "file": "477bff137763b17f480ee5af.webp",
+        "w": 360,
+        "h": 234,
+        "sha256": "477bff137763b17f480ee5afd9124b74a415821b91bf203dd6135319e24091c1"
+      },
+      "large": {
+        "file": "333a4531b69e045932af83b7.webp",
+        "w": 622,
+        "h": 404,
+        "sha256": "333a4531b69e045932af83b733ed7c55cb2866846c18d9509bf75ae0d824d616"
+      },
+      "width": 625,
+      "height": 405,
+      "crop": "622x404+3+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000177",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b560-f-gaming-wifi-model/",
@@ -2969,6 +3104,33 @@
       "width": 2000,
       "height": 1470,
       "crop": "1185x1464+412+2",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000177",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b560-f-gaming-wifi-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/B6ED2D8E-0649-4350-9D62-BF22C178B363/",
+      "reason": "完整接口：3黑A、2蓝A、2红A、1个20G C和1个音频C，DP、HDMI、单网口、双天线、5音频孔。",
+      "file": "f6a52a189094a2bcef1b80d52b4acee7e04e959a387ee8dfe94d0aef240d1c6d.png",
+      "original": "f6a52a189094a2bcef1b80d52b4acee7e04e959a387ee8dfe94d0aef240d1c6d",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "480bcc628dfdcfe6851e73e144a9862cf8582585134d5793611032138127826c",
+      "thumb": {
+        "file": "272ff3194db0060173e12e2d.webp",
+        "w": 360,
+        "h": 241,
+        "sha256": "272ff3194db0060173e12e2ddfd409ad51e444bb399dc5df9b12eacbc65de0dd"
+      },
+      "large": {
+        "file": "b637f23d18e6ca169f5d169e.webp",
+        "w": 673,
+        "h": 451,
+        "sha256": "b637f23d18e6ca169f5d169e3ab9c970b8df883179709a8c89c7dcb7340ac1b8"
+      },
+      "width": 675,
+      "height": 455,
+      "crop": "673x451+2+0",
       "rotate": 0
     },
     {
@@ -3050,6 +3212,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000179",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b560-i-gaming-wifi-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/E596F59B-3EB6-464C-9728-9559C79BA1DF/",
+      "reason": "完整接口：5黑A、1红A、1个20G C和1个音频C，DP、HDMI、2.5G网口、双天线、5音频孔。",
+      "file": "8a9516d1d261b68e2f383cd9137bd6b0f670f3c816e661ab4b7547f8ccb15a96.png",
+      "original": "8a9516d1d261b68e2f383cd9137bd6b0f670f3c816e661ab4b7547f8ccb15a96",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "8e0c7cb1365a4fae332fae61a500c313a52a7f478153c316d22f3d25467438ce",
+      "thumb": {
+        "file": "d59a5bdb9b6342c07b7b260c.webp",
+        "w": 360,
+        "h": 226,
+        "sha256": "d59a5bdb9b6342c07b7b260ca555b88d434c8dba248cbda507daaf33032fe595"
+      },
+      "large": {
+        "file": "114bdce1a0efc845c4916c68.webp",
+        "w": 1226,
+        "h": 769,
+        "sha256": "114bdce1a0efc845c4916c687975d86dc79f506236453f7b884aeb6018ce13d9"
+      },
+      "width": 1230,
+      "height": 775,
+      "crop": "1226x769+4+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000180",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-h470-i-gaming-model/",
@@ -3073,6 +3262,33 @@
       "width": 960,
       "height": 920,
       "crop": "711x694+96+87",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000180",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-h470-i-gaming-model/",
+      "evidence": "https://dlcdnimgs.asus.com/websites/global/products/0y7g8eufpuvhkcbd/img/z490/spec/img-2.jpg",
+      "reason": "官方接口引线照片：4个5G A、1个10G A、1个10G C及音频C、DP、HDMI、双网口、双天线、5音频孔。",
+      "file": "4e3f8841014f61a9ef5fe6ba1213f2485ca3aa37b648f5218a6a2fb74fbe7cff.png",
+      "original": "4e3f8841014f61a9ef5fe6ba1213f2485ca3aa37b648f5218a6a2fb74fbe7cff",
+      "caption": "由官网标注图裁切。",
+      "rgba": "7463b5ad278ff733e1fee0672177d2dbf41aab0b88776a5199356231051b3c25",
+      "thumb": {
+        "file": "04a35f34be45963613679f4f.webp",
+        "w": 360,
+        "h": 74,
+        "sha256": "04a35f34be45963613679f4f964dde369f5c8f56817a515b0abfd6f7db1e3d8f"
+      },
+      "large": {
+        "file": "7df1502d987f2eb6a314b545.webp",
+        "w": 728,
+        "h": 150,
+        "sha256": "7df1502d987f2eb6a314b54574c4741eb150c89aaf683b4edd40f2b18b2009a7"
+      },
+      "width": 735,
+      "height": 150,
+      "crop": "728x150+5+0",
       "rotate": 0
     },
     {
@@ -3414,6 +3630,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1200-000187",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z490-i-gaming-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/4E4CD867-CD1A-4B18-92F1-0963FDA80F77/",
+      "reason": "面板完整：2个USB 2.0 A、2个5G A、3个10G A及1个10G C，DP、HDMI、1网口、双天线、3个音频孔。",
+      "file": "7e8384ca7de698cb61402e324a7a237b80926a0ed7fff7929baf0cbd181354b4.png",
+      "original": "7e8384ca7de698cb61402e324a7a237b80926a0ed7fff7929baf0cbd181354b4",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "aa0ea07151c4a75116bbd816553ae8141d0edfcfec4d7903f4206e4cc0f3fd45",
+      "thumb": {
+        "file": "3eebe0c3bd7bb6f1c9709519.webp",
+        "w": 360,
+        "h": 126,
+        "sha256": "3eebe0c3bd7bb6f1c9709519602bd54f9624a2e648db837c147bd0b7a5ee8b3b"
+      },
+      "large": {
+        "file": "795cdc877cb1bf463052766a.webp",
+        "w": 1806,
+        "h": 633,
+        "sha256": "795cdc877cb1bf463052766a46e594b4661005c67e3eb84ee5d999d9de34bcb6"
+      },
+      "width": 1810,
+      "height": 640,
+      "crop": "1806x633+4+0",
+      "rotate": 0
+    },
+    {
       "target": "lga1200-000188",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z590-a-gaming-wifi-model/",
@@ -3489,6 +3732,33 @@
       "width": 2000,
       "height": 1470,
       "crop": "1192x1470+405+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000189",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-z590-e-gaming-wifi-model/gallery/",
+      "evidence": "https://dlcdnwebimgs.asus.com/gain/EB61246C-8A9D-4EEF-9002-D4EFE8F2D0CD/",
+      "reason": "接口面板及罩壳完整：2黑A、4蓝A、2红A、2个C口、DP、HDMI、双2.5G网口、双天线、5音频孔和光纤。",
+      "file": "c05fccc5acc31b0143e4ffe67a412e1d0145c86673974c7b923bd1267ab7cb53.png",
+      "original": "c05fccc5acc31b0143e4ffe67a412e1d0145c86673974c7b923bd1267ab7cb53",
+      "caption": "由官方侧视图裁切。",
+      "rgba": "2d42956379d617582668f03533f5bc55273458cba92ad6436a77b550404d6109",
+      "thumb": {
+        "file": "a8d17502a27073fd53a89110.webp",
+        "w": 360,
+        "h": 178,
+        "sha256": "a8d17502a27073fd53a89110354bad96b2e242569982ea83a4f4084f87e13797"
+      },
+      "large": {
+        "file": "5af380099540d0bc86e674cc.webp",
+        "w": 807,
+        "h": 398,
+        "sha256": "5af380099540d0bc86e674ccb9cd2f6e7d50c60e0370ffe29057f9a999cafb25"
+      },
+      "width": 810,
+      "height": 400,
+      "crop": "807x398+3+0",
       "rotate": 0
     },
     {
@@ -4481,6 +4751,32 @@
     },
     {
       "target": "lga1200-000210",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=980",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200429_16.png",
+      "reason": "本型号正面整板；同图库独立后置图核对：6A、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "9f8c5ac1a60415e3e36aa08268c834f19308935437bd31fa33f2a1f7abdf0c6d.png",
+      "original": "9f8c5ac1a60415e3e36aa08268c834f19308935437bd31fa33f2a1f7abdf0c6d",
+      "rgba": "f1c39c059d172283ab2854a9812cb03b9483037705fb5c6e1d1c4b793940e50f",
+      "thumb": {
+        "file": "ba58f947b0a55c8270e74cae.webp",
+        "w": 260,
+        "h": 320,
+        "sha256": "ba58f947b0a55c8270e74caed3509c392dcdb722709b023e8f90f2e8ae903b6a"
+      },
+      "large": {
+        "file": "0d0b9f3a495da13f7a7ab793.webp",
+        "w": 841,
+        "h": 1035,
+        "sha256": "0d0b9f3a495da13f7a7ab7934e4ac298b47057efbf355314aae4f6b46d958611"
+      },
+      "width": 1024,
+      "height": 1192,
+      "crop": "841x1035+94+82",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000210",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=980",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/bB460GTA-IO-update_Of7n.png",
@@ -4503,6 +4799,32 @@
       "width": 1920,
       "height": 879,
       "crop": "1523x462+179+199",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000211",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=981",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200429_20.png",
+      "reason": "本型号正面整板；同图库独立后置图核对：6A、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "adc59a74be7ae4d3e894e3e50e07c9c354c30f1290873c06fb882147733083a4.png",
+      "original": "adc59a74be7ae4d3e894e3e50e07c9c354c30f1290873c06fb882147733083a4",
+      "rgba": "411663bb148de7898d1d3bd577ebf597c88caf5ab88ad416cd35440914b1142c",
+      "thumb": {
+        "file": "fd6ef3f224ce5b989af6a503.webp",
+        "w": 321,
+        "h": 320,
+        "sha256": "fd6ef3f224ce5b989af6a5030a2b9cdff245ea6b1cde544ae60e98a3fb2d2575"
+      },
+      "large": {
+        "file": "245314150581abead7b9fa6b.webp",
+        "w": 824,
+        "h": 821,
+        "sha256": "245314150581abead7b9fa6b617b289d2cb3cc54eacdd85be74f835420be9b56"
+      },
+      "width": 1024,
+      "height": 1056,
+      "crop": "824x821+101+112",
       "rotate": 0
     },
     {
@@ -4533,6 +4855,32 @@
     },
     {
       "target": "lga1200-000212",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1003",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20210111_5.png",
+      "reason": "本型号正面整板；同图库独立后置图核对：7A1C、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "281d0b30df3c75336fdcabe7959e31a9bd409bcae2ca72e137922962ef48131a.png",
+      "original": "281d0b30df3c75336fdcabe7959e31a9bd409bcae2ca72e137922962ef48131a",
+      "rgba": "bbbe8c249ec65f2c383b7e8e405f2d37f39459b91466941c3e5615ce9366bc05",
+      "thumb": {
+        "file": "37a64c87926132cd5bb774e5.webp",
+        "w": 328,
+        "h": 320,
+        "sha256": "37a64c87926132cd5bb774e5b4efe34bb6fb62289404750f8f71cc3db335e41c"
+      },
+      "large": {
+        "file": "ea8a6e2124dbb61093c26faf.webp",
+        "w": 954,
+        "h": 930,
+        "sha256": "ea8a6e2124dbb61093c26fafed3dc5b52a0d8c64c5330d9aebf3b8f3779e1fa5"
+      },
+      "width": 1024,
+      "height": 996,
+      "crop": "954x930+36+30",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000212",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1003",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/bB560GTQ_IO-update_A08G.png",
@@ -4555,6 +4903,32 @@
       "width": 1920,
       "height": 713,
       "crop": "1636x497+115+109",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000217",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1016",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/bB560M-SILVER_TOP_1aoV.png",
+      "reason": "本型号正面整板；同图库后置图核对：7A1C、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "85e251b3147b28fa167ae39bd3863d92c9df3086d5557b6468d3ea7665e14174.png",
+      "original": "85e251b3147b28fa167ae39bd3863d92c9df3086d5557b6468d3ea7665e14174",
+      "rgba": "328bf2965862b8049ccf09d44814653fe8b95e7c6803e31e01d49988281075c6",
+      "thumb": {
+        "file": "8fd8a634c586c59a0a38cd23.webp",
+        "w": 345,
+        "h": 320,
+        "sha256": "8fd8a634c586c59a0a38cd23cbbf183e9d262b3597ca8f77ca21e8a8607bf6cf"
+      },
+      "large": {
+        "file": "fe8390acb54be7b1fcd94dbf.webp",
+        "w": 983,
+        "h": 911,
+        "sha256": "fe8390acb54be7b1fcd94dbf37758e45d581490edb8bc71e27133ad81b3eff8c"
+      },
+      "width": 1024,
+      "height": 973,
+      "crop": "983x911+0+25",
       "rotate": 0
     },
     {
@@ -4585,6 +4959,32 @@
     },
     {
       "target": "lga1200-000233",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=990",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200807_1.png",
+      "reason": "本型号官方正面整板；同图库后置图核对：6A、DP、HDMI、VGA、1 RJ45、3音频孔。",
+      "file": "016a2dee8110dada7608cb118bc39495fe0cbb79cf559cadc9235fdf5694c663.png",
+      "original": "016a2dee8110dada7608cb118bc39495fe0cbb79cf559cadc9235fdf5694c663",
+      "rgba": "121f1b404964f2e13fe3c6ea0ff937d9145b59e9dcd0af22f0b60f85c3ab563f",
+      "thumb": {
+        "file": "027fb844cad563b509b6e484.webp",
+        "w": 257,
+        "h": 320,
+        "sha256": "027fb844cad563b509b6e4846c45beae91036902268499dec77c2086494ae7f7"
+      },
+      "large": {
+        "file": "1a780d5bf80f42cd3fcd90db.webp",
+        "w": 830,
+        "h": 1035,
+        "sha256": "1a780d5bf80f42cd3fcd90dbe44edc27615be5c2ea02681f4458118df97340ba"
+      },
+      "width": 1024,
+      "height": 1258,
+      "crop": "830x1035+83+185",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000233",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=990",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200807_3.png",
@@ -4607,6 +5007,32 @@
       "width": 1024,
       "height": 417,
       "crop": "937x222+50+92",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000234",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=977",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200429_4.png",
+      "reason": "本型号官方正面整板；同图库后置图核对：6A、DP、HDMI、VGA、1 RJ45、3音频孔。",
+      "file": "4756500ee51c188a78f9ca09db643963cd7afc1647b40ca079b377112631731b.png",
+      "original": "4756500ee51c188a78f9ca09db643963cd7afc1647b40ca079b377112631731b",
+      "rgba": "186e0f0e5700613d66a1977d37e4df8f7b00ee14346e298bb82bd98db5678139",
+      "thumb": {
+        "file": "0fd4bf2edc0d00f984ca73e6.webp",
+        "w": 263,
+        "h": 320,
+        "sha256": "0fd4bf2edc0d00f984ca73e6a18a57501c5b4375fa78662e41fe0a427d4ddd77"
+      },
+      "large": {
+        "file": "c093907e269a27fbf0d3944e.webp",
+        "w": 788,
+        "h": 958,
+        "sha256": "c093907e269a27fbf0d3944eab24a1c6f9d04a1d1846c7b334831c7a989a7a68"
+      },
+      "width": 1024,
+      "height": 1147,
+      "crop": "788x958+115+82",
       "rotate": 0
     },
     {
@@ -4637,6 +5063,32 @@
     },
     {
       "target": "lga1200-000235",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=978",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200429_8.png",
+      "reason": "本型号官方正面整板；同图库后置图核对：9A1C、HDMI、1 RJ45、5音频孔和光纤。",
+      "file": "3b546ce40317e382cabddb8bee322330fd4d3575246ea1a7aa23dc2bf9891795.png",
+      "original": "3b546ce40317e382cabddb8bee322330fd4d3575246ea1a7aa23dc2bf9891795",
+      "rgba": "e7a9ff190f23fc704179e652c6b45b362740415e55f178d4344cc4cb462f1b06",
+      "thumb": {
+        "file": "4b764033bfaab9ee9361987f.webp",
+        "w": 267,
+        "h": 320,
+        "sha256": "4b764033bfaab9ee9361987fbecfd6417ec879054021dc8b040fe7e62873cff0"
+      },
+      "large": {
+        "file": "ff3a476f9d31fb3a44675191.webp",
+        "w": 761,
+        "h": 912,
+        "sha256": "ff3a476f9d31fb3a44675191a18f519dce117479b435154bc927dc4b2e24f87e"
+      },
+      "width": 1024,
+      "height": 1085,
+      "crop": "761x912+105+84",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000235",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=978",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/bZ490GTA_EVO-IO-update_QEek.png",
@@ -4659,6 +5111,32 @@
       "width": 1920,
       "height": 909,
       "crop": "1485x434+225+246",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000236",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=979",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200429_12.png",
+      "reason": "本型号官方正面整板；同图库后置图核对：6A、HDMI、VGA、1 RJ45、3音频孔。",
+      "file": "75be004d2462bc08b8cece2b81572453b09fca012da2da88c620535207b1cc3f.png",
+      "original": "75be004d2462bc08b8cece2b81572453b09fca012da2da88c620535207b1cc3f",
+      "rgba": "f8c8e6c0f1a428127268999311906d93e58e6686c0351b037cc03d69d0fcfab1",
+      "thumb": {
+        "file": "a4b8aa5ab5703871e428cc2e.webp",
+        "w": 338,
+        "h": 320,
+        "sha256": "a4b8aa5ab5703871e428cc2e03e84e1a4c8c6813da2b5e5dd0202b40b6950537"
+      },
+      "large": {
+        "file": "1b28993a139f20a72d9221dd.webp",
+        "w": 880,
+        "h": 832,
+        "sha256": "1b28993a139f20a72d9221dd39b0667b2a51d5148855d51978894b308c4ad155"
+      },
+      "width": 1024,
+      "height": 979,
+      "crop": "880x832+60+60",
       "rotate": 0
     },
     {
@@ -4689,6 +5167,32 @@
     },
     {
       "target": "lga1200-000237",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=991",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200807_5.png",
+      "reason": "本型号正面整板；同图库后置图核对：6A、HDMI、VGA、1 RJ45、3音频孔。",
+      "file": "3254e2b40f73230d9f3298a207a0b2e5686001e3c47638137357b27b0d2bfe06.png",
+      "original": "3254e2b40f73230d9f3298a207a0b2e5686001e3c47638137357b27b0d2bfe06",
+      "rgba": "5fa5006ebbb10745725baccbcace66bb548790e11b052fb202302d032328b92f",
+      "thumb": {
+        "file": "c94ceb9e77a5f1724376484a.webp",
+        "w": 343,
+        "h": 320,
+        "sha256": "c94ceb9e77a5f1724376484aad45bfa451b1dc818724846a498ad822be39c6d9"
+      },
+      "large": {
+        "file": "9d8e28ad65c1865c32ee384f.webp",
+        "w": 938,
+        "h": 874,
+        "sha256": "9d8e28ad65c1865c32ee384fda2d921863e57d94fe0792a6181df34b25cde6be"
+      },
+      "width": 1024,
+      "height": 970,
+      "crop": "938x874+31+35",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000237",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=991",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20200824.png",
@@ -4711,6 +5215,32 @@
       "width": 1024,
       "height": 314,
       "crop": "938x256+37+57",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000238",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1033",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/bZ590A-SILVER_TOP_INXa.png",
+      "reason": "本型号正面整板；同图库后置图核对：7A1C、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "f263cfcffaef4b180259fc10a6f7b3006ad40d3da9764430570d93f4508b7fb1.png",
+      "original": "f263cfcffaef4b180259fc10a6f7b3006ad40d3da9764430570d93f4508b7fb1",
+      "rgba": "6d609667f50fd691d8e49e812c37bc998f2f0562dff5f45ff1bc728055eb68a6",
+      "thumb": {
+        "file": "d3f4e4f8d67208eae43d7110.webp",
+        "w": 279,
+        "h": 320,
+        "sha256": "d3f4e4f8d67208eae43d71101292f89069699e93e45d87130fb31e3ea9bfc532"
+      },
+      "large": {
+        "file": "b23b08b71b5aef7be9e34154.webp",
+        "w": 1012,
+        "h": 1161,
+        "sha256": "b23b08b71b5aef7be9e3415482ec7750587027f09cf55e0e4916b88312f8b732"
+      },
+      "width": 1024,
+      "height": 1197,
+      "crop": "1012x1161+11+14",
       "rotate": 0
     },
     {
@@ -4741,6 +5271,32 @@
     },
     {
       "target": "lga1200-000239",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1002",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20210112_1.png",
+      "reason": "本型号正面整板；同图库后置图核对：7A1C、DP、HDMI、DVI-D、1 RJ45、3音频孔。",
+      "file": "6c457925a4a55b22be01ca60e3dcfbb44d6e35dc28fd012b901d77a3e70111ec.png",
+      "original": "6c457925a4a55b22be01ca60e3dcfbb44d6e35dc28fd012b901d77a3e70111ec",
+      "rgba": "6ec7833996d4a693ec543fcd5e5dc321a0d39e3f0de2d4497d221e2a2c0b51e2",
+      "thumb": {
+        "file": "4e82eac898b86a1f027be117.webp",
+        "w": 262,
+        "h": 320,
+        "sha256": "4e82eac898b86a1f027be117328813b41c014bf03bb778e85dd9794011e04ff2"
+      },
+      "large": {
+        "file": "bf28b789b891683daaab71ce.webp",
+        "w": 820,
+        "h": 1000,
+        "sha256": "bf28b789b891683daaab71ce7ee58473c2638e0568955aa438e356638f573631"
+      },
+      "width": 1024,
+      "height": 1173,
+      "crop": "820x1000+97+92",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000239",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1002",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/bZ590GTA_IO-update_9zQv.png",
@@ -4767,6 +5323,32 @@
     },
     {
       "target": "lga1200-000240",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1004",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20210111_9.png",
+      "reason": "本型号正面整板；同图库独立后置图核对：7A1C、DP、HDMI、1 RJ45、3音频孔。",
+      "file": "c68db7967fdec33e06423525bf8496b717421c1360f0152e9fd1db4d1ee4668c.png",
+      "original": "c68db7967fdec33e06423525bf8496b717421c1360f0152e9fd1db4d1ee4668c",
+      "rgba": "b3d1b759d717de6767a38f8c2f6de06d90df05b62e9a73da90569d220a67882e",
+      "thumb": {
+        "file": "56da9ed8ba121dc783af70d1.webp",
+        "w": 321,
+        "h": 320,
+        "sha256": "56da9ed8ba121dc783af70d1c351f18e140109c4fe68b1bd3c868b10d3bd1eae"
+      },
+      "large": {
+        "file": "a0990390a8779b74c88e9a5a.webp",
+        "w": 644,
+        "h": 641,
+        "sha256": "a0990390a8779b74c88e9a5a1ca65dbaa644ac0311954dec99f087755437b3e0"
+      },
+      "width": 1024,
+      "height": 683,
+      "crop": "644x641+233+8",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000240",
       "role": "rear_io",
       "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1004",
       "evidence": "https://www.biostar-europe.com/upload/Motherboard/bZ590I_VALKYRIE_MB_IO-update-s_8EVV.png",
@@ -4789,6 +5371,32 @@
       "width": 1920,
       "height": 669,
       "crop": "1721x592+49+77",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000242",
+      "role": "board",
+      "ref": "https://www.biostar-europe.com/app/en/mb/introduction.php?S_ID=1005",
+      "evidence": "https://www.biostar-europe.com/upload/Motherboard/b20210111_13.png",
+      "reason": "本型号正面整板；同图库独立后置图核对：7A1C、DP、HDMI、1 RJ45、5音频孔和光纤。",
+      "file": "a1d2df1232cad2228042e138b644137f39a546e948f05c886d09c98328b682b4.png",
+      "original": "a1d2df1232cad2228042e138b644137f39a546e948f05c886d09c98328b682b4",
+      "rgba": "9a006c3f86e03cb55a7e148c6514d2e209e4b82626caa6a7fb15cc78bfb4c448",
+      "thumb": {
+        "file": "3513e64371ea48d026dcbed5.webp",
+        "w": 271,
+        "h": 320,
+        "sha256": "3513e64371ea48d026dcbed52a9ead99a85302f82ba7ec661f1c5b45fcb3d670"
+      },
+      "large": {
+        "file": "c818fe0221707d78005a9941.webp",
+        "w": 981,
+        "h": 1159,
+        "sha256": "c818fe0221707d78005a9941e5c1fd9ab9e7fff6a798a25bb38f0fde5a0d3b13"
+      },
+      "width": 1024,
+      "height": 1320,
+      "crop": "981x1159+40+61",
       "rotate": 0
     },
     {
@@ -17005,6 +17613,32 @@
     },
     {
       "target": "lga1200-000572",
+      "role": "board",
+      "ref": "https://www.msi.cn/Motherboard/MPG-Z490-CARBON-EK-X/Gallery",
+      "evidence": "https://storage-asset.msi.cn/global/picture/product/product_2_20200602141108_5ed5ed7c657cd.webp",
+      "reason": "同型号图库完整正面斜视整板，CARBON EK X 水冷头、四内存槽、PCIe 槽；同图库后置照可见 6 USB-A、1 USB-C、DP、HDMI、LAN、5 音频孔及光纤。",
+      "file": "ab7aa010f57a50940bcae29da59f54dfc5c0aa6bef2543d1da8fac6c8003f928.webp",
+      "original": "ab7aa010f57a50940bcae29da59f54dfc5c0aa6bef2543d1da8fac6c8003f928",
+      "rgba": "945174033840f02e97e4391eebe19565e1f9975e7549610cd9ff74748a2b6d54",
+      "thumb": {
+        "file": "1133f610d8226cdcaa05a380.webp",
+        "w": 360,
+        "h": 236,
+        "sha256": "1133f610d8226cdcaa05a380bc51a8237198b5fbe1f6270070939174c5fb5644"
+      },
+      "large": {
+        "file": "8f83e6591a552313d0fb5423.webp",
+        "w": 963,
+        "h": 632,
+        "sha256": "8f83e6591a552313d0fb5423f393103151e437010781c7c1fd2e292c0ff0498b"
+      },
+      "width": 1000,
+      "height": 800,
+      "crop": "963x632+37+121",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000572",
       "role": "rear_io",
       "ref": "https://www.msi.cn/Motherboard/MPG-Z490-CARBON-EK-X/Gallery",
       "evidence": "https://storage-asset.msi.cn/global/picture/product/product_4_20200602141114_5ed5ed82c4896.webp",
@@ -18045,6 +18679,33 @@
       "width": 1600,
       "height": 1600,
       "crop": "1448x1526+100+33",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000602",
+      "role": "rear_io",
+      "ref": "https://support.nzxt.com/hc/en-us/articles/37657453951515-N7-Z590-Specs",
+      "evidence": "https://cdn-g.nzxt.com/dl/1630344913-n7-z590-digital-manual-210827-en.pdf#page=15",
+      "reason": "9 USB-A（2 USB2、4 Gen1、3 Gen2）、1 USB-C、单 LAN、HDMI、5 音频孔及光纤、双天线。",
+      "file": "12cf01c3b0c2fcc12691f63e0c05a68ce7419d05f02b493b86ebf5aa732a8d50.png",
+      "original": "12cf01c3b0c2fcc12691f63e0c05a68ce7419d05f02b493b86ebf5aa732a8d50",
+      "caption": "官方手册线图。",
+      "rgba": "3e4f4bbf2796f67c7c1a6f22222684a95af794d0b8299b93126fa1f52f7e6a3c",
+      "thumb": {
+        "file": "f2b189e328d13cb305ba2be5.webp",
+        "w": 360,
+        "h": 160,
+        "sha256": "f2b189e328d13cb305ba2be5a292c8fd58fab44483f01528abb15474a262ac38"
+      },
+      "large": {
+        "file": "de44d895385a02abe055dcfa.webp",
+        "w": 2048,
+        "h": 911,
+        "sha256": "de44d895385a02abe055dcfa6f7871eb9332c55f19326520a75e78398fc19b43"
+      },
+      "width": 2166,
+      "height": 972,
+      "crop": "2150x956+8+8",
       "rotate": 0
     }
   ],
@@ -19090,22 +19751,12 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1200-000143",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1200-000144",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
       "target": "lga1200-000144",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000150",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
@@ -19230,46 +19881,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1200-000171",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000174",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000176",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000177",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000179",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000180",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000187",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000189",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1200-000196",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -19277,21 +19888,6 @@
     {
       "target": "lga1200-000196",
       "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000210",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000211",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000212",
-      "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
@@ -19332,11 +19928,6 @@
     {
       "target": "lga1200-000216",
       "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000217",
-      "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
@@ -19490,46 +20081,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1200-000233",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000234",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000235",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000236",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000237",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000238",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000239",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000240",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1200-000241",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -19537,11 +20088,6 @@
     {
       "target": "lga1200-000241",
       "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000242",
-      "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
@@ -20465,11 +21011,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "lga1200-000572",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "lga1200-000583",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -20566,11 +21107,6 @@
     },
     {
       "target": "lga1200-000601",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000602",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },

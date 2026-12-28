@@ -4,15 +4,15 @@ import assert from 'node:assert/strict'
 // These domains are used for provenance checks only. The browser never hotlinks.
 const galleries = {
   asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
-    'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com'],
+    'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com', 'dlcdnets.asus.com'],
   msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'storage-asset.msi.com',
-    'www.msi.cn', 'storage-asset.msi.cn', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com'],
+    'www.msi.cn', 'storage-asset.msi.cn', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'download-2.msi.com'],
   gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com'],
   asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
   colorful: ['www.colorful.cn', 'www.colorfulgroup.com', 'test.colorful.cn'],
-  maxsun: ['www.maxsun.com', 'www.maxsun.com.cn', 'cdn.shopify.com'],
+  maxsun: ['www.maxsun.com', 'www.maxsun.com.cn', 'cdn.shopify.com', 'download.maxsun.com.cn'],
   biostar: ['www.biostar-europe.com'],
-  nzxt: ['nzxt.com', 'support.nzxt.com'],
+  nzxt: ['nzxt.com', 'support.nzxt.com', 'cdn-g.nzxt.com'],
   jingyue: ['www.jginyue.com', 'jginyue.com'],
   sapphire: ['www.sapphiretech.com', 'media.cdn.sapphiretech.com.cn'],
 }

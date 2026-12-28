@@ -36869,5 +36869,703 @@
     "height": 2000,
     "crop": "1900x585+62+719",
     "rotate": 0
+  },
+  {
+    "target": "lga1700-000212",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/proart/proart-b760-creator/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/0c311970-e610-4c35-a165-04caef1255d3/",
+    "reason": "面板上4个USB 2.0 A、4个5G A、1个10G C，DP、HDMI、1G与2.5G网口各1、5音频孔、光纤。",
+    "file": "6561427475dcffd4100497c08575e7af9d6149c9630538b4b95067f94236c83f.png",
+    "original": "6561427475dcffd4100497c08575e7af9d6149c9630538b4b95067f94236c83f",
+    "rgba": "9a7f90926ccab8f14976c97d3095a48199b41d48af710ee3d9d88475bd2ae6e2",
+    "thumb": {
+      "file": "b85453b44a6de3db58a803f3.webp",
+      "w": 360,
+      "h": 109,
+      "sha256": "b85453b44a6de3db58a803f35c58e88ff8b6c582f9a3b0c11aefcaafbb572811"
+    },
+    "large": {
+      "file": "5352509d6086bfebdbac1c01.webp",
+      "w": 2048,
+      "h": 621,
+      "sha256": "5352509d6086bfebdbac1c0142c82ae1c75803ef47f585173d92226b909cc508"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "2168x657+116+872",
+    "rotate": 0,
+    "replaces": "原表的接口图为 Wi-Fi 版，暂不展示接口图。"
+  },
+  {
+    "target": "asus/b760mytclimber",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-yt-climber/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/108a493b-a7ed-4988-9f29-f4a453e5dd59/",
+    "reason": "接口正视图：2黑A、4蓝A、无C、1 DP、1网口和3音频孔。",
+    "file": "dc06b4c675eac14699206b1e0df6d5db3e3e60e9dafee0ee28eff7ea8c38c090.png",
+    "original": "dc06b4c675eac14699206b1e0df6d5db3e3e60e9dafee0ee28eff7ea8c38c090",
+    "rgba": "33ce2efdbf57d2a09993608306c144a6da45b5c0f3d3ae9292c2c827e47f4e04",
+    "thumb": {
+      "file": "cc87ac6fc1240d4e3468453e.webp",
+      "w": 360,
+      "h": 93,
+      "sha256": "cc87ac6fc1240d4e3468453e141499586974ed0c95386ac26fa708e8343daec9"
+    },
+    "large": {
+      "file": "3c383453b7bef26117e98530.webp",
+      "w": 1799,
+      "h": 466,
+      "sha256": "3c383453b7bef26117e98530de80ec8cd0f7d8df22f81ed6ef4f78d01250c10f"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1799x466+308+966",
+    "rotate": 0
+  },
+  {
+    "target": "asus/h610mgd4",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/h610m-g-d4/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/47ef9120-48a3-4450-b2e5-19ff15286df4/",
+    "reason": "官方接口正视图：4黑A、2蓝A，无C，HDMI、1网口、3音频孔。",
+    "file": "cfad6fb0994c2c11005542d6840d4f7c373336c06ff1fd2975723192f505de6e.png",
+    "original": "cfad6fb0994c2c11005542d6840d4f7c373336c06ff1fd2975723192f505de6e",
+    "rgba": "d25d8b15877454870208be892470982344dd646b7ea078175a8cfbe4c8fe413d",
+    "thumb": {
+      "file": "4dca20272dd7d024e3a06435.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "4dca20272dd7d024e3a06435760f6cbeff35cff889b29d905c6f262f3e93af50"
+    },
+    "large": {
+      "file": "278b4169b38e2ad107086d96.webp",
+      "w": 1849,
+      "h": 469,
+      "sha256": "278b4169b38e2ad107086d963689ce0a65fce361e2d8a6ba4372c62f4306f6c3"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1849x469+267+952",
+    "rotate": 0
+  },
+  {
+    "target": "asus/tufgamingb760mplusii",
+    "role": "rear_io",
+    "ref": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-ii/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/175e0293-d76c-4799-b040-045358897f77/",
+    "reason": "完整背板：4个标注USB 2.0的A口、2个5G A、1个10G A、1个20G C、HDMI、DP、2.5G网口、5音频孔及光纤。",
+    "file": "f8686317568292946743f3bbe2a6bc7530ec59c2e94fe52fa62db932991950ef.png",
+    "original": "f8686317568292946743f3bbe2a6bc7530ec59c2e94fe52fa62db932991950ef",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "340e33e1a4a5be5735a25bfed41b32fd1d985ea72b4a2372328e6071fa04d4bb",
+    "thumb": {
+      "file": "67726d7fa4e3c783fb6f8fbe.webp",
+      "w": 360,
+      "h": 114,
+      "sha256": "67726d7fa4e3c783fb6f8fbe6e3edf0db15891c7be57d8c5b3f8e2fee9d91747"
+    },
+    "large": {
+      "file": "aa18d5a29ef808b9001fa782.webp",
+      "w": 1299,
+      "h": 412,
+      "sha256": "aa18d5a29ef808b9001fa7823caefd32324d23fa6bfee82b9675a4dd206a090c"
+    },
+    "width": 1310,
+    "height": 420,
+    "crop": "1299x412+11+0",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogmaximusz690extremeglacial",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z690-extreme-glacial-model/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/60890853-58E0-45C5-8B23-C46576FA52BF/",
+    "reason": "Glacial专属侧视：7个10G A及3个C（40G、20G、10G），HDMI、10G和2.5G网口各1、5音频孔、光纤、双天线及BIOS/CMOS按钮。",
+    "file": "0db4c32930a515a981521b4d05874853f5416c0fb3c8809037e8dbf28e3cf2be.png",
+    "original": "0db4c32930a515a981521b4d05874853f5416c0fb3c8809037e8dbf28e3cf2be",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "fb3e758ce86c27c7966fe715a1f85f5740371f2dc3a16fef5067ca8895291454",
+    "thumb": {
+      "file": "ac5ca2bf1d94f1d9eb976353.webp",
+      "w": 360,
+      "h": 191,
+      "sha256": "ac5ca2bf1d94f1d9eb976353da53b1be7ea5d56b06c95b5d465367b447187794"
+    },
+    "large": {
+      "file": "94e61461393deb12b60f997d.webp",
+      "w": 745,
+      "h": 396,
+      "sha256": "94e61461393deb12b60f997d13d2b29d2a9399d7d3a172d71d9d65d34006d8f6"
+    },
+    "width": 750,
+    "height": 400,
+    "crop": "745x396+5+0",
+    "rotate": 0
+  },
+  {
+    "target": "asus/rogstrixb760ggamingwifis",
+    "role": "rear_io",
+    "ref": "https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b760-g-gaming-wifi-s/gallery/",
+    "evidence": "https://dlcdnwebimgs.asus.com.cn/gain/6D7A04E8-AD4B-480E-9F46-19E3C39B31F3/",
+    "reason": "侧视面板与罩壳：7个A口及2个C口、DP和HDMI各1、单网口、双天线和5音频孔。",
+    "file": "50e30a33c1f0c33f7fc1809a1b7ec851e4b0eb879e72a6ca7183c69c2671e43e.png",
+    "original": "50e30a33c1f0c33f7fc1809a1b7ec851e4b0eb879e72a6ca7183c69c2671e43e",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "63585f376363d90db559c2fa268d74aa76d23ba3a7f841b367858791e4064a38",
+    "thumb": {
+      "file": "44a6ee231db63cf2eddb0790.webp",
+      "w": 360,
+      "h": 169,
+      "sha256": "44a6ee231db63cf2eddb079016381ce897b593c8f76763901e480916f2507200"
+    },
+    "large": {
+      "file": "0cd0474e6c64414c0e645260.webp",
+      "w": 1377,
+      "h": 645,
+      "sha256": "0cd0474e6c64414c0e645260bb74a3eab874acee887b28ecb91b8a138487d431"
+    },
+    "width": 1390,
+    "height": 660,
+    "crop": "1377x645+13+0",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mpr20",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/08254d9b-35b9-4693-968f-52998dead2da/",
+    "reason": "独立背板正视图：4黑、2蓝A，无C，PS/2、HDMI、1网口、3音频孔。",
+    "file": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa.png",
+    "original": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa",
+    "rgba": "4721ced44ce883b8caefb67a40345a19e3b478db98513eaecb8ed01c5e3a28d6",
+    "thumb": {
+      "file": "9233c1b82c6ebfb2679a4072.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "9233c1b82c6ebfb2679a4072d591defa889ca5dad597a83cc3a7666101af442c"
+    },
+    "large": {
+      "file": "a3f5d7d48f66bc917f4cd536.webp",
+      "w": 1847,
+      "h": 467,
+      "sha256": "a3f5d7d48f66bc917f4cd5366512aa81353a163d0f36863ab23f05d1c3ea321a"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1847x467+284+954",
+    "rotate": 0,
+    "caption": "厂商为多个型号使用相同的图片，请核对实物版本。"
+  },
+  {
+    "target": "asus/b760mpd4r20",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/64d68686-ceac-43cc-b046-234e2e3d9afa/",
+    "reason": "官方独立接口图：4黑A、2蓝A，无C，PS/2、HDMI、1网口、3音频孔。本型号页面直接引用与B760M-P R2.0相同的官方图。",
+    "file": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa.png",
+    "original": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa",
+    "rgba": "4721ced44ce883b8caefb67a40345a19e3b478db98513eaecb8ed01c5e3a28d6",
+    "thumb": {
+      "file": "9233c1b82c6ebfb2679a4072.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "9233c1b82c6ebfb2679a4072d591defa889ca5dad597a83cc3a7666101af442c"
+    },
+    "large": {
+      "file": "a3f5d7d48f66bc917f4cd536.webp",
+      "w": 1847,
+      "h": 467,
+      "sha256": "a3f5d7d48f66bc917f4cd5366512aa81353a163d0f36863ab23f05d1c3ea321a"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1847x467+284+954",
+    "rotate": 0,
+    "caption": "厂商为多个型号使用相同的图片，请核对实物版本。"
+  },
+  {
+    "target": "asus/b760mpd4r30",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r3-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/21dfdb8e-c8fb-42f4-a9f3-b6f50ebc8034/",
+    "reason": "独立正视图：4黑A、2蓝A，无C，PS/2、HDMI、1网口、3音频孔；本型号页面直接引用同系列共用背板图片。",
+    "file": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa.png",
+    "original": "6bdd128ebc459d9ba58ddce8416066cad5693376524dc6acee23f0efd1ea96aa",
+    "rgba": "4721ced44ce883b8caefb67a40345a19e3b478db98513eaecb8ed01c5e3a28d6",
+    "thumb": {
+      "file": "9233c1b82c6ebfb2679a4072.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "9233c1b82c6ebfb2679a4072d591defa889ca5dad597a83cc3a7666101af442c"
+    },
+    "large": {
+      "file": "a3f5d7d48f66bc917f4cd536.webp",
+      "w": 1847,
+      "h": 467,
+      "sha256": "a3f5d7d48f66bc917f4cd5366512aa81353a163d0f36863ab23f05d1c3ea321a"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1847x467+284+954",
+    "rotate": 0,
+    "caption": "厂商为多个型号使用相同的图片，请核对实物版本。"
+  },
+  {
+    "target": "asrock/z790taichilite",
+    "role": "rear_io",
+    "ref": "https://www.asrockchina.com.cn/mb/Intel/Z790%20Taichi%20Lite/index.asp",
+    "evidence": "https://www.asrockchina.com.cn/mb/Intel/Z790%20Taichi%20Lite/img/Z790%20Taichi%20Lite(L6).png",
+    "reason": "10 USB-A、2 USB-C（雷电）、HDMI、双 LAN、双天线、2 音频孔及光纤；官方本型号完整面板照片。",
+    "file": "8b0ddfc74f522aa4c5c358f28f99cee3546e53ed634d64e7109273424512e10d.png",
+    "original": "8b0ddfc74f522aa4c5c358f28f99cee3546e53ed634d64e7109273424512e10d",
+    "rgba": "7d6bad3146d1bc768d7d3343ebadc8032369208a826a2832a939990f800c22c4",
+    "thumb": {
+      "file": "cbd8c1f1e46841dd8dde3cd6.webp",
+      "w": 360,
+      "h": 113,
+      "sha256": "cbd8c1f1e46841dd8dde3cd673b5cff4ecc9c3f2e205aff56b2042910ad08005"
+    },
+    "large": {
+      "file": "637c8e3d3c407237f1077148.webp",
+      "w": 1200,
+      "h": 375,
+      "sha256": "637c8e3d3c407237f1077148eafa0e39a87fb26a4854f7c4f5998ee19d9ec522"
+    },
+    "width": 1200,
+    "height": 1000,
+    "crop": "1200x375+0+313",
+    "rotate": 0
+  },
+  {
+    "target": "colorful/battleaxb660mdv20",
+    "role": "rear_io",
+    "ref": "https://test.colorful.cn/en/home/product?id=962&mid=84",
+    "evidence": "https://test.colorful.cn/EN/uploads/AttachFile/202209201526456446.JPG",
+    "reason": "完整后置面可辨 6 个 USB-A（4 蓝色、2 黑色）、DP、HDMI、单 LAN、3 音频孔、PS/2。",
+    "file": "f1d94a3d40c2d3dba5387c9edae632f0f932b4407f200a1908ecc2f719359eef.png",
+    "original": "f1d94a3d40c2d3dba5387c9edae632f0f932b4407f200a1908ecc2f719359eef",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "e70c3106f2b80f5b76e4cd52948e699c7fdfe64e733121b863c2984fce89794d",
+    "thumb": {
+      "file": "6a6c686691de1a4caaebd5f7.webp",
+      "w": 360,
+      "h": 289,
+      "sha256": "6a6c686691de1a4caaebd5f74c7b84b45370038f2f582d0dc391c43f5f7d067b"
+    },
+    "large": {
+      "file": "a9e2784dba4cf404b9f392ef.webp",
+      "w": 580,
+      "h": 465,
+      "sha256": "a9e2784dba4cf404b9f392efd6de5a66134d372f87c0990e184fc0c958e8acd8"
+    },
+    "width": 580,
+    "height": 465,
+    "crop": "580x465+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "msi/prob760mvcwifi",
+    "role": "rear_io",
+    "ref": "https://storage-asset.msi.cn/datasheet/mb/global/PRO-B760M-VC-WIFI.pdf",
+    "evidence": "https://storage-asset.msi.cn/datasheet/mb/global/PRO-B760M-VC-WIFI.pdf",
+    "reason": "7 USB-A、1 USB-C、单 LAN、3 音频孔、PS/2、双天线。",
+    "file": "805e92a798014c999ba6aafd3c8ffff7c53a41562b25c08b019c76fcd4cc8c47.png",
+    "original": "805e92a798014c999ba6aafd3c8ffff7c53a41562b25c08b019c76fcd4cc8c47",
+    "caption": "官方数据表标注图。",
+    "rgba": "82ae92a542424bf0346896be595e7a0980f3c909e1deb675fe5a74215545af9d",
+    "thumb": {
+      "file": "eb0f49a6604ae5dac75e5c21.webp",
+      "w": 360,
+      "h": 159,
+      "sha256": "eb0f49a6604ae5dac75e5c219fe20d5c26838d2b2bd6a930b4e34e372e806fc1"
+    },
+    "large": {
+      "file": "85053e409b7a6670caeedeca.webp",
+      "w": 600,
+      "h": 265,
+      "sha256": "85053e409b7a6670caeedeca964b7bfe4d3a405e4226994a2a0085817ef21b42"
+    },
+    "width": 600,
+    "height": 347,
+    "crop": "600x265+0+38",
+    "rotate": 0
+  },
+  {
+    "target": "msi/proh610msddr4ii",
+    "role": "rear_io",
+    "ref": "https://www.msi.cn/Motherboard/PRO-H610M-S-DDR4-II/Specification",
+    "evidence": "https://download.msi.cn/archive/mnu_exe/mb/PROH610M-SWIFIDDR4II_PROH610M-SDDR4II_English.pdf#page=20",
+    "reason": "6 USB-A（4 USB2、2 USB3）、HDMI、单 LAN、3 音频孔；共用手册此图无 Wi-Fi 天线，与该型号一致。",
+    "file": "3399cb90ea04464020cf12c3b68d2d592cfb144c962e4700fe3cd8a52ee2a29d.png",
+    "original": "3399cb90ea04464020cf12c3b68d2d592cfb144c962e4700fe3cd8a52ee2a29d",
+    "caption": "官方手册线图。",
+    "rgba": "bc2427ab0cc44b4b6ceb5e397c3f85a42025a4e01639d9f537e822ea25f572ae",
+    "thumb": {
+      "file": "bf4dbd4986fb9c22e186420b.webp",
+      "w": 360,
+      "h": 181,
+      "sha256": "bf4dbd4986fb9c22e186420ba30035e4f9f29804c03ea302653e334522f74c13"
+    },
+    "large": {
+      "file": "3dd42819fad7483a054c137b.webp",
+      "w": 1235,
+      "h": 620,
+      "sha256": "3dd42819fad7483a054c137b43ea549ce4c9a3c995a298de0f371a0f28412746"
+    },
+    "width": 1285,
+    "height": 650,
+    "crop": "1235x620+24+13",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/msb760mgamingwifid5",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com.cn/2023/0308/5922.html",
+    "evidence": "https://download.maxsun.com.cn:8443/mb/BIOS/MS-B760MGamingWifiD5/MS-B760MGAMINGWIFID5.pdf",
+    "reason": "4蓝2黑USB-A、VGA、HDMI、1 RJ45、2天线、3音频孔。官方本型号手册第4页。",
+    "file": "e2e179af4b17da8a317e0c76659727b7b8b340fec1af35d182cb280dbc63d0cc.png",
+    "original": "e2e179af4b17da8a317e0c76659727b7b8b340fec1af35d182cb280dbc63d0cc",
+    "caption": "官方手册标注图。",
+    "rgba": "17128fb08316d2725471e4eac84a3d04e4a79174a0641f34ea881c8b4c64e3c8",
+    "thumb": {
+      "file": "30a4a5fedded0469d68225b0.webp",
+      "w": 360,
+      "h": 102,
+      "sha256": "30a4a5fedded0469d68225b0f0d8a4226f3ce5eb5919914c8336b033bc95793b"
+    },
+    "large": {
+      "file": "67faa28e16211d609d827cea.webp",
+      "w": 1913,
+      "h": 540,
+      "sha256": "67faa28e16211d609d827cea0700351ee6117327abda1d7012e1ee5de56e51bd"
+    },
+    "width": 2190,
+    "height": 540,
+    "crop": "1913x540+164+0",
+    "rotate": 0
+  },
+  {
+    "target": "erying/phantomwingz790ddr4",
+    "role": "rear_io",
+    "ref": "https://www.erying.cc/sys-pd/134.html",
+    "evidence": "https://33095899.s21i.faiusr.com/2/ABUIABACGAAg19nIwgYopLei_gUwsAk4-xA.jpg",
+    "reason": "官方Z790M-P DDR4标注图，1 DP、2 HDMI、4黑2蓝 USB-A、1 USB-C、1 2.5G RJ45、3音频孔、清CMOS。",
+    "file": "e0db23ff8bb2c03985831da76ed39e42711e3da43e70ed6f3a41b65477bdaaf6.png",
+    "original": "e0db23ff8bb2c03985831da76ed39e42711e3da43e70ed6f3a41b65477bdaaf6",
+    "caption": "官网标注图。",
+    "rgba": "a3838f236fe9cb367b2064919e69da087851351d6c647a546a8c213b31e1b1c3",
+    "thumb": {
+      "file": "7099eb6d47219e70fea63a49.webp",
+      "w": 360,
+      "h": 192,
+      "sha256": "7099eb6d47219e70fea63a4973735b8f3a648587d92920f53ac8605b5cd1c054"
+    },
+    "large": {
+      "file": "0f981f3d96ab4cd4892065f4.webp",
+      "w": 1070,
+      "h": 570,
+      "sha256": "0f981f3d96ab4cd4892065f46bf1becdc13d5fad1a118947af12e16f76793e0f"
+    },
+    "width": 1070,
+    "height": 570,
+    "crop": "1070x570+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/h610mvdh",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/24",
+    "evidence": "https://jginyue.com/public/upload/48/b77fe52007c6848326a106663c6e00.jpg",
+    "reason": "标注PS/2×2、DP、HDMI、VGA、USB2.0×4、USB3.2×2、1 RJ45、3音频孔。",
+    "file": "4ee9383fc10f1b70489c4a8e41826b666e6b8ba380a93a93343210aae6619e19.png",
+    "original": "4ee9383fc10f1b70489c4a8e41826b666e6b8ba380a93a93343210aae6619e19",
+    "caption": "由官网标注图裁切。",
+    "rgba": "2e89df32db134c81f6bc4db5537b7cf544048a4e2d9c5835a0c694de54706542",
+    "thumb": {
+      "file": "0b68b2091e05705f777a5614.webp",
+      "w": 360,
+      "h": 265,
+      "sha256": "0b68b2091e05705f777a561449674890e023667c56f33c7045861e612f763a1e"
+    },
+    "large": {
+      "file": "ab5319db190c7fb6c62f9cff.webp",
+      "w": 514,
+      "h": 378,
+      "sha256": "ab5319db190c7fb6c62f9cff9b349ce02b43c194be88217f74d79412a3e71429"
+    },
+    "width": 540,
+    "height": 382,
+    "crop": "514x378+26+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/b760mkwifib",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/192",
+    "evidence": "https://jginyue.com/public/upload/91/bed23ea4f84a4973b4263ada39630a.png",
+    "reason": "2 DP（叠层）、HDMI、4蓝2黑 USB-A、1 RJ45、2天线、3音频孔。",
+    "file": "617a41105a60242e3321d4e85fb0c1c2f9be80c6e4d8c65568f490602cc336cc.png",
+    "original": "617a41105a60242e3321d4e85fb0c1c2f9be80c6e4d8c65568f490602cc336cc",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "225e5a76b32f001dce7201cfd5a3f41728c4fa850a733f7b89d518b0bad87aad",
+    "thumb": {
+      "file": "60f370a069a8f3bad5d2f28f.webp",
+      "w": 360,
+      "h": 98,
+      "sha256": "60f370a069a8f3bad5d2f28f9b990ea3483fd9b3e07108a0594cc1a9d8569c10"
+    },
+    "large": {
+      "file": "52e72e78a84e2cb52c23b25b.webp",
+      "w": 1620,
+      "h": 440,
+      "sha256": "52e72e78a84e2cb52c23b25bda743d95e05783752eb2e8919c372acee2af63af"
+    },
+    "width": 1620,
+    "height": 500,
+    "crop": "1620x440+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/b760emhdb",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/308",
+    "evidence": "https://jginyue.com/public/upload/1e/a29725382d17435601cede5fac5316.png",
+    "reason": "DP、HDMI、4蓝2黑 USB-A、1 RJ45、3音频孔。",
+    "file": "7e00ecc2faed22bf3e533595ad0cf83bddaea59381e997ea73dcebed7e692e7a.png",
+    "original": "7e00ecc2faed22bf3e533595ad0cf83bddaea59381e997ea73dcebed7e692e7a",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "8df5084f469bb736c66af4c552ce72ad60def87cee7a4da4fb5489ed886cef63",
+    "thumb": {
+      "file": "a33b6cf56c385ec21fb55503.webp",
+      "w": 360,
+      "h": 80,
+      "sha256": "a33b6cf56c385ec21fb555032e8bfdd3d8a5cfc757500fec1e09570e7ba3740a"
+    },
+    "large": {
+      "file": "9c36ac0b4f2152e7a8f9338c.webp",
+      "w": 1737,
+      "h": 384,
+      "sha256": "9c36ac0b4f2152e7a8f9338ca35fad030f1d579d20ddacb16d7a69f5831f9ad3"
+    },
+    "width": 1820,
+    "height": 500,
+    "crop": "1737x384+83+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/b760mgaming",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/295",
+    "evidence": "https://jginyue.com/public/upload/de/9561f9194b1f1b3725fc2395ec8027.png",
+    "reason": "2 DP（其中一个与HDMI叠层）、HDMI、4蓝2黑USB-A、1 RJ45、3音频孔。",
+    "file": "51e834215c122bd8e30c7ec11876ebc04fabb66773c63bb8eb06cc501bb233a6.png",
+    "original": "51e834215c122bd8e30c7ec11876ebc04fabb66773c63bb8eb06cc501bb233a6",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "65c01b67d4201403e943a75ee430ed3a36e99b77f9982ab12427a25d79c1d3e8",
+    "thumb": {
+      "file": "37784a663ee86bf271b3b75f.webp",
+      "w": 360,
+      "h": 119,
+      "sha256": "37784a663ee86bf271b3b75f869b7c42f6897cf017de707a607954c1a7b7f4b5"
+    },
+    "large": {
+      "file": "093f4f4aea2c7579886d9fb2.webp",
+      "w": 1541,
+      "h": 510,
+      "sha256": "093f4f4aea2c7579886d9fb224252c038542b6486d5b71e6fa3449b6e5f4624c"
+    },
+    "width": 1610,
+    "height": 600,
+    "crop": "1541x510+69+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/b760mgamingwifi",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/220",
+    "evidence": "https://jginyue.com/public/upload/a9/518a41fb678df5d224a34810d11ef8.png",
+    "reason": "2 DP（其中一个与HDMI叠层）、HDMI、4蓝2黑USB-A、1 RJ45、2天线、3音频孔。",
+    "file": "979676575c5169dae56bb944b9c50a50d905d65d854895960dfa6063f8392273.png",
+    "original": "979676575c5169dae56bb944b9c50a50d905d65d854895960dfa6063f8392273",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "727773ac15ff53c65108a6628009f059e2c32555cffa9166da812eef7814ba2a",
+    "thumb": {
+      "file": "d6327410efe3bc9fa48e3167.webp",
+      "w": 360,
+      "h": 117,
+      "sha256": "d6327410efe3bc9fa48e3167241fb24ab8c976e6012fafbbefd4b7182c3686ec"
+    },
+    "large": {
+      "file": "e5500beaa0fde511c18b5d95.webp",
+      "w": 1690,
+      "h": 549,
+      "sha256": "e5500beaa0fde511c18b5d95b27162a9275a3c27580c0c9a4fa88f3b2ed44703"
+    },
+    "width": 1730,
+    "height": 600,
+    "crop": "1690x549+40+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/h610mgamingwifi/v111",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/217",
+    "evidence": "https://jginyue.com/public/upload/24/c294429627a04eee6fb671cac2e4a4.png",
+    "reason": "DP与HDMI叠层、VGA（目标未列VGA）、2蓝4黑USB-A、1 RJ45、2天线、3音频孔。",
+    "file": "fb8e7228726a2586d12efcaad3c5ead6545b20e45be3f0c9c4af10b52c2e955e.png",
+    "original": "fb8e7228726a2586d12efcaad3c5ead6545b20e45be3f0c9c4af10b52c2e955e",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "c77c8227b6d2563344e68a38cc6b18ba3986cf229732c9b073394411e3780bb0",
+    "thumb": {
+      "file": "38d901512e78841eff87ce6c.webp",
+      "w": 360,
+      "h": 101,
+      "sha256": "38d901512e78841eff87ce6c258f6723162e0c9f3228a78542e74bf336516aa8"
+    },
+    "large": {
+      "file": "4b9aa77cf1956d6873698feb.webp",
+      "w": 1752,
+      "h": 493,
+      "sha256": "4b9aa77cf1956d6873698febb5038429bb95277119e63372dcb04670c79ac5f7"
+    },
+    "width": 1780,
+    "height": 600,
+    "crop": "1752x493+28+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/b760mgamingd5/black",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/251",
+    "evidence": "https://jginyue.com/public/upload/48/cfc239d89ec5e855f63f2ff538555d.png",
+    "reason": "2 PS/2、DP与HDMI叠层、VGA、4蓝2黑USB-A、1 RJ45、3音频孔。",
+    "file": "dba6fa206066ccd2f76502f8fdaf2aac72e1f19c27a07ac6cd91d257a618b200.png",
+    "original": "dba6fa206066ccd2f76502f8fdaf2aac72e1f19c27a07ac6cd91d257a618b200",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "370739871378d22415264fe1fe95c85fa9c307ec9a0be24668d3c7c7752e4ca0",
+    "thumb": {
+      "file": "a10d9cdbf729327fb62b5911.webp",
+      "w": 360,
+      "h": 103,
+      "sha256": "a10d9cdbf729327fb62b5911c5f4d0cb199805fee5aceb1821adf6913e5a4ed5"
+    },
+    "large": {
+      "file": "af05d70b238b1a8924c2ec30.webp",
+      "w": 1626,
+      "h": 466,
+      "sha256": "af05d70b238b1a8924c2ec30ad872a677d8e324d0e0a8bdf7408c14b3bea6c04"
+    },
+    "width": 1650,
+    "height": 500,
+    "crop": "1626x466+24+0",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mgd4",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-g-d4/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/fce0f061-fa18-4553-969d-38fd60101dc4/",
+    "reason": "官网本型号独立背板图，6 个 USB-A、HDMI、DVI-D、PS/2、单网口、三音频孔，与手册一致。",
+    "file": "43009ac1e5186f0bc6a736433d0de96ce9b4ddd6a6ea75dfb20f4af9f647dfe6.png",
+    "original": "43009ac1e5186f0bc6a736433d0de96ce9b4ddd6a6ea75dfb20f4af9f647dfe6",
+    "rgba": "79d256323e9a0392a7b796bedb2ebb6149fee9d0a3a1092d350bcebfe5ee5106",
+    "thumb": {
+      "file": "7a3fe8d56daad3839461ec9e.webp",
+      "w": 360,
+      "h": 87,
+      "sha256": "7a3fe8d56daad3839461ec9e240b628cbe9f107944e75810394aa6792cb5d46b"
+    },
+    "large": {
+      "file": "910ffe886950eb3cc818e13d.webp",
+      "w": 1967,
+      "h": 473,
+      "sha256": "910ffe886950eb3cc818e13d0f25a009c7f4f4f1c59df32da23ad06f925f4812"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1967x473+232+929",
+    "rotate": 0
+  },
+  {
+    "target": "asus/b760mtr20",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/81428ad9-f47c-4c49-b996-bd634cdb72a3/",
+    "reason": "官网本型号独立背板图，6 个 USB-A、HDMI、DVI-D、PS/2、单网口、三音频孔，与手册一致。",
+    "file": "95d044836c2dfb4d1b18d883d0109d70a9ce913a9ec397bcdfa4a9f8a2529e79.png",
+    "original": "95d044836c2dfb4d1b18d883d0109d70a9ce913a9ec397bcdfa4a9f8a2529e79",
+    "rgba": "a9a6626edb55ede55e83f51f6166e2b6e1f66a209100d764441ea647935710b1",
+    "thumb": {
+      "file": "543cc57845d17250d286744c.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "543cc57845d17250d286744cdcbb0d77aea7d2f7217f4a67b2cb6cc77277971b"
+    },
+    "large": {
+      "file": "98b30a5739a1af2dcd7e0b1e.webp",
+      "w": 1848,
+      "h": 467,
+      "sha256": "98b30a5739a1af2dcd7e0b1ee60b3831d63279139196e48a923ee3942f8e8538"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1848x467+284+955",
+    "rotate": 0,
+    "caption": "厂商为多个型号使用相同的图片，请核对实物版本。"
+  },
+  {
+    "target": "asus/b760mtd4r20",
+    "role": "rear_io",
+    "ref": "https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-d4-r2-0/",
+    "evidence": "https://dlcdnwebimgs.asus.com/gain/793dfd43-01d0-46ec-8d05-04921e83de50/",
+    "reason": "官网本型号独立背板图，6 个 USB-A、HDMI、DVI-D、PS/2、单网口、三音频孔，与手册一致。",
+    "file": "95d044836c2dfb4d1b18d883d0109d70a9ce913a9ec397bcdfa4a9f8a2529e79.png",
+    "original": "95d044836c2dfb4d1b18d883d0109d70a9ce913a9ec397bcdfa4a9f8a2529e79",
+    "rgba": "a9a6626edb55ede55e83f51f6166e2b6e1f66a209100d764441ea647935710b1",
+    "thumb": {
+      "file": "543cc57845d17250d286744c.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "543cc57845d17250d286744cdcbb0d77aea7d2f7217f4a67b2cb6cc77277971b"
+    },
+    "large": {
+      "file": "98b30a5739a1af2dcd7e0b1e.webp",
+      "w": 1848,
+      "h": 467,
+      "sha256": "98b30a5739a1af2dcd7e0b1ee60b3831d63279139196e48a923ee3942f8e8538"
+    },
+    "width": 2400,
+    "height": 2400,
+    "crop": "1848x467+284+955",
+    "rotate": 0,
+    "caption": "厂商为多个型号使用相同的图片，请核对实物版本。"
+  },
+  {
+    "target": "jingyue/b760msnowdream/v129",
+    "role": "rear_io",
+    "ref": "https://jginyue.com/index/Article/show/cat_id/22/id/267",
+    "evidence": "https://jginyue.com/public/upload/1d/4744356f7d30a19b8c83a5f93f0437.png",
+    "reason": "官方侧视图，5 个 USB-A、1 个 Type-C、DP、HDMI、2.5G 网口、五音频孔与光纤。",
+    "file": "9f7c57a3a16255035a883e5e3cefddbafabc5a8c2de58232ad2c0c72efcf0367.png",
+    "original": "9f7c57a3a16255035a883e5e3cefddbafabc5a8c2de58232ad2c0c72efcf0367",
+    "caption": "由官方侧视图裁切。",
+    "rgba": "ca03886d99ffda70108d0829370395ac6629b5243feabe5ebbbe8dd03aac7bca",
+    "thumb": {
+      "file": "5c45d81a917f1c3e88b10e19.webp",
+      "w": 360,
+      "h": 94,
+      "sha256": "5c45d81a917f1c3e88b10e19f98cf1e1c975f42a289a25af0deeeb864211f72a"
+    },
+    "large": {
+      "file": "a6792d4239637abecfaf6f9b.webp",
+      "w": 1650,
+      "h": 430,
+      "sha256": "a6792d4239637abecfaf6f9b8bf96d1a142eb96df192c543e267ca44852e29a0"
+    },
+    "width": 1650,
+    "height": 430,
+    "crop": "1650x430+0+0",
+    "rotate": 0
   }
 ]

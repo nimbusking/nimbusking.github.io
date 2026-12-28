@@ -118,7 +118,7 @@ class ReviewedManifest(unittest.TestCase):
         self.assertEqual(len(thumbs), 286)
         added = load(folder / 'added/media.json')
         extra = {p['thumb']['file']: p['thumb']['sha256'] for p in added}
-        self.assertEqual(len(extra), 1142)
+        self.assertEqual(len(extra), 1148)
         self.assertEqual({p.name: digest(p) for p in (folder / 'images').iterdir()}, extra | thumbs)
         self.assertFalse({p['large']['file'] for p in added} & set(extra | thumbs))
         self.assertFalse({p['large']['file'] for p in items} & set(thumbs))
