@@ -18,6 +18,12 @@ const swap = {
     if (importer?.split('?')[0].startsWith(shared) && ['./catalog.ts', './platforms.ts'].includes(source))
       return here + 'src/' + source.slice(2)
   },
+  // 本页有第三方网站转载的厂商宣传图，来源写在页首和图注里。
+  transform(code, id) {
+    if (id !== shared + 'App.vue') return
+    assert(code.includes('图片来自厂商官网，'), '图片说明的原文已变')
+    return { code: code.replace('图片来自厂商官网，', ''), map: null }
+  },
 }
 export async function render() {
   const files = {}
