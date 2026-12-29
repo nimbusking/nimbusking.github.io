@@ -34,6 +34,6 @@ python3 tools/verify-legacy.py lga1200
 
 ## 图片
 
-[查看图集](https://nimbusk.cc/motherboard/lga1200/?v=1&gallery=1)。500 款有图，其中 499 款主板图和后置接口图齐全。999 处引用对应 980 张大图，新增大图中有 237 张为质量 95 的有损 WebP（清单里标 `lossy`），其余保留无损。
+[查看图集](https://nimbusk.cc/motherboard/lga1200/?v=1&gallery=1)。500 款有图，其中 499 款主板图和后置接口图齐全。999 处引用对应 976 张大图，其中 849 张为质量 95 的有损 WebP（清单里标 `lossy`），其余保留无损。原图和无损图留在仓库外的备份目录。
 
 收录范围、来源要求和生成方法与 [LGA1151 300 系](LGA1151_300_DATA.md#图片)相同，清单在[图集清单](platforms/lga1200/media.json)。

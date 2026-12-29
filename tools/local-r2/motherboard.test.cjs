@@ -5,8 +5,8 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { fixture, repo } = require('./fixture.cjs')
 const { validate, readSite } = require('./config.cjs')
-const { sha, cache, signer, motherboardSigner } = require('./transfer.cjs')
-const { transferBoards, batches } = require('./motherboard.cjs')
+const { sha, cache, signer, motherboardSigner, retireSigner } = require('./transfer.cjs')
+const { transferBoards, retireBoards, batches } = require('./motherboard.cjs')
 const config = { ...validate(readSite(repo,false)), enable:true }
 const env = {
   [config.account_id_env]: 'a'.repeat(32), [config.access_key_id_env]: 'b'.repeat(32),
@@ -153,4 +153,29 @@ test('第二批公开端失败不会合成成功结果，重跑只复验已存�
   assert.equal(writes,101)
   assert.equal(retry.size,101)
   assert([...retry.values()].every(created => !created))
+})
+
+test('删除只限清单内的主板图，逐个确认后才记录，其他入口仍禁止删除', async () => {
+  const obj = {hash:sha(bytes),key:sample.key,mime:sample.mime,size:bytes.length}
+  const post = {...obj,key:'posts/v1/'+obj.hash+'.webp'}
+  const sign = retireSigner(repo,config,env,[obj,post])
+  for (const bad of [post,{...obj}]) assert.throws(()=>sign(bad,'DELETE'))
+  assert.throws(()=>sign(obj,'PUT'))
+  assert.throws(()=>motherboardSigner(repo,config,env,[obj],false)(obj,'DELETE'))
+  const token = Buffer.from(sign(obj,'DELETE').headers['x-amz-security-token'],'base64').toString()
+  const jwt = JSON.parse(Buffer.from(token.split('.')[1],'base64url'))
+  assert.deepEqual(jwt.actions,['DeleteObject'])
+  assert.deepEqual(jwt.paths,{objectPaths:[obj.key],prefixPaths:[]})
+
+  const go = (exists,works,records=[],calls=[]) => retireBoards(repo,config,[sample],
+    (hash,present)=>records.push([hash,present]), {env,sleep:()=>{},request:async req => {
+      calls.push(req.method)
+      if (req.method === 'DELETE') { if (works) exists = false; return {status:204} }
+      return exists ? {status:200,headers:{}} : missing
+    }}).then(()=>[records,calls])
+  assert.deepEqual(await go(true,true),[[[sample.sha256,true]],['HEAD','DELETE','HEAD','GET']])
+  assert.deepEqual(await go(false,true),[[[sample.sha256,false]],['HEAD','GET']])
+  const records = []
+  await assert.rejects(go(true,false,records),/仍存在/)
+  assert.deepEqual(records,[])
 })

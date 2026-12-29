@@ -54,7 +54,7 @@
 ## 图片整理和发布
 
 1. 准备本机核对清单。文件为 JSON 数组，每项包括主板编号 `id`、图种 `role`（`board` 或 `rear_io`）、厂商产品页 `page`、原图网址 `url`、本机原图路径 `file`、逐图核对说明 `reason` 和可选的 `caption`。新增选图时应包含继续采用的旧图。缺少的组合会单列到 `omitted`。核对新增的厂商域名并更新 [图片来源校验](tools/lga1851-data.mjs)。
-2. 下列脚本在本机使用 ImageMagick 去除纯色外边并留 4 像素余量，竖放的接口图逆时针旋转至横向。长边超过 2048 像素的图片按比例缩小。按处理后像素生成无损 WebP 并核对 RGBA，缩略图不超过 360 × 320。原件和成品留在仓库外的独占目录，默认路径为 `/mnt/soft/doc/lga1851-media-<数据摘要前16位>`。如需恢复本机候选，从备份的 `images/` 复制同名文件到 `catalog/.work/lga1851/images/` 并运行计划核验。Git 只收录缩略图、核对清单与签发的发布证据。
+2. 下列脚本在本机使用 ImageMagick 去除纯色外边并留 4 像素余量，竖放的接口图逆时针旋转至横向。长边超过 2048 像素的图片按比例缩小。按处理后像素生成无损 WebP 并核对 RGBA，再用 [compact_media.py](tools/compact_media.py) 转为质量 95 的有损 WebP 供线上使用，缩略图不超过 360 × 320。原件和成品留在仓库外的独占目录，默认路径为 `/mnt/soft/doc/lga1851-media-<数据摘要前16位>`。如需恢复本机候选，从备份的 `images/` 复制同名文件到 `catalog/.work/lga1851/images/` 并运行计划核验。Git 只收录缩略图、核对清单与签发的发布证据。
 
 ```bash
 python3 catalog/tools/lga1851_media.py "$REVIEW" --install

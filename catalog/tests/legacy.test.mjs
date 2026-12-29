@@ -6,7 +6,7 @@ import { sameBoard } from '../tools/import-legacy.mjs'
 import { valid, engine, initial, csv, encode, equal, show, val } from '../src/catalog.ts'
 import { registry } from '../tools/media-plan.mjs'
 import { physical } from '../tools/media-history.mjs'
-import { originalBindings } from './original-bindings.mjs'
+import { originalBindings, originalRegistry } from './original-bindings.mjs'
 
 const slug = 'lga1151-300'
 const content = buildData(slug)
@@ -145,9 +145,9 @@ const pinned = {
   am4:'a89df94c9e81665e499e5eb953d2ae873023b09b7331f0c259decb97a594a961',
   lga1200:'19653c19594c6203dfffb53cf20ced4ca9b047909634a75bcd19da6a13f1e0ff',
   'lga1151-300':'ddc559886e8b73651a580ec629726b69f057a1215128741d1d74e6d0aeb79991',
-  lga1700:'d08b9c6b23367d4e6f796380d8dbbee9d5e2d9a42505c7240d2fc6ec92770199',
+  lga1700:'76ea0a1388360f3464d235703aa6aa77bc44574f56297dbb2cabff855ee3e0d0',
   am5:'177887cbb07c5bee1d3b56bd7fcf6095d9b709395da2224dd747dd697a1d4f8d',
-  lga1851:'2e5ee1f313205b28e06b0be340b55f450b693ac458e75f1e28db4395c5921a71'
+  lga1851:'6af53b3157112a7a141dcaf48f30ef2ecbf0bea206d88e9eec96c11488031a98'
 }
 test('七个平台公开数据哈希与三平台收据输入',()=>{
   const inputs = []
@@ -163,7 +163,7 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     assert.equal(physical(read('release'))[file]?.sha256 ?? hash,hash)
     assert.equal(sha(buildData(key,true,new Map(),'remote')),hash)
     const binding = originalBindings[key]
-    inputs.push(binding,registry([key],binding.receiptSha256).inputs)
+    inputs.push(binding,originalRegistry(key,binding.receiptSha256).inputs)
   }
   assert.equal(sha(JSON.stringify(inputs)),'dce7762a999644edd88d30c2e3893eb6d5e34dd94479b35d5c111b0c439697b5')
 })

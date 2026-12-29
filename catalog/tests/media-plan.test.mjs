@@ -5,14 +5,14 @@ import { root, read, sha } from '../tools/data.mjs'
 import { digest, registry, register, makePlan, checkReceipt, receiptHeader, cacheControl,
   regular, legacyIndex, sourceFile, verifyBinding } from '../tools/media-plan.mjs'
 
-import { originalBindings } from './original-bindings.mjs'
+import { archived, originalBindings, originalRegistry } from './original-bindings.mjs'
 const release = read('release')
 // 归档凭证只对应原有图片，补录图片由现行收据另行核对。
 const active = originalBindings.lga1700
 // With images switched off, exercise the frozen registry without accessing
 // the retired full-size files. This never activates the archived receipt.
 const historical = 'a918ebc2ea4d5ccb301b37a1371b85975fed6d98f62f7472477c0617197cc18b'
-const images = registry(['lga1700'], release.modes.lga1700 === 'off' ? historical :
+const images = originalRegistry('lga1700', release.modes.lga1700 === 'off' ? historical :
   release.delivery.lga1700 === 'remote' ? active.receiptSha256 : undefined)
 const plan = makePlan(images, {toolCommit:'c'.repeat(40), inputCommit:'b'.repeat(40),
   parentReleaseSha256:sha(regular('release.json')), delivery:read('media/policy').legacy === 'retain' ? 'dual' : 'remote'})
@@ -39,7 +39,7 @@ test('远程大图绑定核准计划与收据，缺失原件不能用于本地�
   if (mode === 'remote') {
     const record = verifyBinding(images, active, mode, false)
     assert.equal(record.verifiedObjects, images.objects.length)
-    const items = read('platforms/lga1700/media').items
+    const items = JSON.parse(archived('lga1700')).items
     for (const ref of ['D60', 'BD60', 'BD345', 'E233', 'BD117']) {
       const { large, rgba } = items.find(item => item.ref === ref)
       const obj = images.objects.find(o => o.sha256 === large.sha256)

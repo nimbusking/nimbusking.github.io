@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { originalBindings } from './original-bindings.mjs'
+import { archived, originalBindings, originalRegistry } from './original-bindings.mjs'
 import { buildData, sha } from '../tools/data.mjs'
 import { evidence, identityDigest, originalOverrides, registry, regular, verifyBinding } from '../tools/media-plan.mjs'
 import { bindings, candidateBinding, checkLocal, checkPlatform, freshObjects, keepOverrides, localPlan, localReceipt, reusable, sampleSize } from '../tools/media-bindings.mjs'
@@ -13,7 +13,7 @@ for (const [delivery,key,policy] of [
   ['dual','db09e97b502177d607bf113288abb3fe588e79aa4f3505ec4c59dfe560295c43','f526e865']
 ]) test('冻结的 Intel 单值证据只读兼容 ' + delivery, () => {
   const b = bindings({receiptSha256:key,delivery:{lga1700:delivery}}).lga1700
-  const r = registry(['lga1700'],key)
+  const r = originalRegistry('lga1700',key)
   const plan = evidence('plans',b.planSha256)
   const input = path => plan.inputs.find(i=>i.path===path)
   assert.equal(input('platforms/index.json').bytes,113)
@@ -34,9 +34,15 @@ test('三个平台的现行凭证同时覆盖原有图片和补录图片，撤�
     const binding = active[slug]
     assert.notEqual(binding.receiptSha256,prior.receiptSha256)
     const reg = checkPlatform(slug,'remote',binding)
-    const before = registry([slug],prior.receiptSha256)
-    const known = new Set(reg.objects.map(o => o.sha256))
-    assert(before.objects.every(o => known.has(o.sha256)) && reg.objects.length > before.objects.length)
+    const before = originalRegistry(slug,prior.receiptSha256)
+    // 大图可以换成压缩版，但每张原图归属的型号、图种、缩略图不变，压缩版尺寸也不变。
+    const place = (r,objects) => {
+      const {w,h} = objects.get(r.large)
+      return JSON.stringify([r.profile,r.target,r.role,r.ref,r.original,r.thumb,w,h])
+    }
+    const places = x => { const objects = new Map(x.objects.map(o => [o.sha256,o])); return x.refs.map(r => place(r,objects)) }
+    const known = new Set(places(reg))
+    assert(places(before).every(p => known.has(p)) && reg.objects.length > before.objects.length)
     const receipt = evidence('receipts',binding.receiptSha256), plan = evidence('plans',binding.planSha256)
     assert.throws(() => checkLocal(receipt,plan,{...reg,objects:reg.objects.slice(1)},slug,binding.parentReleaseSha256,false))
     assert.throws(() => checkLocal(receipt,plan,before,slug,binding.parentReleaseSha256,false))
@@ -155,7 +161,7 @@ for (const slug of ['lga1700','am5','lga1851']) test(slug + ' 原始记录、身
   const binding = originalBindings[slug]
   const plan = evidence('plans',binding.planSha256)
   const receipt = evidence('receipts',binding.receiptSha256)
-  const reg = registry([slug],binding.receiptSha256)
+  const reg = originalRegistry(slug,binding.receiptSha256)
   const check = inputs => slug === 'lga1700'
     ? verifyBinding({...reg,inputs},binding,'remote',false)
     : checkLocal(receipt,plan,{...reg,inputs},slug,binding.parentReleaseSha256,false)
@@ -174,7 +180,7 @@ for (const slug of ['lga1700','am5','lga1851']) test(slug + ' 原始记录、身
     assert.throws(()=>check(replace(file,JSON.stringify(data))))
   }
   for (const path of [file,dir+'identities.json',dir+'media.json']) {
-    assert.throws(()=>check(replace(path,regular(path) + ' ')))
+    assert.throws(()=>check(replace(path,(path === dir+'media.json' ? archived(slug) : regular(path)) + ' ')))
     assert.throws(()=>check(reg.inputs.filter(i=>i.path!==path)))
   }
   assert.throws(()=>check([...reg.inputs,input(dir+'other.json','{}')]))

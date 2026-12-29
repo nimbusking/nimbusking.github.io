@@ -1,4 +1,23 @@
-// 补录前三个平台的图集凭证。原始记录和图集仍须与它们逐字节一致。
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
+import { gunzipSync } from 'node:zlib'
+import { root } from '../tools/data.mjs'
+
+// 补录前三个平台的图集凭证。原始记录须与它们逐字节一致。
+// 大图后来换成压缩版，当时的图片清单存于 archive/。这里在临时目录放一份仓库副本，
+// 只把图片清单换回存档，再用同一套工具核对历史凭证。工具文件受现行凭证锁定，不为此改动。
+export const archived = slug => gunzipSync(fs.readFileSync(new URL('archive/' + slug + '-media.json.gz',import.meta.url)))
+const copy = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'catalog-archive-')))
+process.on('exit',() => fs.rmSync(copy,{recursive:true,force:true}))
+for (const name of ['platforms','media','tools','src','package.json','package-lock.json','release.json'])
+  fs.cpSync(path.join(root,name),path.join(copy,name),{recursive:true})
+for (const slug of ['lga1700','am5','lga1851'])
+  fs.writeFileSync(path.join(copy,'platforms',slug,'media.json'),archived(slug))
+const { registry } = await import(pathToFileURL(path.join(copy,'tools/media-plan.mjs')).href)
+export const originalRegistry = (slug,key) => registry([slug],key)
+
 export const originalBindings = {
   "lga1700": {
     "issuer": "actions-v1",

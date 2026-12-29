@@ -87,9 +87,21 @@ function motherboardSigner(root, config, env, objects, readOnly) {
   }
 }
 
+// Only for replaced motherboard images. The caller must prove that no page
+// uses them and that a verified local backup exists.
+function retireSigner(root, config, env, objects) {
+  check(config.enable === true, '本机上传未开启')
+  const allowed = new Set(objects)
+  const identity = credentials(root,config,env)
+  return (object,method) => {
+    check(allowed.has(object) && ['HEAD','GET','DELETE'].includes(method), '图集对象或操作未获准')
+    return signed(identity,object,method,true,true)
+  }
+}
+
 // Follow tools/post-media/transfer.mjs, but scope each temporary JWT to
 // one validated object. A read cannot use the token issued for a PUT.
-function signed({ account, id, parent }, o, method, motherboard) {
+function signed({ account, id, parent }, o, method, motherboard, retire = false) {
   const put = method === 'PUT'
   const writable = /^posts\/v1\/[a-f0-9]{64}\.(?:jpg|png|webp|gif)$/.test(o.key) ||
     /^files\/v2\/[a-f0-9]{64}\/[a-f0-9]{64}\.(?:pdf|zip|7z|xmind|mmap|csv)$/.test(o.key)
@@ -98,12 +110,12 @@ function signed({ account, id, parent }, o, method, motherboard) {
     ? /^[a-f0-9]{64}$/.test(o.hash) && o.key === 'mb/full/' + o.hash + '.webp' &&
       o.mime === 'image/webp' && !o.disposition && !(o.readOnly && put)
     : (writable && !o.readOnly) || legacy
-  check(['HEAD', 'GET', 'PUT'].includes(method) && allowed, '拒绝未授权的存储操作')
+  check((['HEAD', 'GET', 'PUT'].includes(method) || (retire && motherboard && method === 'DELETE')) && allowed, '拒绝未授权的存储操作')
   const host = account + '.r2.cloudflarestorage.com'
   const now = new Date()
   const iat = Math.floor(now.getTime() / 1000)
   const data = encode({ alg: 'HS256', typ: 'JWT' }) + '.' + encode({
-    bucket, actions: put ? ['PutObject'] : ['HeadObject', 'GetObject'],
+    bucket, actions: put ? ['PutObject'] : method === 'DELETE' ? ['DeleteObject'] : ['HeadObject', 'GetObject'],
     paths: { prefixPaths: [], objectPaths: [o.key] }, sub: account, iss: id, aud: host, iat, exp: iat + 1800,
   })
   const jwt = data + '.' + mac(parent, data).toString('base64url')
@@ -251,4 +263,4 @@ async function pool(config, objects, options, task, setup) {
   if (failure) throw failure
 }
 
-module.exports = { base, cache, check, sha, signer, motherboardSigner, pool }
+module.exports = { base, cache, check, sha, signer, motherboardSigner, retireSigner, pool }

@@ -31,7 +31,7 @@ def dump(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode()
 
 
-LOSSY = False  # 新平台设为 True，大图改用质量 95 的有损 WebP
+LOSSY = True  # 大图用质量 95 的有损 WebP。设为 False 可改回无损
 
 
 def prepare(entry, *, panel_only=False):

@@ -167,4 +167,4 @@ async function audit(urls, config, options = {}) {
   return unique.size
 }
 
-module.exports = { describe, transfer, audit, ensureStored, verify }
+module.exports = { describe, transfer, audit, discover, ensureStored, verify }

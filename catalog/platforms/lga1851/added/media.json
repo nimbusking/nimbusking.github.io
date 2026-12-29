@@ -8,7 +8,7 @@
     "file": "d91758580624d87c8c588af379b748631f185b672935c6dcf7e595a8b925a98a.jpeg",
     "original": "d91758580624d87c8c588af379b748631f185b672935c6dcf7e595a8b925a98a",
     "caption": "型号旁为 Ver:1.00，板边另有 ARROWT4AV20 PCB 工程标记。",
-    "rgba": "3e5a04c730fc6a15ceb36763e94ce157800aa8209c501503f28f102f6e586f3d",
+    "rgba": "b4675e57fe407088dddac1dbcbdc67ffc3872f42db1feee94e4c293905006173",
     "thumb": {
       "file": "541ccc350a43e5b14f424922.webp",
       "w": 320,
@@ -16,15 +16,16 @@
       "sha256": "541ccc350a43e5b14f42492279634109ddfeaab69b919f69b825054b8eddb59c"
     },
     "large": {
-      "file": "2df790d3c249cf01a2378e24.webp",
+      "file": "b095693c06fef404d54c71fa.webp",
       "w": 1376,
       "h": 1376,
-      "sha256": "2df790d3c249cf01a2378e24a6ce189a657e618c754b3d244d706e39ebd5f830"
+      "sha256": "b095693c06fef404d54c71fa1c6d83b1c629915a4ac927612a4cd522c9ce2c76"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1376x1376+60+60",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固z890prob/rev10",
@@ -34,7 +35,7 @@
     "reason": "同款独立后置正视，2 HDMI、DP、Type-C、5 Type-A、红色网口、3 音频、2 天线预留孔。",
     "file": "a9502cb6c3ce6a84cc19ad1afc08be3351f43c96c20a394fd45b653cbde87e38.jpeg",
     "original": "a9502cb6c3ce6a84cc19ad1afc08be3351f43c96c20a394fd45b653cbde87e38",
-    "rgba": "a228d66341b62511b2f4f0b913d56e49c08c18115d1e038d6ddde774fedacd4e",
+    "rgba": "730f93dd8e94b1cb257d070063a0c446be0e449feed4e4416ce5aee6dee1da9a",
     "thumb": {
       "file": "fc93e83c490815ec68699c0c.webp",
       "w": 360,
@@ -42,15 +43,16 @@
       "sha256": "fc93e83c490815ec68699c0ca5fccef9a67a48e4a836be66c947a33df2100cd8"
     },
     "large": {
-      "file": "ceab13d590306f6dd797ee45.webp",
+      "file": "210f5a5ad121bd8c2c3b74c8.webp",
       "w": 1400,
       "h": 416,
-      "sha256": "ceab13d590306f6dd797ee45aae02d9e77c1ed5ee09c415bec6968fb8f0ee05d"
+      "sha256": "210f5a5ad121bd8c2c3b74c8bf1e2213c1cbaf72d432f38c8bcad0b257b3f60e"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1400x416+52+540",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固z890prow/rev10",
@@ -61,7 +63,7 @@
     "file": "73f6943e8d219b813150057bc02b73181a43fbe6e9497e1e29d1ea8e839aeab5.jpeg",
     "original": "73f6943e8d219b813150057bc02b73181a43fbe6e9497e1e29d1ea8e839aeab5",
     "caption": "型号旁为 Ver:1.00，板边另有 OD_Z890PRD_W_V21 PCB 工程标记。",
-    "rgba": "aa3d6354cf6c840e9b5c41b7b37cd8e5533918beeb695759098de3494b479a64",
+    "rgba": "6acf8ee8ffd873b7df79d26a8f6bdae99e5c4161f377bc9e057c778906f20538",
     "thumb": {
       "file": "c7a8f33935e07b71403444b1.webp",
       "w": 318,
@@ -69,15 +71,16 @@
       "sha256": "c7a8f33935e07b71403444b1ac8485f596247ce6830590a68ee9b8b531cc8200"
     },
     "large": {
-      "file": "9599fd1b9dbd3e81117501ab.webp",
+      "file": "d875cf93320be36fc8ab3b5a.webp",
       "w": 1408,
       "h": 1416,
-      "sha256": "9599fd1b9dbd3e81117501ab44063975e60c093f26b42d0c6f9bcf896caa85e3"
+      "sha256": "d875cf93320be36fc8ab3b5a04c240a3179a8af80b01bdca253de5eff4f1827e"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1408x1416+44+44",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固z890prow/rev10",
@@ -87,7 +90,7 @@
     "reason": "同款相册独立后置正视，2 HDMI、DP、Type-C、5 Type-A、红色网口、3 音频、2 天线预留孔。",
     "file": "5a1c21db18423a6d3982f768320b86e62ad5d1f1cae3cba0f6b30ce2589c5ea9.jpeg",
     "original": "5a1c21db18423a6d3982f768320b86e62ad5d1f1cae3cba0f6b30ce2589c5ea9",
-    "rgba": "ce185cbbfa718a926251d0346d564c91ccd5abb6657092a502e381ef3283cf93",
+    "rgba": "8dc455fb5d1e53c86e787bbc089d47b822943efb94b1f773054fdb0cf8aa72ba",
     "thumb": {
       "file": "7bb1522287fa05546ae5e968.webp",
       "w": 360,
@@ -95,15 +98,16 @@
       "sha256": "7bb1522287fa05546ae5e9689212d9dd33c4ba103c90557633aeb6df8011e2aa"
     },
     "large": {
-      "file": "d094efaba14fa1027dec6a69.webp",
+      "file": "a8bb36ca436aa43bb0dae8d1.webp",
       "w": 1392,
       "h": 416,
-      "sha256": "d094efaba14fa1027dec6a699f6e613e6a61638457186dc0fc5faf9117958181"
+      "sha256": "a8bb36ca436aa43bb0dae8d10085c2c15ef6dd1dbe547dfde2fc2d1548d4d5b8"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1392x416+52+540",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/h810mb/rev10",
@@ -114,7 +118,7 @@
     "file": "aa8e7bc60663aa5d52c5b5bf4dac121b59ae2bfae5286521219e8a3da7495b4f.jpeg",
     "original": "aa8e7bc60663aa5d52c5b5bf4dac121b59ae2bfae5286521219e8a3da7495b4f",
     "caption": "板底另有 OD_H810-VH V1.12 PCB 工程编号。",
-    "rgba": "2cf77f2f3982086e905c8f8ae0c3b5dc089cbea6455d0fe28f3261e69201c844",
+    "rgba": "16eb402284751e1fe18aaf86f085dfc1953ffa9c348e1cd73434c730b47b2d1d",
     "thumb": {
       "file": "d3ff6543c74ca28a0c689c1d.webp",
       "w": 360,
@@ -122,15 +126,16 @@
       "sha256": "d3ff6543c74ca28a0c689c1de0599bc08136c93a95aa5f3d03c0d181dae9aae4"
     },
     "large": {
-      "file": "3b32aff3834fbd69b524c40f.webp",
+      "file": "d94345ffbfe4538ace3a7d56.webp",
       "w": 1448,
       "h": 1240,
-      "sha256": "3b32aff3834fbd69b524c40f4e360c7c64c6c5c011ee20c3a0220a79bd39795f"
+      "sha256": "d94345ffbfe4538ace3a7d56e081e1dfc7107b5f381622a59b22830feaffd163"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1448x1240+28+132",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/h810mb/rev10",
@@ -140,7 +145,7 @@
     "reason": "独立后置正视，HDMI、DP、Type-C、5 Type-A、LAN、3 音频、清 CMOS 按钮。",
     "file": "b66aeff80d82458899dc372181b36c596e8a94438033a8c326dab72838b0622d.jpeg",
     "original": "b66aeff80d82458899dc372181b36c596e8a94438033a8c326dab72838b0622d",
-    "rgba": "b882739f837f581afba373f2aeaeea7e239928fe3ba393a21b4421c9ed818b9c",
+    "rgba": "cc071c46d23260c3b55cf8bd0b928dd6834e14d33dfe72375a1ac8de5d805214",
     "thumb": {
       "file": "5ae5c1c3238ebfb4838f7d11.webp",
       "w": 360,
@@ -148,15 +153,16 @@
       "sha256": "5ae5c1c3238ebfb4838f7d113e08af6fdbdbac286f6411619dc4276d5eb26952"
     },
     "large": {
-      "file": "7aaa60fcac385d769360cd7e.webp",
+      "file": "b44cabe1820c6b9b2504927c.webp",
       "w": 1416,
       "h": 264,
-      "sha256": "7aaa60fcac385d769360cd7e1a710267ffe06f778078a473649e9811f29e808b"
+      "sha256": "b44cabe1820c6b9b2504927c99355ef0de337c8ff233bf89ce94b96ed1dbc8be"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1416x264+44+620",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/h810itxb/rev10",
@@ -167,7 +173,7 @@
     "file": "0bbb8f939430e08db83bba0f7a2707cddcf033627b20b0a93fae48a99593abf1.jpeg",
     "original": "0bbb8f939430e08db83bba0f7a2707cddcf033627b20b0a93fae48a99593abf1",
     "caption": "板上简称 H810 ITX，官方相册包装确认 H810ITX-B。",
-    "rgba": "d08f8c8a22a2882eb39247b2730bf7206fc59a82be3a3a4ccc7180814d5b7bf1",
+    "rgba": "f78c62ec3db51909936a68bd3f023aa71d61fc69511e4c28ac89fad6d04866c2",
     "thumb": {
       "file": "b373598b61918dee2eeae2cf.webp",
       "w": 322,
@@ -175,15 +181,16 @@
       "sha256": "b373598b61918dee2eeae2cf8832897feb88dc3438bbcd245beb9b3a26034dfb"
     },
     "large": {
-      "file": "f6de9797962389dfc1b1d79b.webp",
+      "file": "0aab7ed8ce42262e8d4be6b1.webp",
       "w": 1408,
       "h": 1400,
-      "sha256": "f6de9797962389dfc1b1d79b4d70b275a2af5d33f21db3ba7b83e0eaf4ddb936"
+      "sha256": "0aab7ed8ce42262e8d4be6b1cfd59ecf528971f34817bb41eefd0dc9c6898ce4"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1408x1400+44+52",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/h810itxb/rev10",
@@ -193,7 +200,7 @@
     "reason": "独立后置正视，DP、HDMI、Type-C、6 Type-A、LAN、3 音频、清 CMOS、天线预留孔。",
     "file": "f9add369e82fa34c82431dd3eb2dcdf4805721f31b20e45d26eb7dd20babe7a3.jpeg",
     "original": "f9add369e82fa34c82431dd3eb2dcdf4805721f31b20e45d26eb7dd20babe7a3",
-    "rgba": "536955a5853aed0274ece573996bf7dd6d473ff0693dd7c5453cd40a6521311a",
+    "rgba": "ce3ed704162359d511d4a2840370d4ab0b3165fa632cdfeeb7b23782731a1266",
     "thumb": {
       "file": "79193ab2ba87e8110059c3e2.webp",
       "w": 360,
@@ -201,15 +208,16 @@
       "sha256": "79193ab2ba87e8110059c3e2140aadd37908b7bc056948abfabe99c7654e6c6a"
     },
     "large": {
-      "file": "fb0299bf28ee568d8c731f58.webp",
+      "file": "12c98c9b7469f48071881153.webp",
       "w": 1400,
       "h": 424,
-      "sha256": "fb0299bf28ee568d8c731f580a9f3a87735c00ca7e6677e5713dce878d9f1dda"
+      "sha256": "12c98c9b7469f4807188115385d8ec9c814a44d7e721717b027a90a2af2be7d1"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1400x424+52+540",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固b860prob/rev10",
@@ -220,7 +228,7 @@
     "file": "f4a75dccb4a119cbac150aa4fb06fae86f5069996ac44fc6cb12e1d9356662bb.jpeg",
     "original": "f4a75dccb4a119cbac150aa4fb06fae86f5069996ac44fc6cb12e1d9356662bb",
     "caption": "另有 OD_B86PRD-B_V20 PCB 工程编号，正式型号旁为 Ver:1.00。",
-    "rgba": "12900f21add5fe6fd7a791fb43976fd68ecdd160d1453996dca9862275105267",
+    "rgba": "a6ce435491d7a8645876d68209c5bfaa6e981e6d1d55dd742f608530eb674215",
     "thumb": {
       "file": "a979618d5d1f1b0d6b15f46d.webp",
       "w": 327,
@@ -228,15 +236,16 @@
       "sha256": "a979618d5d1f1b0d6b15f46d370bb60191a6bb677be7de0e1df1033708a12afd"
     },
     "large": {
-      "file": "9c754315f16307bb8d2d6f04.webp",
+      "file": "94f357e0fc1c06d5466e0520.webp",
       "w": 1432,
       "h": 1400,
-      "sha256": "9c754315f16307bb8d2d6f04ea98cd82cbf6e0a62fa878a30f2f111cc3e67a2c"
+      "sha256": "94f357e0fc1c06d5466e05201e7d468c51f425c6c42102593ea8a03fb5247880"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1432x1400+36+52",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固b860prob/rev10",
@@ -246,7 +255,7 @@
     "reason": "独立正视，HDMI、DP、4 蓝色 Type-A、2 黑色 Type-A、LAN、3 音频。",
     "file": "b8366f7cdfffa585f342532ae79a46e4a0e83b7a27a1958d898625650386f611.jpeg",
     "original": "b8366f7cdfffa585f342532ae79a46e4a0e83b7a27a1958d898625650386f611",
-    "rgba": "e66e388cd4f4b8b501745d3c6f6eea0d33273dfdd4b41262d820dff77c0a3dcf",
+    "rgba": "96aa481972a6a575ac1eb42da795fd98ab1fe864477cf9780a3ab59539dd01c8",
     "thumb": {
       "file": "0ada3ffd8965d6168f940af4.webp",
       "w": 360,
@@ -254,15 +263,16 @@
       "sha256": "0ada3ffd8965d6168f940af4fd76f9c9a0603e38c761e7fd993480ceefedc735"
     },
     "large": {
-      "file": "14d387b92b94bf489078527a.webp",
+      "file": "9db4b8043ccc7a2b41252c89.webp",
       "w": 1432,
       "h": 232,
-      "sha256": "14d387b92b94bf489078527ab3aae7791a839b53781954cb74c8099a47834f99"
+      "sha256": "9db4b8043ccc7a2b41252c89ff69e63961ca1b876f4befe56b48a93e0218f0e9"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1432x232+36+636",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/星曜z890星辉wifi",
@@ -272,7 +282,7 @@
     "reason": "BOOMSTAR Z890星辉 Wi-Fi 丝印，白色 PCB、4 DIMM、星形装甲、3 PCIe。",
     "file": "fbfcc68d4d6fe404c21ee98f45ba197a73d7b6f5d41f8e6bf36866c3e53ffdcf.jpeg",
     "original": "fbfcc68d4d6fe404c21ee98f45ba197a73d7b6f5d41f8e6bf36866c3e53ffdcf",
-    "rgba": "a08c2a8e179738cf8c7f19ce3bd8dbbbd82afef739f66ed01cea5d565fc5d09d",
+    "rgba": "45bc6609699c3ec1c04a15c64ae24795dcb98e18f3a1128193cac18e9901dcbb",
     "thumb": {
       "file": "71de26e5c677e0359e40ba30.webp",
       "w": 265,
@@ -280,15 +290,16 @@
       "sha256": "71de26e5c677e0359e40ba303b0f8c6f95f19d92a7d1fb6b09583f331ed7893e"
     },
     "large": {
-      "file": "6e69028da00369454692c06c.webp",
+      "file": "fcc3a3310a7c0d802acdc3f5.webp",
       "w": 768,
       "h": 928,
-      "sha256": "6e69028da00369454692c06c425c900a76cb0de7afba71d6ab4ff41e16adfa9b"
+      "sha256": "fcc3a3310a7c0d802acdc3f515fb8bb708e35efccdb5358674343ff40d8cbc71"
     },
     "width": 1690,
     "height": 960,
     "crop": "768x928+460+20",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/星曜z890星辉wifi",
@@ -299,7 +310,7 @@
     "file": "b917206ac283aaf998bfbe1066b6697ca6d7bec11c98ed45de874eef8dd93850.jpeg",
     "original": "b917206ac283aaf998bfbe1066b6697ca6d7bec11c98ed45de874eef8dd93850",
     "caption": "官网相册无独立接口正视，采用完整斜视背板图。",
-    "rgba": "3ead823da6d37c2c82715b5ab2e9f506b2bf2296ee27d42274551ebb6d0d0af7",
+    "rgba": "9dc05182ad804108a053777d0ed39c016fbb86a4b86c1fea702ddf6b1bf63bcc",
     "thumb": {
       "file": "81be39d48c59069f8ec434a6.webp",
       "w": 360,
@@ -307,15 +318,16 @@
       "sha256": "81be39d48c59069f8ec434a6cd6c7e9d2c1ad397eb518b854c9e475071167cc2"
     },
     "large": {
-      "file": "c0f445c5bb365b4e75c33dd9.webp",
+      "file": "8886eb911f5db19f7c0a6fd0.webp",
       "w": 1280,
       "h": 800,
-      "sha256": "c0f445c5bb365b4e75c33dd939a7c7440a92808771012af60d8a886114492a8d"
+      "sha256": "8886eb911f5db19f7c0a6fd06297307a06953a28713ea82b3e91918f80db312a"
     },
     "width": 1690,
     "height": 960,
     "crop": "1280x800+204+92",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/联盟b860mwifi黑武士",
@@ -325,7 +337,7 @@
     "reason": "丝印联盟 B860M Wi-Fi 黑武士，无 V2；黑 PCB、2 DIMM、1 长 1 短 PCIe、3 M.2。",
     "file": "2b89c59406f06eea209cbdd0b8e849092c09ee3ca49298f70e1c22ba36f31a90.jpeg",
     "original": "2b89c59406f06eea209cbdd0b8e849092c09ee3ca49298f70e1c22ba36f31a90",
-    "rgba": "2ce159cba9fff2debcfa58b191a447825d303af34c0bba85fd49da9892af2905",
+    "rgba": "b8d0570ee251be58c66a22763e7562413f81d3d2d71d08fd3171ce11b3c7819f",
     "thumb": {
       "file": "b556d837d9a345af7eceec91.webp",
       "w": 296,
@@ -333,15 +345,16 @@
       "sha256": "b556d837d9a345af7eceec914010fb38faa37355ca4770cc0c2ac5701b287066"
     },
     "large": {
-      "file": "7801367c4cbf4fa9e54c9a75.webp",
+      "file": "4c2a5bd0d9307b4d0295877f.webp",
       "w": 880,
       "h": 952,
-      "sha256": "7801367c4cbf4fa9e54c9a75fa0dbdebe1aa6e9e54906570f19b35b4888337d0"
+      "sha256": "4c2a5bd0d9307b4d0295877f4a19761903d970184fb465fe5b11f80821addcca"
     },
     "width": 1690,
     "height": 960,
     "crop": "880x952+404+4",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/联盟b860mwifi黑武士",
@@ -351,7 +364,7 @@
     "reason": "独立正视，4 黑色 USB-A、3 蓝色 USB-A、USB-C、HDMI、DP、LAN、2 天线、3 音频。",
     "file": "ad90ed31cd3fdf0077526fd17f53769b8ca6f0d5e62e0c9d11741a8ec675d568.jpeg",
     "original": "ad90ed31cd3fdf0077526fd17f53769b8ca6f0d5e62e0c9d11741a8ec675d568",
-    "rgba": "e74866858d1da0fa56ed7ea36000d350cf3c1e5105643bccbb403ddd7da467bc",
+    "rgba": "a32e5d69652f5eb03feedb6874d7a6aa87eeb44f7855ff93aaeecba5a518cbe4",
     "thumb": {
       "file": "f8442a20ce5ceff52b34ba3f.webp",
       "w": 360,
@@ -359,15 +372,16 @@
       "sha256": "f8442a20ce5ceff52b34ba3f6d6c102675045257fc0fc6129000a6419151618a"
     },
     "large": {
-      "file": "a7dbbae34c0cd10818e8df59.webp",
+      "file": "bdd42ece5962a4662a01c76e.webp",
       "w": 1264,
       "h": 248,
-      "sha256": "a7dbbae34c0cd10818e8df59f9c6e6279a4d2258aaa806ca6ff5c88b259f3376"
+      "sha256": "bdd42ece5962a4662a01c76e53322e1f517681dc4734c7d5551341c8c06158c8"
     },
     "width": 1690,
     "height": 960,
     "crop": "1264x248+212+356",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/联盟b860mwifi黑武士v2",
@@ -377,7 +391,7 @@
     "reason": "明确 V2 丝印，黑 PCB、2 DIMM、1 长 1 短 PCIe、3 M.2，散热片 GALAX 白标。",
     "file": "fbf02263777df0e84a75f59e65c2ab23666aeb7bc89cd84952f5ce01bc04095c.png",
     "original": "fbf02263777df0e84a75f59e65c2ab23666aeb7bc89cd84952f5ce01bc04095c",
-    "rgba": "308b4e4ca5d3a0ddbc5db3ab657e4a705cfc5e68db37ed4c9817accdcb7f799b",
+    "rgba": "170c47a30bf596a3e96f66412544e6239c0671337a83f78d541b7535a86a9bf9",
     "thumb": {
       "file": "e5e20d2a59e7332256eba598.webp",
       "w": 300,
@@ -385,15 +399,16 @@
       "sha256": "e5e20d2a59e7332256eba5988f2f075d0ef25da952b2d6836d7eb94fd015323f"
     },
     "large": {
-      "file": "2bb0cf18e9c5ae8d4c15b064.webp",
+      "file": "c43b8a571c7859412ef992db.webp",
       "w": 844,
       "h": 900,
-      "sha256": "2bb0cf18e9c5ae8d4c15b0643645343d165f4e87876e7e230cd33402fcfeabb3"
+      "sha256": "c43b8a571c7859412ef992dbbf5c68588569ab8e2f937cbdd17c85325fb1613a"
     },
     "width": 1690,
     "height": 960,
     "crop": "844x900+423+30",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/联盟b860mwifi黑武士v2",
@@ -403,7 +418,7 @@
     "reason": "V2 独立正视，4 黑色、2 蓝色 USB-A、Type-C、HDMI、DP、LAN、2 天线、3 音频，比初版少一蓝色 USB-A。",
     "file": "f9a4bbf57827d29e2a775fa4aec1ea5e1827424ea2018ad07fba5a609dbde3c2.png",
     "original": "f9a4bbf57827d29e2a775fa4aec1ea5e1827424ea2018ad07fba5a609dbde3c2",
-    "rgba": "314523e8c1ced268ff8657fcc63452dc7ef8e71bab77bd4a8f615997ac1c5895",
+    "rgba": "0dc0f431f481085cb2dde799703dceb59ed23704b32c1fa03e42346a7ea0c9cb",
     "thumb": {
       "file": "33fcf988edaedd1395316e34.webp",
       "w": 360,
@@ -411,15 +426,16 @@
       "sha256": "33fcf988edaedd1395316e344c7622d58173d2d64b1430923cdf0beb088ea40c"
     },
     "large": {
-      "file": "59437b0b8f67b001e7881b3c.webp",
+      "file": "ac9731b8db31f65003ce69dd.webp",
       "w": 1556,
       "h": 284,
-      "sha256": "59437b0b8f67b001e7881b3c86bc9276444a46f4ab4bbc3620f209de9ea4be97"
+      "sha256": "ac9731b8db31f65003ce69dd8d973fd684d2580344c1adca4b68206988d72cfe"
     },
     "width": 1690,
     "height": 960,
     "crop": "1556x284+67+338",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/x14sae",
@@ -430,7 +446,7 @@
     "file": "01931ca20cef0f73798ed5c67b5bea352f7242dcd583bcac957059b035ba55e9.jpeg",
     "original": "01931ca20cef0f73798ed5c67b5bea352f7242dcd583bcac957059b035ba55e9",
     "caption": "官网产品页为 600 像素缩图，采用官方支持页原始照片。",
-    "rgba": "75068e6cd5beac0524f2909f51ac7355d8a8511562c2e7c72ee25a8bc43e882a",
+    "rgba": "d4269e162f07d02aaeba25b6feba5be551d5d0848c283e9da1d36a38af21f988",
     "thumb": {
       "file": "def5afc7cbea3a80e897192b.webp",
       "w": 360,
@@ -438,15 +454,16 @@
       "sha256": "def5afc7cbea3a80e897192bacdebad1b150dd8084e9488188dc4ddbc9671e23"
     },
     "large": {
-      "file": "39022a34b25edd927e14e0e2.webp",
+      "file": "73185d7639ff659bda65a4ae.webp",
       "w": 2048,
       "h": 1683,
-      "sha256": "39022a34b25edd927e14e0e26353efdd2a9c93fdb9f0898fc725546bb4ccd848"
+      "sha256": "73185d7639ff659bda65a4ae1968ad17611fe72de3da5c89373d65d7c739d1af"
     },
     "width": 5000,
     "height": 4082,
     "crop": "4784x3931+100+42",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "maxsun/msterminatorz890cwifi",
@@ -457,7 +474,7 @@
     "file": "38ace1953823fdb432e81d139569f1af67662fb02dd2e27b6d0d24e8de710831.png",
     "original": "38ace1953823fdb432e81d139569f1af67662fb02dd2e27b6d0d24e8de710831",
     "caption": "全球站原图 800×600，尝试 1600/2048 均返回同尺寸；有效板体约 440×540。",
-    "rgba": "92a081be52984b8bc245ed993b4214a7276947d8bee75f4968a8760983160026",
+    "rgba": "11a6981055f4625fdb9fde96ffd831fe1ecadc455e0f0f1b7425ee82a0fe7c3c",
     "thumb": {
       "file": "3ccbf57544a3fea3cc50665a.webp",
       "w": 260,
@@ -465,15 +482,16 @@
       "sha256": "3ccbf57544a3fea3cc50665a220d5377fe0bb4dfa9ef04627466bffde7913a3b"
     },
     "large": {
-      "file": "1314d23b908443b06c47d11e.webp",
+      "file": "c141cf53396ee527595351ba.webp",
       "w": 449,
       "h": 552,
-      "sha256": "1314d23b908443b06c47d11edd3b4baccf086e6d3c01ddea692ddafff1f1a0eb"
+      "sha256": "c141cf53396ee527595351baf35c222eeb9f2245c57b95eb27d74fed2390b998"
     },
     "width": 800,
     "height": 600,
     "crop": "449x552+175+24",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "maxsun/msterminatorz890cwifi",
@@ -484,7 +502,7 @@
     "file": "69f8dc093beb26248089dfa40fc9e11ab77b5f3fd6d678cde9a64db5259f2ad6.png",
     "original": "69f8dc093beb26248089dfa40fc9e11ab77b5f3fd6d678cde9a64db5259f2ad6",
     "caption": "全球站 800×600 原图，尝试更大尺寸均返回同尺寸。",
-    "rgba": "bde82f17078590f01c3281ec80ba8c595cd9cbc5231d6a834661ffc5e062b59b",
+    "rgba": "be3c54cd536bde64f3be040592fa93f637a5d3b861e2634f39372afc18a3a6a4",
     "thumb": {
       "file": "29a76058f205b211c4edabe0.webp",
       "w": 360,
@@ -492,15 +510,16 @@
       "sha256": "29a76058f205b211c4edabe03da9e4a74dbd46dfec8423e70a797b4b841a8a9b"
     },
     "large": {
-      "file": "cb374fc077bf8be53ec4061d.webp",
+      "file": "ee62e5be2d2abcf2d462d904.webp",
       "w": 784,
       "h": 240,
-      "sha256": "cb374fc077bf8be53ec4061dbd47cc3b620f34d788572589a0c36e781de69972"
+      "sha256": "ee62e5be2d2abcf2d462d904b611a4de424d3e8ed7eec06b1d20dd478811da3d"
     },
     "width": 800,
     "height": 600,
     "crop": "784x240+8+180",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/c9z890mw",
@@ -511,7 +530,7 @@
     "file": "adf355febdf73e34758a05f3e056ded40010b11edf6ed1c7aed151d7b41436a5.jpeg",
     "original": "adf355febdf73e34758a05f3e056ded40010b11edf6ed1c7aed151d7b41436a5",
     "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
-    "rgba": "7256af86d24fd50f1d0752d73a3767e2e0316a91df9e218cc4955bed40dd5956",
+    "rgba": "eef9fdc84934d76fd9ba2daec9027d7d8641a4d41f803d912b466fc3a4dae8d1",
     "thumb": {
       "file": "077adf19f5c461dd77271bff.webp",
       "w": 297,
@@ -519,15 +538,16 @@
       "sha256": "077adf19f5c461dd77271bffa28af59e58e6342de564defad79eea39d7095edb"
     },
     "large": {
-      "file": "c4e6b1ffd6b4d793b3ec7626.webp",
+      "file": "dc9390a584f7152c5055d836.webp",
       "w": 1903,
       "h": 2048,
-      "sha256": "c4e6b1ffd6b4d793b3ec7626fa0567043b4529409c90056c36e31e9e36591dc9"
+      "sha256": "dc9390a584f7152c5055d8361b629fe572b023d2e72ba6052952e0baedd80757"
     },
     "width": 4826,
     "height": 5168,
     "crop": "4634x4986+91+75",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/c9b860mw",
@@ -538,7 +558,7 @@
     "file": "7f249a2fee3935aa9a00e62f6ff8464e85ed853d2cff651a32aea531c0491a43.jpeg",
     "original": "7f249a2fee3935aa9a00e62f6ff8464e85ed853d2cff651a32aea531c0491a43",
     "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
-    "rgba": "680100f78c6ef30ef617bbaeb9daf9d3a5e50c5d0b84f2af292f3ed611d439cf",
+    "rgba": "77919cb90489152821a17b4e508552823b9ca8fa174fef675ef37c472b4bea18",
     "thumb": {
       "file": "40cb8fa2dbae20c2dd84965e.webp",
       "w": 305,
@@ -546,15 +566,16 @@
       "sha256": "40cb8fa2dbae20c2dd84965ef9b39814a30a6416e17fe09a15cb51b2bf9963a7"
     },
     "large": {
-      "file": "c0a10d186ee79f2173c6ddf9.webp",
+      "file": "2ba84121ad938c68b28e917a.webp",
       "w": 1951,
       "h": 2048,
-      "sha256": "c0a10d186ee79f2173c6ddf9f6591baec46bb225e3d5249311bf4837121518e1"
+      "sha256": "2ba84121ad938c68b28e917ad511322734c176d6c79ba1b0ad3c2af725e6cdd6"
     },
     "width": 4733,
     "height": 5026,
     "crop": "4657x4889+27+12",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/c9q870m",
@@ -565,7 +586,7 @@
     "file": "17534beac3531cfc739a7fd73604d61bec719052c857ac50234a65689118ae93.jpeg",
     "original": "17534beac3531cfc739a7fd73604d61bec719052c857ac50234a65689118ae93",
     "caption": "官网产品页为低清缩图，采用官方支持页原始照片。",
-    "rgba": "a72f86e16bdffb416583906df37d3651ae9110c18b1d360cfcf064cdb3c3a61c",
+    "rgba": "fe30a083ee8d74c760a14c75b32f81d02133fa143d57a37d57a3b464bc786bff",
     "thumb": {
       "file": "70299068aee9a3528b19619e.webp",
       "w": 312,
@@ -573,15 +594,16 @@
       "sha256": "70299068aee9a3528b19619e043013d30c70a591e21a5566cc483294b668405b"
     },
     "large": {
-      "file": "adee97fb856df4d6a5d0e084.webp",
+      "file": "f4a4eb6e9290a08263146e01.webp",
       "w": 1994,
       "h": 2048,
-      "sha256": "adee97fb856df4d6a5d0e084672246348b4342ec598422ba36cf73764f1d38f7"
+      "sha256": "f4a4eb6e9290a08263146e01c267bb98cb0902c4962a9f98d7a87444918a3a7b"
     },
     "width": 4856,
     "height": 4928,
     "crop": "4698x4825+59+59",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "erying/h810gaming",
@@ -592,7 +614,7 @@
     "file": "edbdae225c75ec262bf2659c9d0538debb9159f25b942d9a40ad638814b6f0a1.png",
     "original": "edbdae225c75ec262bf2659c9d0538debb9159f25b942d9a40ad638814b6f0a1",
     "caption": "板上工程编号 G807J-V11；官方新品文章及同组宣传图明确 H810 Gaming。",
-    "rgba": "4249a89b31d07ae8a983770b2839a466113de641f868a154a8452170e4571562",
+    "rgba": "887d15c73a18ba826a0ae7eb5b27b1f47cfbe34113d9ade94f16a939715f908e",
     "thumb": {
       "file": "239b64d66ab2dc3dd528de64.webp",
       "w": 257,
@@ -600,15 +622,16 @@
       "sha256": "239b64d66ab2dc3dd528de64794dcc046c9bdbe719babe87d6ac939496472572"
     },
     "large": {
-      "file": "6f6952aa8713cadbc4e5217c.webp",
+      "file": "315b36076a04c3d21e24a700.webp",
       "w": 707,
       "h": 879,
-      "sha256": "6f6952aa8713cadbc4e5217c3839a6bc34b9c39545b65429e244158a37ed9ccd"
+      "sha256": "315b36076a04c3d21e24a700d8ea5d5e6d4d10464f4dbfb3b90d7dba19d957d0"
     },
     "width": 2072,
     "height": 939,
     "crop": "707x879+649+21",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "erying/h810gaming",
@@ -618,7 +641,7 @@
     "reason": "官方新品发布文章中的独立正面后置实拍，2 HDMI、DP、2 蓝色和4 黑色 USB-A、LAN、3 音频。",
     "file": "b4cf1b4c8a1e7461e94a3811fe5c35b4caa353ce7a9561ec282e55102389a66d.png",
     "original": "b4cf1b4c8a1e7461e94a3811fe5c35b4caa353ce7a9561ec282e55102389a66d",
-    "rgba": "c2b6abc949a6e752cca184af1e65dbf472c550401b004becd2253d353550677d",
+    "rgba": "8c972af152baf1c2a58021d38b9d1699b8a791915ad8a7007ae785f9c563c737",
     "thumb": {
       "file": "58f785e63a9c2f640942b72d.webp",
       "w": 360,
@@ -626,15 +649,16 @@
       "sha256": "58f785e63a9c2f640942b72d5f13e943dc6df52fc1e10e549690d04018c0bafb"
     },
     "large": {
-      "file": "dc80076ef19876a4d4b6d9fb.webp",
+      "file": "eccc4cd1eb95624008137aa4.webp",
       "w": 998,
       "h": 242,
-      "sha256": "dc80076ef19876a4d4b6d9fb052c97f348c37339385663545accaadd0b8b8056"
+      "sha256": "eccc4cd1eb95624008137aa4064c0a41609e7b46371417521c0d55c8152d8951"
     },
     "width": 1299,
     "height": 370,
     "crop": "998x242+137+30",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固b860prow/rev10",
@@ -645,7 +669,7 @@
     "file": "613278130324ef804cf13f7e322b7b3fdc50f71d016d133cc85bb52fdd8916fd.jpeg",
     "original": "613278130324ef804cf13f7e322b7b3fdc50f71d016d133cc85bb52fdd8916fd",
     "caption": "板边 OD_B86PRD-W_V20 工程编号，正式型号旁 Ver:1.00。",
-    "rgba": "ada7a37cbe96f7301783ce7c69b0e3920eef986fe112b7ff3038442f1aa80432",
+    "rgba": "5379075a3c3def9e5a6eeb2784d1e66cf04fb22eaf1a9f8724ed6ff59b14a855",
     "thumb": {
       "file": "48f65cfd196d10dac536dc45.webp",
       "w": 325,
@@ -653,15 +677,16 @@
       "sha256": "48f65cfd196d10dac536dc45acc5da5d931db06d8019690eeba8717a76d321bf"
     },
     "large": {
-      "file": "21f3643fd9e02e4ad4dcfb16.webp",
+      "file": "39ed851820a52a73bdf6cf8e.webp",
       "w": 1432,
       "h": 1408,
-      "sha256": "21f3643fd9e02e4ad4dcfb163c5bdc3ed7cba893e0bad18b0637a36a62b1f7f4"
+      "sha256": "39ed851820a52a73bdf6cf8ea097bf2d10feb34b3b993538afecfe42b42f22ef"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1432x1408+36+44",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "onda/魔固b860prow/rev10",
@@ -671,7 +696,7 @@
     "reason": "同款白色版独立后置正视，HDMI、DP、4 蓝色及 2 黑色 USB-A、LAN、3 音频。",
     "file": "dd9705fc5d05af07ca261079e4da925a7947e86d13fb185b72051cfebf551069.jpeg",
     "original": "dd9705fc5d05af07ca261079e4da925a7947e86d13fb185b72051cfebf551069",
-    "rgba": "c3d4a4ba040c9131e6c6403bbe1178190f4fcd7b47b497ffc9ef334cb4b8a7b8",
+    "rgba": "9bba69abc564a294836f58d0c113ee6432ee1d807e94884dbef411938bed2b15",
     "thumb": {
       "file": "6cf18bd19821d1333d3792cd.webp",
       "w": 360,
@@ -679,15 +704,16 @@
       "sha256": "6cf18bd19821d1333d3792cdd62a8c59c2c28d97273b7468c3a2b7a77e2a4529"
     },
     "large": {
-      "file": "99688048f789b4baa9a143b0.webp",
+      "file": "e21f0246ce449feedd99a20d.webp",
       "w": 1424,
       "h": 232,
-      "sha256": "99688048f789b4baa9a143b087e739a715c10488d627f2fcd1217c12d77c2a9b"
+      "sha256": "e21f0246ce449feedd99a20d3d0352cafbc29cde30f1d3c0aa39d8aed8adb40f"
     },
     "width": 1500,
     "height": 1500,
     "crop": "1424x232+36+636",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/星曜z890曜夜wifi",
@@ -697,7 +723,7 @@
     "reason": "BOOMSTAR Z890曜夜 Wi-Fi 丝印，黑 PCB、青蓝星形装甲、4 DIMM、3 条物理全长 PCIe。",
     "file": "e7f711519d4e9d24d6b0f132f2ac03965f094d489e6fe186e00abc0a4d383ef3.jpeg",
     "original": "e7f711519d4e9d24d6b0f132f2ac03965f094d489e6fe186e00abc0a4d383ef3",
-    "rgba": "eb8a1a8987a636effdc6c21c0b6dcc2c9c4a9ea00e1dd9f18846eb67278dc02a",
+    "rgba": "148d0969a1ae4fc0cbb3180d707968dfbc8cb0aa4cc04d1abe2c7fb464c9c625",
     "thumb": {
       "file": "9a45a0a537bbcf1246a84770.webp",
       "w": 264,
@@ -705,15 +731,16 @@
       "sha256": "9a45a0a537bbcf1246a847703008bda94781721c6345c0dc20e76cfed4b339c6"
     },
     "large": {
-      "file": "a685eddec9863a0d6d17c159.webp",
+      "file": "addda53e6e013f27d8aaf2e7.webp",
       "w": 760,
       "h": 920,
-      "sha256": "a685eddec9863a0d6d17c159160484135cf5513111ea9ba93d11c72d503a11f4"
+      "sha256": "addda53e6e013f27d8aaf2e7eae12c1fa8ce30007a013453196c11cda607043e"
     },
     "width": 1690,
     "height": 960,
     "crop": "760x920+460+20",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "galaxy/星曜z890曜夜wifi",
@@ -724,7 +751,7 @@
     "file": "b48ffbb114a39baefbdecbd390be19f5ada8b5b213e12bfd30827269457aef12.jpeg",
     "original": "b48ffbb114a39baefbdecbd390be19f5ada8b5b213e12bfd30827269457aef12",
     "caption": "官网独立相册无单独正视，详情与星辉共用并含有标注拼图，采用该型号原始完整斜拍。",
-    "rgba": "0baf7d4d7be766bc22e83bfcb006a74ba221da921bcfe54b303e2bb7d3b2862a",
+    "rgba": "529bf4304e93026f53d427c614db744040c608b86396c334fdeb8fd8b9fc65eb",
     "thumb": {
       "file": "e3f35537d6089e48bb219517.webp",
       "w": 360,
@@ -732,15 +759,16 @@
       "sha256": "e3f35537d6089e48bb219517913272a852864db3a7558b07439071dc25ebf501"
     },
     "large": {
-      "file": "2ac653e3622ac304dfde3a02.webp",
+      "file": "34d3972273da40150a71b234.webp",
       "w": 1240,
       "h": 816,
-      "sha256": "2ac653e3622ac304dfde3a0207329c45cb58c9d3b1179e6225756c7b205e464a"
+      "sha256": "34d3972273da40150a71b23463d0bf5e20233ddcfd84959b662d294b317b7a64"
     },
     "width": 1690,
     "height": 960,
     "crop": "1240x816+228+92",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "maxsun/msicraftz890vertexpro",
@@ -750,7 +778,7 @@
     "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
     "file": "a31c59172f2e151c53b0eaa6ab25ca0a4d1647c7acfab14da2515acf055a7fe2.png",
     "original": "a31c59172f2e151c53b0eaa6ab25ca0a4d1647c7acfab14da2515acf055a7fe2",
-    "rgba": "10937d403b7dbaa59807c491dd51c6bd2c12a3f13e951ceb4a19b2ad0e89782b",
+    "rgba": "1c4c1900635f0147ffaf77ed1196db7142d1f852fee4efbf2f796b99fa4f8e1f",
     "thumb": {
       "file": "bdb8a1518ab5266d5631d374.webp",
       "w": 264,
@@ -758,15 +786,16 @@
       "sha256": "bdb8a1518ab5266d5631d37432d151493873926df7565b9c30ab49025e3c4900"
     },
     "large": {
-      "file": "dd0d28c9af755d7329c4752b.webp",
+      "file": "be49cc2814b345142846d5b0.webp",
       "w": 445,
       "h": 540,
-      "sha256": "dd0d28c9af755d7329c4752bc8c9b05522a8f83c7c253c317a2f6e9fe61abeee"
+      "sha256": "be49cc2814b345142846d5b0e19010abbefdff39b21e128d55c1abb0c60abae3"
     },
     "width": 800,
     "height": 600,
     "crop": "445x540+178+19",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "maxsun/msesportb860mwifi",
@@ -776,7 +805,7 @@
     "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
     "file": "901897ca281d3f92570d05cf5d1208473de26c3be53f42839f98c02c7364141f.png",
     "original": "901897ca281d3f92570d05cf5d1208473de26c3be53f42839f98c02c7364141f",
-    "rgba": "9e84d491f34988f76df9bc5b50343bb9a1310027453abefc0992ed730d40e565",
+    "rgba": "640a4e045e7335a114a7b038936a75e0c07859645523252f629911a5663f510c",
     "thumb": {
       "file": "7dc560d7c849f9142df4d64c.webp",
       "w": 301,
@@ -784,15 +813,16 @@
       "sha256": "7dc560d7c849f9142df4d64c8d9d1a0f42ae9a8e41de63bd48caa9f32c3b11ed"
     },
     "large": {
-      "file": "a9894e5d189d96b5abe4ce1d.webp",
+      "file": "e1367c76675dc4a9a39da036.webp",
       "w": 469,
       "h": 498,
-      "sha256": "a9894e5d189d96b5abe4ce1d5a7942d39b050b5acb146249a555e2607b17599e"
+      "sha256": "e1367c76675dc4a9a39da036ef0c288a64bdae130921ae2f2a122fbc00ac2c75"
     },
     "width": 800,
     "height": 600,
     "crop": "469x498+166+51",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "maxsun/msesportb860mwifi",
@@ -802,7 +832,7 @@
     "reason": "Claude 用浏览器打开本型号官方产品页取得并看图核对，型号与产品页一致。",
     "file": "6c45a7473f24422cf9c98a9a809ebf417771d1eedf2afcc3802e6f80fe732236.png",
     "original": "6c45a7473f24422cf9c98a9a809ebf417771d1eedf2afcc3802e6f80fe732236",
-    "rgba": "96ea6286799bc7d9929cb1d61ad5e58f41cc3ecc97dbf6d501a90c7c544de1fe",
+    "rgba": "309bca23427acd2691bdef5f09c92825b2161707ea088fd81c05b0e0a4814b64",
     "thumb": {
       "file": "cb14490efa96c5ffc3cd1caa.webp",
       "w": 360,
@@ -810,15 +840,16 @@
       "sha256": "cb14490efa96c5ffc3cd1caa08cc8e54b0be0dd62fcc73b98557d7f06a38de35"
     },
     "large": {
-      "file": "5ce7d42d4818e419e8c33942.webp",
+      "file": "cfc5d2d0efe7b96dca52fc10.webp",
       "w": 692,
       "h": 169,
-      "sha256": "5ce7d42d4818e419e8c33942afe938a313b9f3674ea2dc8388d5622d6ed2740f"
+      "sha256": "cfc5d2d0efe7b96dca52fc10846292bcb56d753fe789afb632df710712a24211"
     },
     "width": 800,
     "height": 600,
     "crop": "692x169+52+201",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "gigabyte/b860gamingxwifi6e",
@@ -829,7 +860,7 @@
     "file": "8237844c8f6063e2e3b439ea418e93eab8a5a3cb2e863365104e6e093ea17622.png",
     "original": "8237844c8f6063e2e3b439ea418e93eab8a5a3cb2e863365104e6e093ea17622",
     "caption": "样板丝印 REV:1.0；官网规格同时覆盖 Rev.1.0/1.1。",
-    "rgba": "f06878a97fd13085f03d643ffa97b3b2fe624cdd6ade146efd84961670d666fb",
+    "rgba": "373f7c4e9e72adc5dcc09e187875f87bae14d6eaad3c20d4d3803e9200574297",
     "thumb": {
       "file": "f9a5353b3d609184ea3f686f.webp",
       "w": 260,
@@ -837,15 +868,16 @@
       "sha256": "f9a5353b3d609184ea3f686fab2eb5b47f3ae501e2fa6f064c14b45a372e4d0b"
     },
     "large": {
-      "file": "9c720246b5be6557b240f9dd.webp",
+      "file": "d9594ffff4c2d80e8f795b3f.webp",
       "w": 1589,
       "h": 1959,
-      "sha256": "9c720246b5be6557b240f9ddd23c3a79185c52584b3a2e14edc847b6727ed06d"
+      "sha256": "d9594ffff4c2d80e8f795b3ff2a3bdbd93fea11fc1f74a45bc8b17b6c2435fe9"
     },
     "width": 1589,
     "height": 1959,
     "crop": "1589x1959+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "gigabyte/b860gamingxwifi6e",
@@ -856,7 +888,7 @@
     "file": "25c7109cbea75d3431ae55bd6d45ca614428c219732af4c99066a4ae7a647ba2.png",
     "original": "25c7109cbea75d3431ae55bd6d45ca614428c219732af4c99066a4ae7a647ba2",
     "caption": "与本型号官方相册 Rev.1.0 样板配套。",
-    "rgba": "9d21a05711bdd36aa2b2d2baef3e6950c006fa397e034fbaff0e8ebfaf0e2c88",
+    "rgba": "c6a835be2957acadaeef41db4efdac5701bade179b87f34e914de259915c65c2",
     "thumb": {
       "file": "797814d87a35bd5634cfdff2.webp",
       "w": 360,
@@ -864,15 +896,16 @@
       "sha256": "797814d87a35bd5634cfdff22773cc3120dd7f17d59410bbf071d33a28d2664b"
     },
     "large": {
-      "file": "704d677bad2d0e1e51e8b6ee.webp",
+      "file": "64242d9a68234b1fecd63ffa.webp",
       "w": 1955,
       "h": 598,
-      "sha256": "704d677bad2d0e1e51e8b6ee65ae193072f38cf19e90bd5ed404d08006d7ff8c"
+      "sha256": "64242d9a68234b1fecd63ffa4e1bf0c0716aeb812521f3fc5e272413b6a93c57"
     },
     "width": 1955,
     "height": 598,
     "crop": "1955x598+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "gigabyte/z890aerod",
@@ -883,7 +916,7 @@
     "file": "c80319e90d604b516d97bdea143d9ef06b0ad9a36bf5dce47f918d863c35d546.png",
     "original": "c80319e90d604b516d97bdea143d9ef06b0ad9a36bf5dce47f918d863c35d546",
     "caption": "样板丝印 REV:1.0。",
-    "rgba": "975ee1f8cfa0de0430e3c807916cd176b01193d6dad4685237487ddb4a256a74",
+    "rgba": "1a9d4a5959408a97c6956f3d8d047b1e9fa036459e9109d43e5b8fe0ecc5ad32",
     "thumb": {
       "file": "c591db325d40fab3b391078d.webp",
       "w": 302,
@@ -891,15 +924,16 @@
       "sha256": "c591db325d40fab3b391078d65ed0186883fbd3d5a65c2210b25609eb386b2e8"
     },
     "large": {
-      "file": "d7a394e99fddc80030797a68.webp",
+      "file": "f322c1bd48b4e305a4645291.webp",
       "w": 1753,
       "h": 1859,
-      "sha256": "d7a394e99fddc80030797a68a93d8e74e8319b2a8f5ca22ed4ba31a427504106"
+      "sha256": "f322c1bd48b4e305a46452912bbe661232499b71e0b928242ec674788a855593"
     },
     "width": 1753,
     "height": 1859,
     "crop": "1753x1859+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "gigabyte/z890aerod",
@@ -909,7 +943,7 @@
     "reason": "独立后置正视，8 Type-A、2 雷电 Type-C、DP IN、HDMI、双 10GbE、天线、2 音频孔。",
     "file": "7a7af47d13a28ff3e223955343f327e2c249ff1493234d5779d52f4166e07456.png",
     "original": "7a7af47d13a28ff3e223955343f327e2c249ff1493234d5779d52f4166e07456",
-    "rgba": "9d6635aca0dfc6a5df54e843300d6ed594b9015892214cc4e125d14ff1321232",
+    "rgba": "24cedd4d1c2988b5abbb3a5152ff8cfa7310bd4688f29faa1066704c9902c829",
     "thumb": {
       "file": "0e3ad7fee9fa0c738342b5aa.webp",
       "w": 360,
@@ -917,15 +951,16 @@
       "sha256": "0e3ad7fee9fa0c738342b5aaf277e185507fd12c220dbd91b4b3a2713fb3fcf7"
     },
     "large": {
-      "file": "be9b12817cee1565189d8ec0.webp",
+      "file": "a5083cd25c2f6c9e14e67b95.webp",
       "w": 1835,
       "h": 557,
-      "sha256": "be9b12817cee1565189d8ec0c0f5b07b2f0e4a78ba9b087034ade8d55c684374"
+      "sha256": "a5083cd25c2f6c9e14e67b9515b60da1db52ceac7d605aa3acf061fe0654fc2b"
     },
     "width": 1835,
     "height": 557,
     "crop": "1835x557+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "msi/prob860mvcwifi6eiii",
@@ -936,7 +971,7 @@
     "file": "8967c48dfef1a8c3a6f3eafe9c24abf3425d7015a3b11258cc69dcac2437c5ed.webp",
     "original": "8967c48dfef1a8c3a6f3eafe9c24abf3425d7015a3b11258cc69dcac2437c5ed",
     "caption": "PCB 工程丝印 MS-7E42 VER:4.0。",
-    "rgba": "1c143e5377629e00b8857434dfd12488031f063a817f3bf2f2828e12d842d867",
+    "rgba": "e46fa662e27d5018ca5d603c8567e10a3b2bbfd403335577bfe21061e68d28ff",
     "thumb": {
       "file": "1f34e0c8961c59c31f4ed259.webp",
       "w": 331,
@@ -944,15 +979,16 @@
       "sha256": "1f34e0c8961c59c31f4ed259121cf26bd39a858b271f29ff33282dc16f09317b"
     },
     "large": {
-      "file": "e6a5b44afb018f9722465bee.webp",
+      "file": "d9439a90fca96913ba17815d.webp",
       "w": 1330,
       "h": 1286,
-      "sha256": "e6a5b44afb018f9722465beef1c2931c4195449185c748bdf01ac34344b28621"
+      "sha256": "d9439a90fca96913ba17815de4eed6644accb6ca7d061dd7daebb2c85cf37087"
     },
     "width": 1800,
     "height": 1440,
     "crop": "1330x1286+231+77",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "msi/prob860mvcwifi6eiii",
@@ -962,7 +998,7 @@
     "reason": "独立后置正视，无标注引线；4 黑色、1 蓝色、2 红色 Type-A，1 Type-C，HDMI、LAN、2 天线、3 音频。",
     "file": "e1437b64851d653d2e7856a52839208dd4424e46347559328ead6c67889b0871.webp",
     "original": "e1437b64851d653d2e7856a52839208dd4424e46347559328ead6c67889b0871",
-    "rgba": "13c615dae87fe071275c42ddf836f3c7e94f3b5bdd61b9e2927466cf5cdb245a",
+    "rgba": "b2770062f47c9a7ffd6f0644ab16668ba96fab0e88f5f4e10bb3e2654aea2d8b",
     "thumb": {
       "file": "261e469ecf2eb7adef162ac3.webp",
       "w": 360,
@@ -970,15 +1006,16 @@
       "sha256": "261e469ecf2eb7adef162ac3a81bc21a46fd0affe17cd4da3a04b1e83ce20b9c"
     },
     "large": {
-      "file": "fd0ac522b7e44f838d8a743c.webp",
+      "file": "2772cf3b0bbc3d92477ce41f.webp",
       "w": 1724,
       "h": 398,
-      "sha256": "fd0ac522b7e44f838d8a743cc08fa431dc5629b62cb909716df852b47aeeba55"
+      "sha256": "2772cf3b0bbc3d92477ce41f254fd7745e961f33a4167d5595e012771c38b478"
     },
     "width": 1800,
     "height": 1440,
     "crop": "1724x398+38+490",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000046",
@@ -989,7 +1026,7 @@
     "file": "50f1c24310b601c846d5f4a9e5ee643a2d3297f29c40326a8b760682d49b646b.png",
     "original": "50f1c24310b601c846d5f4a9e5ee643a2d3297f29c40326a8b760682d49b646b",
     "caption": "由官方侧视图裁切。",
-    "rgba": "9e1c37b80795a0b3aa7994ceffbad5d28d264152892d18b484db981a73536500",
+    "rgba": "feae61005311091ff86b84d6b6b16deb6e25b2b15b2c949152b6c8db792326a6",
     "thumb": {
       "file": "9fb87806898e0949bb84387c.webp",
       "w": 360,
@@ -997,15 +1034,16 @@
       "sha256": "9fb87806898e0949bb84387c52491c35ecd410b56b785ca57e9d8b2c14a9a058"
     },
     "large": {
-      "file": "22baf5db7fb203a25fa10d6b.webp",
+      "file": "1f0ece07d6d5d356e4ae7bf2.webp",
       "w": 770,
       "h": 553,
-      "sha256": "22baf5db7fb203a25fa10d6b034f0f2ae4e67242c4733e75784d79161b5f0c0c"
+      "sha256": "1f0ece07d6d5d356e4ae7bf2237a10328bb975f3b7d1ad0250897d4b637d4972"
     },
     "width": 780,
     "height": 560,
     "crop": "770x553+10+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000050",
@@ -1016,7 +1054,7 @@
     "file": "991c061c74be4068beda4fdef68d694ced99e94e26bab00c015c7130d7e70bc1.png",
     "original": "991c061c74be4068beda4fdef68d694ced99e94e26bab00c015c7130d7e70bc1",
     "caption": "由官方侧视图裁切。",
-    "rgba": "ae6d1f562a749689a396e1d62f6835e9b36d11bdb6b0c621f452eff6750b992f",
+    "rgba": "83bff51ade999df36eba76eca7b54804dd7be878770033747006cbb58d789b04",
     "thumb": {
       "file": "8d08497eac2dc7d9c08205e5.webp",
       "w": 360,
@@ -1024,15 +1062,16 @@
       "sha256": "8d08497eac2dc7d9c08205e59a510a7efdf795d66005a8a6ad1874e9491f8e65"
     },
     "large": {
-      "file": "c5b94fe777268b5fa988f6c7.webp",
+      "file": "4073eead97781141489575e7.webp",
       "w": 1084,
       "h": 394,
-      "sha256": "c5b94fe777268b5fa988f6c7cb06d654903f77529f313d6b5ad77f48627d5cf6"
+      "sha256": "4073eead97781141489575e7b4700842e2ce2f5837c5c65b2d6818b38bf467d2"
     },
     "width": 1085,
     "height": 410,
     "crop": "1084x394+1+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000063",
@@ -1043,7 +1082,7 @@
     "file": "3ce42afab530b9a23aadb891c12cfea5051ec2fa6cc17cbfe92e17240e3ca121.png",
     "original": "3ce42afab530b9a23aadb891c12cfea5051ec2fa6cc17cbfe92e17240e3ca121",
     "caption": "由官方侧视图裁切。",
-    "rgba": "44618bf05ad8f6672d634cbffeccb0b43bc8e7d281c5f72029a33c57b23ab8a8",
+    "rgba": "a790a92b9535b86715e1c1130001004387f3aadbf9218a4d79b5043fb8f47e2c",
     "thumb": {
       "file": "c58e43d475da6d066eb4b370.webp",
       "w": 360,
@@ -1051,15 +1090,16 @@
       "sha256": "c58e43d475da6d066eb4b370ec2c4da999a0bce432cb60793f5862930b400c9f"
     },
     "large": {
-      "file": "fbfb9e42224a257217dd3455.webp",
+      "file": "b1707737df2eb2c8fed76ff4.webp",
       "w": 1248,
       "h": 677,
-      "sha256": "fbfb9e42224a257217dd34553c2ea922ef63897e070a71ef012eb678d36d65d3"
+      "sha256": "b1707737df2eb2c8fed76ff4dd7dc54de9d738333e3dcdad4420b4c61b45b8eb"
     },
     "width": 1260,
     "height": 690,
     "crop": "1248x677+12+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000096",
@@ -1070,7 +1110,7 @@
     "file": "fddc3e2330d5e66007ef750627b9c67bbad8c1cb97ce7291be4f0372d03e7165.png",
     "original": "fddc3e2330d5e66007ef750627b9c67bbad8c1cb97ce7291be4f0372d03e7165",
     "caption": "官方数据表标注图。",
-    "rgba": "3868120b92567313902f39daa78e8bf62b63969cb786b86481552272e99b2ada",
+    "rgba": "859874405cd683fc499356038067cc2e672fca8463410f3b12859f28e2d82aed",
     "thumb": {
       "file": "96513483ee6d5b3d2d16baa8.webp",
       "w": 360,
@@ -1078,15 +1118,16 @@
       "sha256": "96513483ee6d5b3d2d16baa87e846385cd29724677b412a97be8efe1813c55c5"
     },
     "large": {
-      "file": "89c7fa25ce3147737b5cdf99.webp",
+      "file": "eea7b1f7c890708c72d26c41.webp",
       "w": 500,
       "h": 233,
-      "sha256": "89c7fa25ce3147737b5cdf9937803aac48fa357c7e1cf069999b96fdfa4319af"
+      "sha256": "eea7b1f7c890708c72d26c41b1f8f85fe807ef1f4c6c06c3b9bd0aaf219ac56b"
     },
     "width": 500,
     "height": 290,
     "crop": "500x233+0+27",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000307",
@@ -1097,7 +1138,7 @@
     "file": "80ebfbb33bd841f55e3902c5d81275058122d5415c2fa0a5b296420e25617e9d.png",
     "original": "80ebfbb33bd841f55e3902c5d81275058122d5415c2fa0a5b296420e25617e9d",
     "caption": "官方原图较小。",
-    "rgba": "0bbc30119d603534505f5cb1c4461b85ea9a7dbb816de1fa51d5fe9f0a1ad156",
+    "rgba": "954e0976efd8145219ab8738eeb5a2c129306aed0b13e4f763a043b4d0a49c73",
     "thumb": {
       "file": "8a38fb2503030502ddc4f9ce.webp",
       "w": 360,
@@ -1105,15 +1146,16 @@
       "sha256": "8a38fb2503030502ddc4f9ce24a33877ede62ddd1176bad443373c81b7a6ed37"
     },
     "large": {
-      "file": "6e0b5ed2cfc482f21c2dc508.webp",
+      "file": "1803549ec67ee910f918c88b.webp",
       "w": 869,
       "h": 269,
-      "sha256": "6e0b5ed2cfc482f21c2dc5087925072a59ee6f0df0ece2da88e01168551feca5"
+      "sha256": "1803549ec67ee910f918c88b5f7d6c913b41c65d4150e803d9cd863af3637da6"
     },
     "width": 873,
     "height": 273,
     "crop": "869x269+4+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000319",
@@ -1124,7 +1166,7 @@
     "file": "10a22de7943deae33088209585a2db0af89e6b24580c05e6d1e0961a92539a5b.png",
     "original": "10a22de7943deae33088209585a2db0af89e6b24580c05e6d1e0961a92539a5b",
     "caption": "官方原图较小。",
-    "rgba": "da60de4ef233f9e831a74d6645abc486770d4184ed4652fcb35f8f6cc4c98ec0",
+    "rgba": "88b86b3f1430616fef61237ce4793940f445b106f08a6d62a856fae043ec7a30",
     "thumb": {
       "file": "9daaa10e23523bc10b1713b8.webp",
       "w": 360,
@@ -1132,15 +1174,16 @@
       "sha256": "9daaa10e23523bc10b1713b80cd4e64c549483c551abac9bffebe541ed200136"
     },
     "large": {
-      "file": "0aad9e25d40f96bd68b9742a.webp",
+      "file": "9a402e1180768051d0c93594.webp",
       "w": 1184,
       "h": 364,
-      "sha256": "0aad9e25d40f96bd68b9742a10ffcccea625024412060046f5b4a82824b8625b"
+      "sha256": "9a402e1180768051d0c93594435cad308e520e1b6842f6d86abb070989be85af"
     },
     "width": 1184,
     "height": 376,
     "crop": "1184x364+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "lga1851-000322",
@@ -1150,7 +1193,7 @@
     "reason": "2蓝4黑USB-A、DP、HDMI、1 RJ45、3音频孔、清CMOS按键；本型号官方规格书第2页独立原嵌图。",
     "file": "65b180ba8a1cd809707e02fcd5aefb53ea0a171441a0cf72e01c870eb02abea4.png",
     "original": "65b180ba8a1cd809707e02fcd5aefb53ea0a171441a0cf72e01c870eb02abea4",
-    "rgba": "78c1d07f82f3d5b7a18250a6df08b07602ec41c67abaffedba53662994cb9bbb",
+    "rgba": "90a1bdad4913acc153647ab4d07c8a01bb2123965a1a60e57de8dc9c1ca6e9de",
     "thumb": {
       "file": "88fd93a6c6f9e9d776aed2de.webp",
       "w": 360,
@@ -1158,15 +1201,16 @@
       "sha256": "88fd93a6c6f9e9d776aed2de2697fdee6af195b97e6097c6fb5b6462f27732f9"
     },
     "large": {
-      "file": "b6f326dd0e6448ee71890b69.webp",
+      "file": "7cb61985e00044cac8940947.webp",
       "w": 2048,
       "h": 494,
-      "sha256": "b6f326dd0e6448ee71890b69a13cb5697b3250b10eba12553360d56a4ab1318b"
+      "sha256": "7cb61985e00044cac8940947372c0359de4e58ca292ccf18a989c2eec9d8cfa0"
     },
     "width": 2957,
     "height": 713,
     "crop": "2957x713+0+0",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/c9z890mw",
@@ -1177,7 +1221,7 @@
     "file": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6.png",
     "original": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6",
     "caption": "官方手册标注图。厂商为多个型号使用相同的图片，请核对实物版本。",
-    "rgba": "68d9771d186a46e4b7eec7686cf04d4004b72996cb90fe0a9b4816b8ea13e9d8",
+    "rgba": "4961575c22b28ab5e60d446f3c2a94110fcc844e8afdaa7376e1c9befc4b8294",
     "thumb": {
       "file": "98ce39137527892723349291.webp",
       "w": 360,
@@ -1185,15 +1229,16 @@
       "sha256": "98ce39137527892723349291a6925b7f53c184b0f296cfcb9df14f37798b808e"
     },
     "large": {
-      "file": "229053740351cbdf52514d1b.webp",
+      "file": "bf5ce1dac42a2a51f7cdf845.webp",
       "w": 2048,
       "h": 849,
-      "sha256": "229053740351cbdf52514d1be1eb546a8e6fbcc52a6593925c77e42ef7a0863c"
+      "sha256": "bf5ce1dac42a2a51f7cdf8453482d31b3625a1b968142d9059c2a73223253e08"
     },
     "width": 3612,
     "height": 1540,
     "crop": "3612x1498+0+42",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   },
   {
     "target": "supermicro/c9b860mw",
@@ -1204,7 +1249,7 @@
     "file": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6.png",
     "original": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6",
     "caption": "官方手册标注图。厂商为多个型号使用相同的图片，请核对实物版本。",
-    "rgba": "68d9771d186a46e4b7eec7686cf04d4004b72996cb90fe0a9b4816b8ea13e9d8",
+    "rgba": "4961575c22b28ab5e60d446f3c2a94110fcc844e8afdaa7376e1c9befc4b8294",
     "thumb": {
       "file": "98ce39137527892723349291.webp",
       "w": 360,
@@ -1212,14 +1257,15 @@
       "sha256": "98ce39137527892723349291a6925b7f53c184b0f296cfcb9df14f37798b808e"
     },
     "large": {
-      "file": "229053740351cbdf52514d1b.webp",
+      "file": "bf5ce1dac42a2a51f7cdf845.webp",
       "w": 2048,
       "h": 849,
-      "sha256": "229053740351cbdf52514d1be1eb546a8e6fbcc52a6593925c77e42ef7a0863c"
+      "sha256": "bf5ce1dac42a2a51f7cdf8453482d31b3625a1b968142d9059c2a73223253e08"
     },
     "width": 3612,
     "height": 1540,
     "crop": "3612x1498+0+42",
-    "rotate": 0
+    "rotate": 0,
+    "lossy": true
   }
 ]

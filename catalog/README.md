@@ -134,7 +134,7 @@ sha256sum catalog/platforms/lga1700/source.json
 npm --prefix catalog run media -- --platform lga1700 --xlsx "$XLSX"
 ```
 
-使用 ImageMagick 7.1.2-36，从工作簿直接读取媒体。大图按原始宽高编码无损 WebP（method 6、exact、quality 100），去掉元数据，比较源图与成品的尺寸及完整 RGBA8 像素流 SHA-256，保留透明区的 RGB。预览图单独缩至 360 × 320 以内，质量 78。默认复核缓存和输入像素，命令末尾加 `--fresh` 可重新转码。所有编码和核验在本地完成。LGA1151（100 / 200 系）和 AM4 的大图，以及 LGA1200、LGA1151（300 系）后来补的大图改用质量 95 的有损 WebP，图集清单以 `lossy` 标明。
+使用 ImageMagick 7.1.2-36，从工作簿直接读取媒体。大图按原始宽高编码无损 WebP（method 6、exact、quality 100），去掉元数据，比较源图与成品的尺寸及完整 RGBA8 像素流 SHA-256，保留透明区的 RGB。预览图单独缩至 360 × 320 以内，质量 78。默认复核缓存和输入像素，命令末尾加 `--fresh` 可重新转码。所有编码和核验在本地完成。9 个主流平台的线上大图改用质量 95 的有损 WebP，图集清单以 `lossy` 标明，省不到一成的保留无损。旧图用 [compact_media.py](tools/compact_media.py) 转换。压缩版上线后，用 [retire-media.mjs](tools/retire-media.mjs) 删除图床上被替换的旧图，仍在使用或本机没有完好无损备份的不会删除。本机原图和无损图长期保留，用 [original_index.py](tools/original_index.py) 生成索引，存于仓库外的 `主板原图索引`。
 
 `media-audit.json` 记录原始放置与异常。`media-candidate.json` 的 id 只说明锚点所在行。**禁止按锚点行或文件序号直接挂图。** 按实物丝印、内存版本、板型与后置接口逐项判定，将核实记录填入 [media.json](platforms/lga1700/media.json)。target 指向实际主板 ID，reason 写明证据，复制两个已核准变体到同级 images 目录。仅这些变体可进入发布目录。内容相同的变体共用文件名。
 

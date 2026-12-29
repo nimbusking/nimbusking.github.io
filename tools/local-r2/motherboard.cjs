@@ -2,8 +2,8 @@
 
 // Only imported by the explicit catalog command. The Hexo scanner never
 // constructs these targets or imports the catalog's image decoder.
-const { check, pool, base, motherboardSigner } = require('./transfer.cjs')
-const { ensureStored, verify } = require('./storage.cjs')
+const { check, pool, base, motherboardSigner, retireSigner } = require('./transfer.cjs')
+const { discover, ensureStored, verify } = require('./storage.cjs')
 const mib = 1024 * 1024
 
 function batches(config, objects) {
@@ -62,4 +62,24 @@ async function transferBoards(root, config, objects, readSource, readOnly, recor
   }
 }
 
-module.exports = { batches, transferBoards }
+// Delete replaced images one by one. An object that is already missing counts
+// as done. Each deletion is confirmed by a fresh lookup before it is recorded.
+async function retireBoards(root, config, objects, record, options = {}) {
+  check(config.enable === true, '本机图集通道未开启')
+  check(options.request || !(process.env.CI || process.env.GITHUB_ACTIONS), 'CI 禁止主板图床操作')
+  for (let i = 0; i < objects.length; i += 100) {
+    const plans = objects.slice(i, i + 100).map(o => Object.freeze({ key:'mb/full/' + o.sha256 + '.webp',
+      hash:o.sha256, size:o.bytes, mime:'image/webp' }))
+    await pool(config, plans, options, async (o, call, pause, sign) => {
+      const send = (method,allowed) => call(method, () => sign(o,method), allowed)
+      const present = (await discover(send)).present
+      if (present) {
+        await send('DELETE', [200,204])
+        check(!(await discover(send)).present, '删除后对象仍存在')
+      }
+      record(o.hash, present, new Date().toISOString())
+    }, () => retireSigner(root,config,options.env || process.env,plans))
+  }
+}
+
+module.exports = { retireBoards, batches, transferBoards }

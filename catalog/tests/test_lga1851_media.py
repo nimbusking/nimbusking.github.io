@@ -33,7 +33,7 @@ class ManufacturerGallery(unittest.TestCase):
             convert.assert_not_called()
 
     def test_rotation_and_cache(self):
-        def encode(images, raw):
+        def encode(images, raw, lossy=False):
             self.assertEqual(raw, b'framed')
             result = dict(original=photos.sha(raw), rgba='0' * 64)
             for k, w, h in [('thumb', 360, 90), ('large', 1200, 300)]:
