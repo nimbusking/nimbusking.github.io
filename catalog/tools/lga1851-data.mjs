@@ -6,7 +6,7 @@ const galleries = {
   asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
     'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com', 'dlcdnets.asus.com'],
   msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'us.msi.com', 'vn.msi.com', 'it.msi.com', 'es.msi.com', 'storage-asset.msi.com',
-    'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'mx.msi.com', 'download.msi.com', 'download-2.msi.com'],
+    'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'jp.msi.com', 'mx.msi.com', 'download.msi.com', 'download-2.msi.com'],
   gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com',
     'download.gigabyte.com', 'download1.gigabyte.com'],
   asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
@@ -68,9 +68,19 @@ const reprints = {
   'PC Informática': ['www.pcinformatica.info'],
   'Techinn': ['www.tradeinn.com'],
   'アユート': ['www.aiuto-jp.co.jp'],
+  'PCinfo': ['www.pcinfo.es'],
+  'Neobyte': ['www.neobyte.es'],
+  'Geizhals': ['geizhals.de', 'gzhls.at'],
+  'MDComputers': ['mdcomputers.in'],
+  'Đại Phú Gia Store': ['daiphugia.vn', 'static.daiphugia.vn'],
+  'CHQstore': ['chqstore.com', 'cdn11.bigcommerce.com'],
+  'Pana Compu': ['www.panacompu.com', 'cdn.panacompu.com'],
+  "Tom's Hardware": ['www.tomshardware.com', 'cdn.mos.cms.futurecdn.net'],
+  'HS-Design': ['hs-design.ru'],
+  'City Center': ['citycenter.jo', 'image.citycenter.jo'],
   '中关村在线': ['detail.zol.com.cn', ...[...'abcdef'].map(h => `2${h}.zol-img.com.cn`)],
 }
-// LGA1150、LGA1151、LGA1155 的官网图大多已撤下，可收这些网站的图，图注须写明站名和有无水印。
+// LGA1150、LGA1151、LGA1155、LGA1200 和 AM4 的部分官网图已撤下，可收这些网站的图，图注须写明站名和有无水印。
 const reposts = {
   '中关村在线': reprints['中关村在线'],
   'Hardstore': reprints['Hardstore'],
@@ -81,6 +91,7 @@ const reposts = {
   'Hardware Info': ['hardware.info'],
   '3Logic': ['3logic.ru'],
   'Overclockers Club': ['www.overclockersclub.com'],
+  'VideoCardz': ['videocardz.com', 'cdn.videocardz.com'],
   'VR-Zone': ['www.hardwareluxx.de', 'www.overclockers.ua'],
 }
 // 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
@@ -124,8 +135,8 @@ export function check1851Images(media, boards, version, safe) {
     const brand = boards.get(p.target).normalized.brand
     assert(galleries[brand], p.target)
     const old = /^lga115[05]-/.test(p.target)
-    // LGA1151 的 100、200 系也可收带站点水印的商品图，但不收存档图。
-    const relaxed = old || /^lga1151-\d{6}$/.test(p.target)
+    // LGA1151、LGA1200 和 AM4 也可收带站点水印的商品图，但不收存档图。
+    const relaxed = old || /^(?:lga1151(?:-300)?|lga1200|am4)-\d{6}$/.test(p.target)
     const allowed = hosts(brand, p.caption, relaxed)
     const page = original(p.ref)
     if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)

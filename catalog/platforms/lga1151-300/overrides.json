@@ -4231,6 +4231,17 @@
       "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/24/id/163",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1151-300-000552",
+      "key": "audio_jacks",
+      "type": "fill",
+      "before": null,
+      "after": "3x",
+      "reason": "官方规格书的后置接口照片有 3 个音频孔。",
+      "evidence": "https://storage-asset.msi.com/datasheet/original/mb/global/H310M-VDHP-PLUS.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
     }
   ]
 }

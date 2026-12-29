@@ -10206,6 +10206,39 @@
       "evidence": "https://www.jginyue.com.cn/index/Article/show/cat_id/43/id/310",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "am4-000126",
+      "key": "audio_jacks",
+      "type": "fill",
+      "before": null,
+      "after": "3x",
+      "reason": "官网后置接口图可见 3 个音频孔。",
+      "evidence": "https://www.asus.com/br/Motherboards-Components/Motherboards/PRIME/PRIME-A320M-K-BR/",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "am4-000158",
+      "key": "audio_jacks",
+      "type": "fill",
+      "before": null,
+      "after": "3x",
+      "reason": "手册第 13 页后置接口图有 3 个音频孔。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/PRIME_B450M-GAMING_BR/BP14923_PRIME_B450M-GAMING_BR_UM_WEB.PDF",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "am4-000182",
+      "key": "displayport",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "手册规格和官网后置接口图均有两个 DisplayPort。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_B550M-C/E17301_Pro_B550M-C_UM_web.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
     }
   ]
 }

@@ -50,6 +50,6 @@ python3 tools/verify-legacy.py am4
 
 ## 图片
 
-[查看图集](https://nimbusk.cc/motherboard/am4/?v=1&gallery=1)。462 款有图，其中 462 款主板图和后置接口图齐全。924 处引用对应 897 张大图，其中 769 张用 [compact_media.py](tools/compact_media.py) 改为质量 95 的有损 WebP（清单里标 `lossy`），其余保留无损。无损原图留在仓库外的备份目录。
+[查看图集](https://nimbusk.cc/motherboard/am4/?v=1&gallery=1)。607 款有图，主板图和后置接口图均齐全。1214 处引用对应 1171 张大图，其中 997 张为质量 95 的有损 WebP（清单里标 `lossy`，旧图用 [compact_media.py](tools/compact_media.py) 转换），其余保留无损。无损原图留在仓库外的备份目录。
 
 收录范围、来源要求和生成方法与 [LGA1151 300 系](LGA1151_300_DATA.md#图片)相同，清单在[图集清单](platforms/am4/media.json)。

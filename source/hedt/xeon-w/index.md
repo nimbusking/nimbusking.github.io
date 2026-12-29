@@ -14,5 +14,5 @@ description: 筛选 Intel 至强 W 主板，查看内存通道、PCIe 拆分、�
   Intel 至强 W 主板参数查询 · 参数取自各厂商官网与手册；图片取自官网、手册，部分为第三方网站转载的厂商宣传图，已在图注注明，整理于 2026-12-28。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/hedt/static/assets/main-B0KNP4nG.js"></script>
+<script type="module" src="/hedt/static/assets/main-CkLlm_4N.js"></script>
 {% endraw %}

@@ -95,6 +95,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('review',type=Path,nargs='+',help='本机逐图核对清单')
     ap.add_argument('--workers',type=int,default=5,choices=range(1,13))
+    ap.add_argument('--add',action='store_true',help='清单只含新图，已收录的图片原样沿用')
     ap.add_argument('--install',action='store_true',help='写入最终清单、缩略图和原件备份')
     ap.add_argument('--backup',type=Path)
     args = ap.parse_args()
@@ -108,10 +109,13 @@ def main():
     IMAGES.mkdir(parents=True,exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(args.workers) as pool:
         items = list(pool.map(prepare,entries))
+    kept = json.loads((DATA/'media.json').read_bytes())['items'] if args.add else []
+    if {(p['target'],p['role']) for p in kept} & {(e['id'],e['role']) for e in entries}:
+        raise ValueError('新图与已收录的图片重复')
     print(len(items),'条引用',len(set(p['large']['file'] for p in items)),'张图')
     if not args.install:
         return
-    shared = Counter(p['large']['sha256'] for p in items)
+    shared = Counter(p['large']['sha256'] for p in kept+items)
     for p in items:
         if shared[p['large']['sha256']] > 1:
             p.setdefault('caption', '厂商为多个型号使用相同的图片，请核对实物版本。')
@@ -135,6 +139,7 @@ def main():
             store(backup/'images'/file,buf)
             if key == 'thumb':
                 store(DATA/'images'/file,buf)
+    items = sorted(kept+items,key=lambda p:(p['target'],p['role']))
     omitted = []
     covered = {(p['target'],p['role']) for p in items}
     for target in sorted(ids):

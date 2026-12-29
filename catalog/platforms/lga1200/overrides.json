@@ -5630,6 +5630,105 @@
       "evidence": "https://jginyue.com.cn/index/Article/show/cat_id/23/id/32",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1200-000032",
+      "key": "rear_usb_total",
+      "type": "fill",
+      "before": "4× USB 2.0 + 2× USB 3.2 Gen1（形态未注明）",
+      "after": "6A0C",
+      "reason": "官网规格未写接口形态。官网后置接口图中 6 个 USB 均为 Type-A。",
+      "evidence": "https://www.asrock.com/mb/Intel/H410M-HVSM.2/index.asp",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000070",
+      "key": "rear_usb_total",
+      "type": "fill",
+      "before": "2× USB 2.0 + 2× USB 3.2 Gen1 + 1× USB 3.2 Gen2 Type-A + 1× USB 3.2 Gen2 Type-C（部分形态未注明）",
+      "after": "5A1C",
+      "reason": "官网规格未写全接口形态。官网后置接口图可见 5 个 Type-A 和 1 个 Type-C。",
+      "evidence": "https://pg.asrock.com/MB/Intel/Z490%20Phantom%20Gaming%204SR/index.asp",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000070",
+      "key": "pcie_layout",
+      "type": "error",
+      "before": "PCIE1 PCIe 3.0 x16\nPCIE2 PCIe 3.0 x1\nPCIE3 PCIe 3.0 x16（x4）\nPCIE4 PCIe 3.0 x1\nPCIE5 PCIe 3.0 x1",
+      "after": "PCIE1 PCIe 3.0 x1\nPCIE2 PCIe 3.0 x16\nPCIE3 PCIe 3.0 x1\nPCIE4 PCIe 3.0 x16（x4）\nPCIE5 PCIe 3.0 x1",
+      "reason": "官网规格把两条长槽写为 PCIE1、PCIE3。官网整板图（REV. 1.02）的丝印显示长槽是 PCIE2 和 PCIE4，其余为短槽。",
+      "evidence": "https://pg.asrock.com/MB/Intel/Z490%20Phantom%20Gaming%204SR/index.asp",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000094",
+      "key": "rear_usb_total",
+      "type": "fill",
+      "before": null,
+      "after": "6A0C",
+      "reason": "手册第 4 页后置接口图有 6 个 Type-A。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/B460M-N/C16320_B460M-N_UM_12P_WEB.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000094",
+      "key": "rear_usb_a_5g",
+      "type": "fill",
+      "before": null,
+      "after": 4,
+      "reason": "手册第 4 页写明 4 个 USB 3.2 Gen 1。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/B460M-N/C16320_B460M-N_UM_12P_WEB.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000094",
+      "key": "rear_usb_a_480m",
+      "type": "fill",
+      "before": null,
+      "after": 2,
+      "reason": "手册第 4 页写明 2 个 USB 2.0。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/B460M-N/C16320_B460M-N_UM_12P_WEB.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000151",
+      "key": "vga",
+      "type": "error",
+      "before": "0",
+      "after": "1× VGA",
+      "reason": "手册规格列有 D-Sub，官网后置接口图中 HDMI 上方为 VGA。",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1200/Pro_B460M-C/E16366_Pro_B460M-C_UM_WEB.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000331",
+      "key": "pcie_layout",
+      "type": "error",
+      "before": "PCIEX1_1 PCIe 3.0 x1\nPCIEX16 PCIe 3.0 x16\nPCIEX1_2 PCIe 3.0 x1\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_3 PCIe 3.0 x1",
+      "after": "PCIEX1_1 PCIe 3.0 x1\nPCIEX16 PCIe 3.0 x16\nPCIEX1_2 PCIe 3.0 x1\nPCIEX4 PCIe 3.0 x16（x4）\nPCIEX1_3 PCIe 3.0 x16（x1）",
+      "reason": "手册第 4 页布局图和整板图中，最下方的 PCIEX1_3 为全长槽，电气带宽 x1。",
+      "evidence": "https://download.gigabyte.com/FileList/Manual/mb_manual_b460-aorus-pro-ac_1001_201231_e.pdf",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1200-000596",
+      "key": "audio_jacks",
+      "type": "fill",
+      "before": null,
+      "after": "3x",
+      "reason": "官网整板图为单列三孔音频座，后置接口图可见 3 个音频孔。",
+      "evidence": "https://www.msi.com/Motherboard/Z590M-PRO/Specification",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-28"
     }
   ]
 }
