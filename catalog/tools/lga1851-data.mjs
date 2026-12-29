@@ -10,7 +10,8 @@ const galleries = {
   gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com',
     'download.gigabyte.com', 'download1.gigabyte.com'],
   asrock: ['www.asrock.com', 'pg.asrock.com', 'www.asrockchina.com.cn'],
-  colorful: ['www.colorful.cn', 'www.colorfulgroup.com', 'test.colorful.cn'],
+  // 承启官网保留了七彩虹老型号的同名产品页。
+  colorful: ['www.colorful.cn', 'www.colorfulgroup.com', 'test.colorful.cn', 'www.chaintech.com.tw'],
   maxsun: ['www.maxsun.com', 'www.maxsun.com.cn', 'cdn.shopify.com', 'download.maxsun.com.cn'],
   biostar: ['www.biostar-europe.com', 'www.biostar.com.tw'],
   nzxt: ['nzxt.com', 'support.nzxt.com', 'cdn-g.nzxt.com'],
@@ -55,6 +56,8 @@ const reprints = {
   'OICP': ['www.oicp.fr'],
   'Scan': ['www.scan.co.uk'],
   'Hardwareluxx': ['www.hardwareluxx.ru'],
+  'LDLC': ['www.ldlc.com', 'media.ldlc.com'],
+  'Song Phương': ['songphuong.vn'],
 }
 // LGA1150、LGA1155 的官网图大多已撤下，可收这些网站的图，图注须写明站名和有无水印。
 const zol = ['detail.zol.com.cn', ...[...'abcdef'].map(h => `2${h}.zol-img.com.cn`)]

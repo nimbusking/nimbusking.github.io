@@ -238,6 +238,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1151-300-000085",
+      "role": "rear_io",
+      "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b360-h-gaming-optane-model/",
+      "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1151/ROG_STRIX-B360-H-GAMING/E13782_ROG_STRIX_B360-H_GAMING_UM_WEB.pdf?model=ROG+STRIX+B360-H+GAMING%2FOPTANE#page=41",
+      "reason": "6 个 USB-A、DVI-D、HDMI、单网口、五音频孔与光纤，与规格一致。",
+      "file": "2e81d598e929ee9406c581a72be538a030b82e23797f52567e617d0a434ec4b4.png",
+      "original": "2e81d598e929ee9406c581a72be538a030b82e23797f52567e617d0a434ec4b4",
+      "caption": "官方手册线图，与 B360-H GAMING 共用手册。",
+      "rgba": "bc1d86fa0c4294b0512580e96dcc8f6d016bb4de2f10be7e4646506d03cb3a69",
+      "thumb": {
+        "file": "3832c2b8c4e924fde8d402e2.webp",
+        "w": 360,
+        "h": 157,
+        "sha256": "3832c2b8c4e924fde8d402e2af5cb59245a68b173a6108557192bdbc103ae51a"
+      },
+      "large": {
+        "file": "518eccbccd9dc9a6f6fc48c4.webp",
+        "w": 1127,
+        "h": 490,
+        "sha256": "518eccbccd9dc9a6f6fc48c4158ccfbe704746496ffb982c2d904b0176a6d7e0"
+      },
+      "width": 1152,
+      "height": 510,
+      "crop": "1127x490+15+13",
+      "rotate": 0
+    },
+    {
       "target": "lga1151-300-000086",
       "role": "board",
       "ref": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b360-i-gaming-model/",
@@ -17214,11 +17241,6 @@
     },
     {
       "target": "lga1151-300-000081",
-      "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1151-300-000085",
       "role": "rear_io",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },

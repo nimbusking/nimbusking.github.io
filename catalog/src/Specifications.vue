@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
+import noImage from './no-image.json'
 import { doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
@@ -31,6 +32,9 @@ const gallery = computed(() => roles.map(({ key, label, note }) => ({
     notes: board.notes[note] || [],
   })),
 })).filter(group => group.entries.some(entry => entry.image || entry.notes.length)))
+// 逐款检索过仍没有图的型号，在表头写明缺哪张。
+const searched = new Set(Object.entries(noImage.ids).flatMap(([slug, list]) => list.map(n => slug + '-' + String(n).padStart(6, '0'))))
+const missing = (b: Board) => searched.has(b.id) ? roles.filter(r => !b.media?.[r.key]).map(r => r.label).join('、') : ''
 const failed = ref(new Set<string>())
 const dialog = ref<HTMLDialogElement>()
 const stage = ref<HTMLDivElement>()
@@ -214,6 +218,7 @@ function shortcuts(e: KeyboardEvent) {
             </div>
             <div v-if="b.archived" class="mb-alert">部分资料取自网页存档里的官网旧页面，可能不准，请以实物为准。</div>
             <div v-if="b.limited" class="mb-alert">仅查到官网旧产品页，未找到可确认的实物图片，市面上可能很少见。</div>
+            <div v-if="missing(b)" class="mb-alert">图片检索不到：{{ missing(b) }}</div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
         </tr>
@@ -252,7 +257,7 @@ function shortcuts(e: KeyboardEvent) {
               </button>
               <div v-if="image.caption" class="mb-muted">{{ image.caption }}</div>
             </template>
-            <span v-else class="mb-muted">暂未收录图片</span>
+            <span v-else class="mb-muted">{{ missing(board) ? '图片检索不到' : '暂未收录图片' }}</span>
             <div v-for="n in notes" :key="n.cell">{{ n.cell }} 原表批注 · {{ n.text }}</div>
           </td>
         </tr>

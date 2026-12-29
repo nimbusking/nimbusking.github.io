@@ -5921,6 +5921,33 @@
     },
     {
       "target": "lga1200-000255",
+      "role": "board",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=2775",
+      "evidence": "https://www.chaintech.com.tw/uploads/AttachFile/202209071616150036.jpg",
+      "reason": "同页背面图铭牌为 B560M-HD DELUXE V21，正面 2 条内存槽、1 条 x16、2 条 x1，与规格一致。",
+      "file": "1bcab3cc9f0e93f9488590c77c109e376d927c665715571f5f4fb601678e1fd2.jpeg",
+      "original": "1bcab3cc9f0e93f9488590c77c109e376d927c665715571f5f4fb601678e1fd2",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "508f76c90039deba8c9e28eff8b61a4b030d848482240e8dae26b82425bff3cc",
+      "thumb": {
+        "file": "ba1f763c9b7aa0b96739f9f8.webp",
+        "w": 285,
+        "h": 320,
+        "sha256": "ba1f763c9b7aa0b96739f9f86e52ccabf4c0ef471d1d8b3e43d15abf96b0c7a4"
+      },
+      "large": {
+        "file": "29ccbdb7b342925b6b2689e8.webp",
+        "w": 713,
+        "h": 800,
+        "sha256": "29ccbdb7b342925b6b2689e8b1e8c02613b70f8222871fdc0cf40cb4500b83cf"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "713x800+27+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1200-000255",
       "role": "rear_io",
       "ref": "https://www.colorful.cn/home/product?id=902&mid=84",
       "evidence": "https://www.colorful.cn/uploads/AttachFile/202204081654472239.JPG",
@@ -20112,11 +20139,6 @@
     },
     {
       "target": "lga1200-000250",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "lga1200-000255",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },

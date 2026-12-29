@@ -37567,5 +37567,59 @@
     "height": 430,
     "crop": "1650x430+0+0",
     "rotate": 0
+  },
+  {
+    "target": "maxsun/msb760mgamingwifid5w",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com.cn/2023/0529/5989.html",
+    "evidence": "https://download.maxsun.com.cn:8443/mb/BIOS/MS-B760MGamingWifiD5/MS-B760MGAMINGWIFID5W.pdf",
+    "reason": "手册封面为本型号，6 个 USB-A、VGA、HDMI、单网口、双天线、三音频孔。",
+    "file": "cb68027b0ea6c5156441b0f32619adba6739779944045745c54c8d5c47df6dce.png",
+    "original": "cb68027b0ea6c5156441b0f32619adba6739779944045745c54c8d5c47df6dce",
+    "caption": "官方手册标注图，淡色图案为手册自带水印。",
+    "rgba": "68a48bba4b38d20cb0788b70d1deb90088f95a7789ce7af3de7e97cf13164f71",
+    "thumb": {
+      "file": "e1d37cbe340f968c0377a56e.webp",
+      "w": 360,
+      "h": 91,
+      "sha256": "e1d37cbe340f968c0377a56e8c6f542fd416d38411b291fa2f9dbd7bff9823d9"
+    },
+    "large": {
+      "file": "fadd3c958ed9caa423085efa.webp",
+      "w": 1921,
+      "h": 488,
+      "sha256": "fadd3c958ed9caa423085efa4e51023d0dba44ccd0c63055bef9b1d3039818bf"
+    },
+    "width": 1928,
+    "height": 488,
+    "crop": "1921x488+0+0",
+    "rotate": 0
+  },
+  {
+    "target": "jingyue/h610igaming/v14white",
+    "role": "rear_io",
+    "ref": "https://www.linaco.vn/products/jginyue-h610i-gaming-v1-4",
+    "evidence": "https://product.hstatic.net/200000020610/product/5_3217665105e64229a8aef2c97f11edae.png",
+    "reason": "5 个 USB-A、2 个 DP、HDMI、单网口、双天线、三音频孔，与规格一致，页面标明 V1.4。",
+    "file": "c8582989e79a9b1b46c3d5d6c5cf55261082bfb635b1b7778315c4a9247523b5.png",
+    "original": "c8582989e79a9b1b46c3d5d6c5cf55261082bfb635b1b7778315c4a9247523b5",
+    "caption": "厂商宣传图，转自 Linaco。",
+    "rgba": "bdbf90671cbe580d2ea7aa242e695c0273e0ddbbf2f9df86ca1d691e63f93d67",
+    "thumb": {
+      "file": "97da27e25052ae61a35fd4bc.webp",
+      "w": 360,
+      "h": 97,
+      "sha256": "97da27e25052ae61a35fd4bc13521dbf81da1d3f0bacf524761fb7653879c4ea"
+    },
+    "large": {
+      "file": "46b8e167f5cd59871a8bf894.webp",
+      "w": 1709,
+      "h": 462,
+      "sha256": "46b8e167f5cd59871a8bf8944173cc3db0c463487786f1f776d15d77389fb6e9"
+    },
+    "width": 2048,
+    "height": 1706,
+    "crop": "1709x462+170+623",
+    "rotate": 0
   }
 ]

@@ -15385,6 +15385,33 @@
     },
     {
       "target": "am4-000536",
+      "role": "board",
+      "ref": "https://www.ldlc.com/en/product/PB00275169.html",
+      "evidence": "https://media.ldlc.com/r1600/ld/products/00/05/39/44/LD0005394477_2.jpg",
+      "reason": "4 条内存槽、3 条 PCIe 长槽、双 8 针供电与电源重启键，页面型号为 X570 AORUS XTREME。",
+      "file": "4f6934a388649c46bf7a496f825007ac5fb34031ae3493f5ed0572627ab65b81.jpeg",
+      "original": "4f6934a388649c46bf7a496f825007ac5fb34031ae3493f5ed0572627ab65b81",
+      "caption": "厂商宣传图，转自 LDLC。该站未标明版本，外观与 1.1 版一致。",
+      "rgba": "e7d0348efebda4262f719870320cb6c0c049a1203be74a41ecf188af6eff56c0",
+      "thumb": {
+        "file": "d3a9a1ab2026b96693baeaf8.webp",
+        "w": 292,
+        "h": 320,
+        "sha256": "d3a9a1ab2026b96693baeaf89c01eaaa30674abf770ccc35ef66f8d2ef9a2383"
+      },
+      "large": {
+        "file": "575b9a5e22e39619b56ca512.webp",
+        "w": 1424,
+        "h": 1560,
+        "sha256": "575b9a5e22e39619b56ca512560ab1305e198c90dcaf8f0c7b3446ef8eaa599c"
+      },
+      "width": 1600,
+      "height": 1600,
+      "crop": "1424x1560+84+20",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000536",
       "role": "rear_io",
       "ref": "https://www.aorus.com/motherboards/X570-AORUS-XTREME-rev-10/gallery",
       "evidence": "https://static.gigabyte.com/StaticFile/Image/Global/03e6ac019b2e00fdde827506bbd0077a/Product/22017",
@@ -23748,6 +23775,33 @@
     },
     {
       "target": "am4-000754",
+      "role": "board",
+      "ref": "https://songphuong.vn/product/mainboard-msi-mpg-x570s-carbon-ek-x/",
+      "evidence": "https://songphuong.vn/Content/uploads/2021/08/Mainboard-MSI-MPG-X570S-CARBON-EK-X-songphuong.vn-01.jpg",
+      "reason": "板上印有 MPG 与 CARBON EK X，自带 EK 水冷头，4 条内存槽、2 条长槽和 2 条短槽。",
+      "file": "5d089be5d4a8c67aa33e1a49b83a8f4832d23d2baf269c40b382000aaa4d2260.jpeg",
+      "original": "5d089be5d4a8c67aa33e1a49b83a8f4832d23d2baf269c40b382000aaa4d2260",
+      "caption": "厂商宣传图，转自 Song Phương。原图较小。",
+      "rgba": "3d599fad70e4fd0f9b4afb3dccec09695f536e1f977ade1dd0b5c1906edeb5cf",
+      "thumb": {
+        "file": "59cc6b395166ad9f467fc25e.webp",
+        "w": 360,
+        "h": 296,
+        "sha256": "59cc6b395166ad9f467fc25ed171ef2280031f8a4b2867d4bdafb0c0ab3fedb1"
+      },
+      "large": {
+        "file": "231cf4676c5f393b66dcb6cb.webp",
+        "w": 750,
+        "h": 616,
+        "sha256": "231cf4676c5f393b66dcb6cb437a8058abd82775adc086beea2cc5b3163bab25"
+      },
+      "width": 750,
+      "height": 750,
+      "crop": "750x616+0+44",
+      "rotate": 0
+    },
+    {
+      "target": "am4-000754",
       "role": "rear_io",
       "ref": "https://ca.msi.com/Motherboard/MPG-X570S-CARBON-EK-X/Gallery",
       "evidence": "https://storage-asset.msi.com/global/picture/product/product_1629178103272c5daa492fbf045d080392fd8ff40f.webp",
@@ -26567,11 +26621,6 @@
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {
-      "target": "am4-000536",
-      "role": "board",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
       "target": "am4-000555",
       "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
@@ -27059,11 +27108,6 @@
     {
       "target": "am4-000688",
       "role": "rear_io",
-      "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
-    },
-    {
-      "target": "am4-000754",
-      "role": "board",
       "reason": "本次未收录。优先整理华硕、技嘉、微星及其他品牌热门型号，或官网没有可靠图片。"
     },
     {

@@ -1167,5 +1167,59 @@
     "height": 713,
     "crop": "2957x713+0+0",
     "rotate": 0
+  },
+  {
+    "target": "supermicro/c9z890mw",
+    "role": "rear_io",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9-800/Content/rear-i-o-ports/rear-io-ports-c9-800.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9-800/Content/Resources/Images/connections/rear-io-ports-c9-800.png",
+    "reason": "手册标题列有本型号，4 个 USB-A、1 个 USB-C、DP、HDMI、单网口、五音频孔与光纤。",
+    "file": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6.png",
+    "original": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6",
+    "caption": "官方手册标注图。厂商为多个型号使用相同的图片，请核对实物版本。",
+    "rgba": "68d9771d186a46e4b7eec7686cf04d4004b72996cb90fe0a9b4816b8ea13e9d8",
+    "thumb": {
+      "file": "98ce39137527892723349291.webp",
+      "w": 360,
+      "h": 149,
+      "sha256": "98ce39137527892723349291a6925b7f53c184b0f296cfcb9df14f37798b808e"
+    },
+    "large": {
+      "file": "229053740351cbdf52514d1b.webp",
+      "w": 2048,
+      "h": 849,
+      "sha256": "229053740351cbdf52514d1be1eb546a8e6fbcc52a6593925c77e42ef7a0863c"
+    },
+    "width": 3612,
+    "height": 1540,
+    "crop": "3612x1498+0+42",
+    "rotate": 0
+  },
+  {
+    "target": "supermicro/c9b860mw",
+    "role": "rear_io",
+    "ref": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/rear-i-o-ports/rear-io-ports-c9-800.htm",
+    "evidence": "https://www.supermicro.com/en/support/manuals/product/motherboard/c9b860-mw/Content/Resources/Images/connections/rear-io-ports-c9-800.png",
+    "reason": "手册标题列有本型号，4 个 USB-A、1 个 USB-C、DP、HDMI、单网口、五音频孔与光纤。",
+    "file": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6.png",
+    "original": "fdf1d3e84ee790844999efcce447256c67e4d1325ffc37176903b5665f42a5e6",
+    "caption": "官方手册标注图。厂商为多个型号使用相同的图片，请核对实物版本。",
+    "rgba": "68d9771d186a46e4b7eec7686cf04d4004b72996cb90fe0a9b4816b8ea13e9d8",
+    "thumb": {
+      "file": "98ce39137527892723349291.webp",
+      "w": 360,
+      "h": 149,
+      "sha256": "98ce39137527892723349291a6925b7f53c184b0f296cfcb9df14f37798b808e"
+    },
+    "large": {
+      "file": "229053740351cbdf52514d1b.webp",
+      "w": 2048,
+      "h": 849,
+      "sha256": "229053740351cbdf52514d1be1eb546a8e6fbcc52a6593925c77e42ef7a0863c"
+    },
+    "width": 3612,
+    "height": 1540,
+    "crop": "3612x1498+0+42",
+    "rotate": 0
   }
 ]

@@ -439,16 +439,16 @@
     "memory_type": "DDR3",
     "dimm_slots": 2,
     "pcie_x16_count": "1x",
-    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1",
+    "pcie_layout": "PCIe 3.0 x16\nPCIe 3.0 x1\nPCIe 3.0 x1",
     "pcie_x16_generations": "1× PCIe 3.0",
     "pcie_x16_bandwidth": "x16",
-    "pcie3_x1": "1x",
+    "pcie3_x1": "2x",
     "sata_count": "4x",
     "m2_count": "0x",
-    "rear_usb_total": "8A0C",
+    "rear_usb_total": "4A0C",
     "rear_usb_a_10g": 0,
-    "rear_usb_a_5g": 4,
-    "rear_usb_a_480m": 4,
+    "rear_usb_a_5g": 2,
+    "rear_usb_a_480m": 2,
     "rear_usb_c": "X",
     "hdmi": 1,
     "displayport": 0,
@@ -463,7 +463,8 @@
     "manual_en": "https://download.colorful.cn/EnDownload/MotherBroard/2025/其他/B85K%20全固态版%20V24B.pdf",
     "notes": {
       "sata_count": "4 个 SATA 6Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。官网写 8 个 USB（4 个 USB 3.0、4 个 USB 2.0），后置接口图只有 4 个。",
+      "pcie_layout": "官网写 1 条 PCIe x1，主板图上有 2 条。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=837",
@@ -481,7 +482,7 @@
       "x16": 1,
       "sata": 4,
       "m2": 0,
-      "usb_a": 8,
+      "usb_a": 4,
       "usb_c": 0,
       "lan": [
         1
@@ -1462,9 +1463,9 @@
     "pcie_x16_bandwidth": "x16",
     "sata_count": "4x",
     "m2_count": "0x",
-    "rear_usb_total": "4A0C",
+    "rear_usb_total": "6A0C",
     "rear_usb_a_10g": 0,
-    "rear_usb_a_5g": 0,
+    "rear_usb_a_5g": 2,
     "rear_usb_a_480m": 4,
     "rear_usb_c": "X",
     "hdmi": 0,
@@ -1481,7 +1482,7 @@
     "notes": {
       "cpu_support": "CPU TDP 上限 84 W。",
       "sata_count": "2 个 SATA 6Gb/s，2 个 SATA 3Gb/s。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。官网写 4 个 USB 2.0，后置接口图有 6 个，其中 2 个为蓝色 USB 3.0。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=117",
@@ -1499,7 +1500,7 @@
       "x16": 1,
       "sata": 4,
       "m2": 0,
-      "usb_a": 4,
+      "usb_a": 6,
       "usb_c": 0,
       "lan": [
         1
@@ -1813,9 +1814,9 @@
     "pcie_layout": "PCIe 2.0 x16",
     "pcie_x16_generations": "1× PCIe 2.0",
     "pcie_x16_bandwidth": "x16",
-    "rear_usb_total": "2A0C",
+    "rear_usb_total": "4A0C",
     "rear_usb_a_10g": 0,
-    "rear_usb_a_5g": 0,
+    "rear_usb_a_5g": 2,
     "rear_usb_a_480m": 2,
     "rear_usb_c": "X",
     "hdmi": 1,
@@ -1829,7 +1830,7 @@
     "product_page": "https://www.colorful.cn/home/product?id=136&mid=84",
     "notes": {
       "cpu_support": "CPU TDP 上限 95 W。",
-      "rear_usb_total": "另有 PS/2 键鼠接口。"
+      "rear_usb_total": "另有 PS/2 键鼠接口。官网写 2 个 USB 2.0，后置接口图有 4 个，其中 2 个为蓝色 USB 3.0。"
     },
     "sources": [
       "https://www.colorful.cn/Home/GetAttrbuteValue?mid=84&id=136",
@@ -1847,7 +1848,7 @@
       "x16": 1,
       "sata": null,
       "m2": null,
-      "usb_a": 2,
+      "usb_a": 4,
       "usb_c": 0,
       "lan": [
         1

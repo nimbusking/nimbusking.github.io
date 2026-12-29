@@ -1,5 +1,5 @@
 {
-  "sha256": "163f6a2e3529aa5a26e2ec9baa6ace87ced2cfa514d097357c8edc2667f95c84",
+  "sha256": "d90560aea4a82e9b20ee29910d76ac63796a43f5456bea18f2eb9009a606d305",
   "items": [
     {
       "target": "lga1150-000001",
@@ -15438,6 +15438,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1150-000305",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=156",
+      "evidence": "https://www.chaintech.com.tw/uploads/AttachFile/201709261459350941.JPG",
+      "reason": "后置 6 个 USB-A、VGA、DVI、HDMI、单网口、六音频孔，与规格一致。",
+      "file": "938a07e50b1a65b302610737d367c2d7fa9d6668b86b7cefe6a999e623f0762b.jpeg",
+      "original": "938a07e50b1a65b302610737d367c2d7fa9d6668b86b7cefe6a999e623f0762b",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "a8f5b335611c2192891561055a7f6b0d62b9046ddc20e703326fd16d8930e7d7",
+      "thumb": {
+        "file": "66465a8ae8003b9f7e5876da.webp",
+        "w": 360,
+        "h": 182,
+        "sha256": "66465a8ae8003b9f7e5876da7bd528d2cdcbd789d5b5e77fd4c7c7c8caf90d57"
+      },
+      "large": {
+        "file": "86252c31c3e2c723ff0df529.webp",
+        "w": 800,
+        "h": 404,
+        "sha256": "86252c31c3e2c723ff0df5292092ebfc9237c86ca8706c7f41fc5832069a9fa4"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x404+0+272",
+      "rotate": 0
+    },
+    {
       "target": "lga1150-000306",
       "role": "board",
       "ref": "https://detail.zol.com.cn/picture_index_1698/index16975052_551_p1137724.shtml",
@@ -15489,6 +15516,87 @@
       "width": 800,
       "height": 600,
       "crop": "800x360+0+188",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000308",
+      "role": "board",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=814",
+      "evidence": "https://www.chaintech.com.tw/uploads/AttachFile/202010191103249879.jpg",
+      "reason": "丝印为 CF-B85K V24B，2 条内存槽，1 条 x16 与 2 条 x1。",
+      "file": "d7ccdacb1a288f3f7fd079f26188de7c6942cc412839952e1c6459177e700d18.jpeg",
+      "original": "d7ccdacb1a288f3f7fd079f26188de7c6942cc412839952e1c6459177e700d18",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "c4aed97bb17f2ec61900eb4a9357a8864f6c5980bd43df2905e73616de662626",
+      "thumb": {
+        "file": "fe2f5e59a40f5ee0481a9b62.webp",
+        "w": 316,
+        "h": 320,
+        "sha256": "fe2f5e59a40f5ee0481a9b6263b6c8416ac263d8b588701e61885ff033613672"
+      },
+      "large": {
+        "file": "d9240b28ea68722cf61a534c.webp",
+        "w": 631,
+        "h": 639,
+        "sha256": "d9240b28ea68722cf61a534c87f41ccf193aed325e8bc4946012ba4d0412af85"
+      },
+      "width": 640,
+      "height": 639,
+      "crop": "631x639+0+0",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000308",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=814",
+      "evidence": "https://www.chaintech.com.tw/uploads/AttachFile/202010191059404099.JPG",
+      "reason": "4 个 USB-A、HDMI、VGA、单网口、三音频孔，与同页 V24B 主板图上的接口顺序一致。",
+      "file": "882d8e75d947b9331b2266e11194d2042cc2831fe0fb4e0c1ca38ab5fe566fa7.jpeg",
+      "original": "882d8e75d947b9331b2266e11194d2042cc2831fe0fb4e0c1ca38ab5fe566fa7",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "ccc3819808599788a3d40789b7956e91ba817d6091c1fe18bae9da3f931eda66",
+      "thumb": {
+        "file": "fc3fde9b2a2495659097cf31.webp",
+        "w": 360,
+        "h": 90,
+        "sha256": "fc3fde9b2a2495659097cf31a26620aacfdb55d26da3f0f2a3a6f16568d97ff3"
+      },
+      "large": {
+        "file": "dad3fffd381229779696ec40.webp",
+        "w": 745,
+        "h": 186,
+        "sha256": "dad3fffd381229779696ec40fec6c5fceaad857f06205976b37be5ad0c2f9be9"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "745x186+27+331",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000310",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=127",
+      "evidence": "https://www.chaintech.com.tw/Resource/2016/08/201608041521597159.JPG",
+      "reason": "6 个 USB-A、DVI、VGA、单网口、三音频孔，与规格一致。",
+      "file": "d5b63d07d52528b37ab73c96bb3a164437f8d3df6f37c41c2d249355c86e10a6.jpeg",
+      "original": "d5b63d07d52528b37ab73c96bb3a164437f8d3df6f37c41c2d249355c86e10a6",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "5107648ec0658c18db657f6f8d7b4f165fba3e788610d5052b31545695a67c57",
+      "thumb": {
+        "file": "f76afed2ac68c2a08dccae2b.webp",
+        "w": 360,
+        "h": 243,
+        "sha256": "f76afed2ac68c2a08dccae2b0ea0621f0479d659d7417e4b409cee647b5cff1b"
+      },
+      "large": {
+        "file": "4a0a0518a9139609549a81e2.webp",
+        "w": 800,
+        "h": 540,
+        "sha256": "4a0a0518a9139609549a81e2848bb07a53b9f88d41649d6090d3c5a35108ca83"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x540+0+142",
       "rotate": 0
     },
     {
@@ -15597,6 +15705,33 @@
       "width": 800,
       "height": 600,
       "crop": "712x344+44+204",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000314",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=112",
+      "evidence": "https://www.chaintech.com.tw/Resource/2014/11/201411041438442407.JPG",
+      "reason": "4 个 USB-A、VGA、DVI、HDMI、单网口、三音频孔，与规格一致。",
+      "file": "569496bb679d22f62e7f9c78565ca33ed693c54f97a76cf35b25ef1a55b2b9e8.jpeg",
+      "original": "569496bb679d22f62e7f9c78565ca33ed693c54f97a76cf35b25ef1a55b2b9e8",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "1aedb7dc6691aecd06e515885b41651e6ae3eb565db8cda007980c2e03c612ee",
+      "thumb": {
+        "file": "605f7d9b1c5e13bb3a9b3393.webp",
+        "w": 360,
+        "h": 118,
+        "sha256": "605f7d9b1c5e13bb3a9b339307ef2519d7cf0e6dcb92d75cdba0cf176162e3bf"
+      },
+      "large": {
+        "file": "2fa510006ade14f264cebe7e.webp",
+        "w": 744,
+        "h": 243,
+        "sha256": "2fa510006ade14f264cebe7e08277751e81fe12e360c47d2add027f6270a67c0"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "744x243+36+292",
       "rotate": 0
     },
     {
@@ -15924,6 +16059,33 @@
       "rotate": 0
     },
     {
+      "target": "lga1150-000325",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=110",
+      "evidence": "https://www.chaintech.com.tw/Resource/2014/10/201410221600389481.JPG",
+      "reason": "6 个 USB-A、DVI、VGA、单网口、三音频孔。规格只写 4 个 USB，已按图更正。",
+      "file": "63f8315df295ae8df363676fb619ef45990e0311a556c49d93e8dc57197b414a.jpeg",
+      "original": "63f8315df295ae8df363676fb619ef45990e0311a556c49d93e8dc57197b414a",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "a5072c062110094f359ade20db87a20a09f28a6baeb06212bce51abb20d020c4",
+      "thumb": {
+        "file": "8de9709ab7c6759af77c430f.webp",
+        "w": 360,
+        "h": 117,
+        "sha256": "8de9709ab7c6759af77c430ff218fb33953dcb841ec34a011de16808912f2383"
+      },
+      "large": {
+        "file": "94a8c885e1ac3b5f24cf6999.webp",
+        "w": 796,
+        "h": 258,
+        "sha256": "94a8c885e1ac3b5f24cf699988da41b17adb37f8fbd17ba59bc74286750b8f21"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "796x258+4+260",
+      "rotate": 0
+    },
+    {
       "target": "lga1150-000326",
       "role": "board",
       "ref": "https://detail.zol.com.cn/picture_index_1528/index15276181_551_p401175.shtml",
@@ -15975,6 +16137,33 @@
       "width": 800,
       "height": 600,
       "crop": "736x344+28+204",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000327",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?id=124",
+      "evidence": "https://www.chaintech.com.tw/Resource/2015/09/201509101401389685.JPG",
+      "reason": "6 个 USB-A、VGA、HDMI、单网口、三音频孔，与规格一致。",
+      "file": "780898bee5d0b43f4b3fd69ba86d1149858d189d4f665b3c273bcc3d8aeadb85.jpeg",
+      "original": "780898bee5d0b43f4b3fd69ba86d1149858d189d4f665b3c273bcc3d8aeadb85",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "dbeccdaa79e84e779e6fcbc40d76a5ddc49d2d990ea450a1ec6d9969370c36ce",
+      "thumb": {
+        "file": "e8e70106a3389ffdc47a2df0.webp",
+        "w": 360,
+        "h": 96,
+        "sha256": "e8e70106a3389ffdc47a2df08d08822e83f2ea63cd6e39c96e54f4785d9366c2"
+      },
+      "large": {
+        "file": "1dd5e202616dbdd3c5655c75.webp",
+        "w": 720,
+        "h": 192,
+        "sha256": "1dd5e202616dbdd3c5655c75782d415f2820f6a9480fe487e8cf5d86053632d8"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "720x192+36+308",
       "rotate": 0
     },
     {
@@ -16083,6 +16272,60 @@
       "width": 1067,
       "height": 800,
       "crop": "832x392+140+316",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000330",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=146",
+      "evidence": "https://www.chaintech.com.tw/Resource/2016/03/201603291027001148.JPG",
+      "reason": "4 个 USB-A、DVI-D、VGA、单网口、三音频孔，与规格一致。",
+      "file": "aee52d58a1d23998d42257d8835562cb50b0b01506eb12cf15c948d2cf26ea25.jpeg",
+      "original": "aee52d58a1d23998d42257d8835562cb50b0b01506eb12cf15c948d2cf26ea25",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "29563d1231fdb581c2e12b3b9ca968a5b2ee6f2a33c582316104339117f706e5",
+      "thumb": {
+        "file": "65acc19eee1f3e0668013869.webp",
+        "w": 360,
+        "h": 247,
+        "sha256": "65acc19eee1f3e06680138691f8c64c89d598f47d658defda366931276750b81"
+      },
+      "large": {
+        "file": "c61a2fef7c2a477b0e35739b.webp",
+        "w": 800,
+        "h": 548,
+        "sha256": "c61a2fef7c2a477b0e35739bfc68903684434b3a46da3b4f5e86792cc0ed4c07"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x548+0+132",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000331",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?mid=84&id=129",
+      "evidence": "https://www.chaintech.com.tw/Resource/2013/11/201311220927242297.JPG",
+      "reason": "4 个 USB-A、HDMI、VGA、单网口、三音频孔。规格只写 2 个 USB，已按图更正。",
+      "file": "783e8c35fad9dde611ec6a3564efa3df7d9553f752c53baa86d5e08ae7f2071a.jpeg",
+      "original": "783e8c35fad9dde611ec6a3564efa3df7d9553f752c53baa86d5e08ae7f2071a",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "f3e24d977a9657829f3edee8365a178bb17232827ed5ebf9ad748a905f8243d0",
+      "thumb": {
+        "file": "ff68b15258f336e7d768a7b2.webp",
+        "w": 360,
+        "h": 245,
+        "sha256": "ff68b15258f336e7d768a7b259d84e571eb100b80cf5a18e5beb641a1a822a63"
+      },
+      "large": {
+        "file": "affd9b88fd5eab194c8dc4d1.webp",
+        "w": 800,
+        "h": 544,
+        "sha256": "affd9b88fd5eab194c8dc4d120910392d2a74284d9b2170e3c9444adfe066bed"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x544+0+140",
       "rotate": 0
     },
     {
@@ -16380,6 +16623,33 @@
       "width": 1280,
       "height": 960,
       "crop": "1081x906+107+27",
+      "rotate": 0
+    },
+    {
+      "target": "lga1150-000342",
+      "role": "rear_io",
+      "ref": "https://www.chaintech.com.tw/product_show.aspx?id=147",
+      "evidence": "https://www.chaintech.com.tw/Resource/2016/04/201604191424520282.JPG",
+      "reason": "4 个 USB-A、DVI-D、VGA、单网口、三音频孔，与规格一致。",
+      "file": "a24252b7535099c7b7e6287771c83f60849df5c0a85f6ef5a090f5ad297da7b4.jpeg",
+      "original": "a24252b7535099c7b7e6287771c83f60849df5c0a85f6ef5a090f5ad297da7b4",
+      "caption": "图片取自承启官网的同名产品页。",
+      "rgba": "9d44251e7f93a39a78b44df6b7f6c2cd0eafc8d490dcbe2f9675ffd83cb8d111",
+      "thumb": {
+        "file": "56ca8ccad89b720e22efb708.webp",
+        "w": 360,
+        "h": 250,
+        "sha256": "56ca8ccad89b720e22efb708f4c198faed63f94c288f6159c8c5f433b0a94ed9"
+      },
+      "large": {
+        "file": "cbe7fbcaeecbd4ca30e89403.webp",
+        "w": 800,
+        "h": 556,
+        "sha256": "cbe7fbcaeecbd4ca30e89403f7e07797e0d0ef3680bc20dfb09fb6039863b30b"
+      },
+      "width": 800,
+      "height": 800,
+      "crop": "800x556+0+128",
       "rotate": 0
     },
     {
@@ -32707,27 +32977,12 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000305",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000307",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
       "target": "lga1150-000307",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000308",
-      "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000308",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
@@ -32747,11 +33002,6 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000310",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000313",
       "role": "board",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
@@ -32764,11 +33014,6 @@
     {
       "target": "lga1150-000314",
       "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000314",
-      "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
@@ -32817,18 +33062,8 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000325",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000327",
       "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000327",
-      "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
@@ -32837,18 +33072,8 @@
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
-      "target": "lga1150-000330",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
       "target": "lga1150-000331",
       "role": "board",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000331",
-      "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },
     {
@@ -32898,11 +33123,6 @@
     },
     {
       "target": "lga1150-000339",
-      "role": "rear_io",
-      "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
-    },
-    {
-      "target": "lga1150-000342",
       "role": "rear_io",
       "reason": "官网、手册和第三方转载的厂商宣传图中均未找到可用图片，暂未收录。"
     },

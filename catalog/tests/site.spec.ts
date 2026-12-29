@@ -450,7 +450,9 @@ test('只有一张参考图时不借用其他版本，保留替代说明', async
   await expect(page.locator('.mb-photo')).toHaveCount(2)
   await expect(page.locator('.mb-photo.mb-ports img')).toHaveAttribute('alt', /Z690 Edge Ti WiFi 后置接口/)
   await expect(page.locator('.mb-photo:not(.mb-ports) img')).toHaveAttribute('alt', /B660M-GAMING 主板外观/)
-  await expect(page.getByText('暂未收录图片', { exact: true })).toHaveCount(2)
+  // 两款都逐款检索过，表头写明各缺哪张。
+  await expect(page.getByText('图片检索不到', { exact: true })).toHaveCount(2)
+  await expect(page.locator('.mb-specs thead').getByText(/^图片检索不到：/)).toHaveText(['图片检索不到：主板外观', '图片检索不到：后置接口'])
   await expect(page.getByText(/E65 原表批注/)).toBeVisible()
   await page.locator('.mb-photo.mb-ports').click()
   const dialog = page.locator('#mb-catalog dialog')
@@ -703,7 +705,7 @@ test('LGA1851 画廊按需加载，放大、切换图种和缺图降级', async 
   }
   await expect(app.locator('.mb-card')).toHaveCount(20)
   await click(page, 'images-both')
-  await expect(app.locator('[data-count]')).toHaveText('共 303 条')
+  await expect(app.locator('[data-count]')).toHaveText('共 305 条')
   await page.reload()
   await expect(app.locator('[data-filter="images-both"]')).toHaveAttribute('aria-pressed', 'true')
   const front = app.locator('#mb-card-lga1851-000001-board')
