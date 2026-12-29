@@ -9,6 +9,7 @@ import { root, platforms, buildData, sha } from './data.mjs'
 import { sourceFile, regular, inspectVariant } from './media-plan.mjs'
 import { valid } from '../src/catalog.ts'
 import { directory, sourceNote, escapeHTML } from './directory.mjs'
+import { upcoming, page } from './upcoming.mjs'
 
 const exists = fs.existsSync
 export const save = (p, s) => {
@@ -96,6 +97,7 @@ export async function snapshot(modes, delivery) {
       }),
     )
   }
+  save(dir + '/' + upcoming.slug + '/index.md', template('upcoming', page()))
   const code = regular('templates/sponsor.webp')
   const sponsor = sha(code).slice(0, 24) + '.webp'
   save(output + '/images/' + sponsor, code)

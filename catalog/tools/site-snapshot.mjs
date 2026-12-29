@@ -1,3 +1,4 @@
+import { upcoming } from './upcoming.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { platforms, sha, platformJsonLimit } from './data.mjs'
@@ -83,6 +84,9 @@ export function checkSnapshot(output, files, release) {
     if (key === 'motherboard/index.html') {
       assert(!html.includes('mb-catalog'))
       for (const slug in release.modes) assert(html.includes('href="/motherboard/' + slug + '/"'), slug)
+    } else if (key === 'motherboard/' + upcoming.slug + '/index.html') {
+      // 预告页只有名单，不加载查询程序。
+      assert(!html.includes('mb-catalog') && !html.includes('/motherboard/static/') && html.includes('class="mb-upcoming"'), key)
     } else {
       assert(html.includes('id="mb-catalog"') && html.includes('<script type="module"'), key)
       const refs = [...html.matchAll(/(?:src|href)="\/motherboard\/(static\/[^"]+)"/g)].map(m => m[1])

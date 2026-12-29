@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test'
+import { test, expect, type Page, type Route } from '@playwright/test'
 import fs from 'node:fs'
 import { info } from '../src/platforms'
 import path from 'node:path'
@@ -22,12 +22,25 @@ const intel1851 = chips('lga1851','',['Z890','B860','H810','Q870','W880'])
 const pics = { lga1700:gallery('lga1700',''), am5:gallery('am5','&cpu=raphael'), lga1851:gallery('lga1851','') }
 const legacy = Object.keys(info).filter(k => info[k].processors).sort((a,b) =>
   info[a].released.localeCompare(info[b].released)).flatMap(k => [k+'/', ...pictured(k), ...chips(k,'',info[k].tiers.flat())])
-const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851]
-const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851]
+const hrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...cpus, ...am5, 'lga1851/', ...pics.lga1851, ...intel1851, 'lga1954/']
+const timeHrefs = [...legacy, 'lga1700/', ...pics.lga1700, ...intel1700, 'am5/', ...pics.am5, ...am5, ...cpus, 'lga1851/', ...pics.lga1851, ...intel1851, 'lga1954/']
 const hedt = [...entries()].sort((a,b) => a.released.localeCompare(b.released))
 const link = (html: string) => /href="([^"]+)"/.exec(html)![1].replace(/&#38;/g,'&')
 // 平台名、看图片在前，芯片组在后，与首页的键盘顺序一致。
 const hedtHrefs = hedt.flatMap(p => ['/hedt/'+p.slug+'/', ...(p.gallery ? [link(p.gallery)] : []), ...p.chipLinks.map(link)])
+// 只放行本站和主题用的脚本。主题脚本没加载时正文一直透明。
+function local(route: Route) {
+  const url = new URL(route.request().url())
+  if (url.hostname === '127.0.0.1') return route.continue()
+  if (url.hostname === 'cdnjs.cloudflare.com' && url.pathname.endsWith('.js')) {
+    const file = '.work/cdn/' + path.basename(url.pathname)
+    if (fs.existsSync(file)) return route.fulfill({
+      path:file, headers:{'access-control-allow-origin':'*'}, contentType:'application/javascript'
+    })
+    return route.continue()
+  }
+  return route.abort()
+}
 async function directory(page: Page, script = true) {
   const requests: string[] = []
   await page.addInitScript(() => {
@@ -42,15 +55,7 @@ async function directory(page: Page, script = true) {
   await page.route('**/*', route => {
     const url = new URL(route.request().url())
     if (/\/motherboard\/static\/|\/mb\/full\//.test(url.pathname)) requests.push(url.pathname)
-    if (url.hostname === '127.0.0.1') return route.continue()
-    if (url.hostname === 'cdnjs.cloudflare.com' && url.pathname.endsWith('.js')) {
-      const file = '.work/cdn/' + path.basename(url.pathname)
-      if (fs.existsSync(file)) return route.fulfill({
-        path:file, headers:{'access-control-allow-origin':'*'}, contentType:'application/javascript'
-      })
-      return route.continue()
-    }
-    return route.abort()
+    return local(route)
   })
   await page.goto(home)
   const area = page.locator('.mb-directory')
@@ -69,7 +74,7 @@ async function directory(page: Page, script = true) {
   for (const [view, list] of [['.mb-table',hrefs],['.mb-time',timeHrefs]] as const) {
     expect(await area.locator(view + ' a').evaluateAll(ls => ls.map(a => a.getAttribute('href')))).toEqual([...list.map(h=>home+h), ...hedtHrefs])
     await expect(area.locator(view + ' a').first()).toHaveAttribute('href',home+'lga1155/')
-    for (const phrase of ['LGA1155','304 款','LGA1150','648 款','LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1226 款','B760 479','765 款','376 条','8500G']) await expect(area.locator(view).first()).toContainText(phrase)
+    for (const phrase of ['LGA1155','304 款','LGA1150','648 款','LGA1151（100 / 200 系）','834 款','酷睿 6 / 7 代','800 款','锐龙 1000 至 5000 / A 系列','629 款','酷睿 8 / 9 代','658 款','酷睿 10 / 11 代','1226 款','B760 479','765 款','376 条','8500G','LGA1954','28 款预告型号','暂列']) await expect(area.locator(view).first()).toContainText(phrase)
   }
   for (const phrase of ['Andyskiwis', '2024-10-09', '2024-09-16', '2024-03-08', '2026-12-14']) await expect(area.locator('.mb-sources')).toContainText(phrase)
   // 浏览器在禁用脚本时不执行延迟加载，此时只允许多取赞赏码这一张图。
@@ -172,4 +177,23 @@ test('各平台的直达链接使用真实筛选条件，返回后保留所选�
   await expect(page.locator('[data-count]')).toContainText('共 304 ')
   await page.goBack()
   await expect(area.locator('.mb-time').first()).toBeVisible()
+})
+
+for (const width of [360,1440]) test('LGA1954 预告名单 ' + width, async ({page}) => {
+  await page.route('**/*', local)
+  await page.setViewportSize({width,height:1000})
+  await page.goto(home + 'lga1954/')
+  const area = page.locator('.mb-upcoming')
+  await expect(area.locator('tbody tr')).toHaveCount(28)
+  await expect(area).toContainText('要等官方公布后再收录')
+  await expect(area.locator('tbody a').first()).toHaveAttribute('rel','noopener noreferrer')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await expect(page.locator('.post-block')).toHaveCSS('opacity','1')
+  for (const colorScheme of ['dark','light'] as const) {
+    await page.emulateMedia({colorScheme})
+    await page.waitForTimeout(450)
+    await page.locator('.post-block').screenshot({path:(process.env.CATALOG_SHOTS || '.work/legacy/program/shots')+'/upcoming-'+colorScheme+width+'.png'})
+  }
+  await area.getByText('返回主板数据库').click()
+  await expect(page).toHaveURL(home)
 })

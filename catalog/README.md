@@ -10,6 +10,10 @@
 
 [发烧 / 工作站平台（HEDT）](hedt/README.md) · [AM5 数据维护](AM5_DATA.md) · [AM5 校订与隔离](AM5_CORRECTIONS.md) · [AM5 逐图核对](AM5_IMAGE_REVIEW.md) · [AM5 验收](AM5_VERIFICATION.md) · [AM5 OpenSpec](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/proposal.md)
 
+## LGA1954 预告名单
+
+[/motherboard/lga1954/](https://nimbusk.cc/motherboard/lga1954/) 只登记厂商预告或展会上公开过的型号名，数据在 [upcoming.json](src/upcoming.json)，由 `tools/upcoming.mjs` 生成。时间标 2027（暂列），不计入首页总数，也没有筛选和对比。只见于备案或泄露名单的型号不收。官方公布参数后，按新平台流程建 `lga1954`，删除这份名单，网址不变。改名单后重跑 release，不涉及图片。
+
 ## 平常写文章
 
 继续在 `source/_posts/` 写 Markdown，照常提交到 main。GitHub Actions 沿用原有 [autodeploy.yml](../.github/workflows/autodeploy.yml)，在根目录安装博客依赖、替换 NexT 模板并执行 `npm run build`，上传一次完整 public。**日常发文无需运行下面的命令，也无需安装 catalog、持有 Excel、转码图片或配置 R2 凭据。** 附件继续放在同名目录，重命名时同步正文引用并保留需要兼容的旧文件。主板媒体任务失败不影响文章使用已提交快照发布。

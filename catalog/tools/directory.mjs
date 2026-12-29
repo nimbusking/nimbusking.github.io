@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { engine, project } from '../src/catalog.ts'
 import { platforms } from './data.mjs'
 import { entries } from '../hedt/data.mjs'
+import * as next from './upcoming.mjs'
 
 const entities = { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;', '{':'&#123;', '}':'&#125;' }
 export const escapeHTML = text => String(text).replace(/[&<>"'{}]/g, c => entities[c])
@@ -94,13 +95,15 @@ export function directory(list) {
   const total = list.reduce((n,data) => n + project(data, info[data.platform].profile).boards.length, 0)
   return {
     total:'共收录 ' + list.length + ' 个主流平台、<b data-total>' + total + '</b> 款主板，另有 <a href="#hedt">发烧 / 工作站平台</a> ' +
-      hedt.length + ' 个、<b data-hedt-total>' + hedt.reduce((n,p) => n + p.count, 0) + '</b> 款。',
+      hedt.length + ' 个、<b data-hedt-total>' + hedt.reduce((n,p) => n + p.count, 0) + '</b> 款。' +
+      next.upcoming.name.replace('Intel ','') + ' 尚未发布，先列出 ' + next.count + ' 款预告型号，不计入总数。',
     hedtRows:hedt.map(hedtRow).join('\n'),
     hedtStops:hedt.map(hedtStop).join('\n'),
     head:tierNames.map(name => '<th scope="col">' + name + '</th>').join(''),
-    rows:order.map(tableRow).join('\n'),
-    stops:order.map(timelineStop).join('\n'),
+    rows:[...order.map(tableRow), next.row()].join('\n'),
+    stops:[...order.map(timelineStop), next.stop()].join('\n'),
     sources:order.map(data => '<li><b>' + info[data.platform].socket + '</b> ' + sourceNote(data).replace('<br>',' ') + '</li>').join('\n') +
+      '\n' + next.source() +
       '\n<li><b>发烧 / 工作站平台</b> 参数和图片取自各厂商官网与手册，整理于 ' + hedt[0].asOf + '。官网查不到规格的型号没有收录。</li>',
   }
 }

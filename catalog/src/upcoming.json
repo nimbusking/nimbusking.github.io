@@ -1,0 +1,220 @@
+{
+  "slug": "lga1954",
+  "name": "Intel LGA1954",
+  "asOf": "2026-12-29",
+  "chipset": "Z990",
+  "brands": [
+    {
+      "brand": "华硕",
+      "boards": [
+        {
+          "model": "ROG MAXIMUS Z990 HERO",
+          "form": null,
+          "date": "2026-12-03",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/"
+        },
+        {
+          "model": "ROG STRIX Z990-E GAMING",
+          "form": null,
+          "date": "2026-12-03",
+          "source": "https://news.qq.com/rain/a/20261204A085FU00"
+        }
+      ],
+      "series": [
+        "ProArt",
+        "TUF GAMING",
+        "PRIME"
+      ]
+    },
+    {
+      "brand": "微星",
+      "boards": [
+        {
+          "model": "MEG Z990 ACE",
+          "form": "ATX",
+          "date": "2026-12-20",
+          "source": "https://news.qq.com/rain/a/20261222A08SKS00"
+        },
+        {
+          "model": "MPG Z990 CARBON WIFI7",
+          "form": null,
+          "date": "2026-12-10",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/"
+        },
+        {
+          "model": "MAG Z990 TOMAHAWK WIFI7",
+          "form": "ATX",
+          "date": "2026-12-01",
+          "source": "https://www.club386.com/msi-teases-first-intel-z990-motherboard/"
+        },
+        {
+          "model": "MAG Z990 TOMAHAWK TI",
+          "form": null,
+          "date": "2026-12-01",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/",
+          "note": "预告视频中短暂出现，完整型号待公布"
+        }
+      ]
+    },
+    {
+      "brand": "技嘉",
+      "boards": [
+        {
+          "model": "AORUS Z990 MASTER DUO X",
+          "form": null,
+          "date": "2026-12-03",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/"
+        },
+        {
+          "model": "Z990 AORUS STEALTH DUO X ICE",
+          "form": "ATX",
+          "date": "2026-12-24",
+          "source": "https://news.mydrivers.com/1/1175/1175873.htm",
+          "note": "背插"
+        },
+        {
+          "model": "Z990 AERO WOOD",
+          "form": "ATX",
+          "date": "2026-12-18",
+          "source": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s"
+        },
+        {
+          "model": "AORUS Z990I PRO",
+          "form": "Mini-ITX",
+          "date": "2026-12-11",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/"
+        },
+        {
+          "model": "AORUS Z990 PRO",
+          "form": null,
+          "date": "2026-06",
+          "source": "https://www.eteknix.com/gigabyte-accidentally-reveals-new-aorus-z990-pro-for-intel-nova-lake-s/",
+          "note": "台北电脑展实物，型号见于板上丝印"
+        }
+      ]
+    },
+    {
+      "brand": "华擎",
+      "boards": [
+        {
+          "model": "Z990 Taichi OCF",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Taichi Creator",
+          "form": "ATX",
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Taichi",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Taichi White",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Taichi Lite",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Nova WiFi",
+          "form": null,
+          "date": "2026-12-04",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Steel Legend WiFi",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Challenger WiFi",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Challenger WiFi White",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Pro RS WiFi",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990 Pro-A WiFi",
+          "form": null,
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        },
+        {
+          "model": "Z990I WiFi",
+          "form": "Mini-ITX",
+          "date": "2026-12-28",
+          "source": "https://news.mydrivers.com/1/1176/1176805.htm"
+        }
+      ]
+    },
+    {
+      "brand": "铭瑄",
+      "boards": [
+        {
+          "model": "MS-iCraft Z990 Vertex",
+          "form": null,
+          "date": "2026-12-10",
+          "source": "https://www.back2gaming.com/news/z990-motherboards-line-up-ahead-of-intels-core-ultra-series-4-reveal-at-ces-2027/"
+        },
+        {
+          "model": "MS-iCraft Z990 AIGA",
+          "form": "ATX",
+          "date": "2026-12-28",
+          "source": "https://www.ithome.com/1/048/889.htm"
+        },
+        {
+          "model": "MS-Terminator Z990",
+          "form": null,
+          "date": "2026-12-04",
+          "source": "https://www.ithome.com/1/037/097.htm",
+          "note": "完整型号待公布"
+        },
+        {
+          "model": "MS-Terminator Z990M GKD5 WIFI",
+          "form": "Micro-ATX",
+          "date": "2026-12-28",
+          "source": "https://www.ithome.com/1/048/889.htm"
+        },
+        {
+          "model": "MS-Terminator Z990I MCIO WIFI",
+          "form": "Mini-ITX",
+          "date": "2026-12-28",
+          "source": "https://www.ithome.com/1/048/889.htm"
+        }
+      ]
+    },
+    {
+      "brand": "七彩虹",
+      "boards": [],
+      "series": [
+        "iGame VULCAN",
+        "iGame ULTRA",
+        "BATTLE-AX"
+      ],
+      "source": "https://www.back2gaming.com/news/colorful-readies-igame-vulcan-igame-ultra-and-battle-ax-z990-motherboards-for-intel-core-ultra-series-4/"
+    }
+  ]
+}

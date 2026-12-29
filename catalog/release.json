@@ -109,8 +109,8 @@
       "sha256": "d8092129985a1132b19a5f967ef2a66d7f14c59ad6621628343e53c18e051436"
     },
     "index.md": {
-      "bytes": 35098,
-      "sha256": "36884ce9597fb1a1f373be3850848467e594c59c8f95dd653b9c9c772fc835b9"
+      "bytes": 36230,
+      "sha256": "72c181b2c43f1039cd27913e197a3e5669a37d010997d5316c6e4ebfb7ba6ff2"
     },
     "lga1150/index.md": {
       "bytes": 751,
@@ -139,6 +139,10 @@
     "lga1851/index.md": {
       "bytes": 826,
       "sha256": "d02095c8712afcfa6a6ba12482ebbb527652e50741727f64c91950310c159b09"
+    },
+    "lga1954/index.md": {
+      "bytes": 10036,
+      "sha256": "3b6b1706d078d2f4cf5065c33c4a71f21bdc31ad07db9b4a8ee9366e439a61df"
     },
     "static/assets/main-DtPL0nd5.js": {
       "bytes": 170088,
@@ -40417,13 +40421,8 @@
       "sha256": "ffeca59e3362c933e2680e7baef4aa778a10dd35cf212e53cb8c5f94f8e3888f"
     }
   },
-  "parentReleaseSha256": "5176abe363496cbca611d02284bd78596a4691328150535ea7a49ddae703f510",
-  "previous": {
-    "static/data/am5.1c88ed8427358c84.json": {
-      "bytes": 7391038,
-      "sha256": "1c88ed8427358c8454572049a05956414ef2c38b35a2d051457f02c7ad8d01b1"
-    }
-  },
+  "parentReleaseSha256": "9b7e8da29444dd26960c37591b9022b11fd619f1ce743209caf68d162bb259e8",
+  "previous": {},
   "legacy": {},
   "previousDependencies": {
     "files": [
@@ -40431,7 +40430,7 @@
       "static/assets/main-yEeiPJHk.css",
       "static/assets/vue-license.txt",
       "static/data/am4.5668b996018905ab.json",
-      "static/data/am5.1c88ed8427358c84.json",
+      "static/data/am5.8bf3560db957be96.json",
       "static/data/lga1150.a635f8200768465c.json",
       "static/data/lga1151-300.854426b899956e26.json",
       "static/data/lga1151.fbb36cb27d51ce98.json",
@@ -40451,9 +40450,9 @@
       "am5": {
         "issuer": "local-r2",
         "delivery": "remote",
-        "receiptSha256": "a2b2accc7284a32a9644a0fd638b2fafed549da247257fbece57f1965d38aba4",
-        "planSha256": "ba477bf0160d132096f691071fb09ea131923fe8e19f8c2c3993a007d97a9846",
-        "parentReleaseSha256": "52d7efb3b3ad8c9d7a0d61d801c4a39e9f36f28fefb9fa94fad373f586919bb3"
+        "receiptSha256": "6faa410764d9cb9a3b0833e8ca2c656942c694bbd716e25627ce730de0065706",
+        "planSha256": "c671d5ba4e36db7b4e874f089310bf621bbf074a0d982321d039e15cef5f404c",
+        "parentReleaseSha256": "5176abe363496cbca611d02284bd78596a4691328150535ea7a49ddae703f510"
       },
       "lga1150": {
         "issuer": "local-r2",

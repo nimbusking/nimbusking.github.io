@@ -41,6 +41,7 @@ toc: false
 .mb-directory .mb-time ol::before { content: ""; position: absolute; inset: .8em auto 0 calc(50% - 1px); width: 2px; background: var(--mb-line); }
 .mb-directory .mb-time li { display: grid; grid-template-columns: 1fr 4.5em 1fr; padding: .6em 0; }
 .mb-directory time { grid-area: 1 / 2; justify-self: center; align-self: start; position: relative; padding: .15em 0; background: var(--content-bg-color, #fff); font-weight: 700; }
+.mb-directory time small { display: block; font-size: .8em; font-weight: 400; color: var(--mb-dim); }
 .mb-directory .mb-intel .mb-stop { grid-area: 1 / 1; text-align: right; }
 .mb-directory .mb-amd .mb-stop { grid-area: 1 / 3; }
 .mb-directory .mb-chips { display: flex; flex-wrap: wrap; gap: .1em 1em; margin-top: .3em; }
