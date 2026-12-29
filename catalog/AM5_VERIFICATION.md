@@ -2,7 +2,7 @@
 
 2026-12-14 · [设计与恢复路径](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/design.md) · [验收矩阵](../openspec/changes/archive/2026-12-14-add-am5-motherboard-catalog/verification.md) · [维护手册](README.md)
 
-[主板数据库](https://nimbusk.cc/motherboard/)已上线。核准的 286 张 AM5 无损大图已通过本地插件发布到 R2，站内保留缩略图。
+[主板数据库](https://nimbusk.cc/motherboard/)已上线。核准的 286 张 AM5 无损大图已通过本地插件发布到 R2，站内保留缩略图。2026-12-28 起线上改用质量 95 的有损 WebP，下文的无损规格指首次发布时的版本。
 
 ## 线上验收
 

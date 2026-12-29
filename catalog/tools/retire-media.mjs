@@ -20,7 +20,9 @@ const slug = values.platform
 assert(positionals.length === 1 && ['plan','delete'].includes(operation) && Object.hasOwn(info,slug), '参数不符')
 
 // 仍在使用的图：各平台现行凭证、已发布的数据文件和页面、HEDT 图集。
-const bindings = read('release').bindings
+// 上一版数据只供缓存未过期的旧页面使用。网页缓存 10 分钟，上线满 20 分钟后不再算使用中。
+const { bindings, previous } = read('release')
+const expired = new Set(Object.keys(previous).map(f => 'source/motherboard/' + f))
 const used = new Set(read('hedt/media').map(p => p.large.sha256))
 for (const b of Object.values(bindings))
   for (const o of evidence('receipts',b.receiptSha256).objects) used.add(o.sha256)
@@ -33,6 +35,7 @@ const pages = execFileSync('git',['ls-files','-z','source','themes'],{cwd:repo,e
   .split('\0').filter(f => /\.(?:md|html|js|json|css|ejs|njk|yml)$/.test(f))
 for (const name of pages) {
   const file = path.join(repo,name)
+  if (expired.has(name)) continue
   if (!fs.existsSync(file)) continue
   for (const [hash] of fs.readFileSync(file,'utf8').matchAll(/(?<![a-f0-9])[a-f0-9]{64}(?![a-f0-9])/g)) used.add(hash)
 }
@@ -64,6 +67,10 @@ const key = digest({slug,rows})
 console.log(slug,'可删除',rows.length,'张',(rows.reduce((n,o) => n + o.bytes,0)/1e6).toFixed(1),'MB','缺完好备份而保留',missing,'计划',key)
 if (operation === 'delete' && rows.length) {
   assert.equal(values.plan,key,'清单变动，请重新复核')
+  const git = (...args) => execFileSync('git',args,{cwd:repo,encoding:'utf8'}).trim()
+  const release = 'catalog/release.json'
+  assert(!git('status','--porcelain','--',release) && !git('diff','origin/main','--',release), '现行版本尚未推送上线')
+  assert(Date.now() / 1000 - Number(git('log','-1','--format=%ct','origin/main','--',release)) >= 1200, '上线未满 20 分钟')
   const config = validate(readSite(repo,true))
   assert(!process.env.CI && !process.env.GITHUB_ACTIONS && config.enable === true, '仅允许本机显式启用')
   const common = execFileSync('git',['rev-parse','--path-format=absolute','--git-common-dir'],{cwd:repo,encoding:'utf8'}).trim()
