@@ -54,6 +54,18 @@ export function largeImageUrl(image: Picture['large']) {
   throw Error('图片来源异常')
 }
 export type Notes = Record<string, { text: string; cell: string }[]>
+export const bases = {
+  official: '厂商资料',
+  teardown: '第三方拆解评测',
+  spec: '第三方转述的标称值',
+  list: '社区整理的供电表',
+}
+export type External = { value: string; basis: keyof typeof bases; source: string; url: string; note?: string }
+export const thirdParty = (b: Board, k: string) => {
+  const e = b.external?.[k]
+  return e && e.basis !== 'official' ? e : undefined
+}
+export const sourceNote = (e: External) => '官方未提供，数据来源于' + e.source + '（' + bases[e.basis] + '），仅供参考。'
 export type Board = {
   added?: boolean
   id: string
@@ -72,6 +84,8 @@ export type Board = {
   limited?: boolean
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean; note?: string }>
+  // 原资料没有、后来从别处补到的参数。official 为厂商自己的资料，其余须在页面注明来源。
+  external?: Record<string, External>
   media?: Record<string, Picture>
   normalized: Record<string, string | { value: number | null; status: string; onCard?: number }>
 }
@@ -261,6 +275,7 @@ export function val(b: Board, k: string) {
     const series = info[b.id.slice(0,-7)].processors!
     return Object.keys(series).map(key => series[key] + cpuStatus[b.cpu![key]]).join('、')
   }
+  if (b.external?.[k]) return b.external[k].value
   const edit = b.edits?.[k]
   if (b.links[k] && (!edit || edit.value === b.links[k].url))
     return b.raw[k] ?? (k === 'manual_en' ? '英文手册' : k === 'manual_zh_cn' ? '简体中文手册' : '查看资料')
@@ -338,9 +353,9 @@ export function show(b: Board, k: string) {
   const text = val(b, k) ?? (b.cpu ? '未确认' : '未提供')
   if (b.profile && typeof text === 'string' && !['model', 'brand'].includes(k)) {
     const [line, ...more] = text.trim().split(/\r?\n/)
-    return line + (more.length ? ' …' : '') + ((b.notes[k] || b.issues[k]) && !line.includes('*') ? '*' : '')
+    return line + (more.length ? ' …' : '') + ((b.notes[k] || b.issues[k] || thirdParty(b, k)) && !line.includes('*') ? '*' : '')
   }
-  return text
+  return thirdParty(b, k) ? text + '*' : text
 }
 export function equal(boards: Board[], k: string) {
   const tidy = (x: Value) => (typeof x === 'string' ? x.replace(/\s+/g, ' ').trim() : x)
@@ -359,6 +374,7 @@ export function equal(boards: Board[], k: string) {
           k === 'product_page' ? b.sources : undefined,
           tidy(b.issues[k]),
           b.edits?.[k] && [tidy(b.edits[k].reason), b.edits[k].evidence],
+          b.external?.[k] && [b.external[k].source, b.external[k].url, b.external[k].note],
         ]),
       ),
     ).size === 1
@@ -372,7 +388,10 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
     new Set(data.boards.map((b) => b.id)).size !== data.boards.length
   )
     throw Error('数据版本不兼容')
-  if ('contract' in data) validateAM5(data)
+  if ('contract' in data) {
+    validateAM5(data)
+    data.boards.forEach(b => checkExternal(b, data.layouts[data.profiles[b.profile!].layout]))
+  }
   else {
     const config = info[platform]
     const size = config?.processors ? 69 : 64
@@ -398,6 +417,16 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
   onInvalidMedia?.()
   return { ...data, boards: sanitized }
 }
+// 补来的参数只能填在原本空白的格子里，来源网址不限厂商域名，但须是普通网页链接。
+export function checkExternal(b: Board, fields: Field[]) {
+  for (const [k, e] of Object.entries(b.external ?? {})) {
+    const u = new URL(e.url)
+    if (!fields.some(f => f.key === k && f.role === 'value') || (b.raw[k] ?? null) !== null || b.edits?.[k] || b.issues[k] ||
+      !e.value?.trim() || !e.source?.trim() || !Object.hasOwn(bases, e.basis) ||
+      !['https:', 'http:'].includes(u.protocol) || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(e.url))
+      throw Error('补充来源异常 ' + b.id + ' ' + k)
+  }
+}
 function validateBoards(data: Data, hosts: string[]) {
   const { workbook, processors, http } = info[data.platform]
   const vendor = !workbook
@@ -417,6 +446,7 @@ function validateBoards(data: Data, hosts: string[]) {
       throw Error('链接异常')
   }
   for (const b of data.boards) {
+    checkExternal(b, data.fields)
     if(b.added){ validateAdded(b,data.platform,data.fields); continue }
     if (
       !id.test(b.id) ||
@@ -455,7 +485,7 @@ export function engine(data: Data) {
     both: '主板和接口图', board: '仅主板图', rear_io: '仅接口图', none: '暂无图片',
   }
   const omitted = processors ? data.fields.filter(({ key }) => !data.boards.some(b =>
-    (b.raw[key] != null && b.raw[key] !== '') || b.edits?.[key] || b.links[key] || b.notes[key]?.length
+    (b.raw[key] != null && b.raw[key] !== '') || b.edits?.[key] || b.external?.[key] || b.links[key] || b.notes[key]?.length
   )) : []
   const displayFields = omitted.length ? data.fields.filter(f => !omitted.includes(f)) : data.fields
   const fields = new Map(displayFields.map(f => [f.key, f]))
@@ -697,6 +727,8 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
       return links.join('\n') || doubt(b, k) || '未提供'
     }
     const details = [doubt(b, k), quantityNote(b, k)]
+    const e = b.external?.[k]
+    if (e) details.push(thirdParty(b, k) ? sourceNote(e).slice(0, -1) : '', e.note ?? '', e.url)
     if (b.added || source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
       const edit = b.edits?.[k]

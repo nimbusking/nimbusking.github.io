@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { gzipSync } from 'node:zlib'
-import { buildOriginal as buildData, read, sha } from '../tools/data.mjs'
+import { buildOriginal as buildData, buildData as buildPublic, read, sha } from '../tools/data.mjs'
 import { sameBoard } from '../tools/import-legacy.mjs'
 import { valid, engine, initial, csv, encode, equal, show, val } from '../src/catalog.ts'
 import { registry } from '../tools/media-plan.mjs'
@@ -156,7 +156,8 @@ test('七个平台公开数据哈希与三平台收据输入',()=>{
     if ([slug,'lga1200','am4','lga1151'].includes(key)) {
       // 参数摘要固定。加图后公开文件改名，内容仍须由同一份参数生成。
       assert.equal(sha(buildData(key)),hash)
-      const full = read('release').modes[key] === 'approved' ? sha(buildData(key,true,new Map(),'remote')) : hash
+      // 公开文件另含第三方补充，原始参数的摘要仍须不变。
+      const full = read('release').modes[key] === 'approved' ? sha(buildPublic(key,true,new Map(),'remote')) : hash
       assert.equal(read('release').current['static/data/'+key+'.'+full.slice(0,16)+'.json'].sha256,full)
       continue
     }

@@ -2,7 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import noImage from './no-image.json'
-import { doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 const site = (url: string) => domain(url) === 'web.archive.org' ? '官网旧页面存档' : domain(url)
@@ -316,6 +316,11 @@ function shortcuts(e: KeyboardEvent) {
               <summary>{{ n.cell }} 批注</summary>
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>
             </details>
+            <template v-if="b.external?.[f.key]">
+              <div v-if="thirdParty(b, f.key)" class="mb-alert">{{ sourceNote(b.external[f.key]) }}</div>
+              <div v-if="b.external[f.key].note" class="mb-value">{{ b.external[f.key].note }}</div>
+              <div><a :href="b.external[f.key].url" target="_blank" rel="noopener noreferrer">查看来源 ↗</a></div>
+            </template>
             <details v-if="b.edits?.[f.key]">
               <summary>{{ reviewLabel(b, f) }}</summary>
               <div class="mb-value">原值 · {{ b.raw[f.key] ?? '空白' }}</div>

@@ -6,7 +6,7 @@ import { info } from '../src/platforms.ts'
 import { buildVendor } from './vendor-data.mjs'
 import { check1851Images } from './lga1851-data.mjs'
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
 export const root = fileURLToPath(new URL('../', import.meta.url))
@@ -280,10 +280,26 @@ function addPictures(items, boards, imageHashes, external) {
   }
 }
 
+// 供电参数的第三方补充，每条都写明来源。只填空格，不覆盖厂商资料、原表和校订。
+export function addExternal(data,slug,items=existsSync(root+'power/'+slug+'.json')?read('power/'+slug):[]){
+  const boards=new Map(data.boards.map(b=>[b.id,b]))
+  for(const {id,key,value,basis,source,url,note} of items){
+    const b=boards.get(id)
+    assert(b && !b.external?.[key],'补充身份不符或重复 '+id+' '+key)
+    assert((b.raw[key] ?? null)===null && !b.edits?.[key] && !b.issues[key],'该项已有数据，请删去补充 '+id+' '+key)
+    b.external??={}
+    b.external[key]={value,basis,source,url,...(note&&{note})}
+  }
+  // 含第三方数据后，相数不再都是厂商标称。
+  if(items.some(i=>i.key==='actual_phases' && i.basis!=='official'))
+    data.fields=data.fields?.map(f=>f.label==='供电相数（厂商标称）'?{...f,label:'供电相数'}:f)
+  return data
+}
+
 export function buildData(slug,media=false,hashes=new Map(),delivery=media?'local':'none'){
   const content=buildOriginal(slug,media,hashes,delivery)
-  if(!['lga1700','am5','lga1851'].includes(slug))return content
   const data=JSON.parse(content)
+  if(!['lga1700','am5','lga1851'].includes(slug))return serialize(addExternal(data,slug))
   const get=name=>read('platforms/'+slug+'/'+name)
   const originals=new Map(data.boards.map(b=>[b.id,b]))
   const {boards,targets}=appendAdded(data,get)
@@ -306,7 +322,7 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }
-  return serialize(data)
+  return serialize(addExternal(data,slug))
 }
 
 // Raw JSON budgets include the vendor additions, before HTTP compression.

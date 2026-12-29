@@ -38,7 +38,8 @@ function compareData(before, after, changed) {
     const previous = before.current.get(slug)
     const checked = buildData(slug, mode === 'approved', new Map(), to)
     assert.equal(current?.hash, sha(checked), '成品数据与核准输入不符 ' + slug)
-    const updates = changed.filter(k => k.startsWith('catalog/platforms/' + slug + '/') && k.endsWith('.json'))
+    const updates = changed.filter(k => k === 'catalog/power/' + slug + '.json' ||
+      k.startsWith('catalog/platforms/' + slug + '/') && k.endsWith('.json'))
     const migration = from !== to
     const result = { from: previous ? from : null, to, boards: current.data.boards.length, references: current.references, updates }
     if (previous) {

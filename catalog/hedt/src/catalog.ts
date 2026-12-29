@@ -135,6 +135,9 @@ export const supplements = (_: Board, __: string | null): { cell: string; text: 
 export const groupNotes = (_: Data['source'], __: string): { cell: string; text: string }[] => []
 export const fieldNotes = groupNotes
 export const oldCols = (_: string[]): string[] => []
+// 至尊平台没有第三方补充，只为共用详情组件保留同名函数。
+export const thirdParty = (_: Board, __: string) => undefined
+export const sourceNote = (_: unknown) => ''
 
 export function equal(boards: Board[], k: string) {
   return new Set(boards.map((b) => JSON.stringify([val(b, k), b.links[k]?.url, b.notes[k]?.map((n) => n.text),

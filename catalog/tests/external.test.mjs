@@ -1,0 +1,35 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { addExternal, buildData } from '../tools/data.mjs'
+import { show, project, csv, valid, val, thirdParty } from '../src/catalog.ts'
+
+const item = { id: 'lga1200-000001', key: 'pwm_controller', value: 'IR35201', basis: 'teardown', source: '某评测站', url: 'https://example.com/a' }
+const base = () => JSON.parse(buildData('lga1200'))
+const target = data => data.boards.find(b => (b.raw.pwm_controller ?? null) === null && !b.edits?.pwm_controller && !b.external?.pwm_controller)
+
+test('第三方资料显示值、星号和来源', () => {
+  const data = base(), b = target(data)
+  addExternal(data, 'lga1200', [{ ...item, id: b.id }])
+  valid(data, 'lga1200')
+  assert.equal(val(b, 'pwm_controller'), 'IR35201')
+  assert.equal(show(b, 'pwm_controller'), 'IR35201*')
+  assert.ok(csv([b], data.fields, data.source).includes('官方未提供，数据来源于某评测站（第三方拆解评测），仅供参考'))
+})
+test('厂商资料不加第三方提示', () => {
+  const data = base(), b = target(data)
+  addExternal(data, 'lga1200', [{ ...item, id: b.id, basis: 'official', source: '华硕官网' }])
+  assert.equal(thirdParty(b, 'pwm_controller'), undefined)
+  assert.equal(show(b, 'pwm_controller'), 'IR35201')
+})
+test('不覆盖已有数据，拒绝重复和异常来源', () => {
+  const data = base(), b = target(data), filled = data.boards.find(b => b.raw.actual_phases)
+  assert.throws(() => addExternal(data, 'lga1200', [{ ...item, id: filled.id, key: 'actual_phases' }]))
+  assert.throws(() => addExternal(data, 'lga1200', [{ ...item, id: b.id }, { ...item, id: b.id }]))
+  const bad = base()
+  addExternal(bad, 'lga1200', [{ ...item, id: target(bad).id, url: 'javascript:alert(1)' }])
+  assert.throws(() => valid(bad, 'lga1200'))
+})
+test('正式数据里的补充全部通过校验', () => {
+  for (const slug of ['lga1200', 'lga1700', 'am5', 'lga1851']) valid(JSON.parse(buildData(slug)), slug)
+  assert.ok(project(JSON.parse(buildData('am5')), 'raphael').boards.some(b => b.external))
+})
