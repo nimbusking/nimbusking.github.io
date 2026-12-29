@@ -47,18 +47,44 @@ function decode(bytes, pixels, command) {
   })
 }
 
+// 有损大图只允许 VP8，带透明通道时为 VP8X + ALPH + VP8。不接受元数据和动画。
+function inspectLossy(bytes, expected) {
+  const chunks = []
+  let at = 12
+  while (at + 8 <= bytes.length) {
+    const size = bytes.readUInt32LE(at + 4)
+    chunks.push([bytes.toString('latin1', at, at + 4), at + 8, size])
+    at += 8 + size + size % 2
+  }
+  const names = chunks.map(c => c[0]).join('|')
+  check(at === bytes.length && ['VP8 ', 'VP8X|ALPH|VP8 '].includes(names), '要求无元数据、单帧有损 VP8')
+  const [, start, size] = chunks.at(-1)
+  check(size >= 10 && bytes.readUIntBE(start + 3, 3) === 0x9d012a &&
+    (bytes.readUInt16LE(start + 6) & 0x3fff) === expected.w &&
+    (bytes.readUInt16LE(start + 8) & 0x3fff) === expected.h, 'VP8 尺寸不符')
+  if (chunks.length === 3) {
+    const x = chunks[0][1]
+    check(chunks[0][2] === 10 && bytes[x] === 0x10 && bytes.readUIntLE(x + 4, 3) + 1 === expected.w &&
+      bytes.readUIntLE(x + 7, 3) + 1 === expected.h, 'VP8X 标记或尺寸不符')
+  }
+}
+
 export async function inspectWebp(bytes, expected) {
   checkImage(expected)
   check(Buffer.isBuffer(bytes) && bytes.length === expected.bytes, 'WebP 字节数不符')
   check(createHash('sha256').update(bytes).digest('hex') === expected.sha256, 'WebP SHA-256 不符')
-  const chunk = bytes.readUInt32LE(16)
   check(bytes.toString('latin1', 0, 4) === 'RIFF' && bytes.readUInt32LE(4) === bytes.length - 8 &&
-    bytes.toString('latin1', 8, 16) === 'WEBPVP8L' && bytes[20] === 0x2f &&
-    chunk + 20 + chunk % 2 === bytes.length && (!(chunk % 2) || bytes.at(-1) === 0),
-    '要求无元数据、单帧无损 VP8L')
-  const bits = bytes.readUInt32LE(21)
-  check(!(bits >>> 29) && (bits & 0x3fff) + 1 === expected.w &&
-    ((bits >>> 14) & 0x3fff) + 1 === expected.h, 'VP8L 尺寸或版本不符')
+    bytes.toString('latin1', 8, 12) === 'WEBP', 'WebP 格式错误')
+  if (expected.lossless === false) inspectLossy(bytes, expected)
+  else {
+    const chunk = bytes.readUInt32LE(16)
+    check(bytes.toString('latin1', 12, 16) === 'VP8L' && bytes[20] === 0x2f &&
+      chunk + 20 + chunk % 2 === bytes.length && (!(chunk % 2) || bytes.at(-1) === 0),
+      '要求无元数据、单帧无损 VP8L')
+    const bits = bytes.readUInt32LE(21)
+    check(!(bits >>> 29) && (bits & 0x3fff) + 1 === expected.w &&
+      ((bits >>> 14) & 0x3fff) + 1 === expected.h, 'VP8L 尺寸或版本不符')
+  }
   const result = await decode(bytes, expected.w * expected.h, 'magick').catch((err) => {
     if (err.code === 'ENOENT') return decode(bytes, expected.w * expected.h, 'convert')
     throw err
@@ -76,7 +102,7 @@ function batchInputs(objects) {
     const obj = Object.freeze({ ...input })
     checkImage(obj)
     check(Object.keys(obj).every(key => objectFields.has(key)), '非核准对象字段')
-    check(obj.format === 'webp' && obj.mime === 'image/webp' && obj.lossless === true &&
+    check(obj.format === 'webp' && obj.mime === 'image/webp' && typeof obj.lossless === 'boolean' &&
       typeof obj.alpha === 'boolean' && obj.key === PREFIX + obj.sha256 + '.webp' &&
       obj.file === obj.sha256.slice(0, 24) + '.webp', '未核准的对象路径或格式')
     check(!files.has(obj.file), '同键重复或短名冲突')

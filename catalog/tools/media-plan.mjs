@@ -61,7 +61,8 @@ export function inspectVariant(bytes, pic, large) {
     bytes.toString('ascii', 8, 12) === 'WEBP', 'WebP 格式错误')
   const codec = bytes.toString('ascii', 12, 16)
   let w, h
-  if (large) assert.equal(codec, 'VP8L', '详情图必须无损')
+  // 新图可用有损压缩，须在图集清单里标明 lossy。未标明的仍须无损。
+  if (large) assert(pic.lossless === false ? ['VP8 ', 'VP8X'].includes(codec) : codec === 'VP8L', '详情图压缩方式与清单不符')
   if (codec === 'VP8L') {
     assert.equal(bytes[20], 47)
     const bits = bytes.readUInt32LE(21)
@@ -133,7 +134,7 @@ export function registry(slugs, remoteReceiptSha256, { staged = false, added = f
           continue
         }
         const obj = { ...pic, format:'webp', mime:'image/webp',
-          key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:true }
+          key: 'mb/full/' + pic.sha256 + '.webp', rgbaSha256: item.rgba, lossless:item.lossy !== true }
         if (remoteReceiptSha256 && !(item.added && staged) && !fs.lstatSync(root + name, { throwIfNoEntry:false })) {
           const known = archived.get(pic.sha256)
           assert(known && Number.isSafeInteger(known.bytes) && known.bytes >= 26 && known.bytes <= 16_777_216 &&
@@ -143,9 +144,9 @@ export function registry(slugs, remoteReceiptSha256, { staged = false, added = f
           checkObject(known, obj)
         } else {
           const bytes = regular(name)
-          inspectVariant(bytes, pic, true)
+          inspectVariant(bytes, obj, true)
           obj.bytes = bytes.length
-          obj.alpha = Boolean(bytes[24] & 16)
+          obj.alpha = obj.lossless ? Boolean(bytes[24] & 16) : bytes.toString('latin1', 12, 16) === 'VP8X' && Boolean(bytes[20] & 16)
           routes.set(pic.sha256, name)
         }
         if (pictures.has(pic.sha256)) assert.deepEqual(pictures.get(pic.sha256), obj, '共图元数据不一致')

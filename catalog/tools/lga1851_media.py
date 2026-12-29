@@ -31,6 +31,9 @@ def dump(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode()
 
 
+LOSSY = False  # 新平台设为 True，大图改用质量 95 的有损 WebP
+
+
 def prepare(entry, *, panel_only=False):
     raw = Path(entry['file']).read_bytes()
     original = sha(raw)
@@ -48,7 +51,7 @@ def prepare(entry, *, panel_only=False):
     def convert(*args):
         return subprocess.check_output(cmd + list(args), input=raw, timeout=90)
 
-    cache = WORK / (original + '-' + entry['role'] + ('-panel' if panel_only and entry['role']=='rear_io' else '') + '.json')
+    cache = WORK / (original + '-' + entry['role'] + ('-panel' if panel_only and entry['role']=='rear_io' else '') + ('-q95' if LOSSY else '') + '.json')
     if cache.exists():
         meta = json.loads(cache.read_bytes())
         for variant in ('thumb', 'large'):
@@ -75,7 +78,7 @@ def prepare(entry, *, panel_only=False):
         if rotate:
             args += ['-rotate', str(rotate)]
         framed = convert(*args, '-resize','2048x2048>', '-depth','8','-strip','png:-')
-        meta = encode(IMAGES,framed)
+        meta = encode(IMAGES,framed,**({'lossy':True} if LOSSY else {}))
         meta.pop('original')
         meta.update(width=w, height=h, crop=crop, rotate=rotate)
         store(cache,dump(meta))

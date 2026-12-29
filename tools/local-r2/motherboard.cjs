@@ -13,7 +13,7 @@ function batches(config, objects) {
   let group = [], bytes = 0
   for (const obj of objects) {
     check(/^[a-f0-9]{64}$/.test(obj.sha256) && obj.key === 'mb/full/' + obj.sha256 + '.webp' &&
-      obj.file === obj.sha256.slice(0,24) + '.webp' && obj.lossless === true && obj.mime === 'image/webp' &&
+      obj.file === obj.sha256.slice(0,24) + '.webp' && typeof obj.lossless === 'boolean' && obj.mime === 'image/webp' &&
       obj.format === 'webp' && !seen.has(obj.file), '主板大图路径、格式或短名异常')
     check(Number.isSafeInteger(obj.bytes) && obj.bytes >= 26 &&
       obj.bytes <= Math.min(16,config.image_max_mib) * mib &&

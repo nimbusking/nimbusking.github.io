@@ -38,7 +38,8 @@ def variant(images, raw):
     return {"file": name, "w": w, "h": h, "sha256": checksum}
 
 
-def encode(images: Path, raw: bytes):
+def encode(images: Path, raw: bytes, lossy=False):
+    """lossy 时大图用质量 95 的有损 WebP，rgba 记成品解码后的像素。转完反而更大的保留无损。"""
     original = sha(raw)
     # Preserve even RGB under fully transparent pixels. Strip container metadata.
     full = magick(raw, "-strip", "-define", "webp:lossless=true",
@@ -49,5 +50,12 @@ def encode(images: Path, raw: bytes):
         raise ValueError("原始尺寸或 RGBA 像素发生改变 " + original)
     small = magick(raw, "-resize", "360x320>", "-strip", "-define", "webp:method=5",
                    "-quality", "78", "webp:-")
-    return {"original": original, "rgba": pixel_hash, "thumb": variant(images, small),
-            "large": variant(images, full)}
+    result = {"original": original, "rgba": pixel_hash, "thumb": variant(images, small)}
+    if lossy:
+        packed = magick(raw, "-strip", "-define", "webp:method=6", "-define", "webp:use-sharp-yuv=1",
+                        "-quality", "95", "webp:-")
+        if dimensions(packed) != dimensions(raw):
+            raise ValueError("有损图尺寸改变 " + original)
+        if len(packed) < len(full):
+            return {**result, "rgba": pixels(packed), "lossy": True, "large": variant(images, packed)}
+    return {**result, "large": variant(images, full)}

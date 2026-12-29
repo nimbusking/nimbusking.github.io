@@ -43,7 +43,7 @@ test('同批次对象与字节上限，拒绝越界、重复和非清单路径',
   const rows = Array.from({length:101},(_,i)=>({...sample,...names(sha(String(i)))}))
   assert.deepEqual(batches(config,rows).map(b=>b.length),[100,1])
   assert.deepEqual(batches(config,rows.slice(0,17).map(o=>({...o,bytes:16*1024**2}))).map(b=>b.length),[16,1])
-  for (const changes of [{w:2**24},{bytes:16*1024**2+1},{key:'posts/v1/image.webp'},{lossless:false}])
+  for (const changes of [{w:2**24},{bytes:16*1024**2+1},{key:'posts/v1/image.webp'},{lossless:undefined}])
     assert.throws(()=>batches(config,[{...sample,...changes}]))
   assert.throws(()=>batches(config,[sample,sample]))
 })

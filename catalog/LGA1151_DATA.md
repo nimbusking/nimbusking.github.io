@@ -28,7 +28,7 @@
 
 ## 维护
 
-沿用 64 项字段和[五项补充定义](platforms/legacy-fields.json)，隐藏 14 项全空字段，展示 55 项。暂无图片入口。[身份表](platforms/lga1151/identities.json)保留编号。[证据表](platforms/lga1151/evidence.json)保存 16,979 条去重引文及图证。按公开编号查 members，再按清单键查 proofs，数字下标对应 quotes 中的厂商网址和依据。
+沿用 64 项字段和[五项补充定义](platforms/legacy-fields.json)，隐藏 14 项全空字段，展示 55 项。[身份表](platforms/lga1151/identities.json)保留编号。[证据表](platforms/lga1151/evidence.json)保存 16,979 条去重引文及图证。按公开编号查 members，再按清单键查 proofs，数字下标对应 quotes 中的厂商网址和依据。
 
 在 catalog 目录运行。导入与反查需要隔离副本中的验收原件。
 
@@ -38,3 +38,14 @@ npm run release -- --platform lga1151 --media off
 npm run check:release
 python3 tools/verify-legacy.py lga1151
 ```
+
+## 图片
+
+[查看图集](https://nimbusk.cc/motherboard/lga1151/?v=1&gallery=1)。本轮整理华硕、技嘉、微星和华擎共 576 款，其中 575 款有图，573 款主板图和后置接口图齐全。1148 处引用对应 1095 张大图。其他品牌尚未整理。
+
+- 先用厂商现行官网和官方图床的图，没有的用第三方网站的商品图（部分带水印），再没有的用官方手册里的线图。图注写明来源。
+- 第三方网站的域名须先登记在[校验规则](tools/lga1851-data.mjs)里。
+- 逐张对照丝印、内存槽、扩展槽和后置接口后收录，来源与核对说明见[图集清单](platforms/lga1151/media.json)。核对时发现的参数出入记在[校订表](platforms/lga1151/overrides.json)。
+- 大图用质量 95 的有损 WebP，清单里标 `lossy`，`rgba` 为成品解码后的像素摘要。转完反而更大的保留无损。原件留在仓库外的备份目录。
+- 图片与记录的修订版不同、或多个型号共用一张图时，附有图注。
+- H110I-PLUS D3/MS、Z170A-S02 和 Z270-S02 缺图，详情页表头写明“图片检索不到”，名单在 [no-image.json](src/no-image.json)。

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 const galleries = {
   asus: ['www.asus.com', 'rog.asus.com', 'www.asus.com.cn', 'rog.asus.com.cn',
     'dlcdnwebimgs.asus.com', 'dlcdnwebimgs.asus.com.cn', 'dlcdnimgs.asus.com', 'dlcdnets.asus.com'],
-  msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'storage-asset.msi.com',
+  msi: ['www.msi.com', 'ipc.msi.com', 'in.msi.com', 'us.msi.com', 'vn.msi.com', 'it.msi.com', 'es.msi.com', 'storage-asset.msi.com',
     'www.msi.cn', 'storage-asset.msi.cn', 'asset.msi.com', 'ru.msi.com', 'ca.msi.com', 'fr.msi.com', 'mx.msi.com', 'download.msi.com', 'download-2.msi.com'],
   gigabyte: ['www.aorus.com', 'www.gigabyte.com', 'static.gigabyte.com', 'cz.gigabyte.com',
     'download.gigabyte.com', 'download1.gigabyte.com'],
@@ -58,11 +58,24 @@ const reprints = {
   'Hardwareluxx': ['www.hardwareluxx.ru'],
   'LDLC': ['www.ldlc.com', 'media.ldlc.com'],
   'Song Phương': ['songphuong.vn'],
+  'Hardstore': ['hardstore.com.br', 'fotos.hardstore.com.br'],
+  'CompX': ['compx.ua'],
+  'JIB': ['www.jib.co.th'],
+  'Bytesatwork': ['www.bytesatwork.be'],
+  'Premium Informática': ['www.premium.com.br'],
+  'Vi Tính Mạnh Quý': ['vitinhmanhquy.com', 'product.hstatic.net'],
+  'Waz': ['www.waz.com.br', 'waz.vtexassets.com'],
+  'PC Informática': ['www.pcinformatica.info'],
+  'Techinn': ['www.tradeinn.com'],
+  'アユート': ['www.aiuto-jp.co.jp'],
+  '中关村在线': ['detail.zol.com.cn', ...[...'abcdef'].map(h => `2${h}.zol-img.com.cn`)],
 }
-// LGA1150、LGA1155 的官网图大多已撤下，可收这些网站的图，图注须写明站名和有无水印。
-const zol = ['detail.zol.com.cn', ...[...'abcdef'].map(h => `2${h}.zol-img.com.cn`)]
+// LGA1150、LGA1151、LGA1155 的官网图大多已撤下，可收这些网站的图，图注须写明站名和有无水印。
 const reposts = {
-  '中关村在线': zol,
+  '中关村在线': reprints['中关村在线'],
+  'Hardstore': reprints['Hardstore'],
+  'GECID.com': reprints['GECID.com'],
+  'Inventus': reprints['Inventus'],
   '新蛋': ['www.newegg.com', 'c1.neweggimages.com'],
   'iXBT': ['www.ixbt.com'],
   'Hardware Info': ['hardware.info'],
@@ -72,6 +85,7 @@ const reposts = {
 }
 // 厂商已撤下的手册由这些网站保存，只用于图注写明取自官方手册的图。
 const manuals = {
+  asrock: ['gzhls.at'],
   intel: ['ftpmirror.infania.net', 'www.thomas-krenn.com', 'wit.ru', 'www.kabelfreak.de', 'gzhls.at'],
   msi: ['gzhls.at', 'cdn.inet.se', 'cdn-reichelt.de', 'helptechco.com'],
   supermicro: ['gzhls.at', 'robelighting.fr', 'images-na.ssl-images-amazon.com'],
@@ -79,7 +93,7 @@ const manuals = {
 function hosts(brand, caption = '', relaxed = false) {
   const site = /^厂商宣传图，转自 (.+?)。/.exec(caption)?.[1]
   if (site) {
-    assert(Object.hasOwn(reprints, site), '未登记的转载网站 ' + site)
+    assert(Object.hasOwn(reprints, site) && (relaxed || site !== '中关村在线'), '未登记的转载网站 ' + site)
     return reprints[site]
   }
   const repost = /^图片转自(.+?)(?:，带该站水印)?。/.exec(caption)?.[1]
@@ -109,12 +123,14 @@ export function check1851Images(media, boards, version, safe) {
   for (const p of media.items) {
     const brand = boards.get(p.target).normalized.brand
     assert(galleries[brand], p.target)
-    const relaxed = /^lga115[05]-/.test(p.target)
+    const old = /^lga115[05]-/.test(p.target)
+    // LGA1151 的 100、200 系也可收带站点水印的商品图，但不收存档图。
+    const relaxed = old || /^lga1151-\d{6}$/.test(p.target)
     const allowed = hosts(brand, p.caption, relaxed)
     const page = original(p.ref)
     if (page) assert(galleries[brand].includes(new URL(page).hostname), p.target)
-    // 只有七彩虹和这两个老平台收存档里的官网图、手册图，原址须是厂商官网。
-    const archived = (relaxed || brand === 'colorful') &&
+    // 只有七彩虹和 LGA1150、LGA1155 收存档里的官网图、手册图，原址须是厂商官网。
+    const archived = (old || brand === 'colorful') &&
       /^图片(?:取自网页存档中的(?:厂商官网|官方手册)|为网页存档中的官方手册线图)。/.test(p.caption) && original(p.evidence)
     if (archived) assert(galleries[brand].includes(new URL(archived).hostname), p.target)
     for (const url of archived ? page ? [] : [p.ref] : page ? [p.evidence] : [p.ref, p.evidence]) {

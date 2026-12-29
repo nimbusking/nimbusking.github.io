@@ -92,12 +92,14 @@ for board in data['boards']:
         assert board['cpu'].keys() == series and set(board['cpu'].values()) <= set(statuses), key
         assert board['cpu'] == (c['cpu'] or dict.fromkeys(series, 'unknown')), key
         n = board['normalized']
+        # 后来校订过的数量以校订表为准，不再与原件比较。
+        edited = {k for k, e in board.get('edits', {}).items() if e['changed']}
         for k, field in [('x16','pcie_x16_count'),('m2','m2_count'),('sata','sata_count')]:
-            assert n[field]['value'] == c[k], (key, k)
+            assert field in edited or n[field]['value'] == c[k], (key, k)
         for k in ['wifi','form','memory','chipset']:
             assert n[k] == (c[k] or 'unknown'), (key,k)
         assert n['slots'] == str(c['dimm'] or 'unknown')
-        if None not in (c['usb_a'], c['usb_c']):
+        if None not in (c['usb_a'], c['usb_c']) and 'rear_usb_total' not in edited:
             assert n['rear_usb_total'] == dict(a=c['usb_a'], c=c['usb_c'])
         assert r['notes'] == records[primary]['notes']
         facts = proof['proofs'][key]

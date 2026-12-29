@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { buildData } from '../tools/data.mjs'
 import { engine, initial, encode, lanSpeed, project, val } from '../src/catalog.ts'
 
-const load = (slug, cpu) => project(JSON.parse(slug === 'lga1151' ? buildData(slug) : buildData(slug, true, new Map(), 'remote')), cpu)
+const load = (slug, cpu) => project(JSON.parse(buildData(slug, true, new Map(), 'remote')), cpu)
 const speed = ethernet => lanSpeed({ id: 'x-000001', raw: { ethernet }, links: {}, notes: {} })
 
 test('网口按最快的一个归类，网卡型号和选配网卡不会误当速率', () => {

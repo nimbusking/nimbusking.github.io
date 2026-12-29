@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { buildData } from '../tools/data.mjs'
 import { show, engine, initial, encode, pcie5, project, val } from '../src/catalog.ts'
 
-const load = (slug, cpu) => project(JSON.parse(slug === 'lga1151' ? buildData(slug) : buildData(slug, true, new Map(), 'remote')), cpu)
+const load = (slug, cpu) => project(JSON.parse(buildData(slug, true, new Map(), 'remote')), cpu)
 const kind = (pcie_x16_generations, pcie_x16_bandwidth, pcie_layout, pcie_x16_count = null) =>
   pcie5({ id: 'x-000001', raw: { pcie_x16_generations, pcie_x16_bandwidth, pcie_layout, pcie_x16_count }, links: {}, notes: {} })
 

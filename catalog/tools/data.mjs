@@ -314,6 +314,6 @@ export function platformJsonLimit(file) {
   const slug = file.split('/').pop().split('.')[0]
   if (slug === 'am5') return 8300000
   if (slug === 'lga1700') return 4250000
-  if (slug === 'am4') return 2800000
+  if (['am4', 'lga1151'].includes(slug)) return 2800000
   return 2600000
 }

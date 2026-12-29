@@ -3,6 +3,7 @@ import { EventEmitter } from 'node:events'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
+import { execFileSync } from 'node:child_process'
 import { setTimeout as wait } from 'node:timers/promises'
 import { CACHE_CONTROL, inspectWebp, uploadObjects, verifyPublic } from '../tools/media-transfer.mjs'
 import { issueSession, signedRequest, httpsRequest, s3Transport } from '../tools/media-transfer-s3.mjs'
@@ -79,6 +80,23 @@ test('P1 限单桶单前缀短会话，签名和条件头与离线独立向量�
   assert.throws(() => signedRequest(session, { ...op, method: 'PUT', body: Buffer.from('corrupt') }, now))
 })
 
+test('有损大图须标明，且只收单帧、无元数据、像素相符的 VP8', async () => {
+  const magick = (...args) => execFileSync('magick', args, { maxBuffer: 1 << 24 })
+  for (const [alpha, color] of [[false, 'gradient:red-blue'], [true, 'gradient:red-none']]) {
+    const make = (...extra) => magick('-size', '40x30', color, ...extra, '-quality', '95', 'webp:-')
+    const body = make('-strip')
+    const pic = { sha256: sha(body), bytes: body.length, w: 40, h: 30, alpha, lossless: false,
+      rgbaSha256: sha(execFileSync('magick', ['webp:-', '-depth', '8', 'rgba:-'], { input: body })) }
+    assert.deepEqual(await inspectWebp(body, pic), { alpha })
+    for (const change of [{ lossless: true }, { lossless: undefined }, { w: 41 }, { h: 29 }, { alpha: !alpha }, { rgbaSha256: sha('x') }])
+      await assert.rejects(inspectWebp(body, { ...pic, ...change }))
+    const tail = Buffer.concat([body, Buffer.from('EXIF\x04\0\0\0abcd', 'latin1')])
+    tail.writeUInt32LE(tail.length - 8, 4)
+    await assert.rejects(inspectWebp(tail, { ...pic, sha256: sha(tail), bytes: tail.length }), /无元数据/)
+  }
+  await assert.rejects(inspectWebp(bytes, { ...sample, lossless: false }))
+})
+
 test('P1 缺授权、目标错误、路径注入、短名碰撞及非核准源在写入前阻断', async () => {
   let requests = 0
   const request = () => { requests++; return good }
@@ -88,7 +106,7 @@ test('P1 缺授权、目标错误、路径注入、短名碰撞及非核准源�
   await assert.rejects(send(request, { readSource: () => Buffer.from('invalid') }))
   const collision = file(sample.sha256.slice(0, 24) + '0'.repeat(40))
   for (const change of [{ key: '../other.webp' }, { file: '/other' }, { alpha: null }, { url: 'https://example.org' },
-    { format: 'png' }, { mime: 'text/html' }, { lossless: false }]) {
+    { format: 'png' }, { mime: 'text/html' }, { lossless: undefined }]) {
     await assert.rejects(verifyPublic([{ ...sample, ...change }], { request }))
   }
   for (const objects of [[], [sample, sample], [sample, { ...sample, ...collision }]]) {

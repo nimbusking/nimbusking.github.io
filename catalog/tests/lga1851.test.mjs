@@ -102,6 +102,13 @@ test('LGA1150、LGA1155 可收登记网站的图和存档里的官网图，来�
     assert.throws(() => check(p, 'maxsun', { caption: '图片转自新蛋。' }), /未核准地址/)
     assert.throws(() => check(p, 'jetway', manual))
   }
+  // LGA1151 的 100、200 系只放开网站图，不收存档图。
+  const plain = { caption: '厂商宣传图，转自 中关村在线。' }
+  check('lga1151', 'asus', zol)
+  check('lga1151', 'asus', plain)
+  assert.throws(() => check('lga1151', 'foxconn', manual))
+  for (const p of ['lga1700', 'lga1151-300']) assert.throws(() => check(p, 'asus', plain), /未登记的转载网站/)
+  assert.throws(() => check('lga1151-300', 'asus', zol), /未登记的图片来源/)
   assert.throws(() => check('lga1700', 'maxsun', zol), /未登记的图片来源/)
   assert.throws(() => check('lga1700', 'foxconn', manual))
 })
