@@ -49509,5 +49509,89 @@
       ],
       "notes": {}
     }
+  },
+  "maxsun/diyapeh610king": {
+    "core": {
+      "chipset": "H610",
+      "cpu": {
+        "12": "yes",
+        "13": "yes",
+        "14": "yes"
+      },
+      "form": null,
+      "memory": "DDR4",
+      "dimm": 2,
+      "m2": 2,
+      "sata": 4,
+      "x16": 1,
+      "wifi": "optional",
+      "usb_a": 8,
+      "usb_c": 1,
+      "lan": [
+        1
+      ]
+    },
+    "ids": {
+      "": 1226
+    },
+    "displayNotes": {
+      "": {
+        "model": "中文名称 · DIY-猿 H610 王"
+      }
+    },
+    "values": {
+      "chipset": "H610",
+      "product_page": "https://www.maxsun.com.cn/2023/0107/5874.html",
+      "sources": [
+        "https://www.maxsun.com.cn/2023/0107/5874.html",
+        "https://download.maxsun.com.cn:8443/mb/bios/DIY-APEH610KING/DIYAPEH610KING.pdf",
+        "https://www.maxsun.com.cn/2022/1227/5867.html"
+      ],
+      "cpu_support": "12 代、13 代、14 代",
+      "memory_type": "DDR4",
+      "dimm_slots": 2,
+      "board_size": "245 × 175 mm",
+      "sata_count": "4x",
+      "m2_count": "2x",
+      "m2_layout": "M2_SSD_A PCIe 3.0 x4/x2 · 2242/2280\nM2_SSD_B PCIe 3.0 x4/x2 · 2242/2280/22110",
+      "pcie_x16_count": "1x",
+      "pcie_x16_bandwidth": "x16",
+      "pcie_x16_generations": "1x PCIe 4.0",
+      "pcie_layout": "PCIe 4.0 x16",
+      "cpu_power_connectors": "1x 8-pin",
+      "actual_phases": "4+1+1",
+      "vcore_mosfet": "两上两下 MOS（型号未注明）",
+      "vrm_cooling": "VRM 散热片",
+      "debug_indicators": "诊断灯",
+      "clear_cmos": "背板按钮",
+      "hdmi": "1x HDMI 1.4",
+      "displayport": "1x DP",
+      "rear_usb_total": "8A1C",
+      "rear_usb_c": "1x 480M",
+      "rear_usb_a_10g": 0,
+      "rear_usb_a_5g": 4,
+      "rear_usb_a_480m": 4,
+      "front_usb_c": "1x 10G",
+      "usb_19pin": "1x",
+      "usb2_9pin": "1x",
+      "audio_codec_dac": "Realtek ALC897",
+      "audio_jacks": "3x",
+      "ethernet": "1x Intel I219V 1GbE",
+      "wifi": "OPT · M.2 Key E",
+      "fan_headers": "4x",
+      "rgb_5v": "2x",
+      "rgb_12v": "1x",
+      "manual_en": "https://download.maxsun.com.cn:8443/mb/bios/DIY-APEH610KING/DIYAPEH610KING.pdf",
+      "manual_zh_cn": "https://download.maxsun.com.cn:8443/mb/bios/DIY-APEH610KING/DIYAPEH610KING.pdf",
+      "notes": {
+        "form_factor": "官网规格板型为 YTX，现有标准板型枚举无对应项。供电、SATA、风扇和前置接口等位于主板背面，需机箱支持背插。",
+        "cpu_support": "官方 BIOS E1.2G 起支持 14 代。官方处理器支持表只列非 K 型号。",
+        "cpu_power_connectors": "官网标注供电约 130W，手册标注处理器 TDP 95W。",
+        "hdmi": "最高 4K 30Hz。手册规格表写 HDMI 1.4，接口说明处写 HDMI 2.0。",
+        "wifi": "仅支持 CNVi 无线网卡，背板预留天线孔，不附网卡。"
+      },
+      "brand": "Maxsun",
+      "model": "DIY-APE H610 KING"
+    }
   }
 }

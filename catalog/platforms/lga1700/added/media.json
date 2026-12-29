@@ -37621,5 +37621,57 @@
     "height": 1706,
     "crop": "1709x462+170+623",
     "rotate": 0
+  },
+  {
+    "target": "maxsun/diyapeh610king",
+    "role": "board",
+    "ref": "https://www.maxsun.com.cn/2023/0107/5874.html",
+    "evidence": "https://www.maxsun.com.cn/uploadfile/2023/0107/20230107062001714.jpg",
+    "reason": "官网产品页相册正面图，丝印 DIY-APE H610 KING，2 条内存槽、1 条长槽，与规格一致。",
+    "file": "5167735ec0921dcf686c94b4f2e244340f5798b9c72f42e1bef75fa55c9ea3de.jpeg",
+    "original": "5167735ec0921dcf686c94b4f2e244340f5798b9c72f42e1bef75fa55c9ea3de",
+    "rgba": "e983ebe7a2062723424a42389312114ce20adda86e45cf45f950550d3f1bf0c0",
+    "thumb": {
+      "file": "4d1a592bc1f3a755b58de781.webp",
+      "w": 360,
+      "h": 261,
+      "sha256": "4d1a592bc1f3a755b58de7816f79024d6566aa71fd0584042eeed615a7f05fd5"
+    },
+    "large": {
+      "file": "a3eb035b001eafe0fd5d4816.webp",
+      "w": 728,
+      "h": 528,
+      "sha256": "a3eb035b001eafe0fd5d481628e5e094494f0544d0493b8a894f5c184d972952"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "728x528+36+36",
+    "rotate": 0
+  },
+  {
+    "target": "maxsun/diyapeh610king",
+    "role": "rear_io",
+    "ref": "https://www.maxsun.com.cn/2023/0107/5874.html",
+    "evidence": "https://www.maxsun.com.cn/uploadfile/2023/0107/20230107062001911.jpg",
+    "reason": "官网产品页相册背板图，8 个 USB-A、1 个 USB-C、DP、HDMI、网口、清 CMOS 按钮和 3 个音频口，与规格一致。",
+    "file": "ec67f6eb82482ae931d02586203fa84f81b87c5297ca762a24315f22565e60ca.jpeg",
+    "original": "ec67f6eb82482ae931d02586203fa84f81b87c5297ca762a24315f22565e60ca",
+    "rgba": "6552d6f58cc7626048947de2068ee0c166311ae0f4e64a021ac7c32b5c74d1ea",
+    "thumb": {
+      "file": "80a448366f88775337f85c1b.webp",
+      "w": 360,
+      "h": 111,
+      "sha256": "80a448366f88775337f85c1bf6a84432a2bd8d7baf23a298d29c0adc76e8740c"
+    },
+    "large": {
+      "file": "93ba94e099a483ed9e1e3957.webp",
+      "w": 728,
+      "h": 224,
+      "sha256": "93ba94e099a483ed9e1e3957ef9139492fdc6fe3dfed2f72d73471dedc394ea8"
+    },
+    "width": 800,
+    "height": 600,
+    "crop": "728x224+36+188",
+    "rotate": 0
   }
 ]

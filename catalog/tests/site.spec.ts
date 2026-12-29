@@ -67,7 +67,7 @@ test.beforeEach(async ({ page }) => {
 const count = (page: Page, n: number) => expect(page.locator('[data-count]')).toHaveText('共 ' + n + ' 款')
 const go = async (page: Page) => {
   await page.goto(home)
-  await count(page, 1225)
+  await count(page, 1226)
 }
 const click = (page: Page, key: string) => page.locator('[data-filter="' + key + '"]').click()
 test('组合筛选、中文输入、导出、分页、显示列与性能', async ({ page, browser }) => {
@@ -97,7 +97,7 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
     el.dispatchEvent(new InputEvent('input', { isComposing: true }))
   })
   await page.waitForTimeout(220)
-  await count(page, 1225)
+  await count(page, 1226)
   await input.dispatchEvent('compositionend')
   await input.fill('AX211')
   await expect(page.locator('[data-row="12"]')).toBeVisible()
@@ -105,9 +105,9 @@ test('组合筛选、中文输入、导出、分页、显示列与性能', async
   await count(page, 0)
   await expect(page.getByText('导出 CSV')).toBeDisabled()
   await input.fill('')
-  await count(page, 1225)
+  await count(page, 1226)
   await page.getByLabel('页码').selectOption('62')
-  await expect(page.locator('[data-row]')).toHaveCount(5)
+  await expect(page.locator('[data-row]')).toHaveCount(6)
   await click(page, 'chipset-B760')
   await count(page, 479)
   const downloaded = page.waitForEvent('download')
@@ -242,7 +242,7 @@ test('数据失败、重试、脚本禁用', async ({ page, browser }) => {
     await expect(page.locator('[data-count]')).toHaveCount(0)
     await page.getByText('重试', { exact: true }).click()
   }
-  await count(page, 1225)
+  await count(page, 1226)
   const other = await browser.newPage({ javaScriptEnabled: false })
   await isolate(other)
   await other.goto(page.url())
@@ -284,7 +284,7 @@ test('首页后的主板菜单直达原目录，关于正文不再放入口', as
   await expect(page).toHaveURL('/motherboard/')
   await expect(link).toHaveClass(/menu-item-active/)
   await page.locator('.mb-table a[href="' + home + '"]').click()
-  await count(page, 1225)
+  await count(page, 1226)
   await expect(link).toHaveClass(/menu-item-active/)
 
   await page.goto('/about/')

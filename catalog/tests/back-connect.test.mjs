@@ -5,11 +5,11 @@ import { engine, initial, encode, project } from '../src/catalog.ts'
 import ids from '../src/back-connect.json' with { type: 'json' }
 
 const load = (slug, cpu) => project(JSON.parse(buildData(slug, true, new Map(), 'remote')), cpu)
-const name = /BTF|\bPZ\b|PROJECT ZERO|STEALTH|B650M Ape/i
+const name = /BTF|\bPZ\b|PROJECT ZERO|STEALTH|YTX|DIY-APE|B650M Ape/i
 
 for (const [slug, cpu, total] of [
   ['am5', 'raphael', 17], ['am5', 'phoenix1', 17], ['am5', 'phoenix2', 17],
-  ['lga1700', undefined, 8], ['lga1851', undefined, 2],
+  ['lga1700', undefined, 10], ['lga1851', undefined, 2],
 ]) test([slug, cpu].filter(Boolean).join(' ') + ' 背插筛选、搜索、计数和分享链接', () => {
   const data = load(slug, cpu), api = engine(data)
   const state = { ...initial(cpu), filters: { btf: ['yes'] } }
