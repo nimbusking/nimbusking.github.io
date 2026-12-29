@@ -99,7 +99,8 @@ function generate(slug) {
     members[slug+'-'+String(serial).padStart(6,'0')] = group.map(r=>r.key)
     const list = rows[brand] ??= []
     list.push({brand:brandNames[brand],model:name,...values,notes:{...notes,...annotation},sources,core,
-      ...(group.some(r=>r.archived) && {archived:true})})
+      ...(group.some(r=>r.archived) && {archived:true}),
+      ...(group.some(r=>r.limited) && {limited:true})})
   }
   for (const [brand,list] of Object.entries(rows)) save(brand,list)
   save('catalog',{asOf:info[slug].asOf,vendors,forms,series:{}})

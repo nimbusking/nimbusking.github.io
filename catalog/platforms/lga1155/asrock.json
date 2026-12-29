@@ -2155,7 +2155,8 @@
         1
       ]
     },
-    "archived": true
+    "archived": true,
+    "limited": true
   },
   {
     "brand": "ASRock",
@@ -2224,7 +2225,8 @@
         1
       ]
     },
-    "archived": true
+    "archived": true,
+    "limited": true
   },
   {
     "brand": "ASRock",

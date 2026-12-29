@@ -239,6 +239,9 @@ test('LGA1150、LGA1155 标明存档来源，各修订版分开', () => {
     for (const b of data.boards)
       assert.equal(!!b.archived,(b.sources ?? []).some(u => new URL(u).hostname === 'web.archive.org'),b.id)
     assert.equal(data.boards.filter(b => b.archived).length,archived)
+    // 只查到官网旧产品页的型号单独标注，且不应有图。
+    assert.deepEqual(data.boards.filter(b => b.limited).map(b => b.raw.model).sort(),slug === 'lga1155'
+      ? ['B75M DASH','B75M DASH/OL','TIZ68MG-L','TIZ68MG3-L'] : ['B85M DASH/2D','B85M DASH/IT','B85M DASH/OL','B85M-ITX/DASH','DB85PRO'])
     // 官网链接写原址，不写存档地址。
     assert(data.boards.every(b => Object.values(b.links).every(l => !l.url.includes('web.archive.org'))))
   }

@@ -213,6 +213,7 @@ function shortcuts(e: KeyboardEvent) {
               {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="b.added">厂商资料补录 · 2026-12-26 核对 · </template><template v-else-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
             </div>
             <div v-if="b.archived" class="mb-alert">部分资料取自网页存档里的官网旧页面，可能不准，请以实物为准。</div>
+            <div v-if="b.limited" class="mb-alert">仅查到官网旧产品页，未找到可确认的实物图片，市面上可能很少见。</div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>
           </th>
         </tr>

@@ -577,7 +577,8 @@
         1
       ]
     },
-    "archived": true
+    "archived": true,
+    "limited": true
   },
   {
     "brand": "Jetway",
@@ -633,6 +634,7 @@
         1
       ]
     },
-    "archived": true
+    "archived": true,
+    "limited": true
   }
 ]

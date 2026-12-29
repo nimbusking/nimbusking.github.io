@@ -68,6 +68,8 @@ export type Board = {
   sources?: string[]
   // 部分资料取自网页存档里的厂商旧页面
   archived?: boolean
+  // 只查到官网旧产品页，没有找到可确认的实物图片
+  limited?: boolean
   issues: Record<string, string>
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean; note?: string }>
   media?: Record<string, Picture>
