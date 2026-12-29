@@ -8,10 +8,10 @@ description: 筛选主板型号，查看接口、供电、扩展槽和规格说�
 ---
 
 {% raw %}
-<link rel="stylesheet" href="/motherboard/static/assets/main-yEeiPJHk.css">
-<div id="mb-catalog" data-platform="lga1150" data-src="/motherboard/static/data/lga1150.61ae328eaeb6fc60.json">
+<link rel="stylesheet" href="/motherboard/static/assets/main-C92pTaWm.css">
+<div id="mb-catalog" data-platform="lga1150" data-src="/motherboard/static/data/lga1150.79802dc48aa8951b.json">
   Intel LGA1150 主板参数查询 · 厂商公开规格与手册<br>整理于 2026-12-28。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/motherboard/static/assets/main-BuublI91.js"></script>
+<script type="module" src="/motherboard/static/assets/main-Dt4z6Tgy.js"></script>
 {% endraw %}

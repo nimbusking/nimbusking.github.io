@@ -293,6 +293,9 @@ export function addExternal(data,slug,items=existsSync(root+'power/'+slug+'.json
   // 含第三方数据后，相数不再都是厂商标称。
   if(items.some(i=>i.key==='actual_phases' && i.basis!=='official'))
     data.fields=data.fields?.map(f=>f.label==='供电相数（厂商标称）'?{...f,label:'供电相数'}:f)
+  // AM4 沿用 Intel 的字段表，核显供电两栏在 AMD 主板上是 SoC 供电。
+  const soc={vccgt_phases:'SoC 供电相',vccgt_mosfet:'SoC 每相 MOSFET'}
+  if(slug==='am4')data.fields=data.fields?.map(f=>soc[f.key]?{...f,label:soc[f.key]}:f)
   return data
 }
 
@@ -330,6 +333,7 @@ export function platformJsonLimit(file) {
   const slug = file.split('/').pop().split('.')[0]
   if (slug === 'am5') return 8300000
   if (slug === 'lga1700') return 4250000
-  if (['am4', 'lga1151'].includes(slug)) return 2800000
+  if (slug === 'am4') return 3300000
+  if (slug === 'lga1151') return 2800000
   return 2600000
 }

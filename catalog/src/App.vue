@@ -385,7 +385,7 @@ function download() {
         </div>
         <div class="mb-row mb-min">
           <template v-for="(_, k) in mins" :key="k">
-            <label v-if="options[k] && (advanced || k === 'm2Min')"
+            <label v-if="options[k] && (advanced || k === 'm2Min' || k === 'coreMin')"
               >{{ labels[k] }}
               <select
                 :aria-label="labels[k]"
@@ -404,6 +404,9 @@ function download() {
           </button>
           <button class="mb-end" @click="reset">重置筛选</button>
         </div>
+        <p v-if="state.filters.coreMin?.length" class="mb-core" role="note">
+          核心供电按标称相数计算，倍相、并联后的组数也计入。相数多不等于供电强，还要看 MOSFET 规格。<template v-if="filtered.noCore">另有 {{ filtered.noCore }} 款没有核心相数资料，未参与筛选。</template>
+        </p>
       </div>
     </div>
     <div v-if="active.length" class="mb-row mb-active">

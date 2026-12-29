@@ -137,6 +137,7 @@ export const labels: Record<string, string> = {
   images: '图片',
   usb4: '后置 USB4',
   bclk: '外置时钟',
+  coreMin: '核心供电',
   m2Min: '板载 M.2',
   sataMin: 'SATA',
   pcbMin: 'PCB 层数',
@@ -164,6 +165,7 @@ export const defaultCols = [
 const newCols = ['actual_phases', 'pcie_x16_generations']
 export const oldCols = (cols: string[]) => cols.filter(k => !newCols.includes(k))
 export const mins: Record<string, string> = {
+  coreMin: 'core_phases',
   m2Min: 'm2_count',
   sataMin: 'sata_count',
   pcbMin: 'pcb_layers',
@@ -467,6 +469,19 @@ function validateBoards(data: Data, hosts: string[]) {
     Object.values(b.edits || {}).forEach((e) => url(e.evidence, reviewed))
   }
 }
+// 核心供电筛选只在资料较全的平台开放，其余平台有值的太少，筛出来容易误导。
+const corePlatforms = ['am5', 'am4', 'lga1851', 'lga1700', 'lga1200', 'lga1155']
+// 核心供电相数，按厂商常用的标称算，倍相和并联后的组数都计入。
+// 总相数分组写的（16+2+1）首位是核心。只有一个总数的可能含核显或 SoC，不采用。
+// 拆解写真实相数、核心一栏写组数的（6+2 与 12（6+6 并联）），取较大的组数。
+export function corePhases(b: Board) {
+  const total = +(String(val(b, 'actual_phases') ?? '').match(/^\s*(\d+)\+\d/)?.[1] ?? 0)
+  const core = String(val(b, 'vcore_phases') ?? '')
+  const pair = core.match(/\[(\d+)([x+])(\d+)\]/)
+  const own = pair ? (pair[2] === 'x' ? +pair[1] * +pair[3] : +pair[1] + +pair[3])
+    : +(core.match(/控制 (\d+) 组/)?.[1] ?? core.match(/\d+/)?.[0] ?? (core.startsWith('三相') ? 3 : 0))
+  return Math.max(total, own) || null
+}
 const fold = (x: string) => x.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ')
 const compact = (x: string) => fold(x).replace(/[\s‐‑–—-]/g, '')
 // “rog吹雪”“b850吹雪”这类连写按中英文边界拆开；不含字母的“13代”“锐龙9000”保持整体。
@@ -489,7 +504,9 @@ export function engine(data: Data) {
   )) : []
   const displayFields = omitted.length ? data.fields.filter(f => !omitted.includes(f)) : data.fields
   const fields = new Map(displayFields.map(f => [f.key, f]))
-  const minimums = Object.entries(mins).filter(([, key]) => !processors || fields.has(key))
+  const minimums = Object.entries(mins).filter(([k, key]) =>
+    k === 'coreMin' ? corePlatforms.includes(data.platform) : !processors || fields.has(key))
+  const cores = new Map(data.boards.map(b => [b.id, corePhases(b)]))
   const brands = new Map(
     Object.entries(data.aliases.brands).flatMap(
       ([key, name]) =>
@@ -539,6 +556,10 @@ export function engine(data: Data) {
     ? [] : Object.keys(pcie5Names).filter(x => options.pcie5.includes(x))
   options.btf = options.btf.includes('yes') ? ['yes'] : []
   for (const [k, key] of minimums) {
+    if (k === 'coreMin') {
+      options[k] = [...new Set(cores.values())].filter(n => n !== null).sort((a, b) => a - b).map(String)
+      continue
+    }
     const max = Math.max(...data.boards.map((b) => numeric(b, key) ?? 0))
     options[k] = Array.from({ length: max + 1 }, (_, i) => String(i))
   }
@@ -569,10 +590,11 @@ export function engine(data: Data) {
       case 'slots':
         return x + ' 槽'
       default:
-        return Object.hasOwn(mins, k) ? filterLabels[k] + ' ≥ ' + x : x
+        return Object.hasOwn(mins, k) ? filterLabels[k] + ' ≥ ' + x + (k === 'coreMin' ? ' 相' : '') : x
     }
   }
   function numeric(b: Board, k: string) {
+    if (k === 'core_phases') return cores.get(b.id) ?? null
     const n = b.normalized[k]
     return typeof n === 'object' ? n.value : null
   }
@@ -583,7 +605,7 @@ export function engine(data: Data) {
     const counts: Record<string, Record<string, number>> = {}
     for (const k of Object.keys(options)) counts[k] = {}
     const result: Board[] = []
-    let unknown = 0
+    let unknown = 0, noCore = 0
     const selected = s.filters.processor ?? []
     const supports = (b: Board,x: string) => ['yes','partial'].includes(b.cpu![x])
     for (const b of data.boards) {
@@ -602,6 +624,8 @@ export function engine(data: Data) {
       if (failed.length > 1) continue
       if (uncertain && (!failed.length || failed[0][0] === 'processor')) unknown++
       if (!failed.length) result.push(b)
+      // 其余条件都符合，只因没有核心相数资料而没列出的款数。
+      if (failed.length === 1 && failed[0][0] === 'coreMin' && cores.get(b.id) === null) noCore++
       for (const k of dimensions)
         if (!failed.length || failed[0][0] === k) {
           if (k === 'processor') {
@@ -614,7 +638,7 @@ export function engine(data: Data) {
         }
       for (const [k, key] of minimums)
         if (!failed.length || failed[0][0] === k)
-          for (let i = 0; i <= (numeric(b, key) ?? -1); i++) counts[k][i] = (counts[k][i] || 0) + 1
+          for (const x of options[k]) if (+x <= (numeric(b, key) ?? -1)) counts[k][x] = (counts[k][x] || 0) + 1
     }
     if (s.sort) {
       const v = (b: Board) => (typeof b.normalized[s.sort] === 'object' ? numeric(b, s.sort) : val(b, s.sort))
@@ -631,7 +655,7 @@ export function engine(data: Data) {
         return cmp || a.id.localeCompare(b.id)
       })
     }
-    return { result, counts, unknown }
+    return { result, counts, unknown, noCore }
   }
   function decode(params: URLSearchParams, rev: string, warn: (msg: string) => void) {
     const s = initial(data.profile),

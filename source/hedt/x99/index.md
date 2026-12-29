@@ -9,10 +9,10 @@ description: 筛选 Intel X99 主板，查看内存通道、PCIe 拆分、接口
 ---
 
 {% raw %}
-<link rel="stylesheet" href="/hedt/static/assets/main-yEeiPJHk.css">
+<link rel="stylesheet" href="/hedt/static/assets/main-C92pTaWm.css">
 <div id="mb-catalog" data-platform="x99" data-src="/hedt/static/data/x99.92f4c93e44d14c4c.json">
   Intel X99 主板参数查询 · 参数取自各厂商官网与手册；图片取自官网、手册，部分为第三方网站转载的厂商宣传图，已在图注注明，整理于 2026-12-28。
   <p>搜索、筛选与对比需要启用 JavaScript。长时间没有响应请刷新或<a href="/motherboard/">返回平台目录</a>。</p>
 </div>
-<script type="module" src="/hedt/static/assets/main-BdMOCPEq.js"></script>
+<script type="module" src="/hedt/static/assets/main-uGkDnZhY.js"></script>
 {% endraw %}

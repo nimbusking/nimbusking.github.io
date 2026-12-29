@@ -220,6 +220,11 @@
   input::-webkit-search-cancel-button {
     display: none;
   }
+  .mb-core {
+    margin: 7px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
   .mb-filter {
     margin-block: 7px;
     align-items: flex-start;

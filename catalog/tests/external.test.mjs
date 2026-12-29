@@ -30,11 +30,11 @@ test('不覆盖已有数据，拒绝重复和异常来源', () => {
   assert.throws(() => valid(bad, 'lga1200'))
 })
 test('正式数据里的补充全部通过校验', () => {
-  for (const slug of ['lga1200', 'lga1700', 'am5', 'lga1851', 'lga1155', 'lga1150']) valid(JSON.parse(buildData(slug)), slug)
+  for (const slug of ['lga1200', 'lga1700', 'am5', 'lga1851', 'lga1155', 'lga1150', 'am4']) valid(JSON.parse(buildData(slug)), slug)
   assert.ok(project(JSON.parse(buildData('am5')), 'raphael').boards.some(b => b.external))
 })
-test('LGA1155、LGA1150 的补充都会显示，存档来源有注明', () => {
-  for (const slug of ['lga1155', 'lga1150']) {
+test('老平台的补充都会显示，存档来源有注明', () => {
+  for (const slug of ['lga1155', 'lga1150', 'am4']) {
     const api = engine(valid(JSON.parse(buildData(slug)), slug, true))
     let n = 0
     for (const b of api.data?.boards ?? JSON.parse(buildData(slug)).boards) for (const [k, e] of Object.entries(b.external ?? {})) {
@@ -44,4 +44,10 @@ test('LGA1155、LGA1150 的补充都会显示，存档来源有注明', () => {
     }
     assert.ok(n > 600)
   }
+})
+test('AM4 的核显供电两栏显示为 SoC 供电，Intel 平台不变', () => {
+  const label = slug => Object.fromEntries(JSON.parse(buildData(slug)).fields.map(f => [f.key, f.label]))
+  assert.equal(label('am4').vccgt_phases, 'SoC 供电相')
+  assert.equal(label('am4').vccgt_mosfet, 'SoC 每相 MOSFET')
+  assert.equal(label('lga1200').vccgt_phases, 'Vccgt 核显供电相')
 })
