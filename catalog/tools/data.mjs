@@ -299,10 +299,21 @@ export function addExternal(data,slug,items=existsSync(root+'power/'+slug+'.json
   return data
 }
 
+// 官方写明的 PCIe 通道拆分，独立于平台参数。no 表示官方写明不支持。
+export function addSplit(data,slug,items=existsSync(root+'split/'+slug+'.json')?read('split/'+slug):[]){
+  const boards=new Map(data.boards.map(b=>[b.id,b]))
+  for(const {id,quote,...x} of items){
+    const b=boards.get(id)
+    assert(b && quote && x.slot && x.source && ['single','dual'].includes(x.kind) && !!x.no!==!!x.modes?.length,'通道拆分记录异常 '+id)
+    ;(b.split??=[]).push(x)
+  }
+  return data
+}
+
 export function buildData(slug,media=false,hashes=new Map(),delivery=media?'local':'none'){
   const content=buildOriginal(slug,media,hashes,delivery)
   const data=JSON.parse(content)
-  if(!['lga1700','am5','lga1851'].includes(slug))return serialize(addExternal(data,slug))
+  if(!['lga1700','am5','lga1851'].includes(slug))return serialize(addSplit(addExternal(data,slug),slug))
   const get=name=>read('platforms/'+slug+'/'+name)
   const originals=new Map(data.boards.map(b=>[b.id,b]))
   const {boards,targets}=appendAdded(data,get)
@@ -325,7 +336,7 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }
-  return serialize(addExternal(data,slug))
+  return serialize(addSplit(addExternal(data,slug),slug))
 }
 
 // Raw JSON budgets include the vendor additions, before HTTP compression.

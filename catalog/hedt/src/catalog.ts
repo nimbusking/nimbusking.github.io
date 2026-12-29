@@ -138,6 +138,8 @@ export const oldCols = (_: string[]): string[] => []
 // 至尊平台没有第三方补充，只为共用详情组件保留同名函数。
 export const thirdParty = (_: Board, __: string) => undefined
 export const sourceNote = (_: unknown) => ''
+export const hasSplit = (_: Board) => false
+export const splitText = (_: unknown) => ''
 
 export function equal(boards: Board[], k: string) {
   return new Set(boards.map((b) => JSON.stringify([val(b, k), b.links[k]?.url, b.notes[k]?.map((n) => n.text),

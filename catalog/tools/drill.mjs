@@ -9,7 +9,7 @@ const temp = fs.mkdtempSync(root + '.work/drill-') + '/'
 const local = temp + 'catalog/',
   live = temp + 'source/motherboard/'
 fs.mkdirSync(local)
-for (const k of ['tools', 'src', 'templates', 'platforms', 'power', 'hedt', 'media', 'package.json', 'package-lock.json', 'release.json', 'tsconfig.json'])
+for (const k of ['tools', 'src', 'templates', 'platforms', 'power', 'split', 'hedt', 'media', 'package.json', 'package-lock.json', 'release.json', 'tsconfig.json'])
   fs.cpSync(root + k, local + k, { recursive: true })
 fs.cpSync(root + '../tools/local-r2',temp + 'tools/local-r2',{ recursive:true })
 fs.symlinkSync(root + 'node_modules', local + 'node_modules', 'dir')

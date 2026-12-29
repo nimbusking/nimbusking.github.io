@@ -2,7 +2,8 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import noImage from './no-image.json'
-import { thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { hasSplit, splitText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+type Split = Parameters<typeof splitText>[0] & { source: string; url: string }
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 const site = (url: string) => domain(url) === 'web.archive.org' ? '官网旧页面存档' : domain(url)
@@ -14,9 +15,15 @@ function reviewLabel(b: Board, f: Field) {
   const label = !edit.changed ? '已核对' : b.raw[f.key] === null || edit.fill ? '补充' : '校订'
   return props.source.kind === 'vendor' ? label : f.col + b.row + ' ' + label
 }
+const splits = (b: Board) => ('split' in b ? b.split as Split[] : [])
+const showSplit = computed(() => props.boards.some(hasSplit) && (!props.diff ||
+  new Set(props.boards.map(b => splits(b).map(splitText).join('\n'))).size > 1))
+const splitGroup = computed(() => showSplit.value ? props.fields.find(f => f.key === 'pcie_layout')?.group : undefined)
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
   for (const f of props.fields) {
+    // “只看差异”时，参数都相同但拆分不同，也保留这一组。
+    if (f.group === splitGroup.value && !groups.has(f.group)) groups.set(f.group, [])
     if (props.diff && equal(props.boards, f.key)) continue
     if (!groups.has(f.group)) groups.set(f.group, [])
     groups.get(f.group)!.push(f)
@@ -329,6 +336,15 @@ function shortcuts(e: KeyboardEvent) {
               {{ b.edits[f.key].reason }}
               <a :href="b.edits[f.key].evidence" target="_blank" rel="noopener noreferrer">核对依据 ↗</a>
             </details>
+          </td>
+        </tr>
+        <tr v-if="name === splitGroup" data-split>
+          <th scope="row">PCIe 通道拆分</th>
+          <td v-for="b in boards" :key="b.id">
+            <span v-if="!splits(b).length" class="mb-muted">官方未注明</span>
+            <div v-for="(s, i) in splits(b)" :key="i" class="mb-value">
+              {{ splitText(s) }}<a :href="s.url" target="_blank" rel="noopener noreferrer">{{ s.source }} ↗</a>
+            </div>
           </td>
         </tr>
       </tbody>

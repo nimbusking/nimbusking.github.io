@@ -66,7 +66,19 @@ export const thirdParty = (b: Board, k: string) => {
   return e && e.basis !== 'official' ? e : undefined
 }
 export const sourceNote = (e: External) => '官方未提供，数据来源于' + e.source + '（' + bases[e.basis] + '），仅供参考。'
+// 官方写明的 PCIe 通道拆分。no 表示官方写明不支持。
+export type Split = { kind: 'single' | 'dual'; slot: string; modes?: string[]; cpu?: string; need?: string; no?: boolean; source: string; url: string }
+export const splitNames: Record<string, string> = {
+  x4x4x4x4: '单槽 x4+x4+x4+x4', x8x4x4: '单槽 x8+x4+x4', x8x8: '单槽 x8+x8', dual: '双槽 x8+x8',
+}
+// 已采集通道拆分资料的平台，详情里没有资料的写“官方未注明”。
+export const hasSplit = (b: Board) => /^(am5|lga1700|lga1851)-/.test(b.id)
+const splitKeys = (b: Board) => [...new Set((b.split ?? []).flatMap(s => (s.modes ?? []).map(m =>
+  s.kind === 'dual' ? m === 'x8+x8' ? 'dual' : '' : m.replaceAll('+', ''))))].filter(Boolean)
+export const splitText = (s: Split) => (s.kind === 'dual' ? '双槽 ' : '单槽 ') + s.slot + ' · ' +
+  (s.no ? '官方写明不支持' : s.modes!.join('、') + (s.cpu ? '（' + s.cpu + '）' : '') + (s.need ? '。' + s.need : '')) + '。'
 export type Board = {
+  split?: Split[]
   added?: boolean
   id: string
   cpu?: Record<string, string>
@@ -133,6 +145,7 @@ export const labels: Record<string, string> = {
   wifi: '无线',
   lan: '网口',
   pcie5: 'PCIe 5.0',
+  split: '通道拆分',
   btf: '接线',
   images: '图片',
   usb4: '后置 USB4',
@@ -171,7 +184,7 @@ export const mins: Record<string, string> = {
   pcbMin: 'pcb_layers',
   x16Min: 'pcie_x16_count',
 }
-export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf']
+export const facets = ['chipset', 'memory', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'split', 'btf']
 // 供电、SATA 和机箱接线都在主板背面的型号，按官方图片和说明逐款确认。
 // 名单独立于平台数据，增补时无需重验图片。只把显卡插槽移到背面的主板不算。
 const backConnect: Record<string, number[]> = backConnectIds
@@ -211,7 +224,7 @@ export function publicQuery(params: URLSearchParams) {
   return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
     'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
 }
-const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'btf', 'usb4', 'bclk']
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'split', 'btf', 'usb4', 'bclk']
 const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'actual_phases', 'pcie_x16_generations', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
 const states: Record<string, string> = {
   listed: '列有',
@@ -421,6 +434,11 @@ export function valid(data: Payload, platform: string, strictMedia = false, onIn
 }
 // 补来的参数只能填在原本空白的格子里，来源网址不限厂商域名，但须是普通网页链接。
 export function checkExternal(b: Board, fields: Field[]) {
+  for (const s of b.split ?? []) {
+    const u = new URL(s.url)
+    if (!['single', 'dual'].includes(s.kind) || !s.slot || !s.source || !!s.no === !!s.modes?.length || (s.modes ?? []).some(m => !/^x[48](\+x[48]){1,3}$/.test(m)) ||
+      u.protocol !== 'https:' || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(s.url)) throw Error('通道拆分异常 ' + b.id)
+  }
   for (const [k, e] of Object.entries(b.external ?? {})) {
     const u = new URL(e.url)
     if (!fields.some(f => f.key === k && f.role === 'value') || (b.raw[k] ?? null) !== null || b.edits?.[k] || b.issues[k] ||
@@ -542,8 +560,11 @@ export function engine(data: Data) {
     }
     return String(b.normalized[k])
   }
+  // 一款可支持几种拆法，其余条件每款只有一个值。
+  const picks = (b: Board, k: string) => k === 'split' ? splitKeys(b) : [choice(b, k)]
   const options: Record<string, string[]> = {}
-  for (const k of dimensions) options[k] = [...new Set(data.boards.map((b) => choice(b, k)))]
+  for (const k of dimensions) options[k] = [...new Set(data.boards.flatMap((b) => picks(b, k)))]
+  options.split = Object.keys(splitNames).filter(x => options.split.includes(x))
   if (data.boards.some(b=>b.added)) {
     const brands = Object.keys(data.aliases.brands), chips = info[data.platform].tiers.flat()
     options.brand.sort((a,b)=>brands.indexOf(a)-brands.indexOf(b))
@@ -578,6 +599,8 @@ export function engine(data: Data) {
         return '背插'
       case 'pcie5':
         return compact ? pcie5Names[x] : 'PCIe 5.0 ' + pcie5Names[x]
+      case 'split':
+        return splitNames[x]
       case 'lan': {
         const speed = x === 'unknown' ? '未确认' : x === '0.1' ? '百兆' : x === '1' ? '千兆' : x + 'G'
         return compact ? speed : '网口 ' + speed
@@ -605,7 +628,7 @@ export function engine(data: Data) {
     const counts: Record<string, Record<string, number>> = {}
     for (const k of Object.keys(options)) counts[k] = {}
     const result: Board[] = []
-    let unknown = 0, noCore = 0
+    let unknown = 0, noCore = 0, noSplit = 0
     const selected = s.filters.processor ?? []
     const supports = (b: Board,x: string) => ['yes','partial'].includes(b.cpu![x])
     for (const b of data.boards) {
@@ -619,13 +642,14 @@ export function engine(data: Data) {
       const uncertain = selected.some(x=>b.cpu?.[x] === 'unknown') && !selected.some(x=>supports(b,x))
       const failed = active.filter(([k, a]) =>
         k === 'processor' ? !a.some(x=>supports(b,x)) && !(uncertain && s.unknown) :
-        Object.hasOwn(mins, k) ? (numeric(b, mins[k]) ?? -1) < +a[0] : !a.includes(choice(b, k)),
+        Object.hasOwn(mins, k) ? (numeric(b, mins[k]) ?? -1) < +a[0] : !picks(b, k).some(x => a.includes(x)),
       )
       if (failed.length > 1) continue
       if (uncertain && (!failed.length || failed[0][0] === 'processor')) unknown++
       if (!failed.length) result.push(b)
       // 其余条件都符合，只因没有核心相数资料而没列出的款数。
       if (failed.length === 1 && failed[0][0] === 'coreMin' && cores.get(b.id) === null) noCore++
+      if (failed.length === 1 && failed[0][0] === 'split' && !b.split) noSplit++
       for (const k of dimensions)
         if (!failed.length || failed[0][0] === k) {
           if (k === 'processor') {
@@ -633,8 +657,7 @@ export function engine(data: Data) {
               if (supports(b,x)) counts[k][x] = (counts[k][x] || 0) + 1
             continue
           }
-          const key = choice(b, k)
-          counts[k][key] = (counts[k][key] || 0) + 1
+          for (const key of picks(b, k)) counts[k][key] = (counts[k][key] || 0) + 1
         }
       for (const [k, key] of minimums)
         if (!failed.length || failed[0][0] === k)
@@ -655,7 +678,7 @@ export function engine(data: Data) {
         return cmp || a.id.localeCompare(b.id)
       })
     }
-    return { result, counts, unknown, noCore }
+    return { result, counts, unknown, noCore, noSplit }
   }
   function decode(params: URLSearchParams, rev: string, warn: (msg: string) => void) {
     const s = initial(data.profile),
@@ -751,6 +774,7 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
       return links.join('\n') || doubt(b, k) || '未提供'
     }
     const details = [doubt(b, k), quantityNote(b, k)]
+    if (k === 'pcie_x16_bandwidth' && b.split) details.push(...b.split.map(s => '通道拆分 ' + splitText(s) + s.url))
     const e = b.external?.[k]
     if (e) details.push(thirdParty(b, k) ? sourceNote(e).slice(0, -1) : '', e.note ?? '', e.url)
     if (b.added || source?.sheet || source?.kind === 'vendor') {

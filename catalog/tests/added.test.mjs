@@ -19,8 +19,8 @@ for (const [slug, total] of Object.entries({ am5: 616, lga1700: 747, lga1851: 23
       lga1851: ['000046', '000050', '000063', '000096', '000307', '000319', '000322'],
     }
     assert.deepEqual([...later], (expected[slug] ?? []).map((n) => slug + '-' + n))
-    // 另行补充的参数单独存放，由 external.test.mjs 核对，这里只比原始数据。
-    const plain = ({ external, ...b }) => (later.has(b.id) ? { ...b, media: undefined } : b)
+    // 另行补充的参数单独存放，由 external、split 两个测试核对，这里只比原始数据。
+    const plain = ({ external, split, ...b }) => (later.has(b.id) ? { ...b, media: undefined } : b)
     assert.deepEqual(data.boards.slice(0, old.boards.length).map(plain), old.boards.map(plain))
     assert.equal(Object.keys(records).length, total)
     assert.equal(byId.size, extra.length)
