@@ -6,6 +6,8 @@ import { thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imag
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 const site = (url: string) => domain(url) === 'web.archive.org' ? '官网旧页面存档' : domain(url)
+// 供电补充资料用到官网旧页面存档的，也要在表头提示。
+const archived = (b: Board) => b.archived || Object.values(b.external ?? {}).some(e => domain(e.url) === 'web.archive.org')
 defineEmits<{ remove: [id: string]; detail: [id: string] }>()
 function reviewLabel(b: Board, f: Field) {
   const edit = b.edits![f.key]
@@ -216,7 +218,7 @@ function shortcuts(e: KeyboardEvent) {
             <div class="mb-muted">
               {{ b.raw.brand }} · <template v-if="b.profile">{{ source.sheet }} · </template><template v-if="b.added">厂商资料补录 · 2026-12-26 核对 · </template><template v-else-if="!source.kind">原表第 {{ b.row }} 行 · </template>{{ b.id }}
             </div>
-            <div v-if="b.archived" class="mb-alert">部分资料取自网页存档里的官网旧页面，可能不准，请以实物为准。</div>
+            <div v-if="archived(b)" class="mb-alert">部分资料取自网页存档里的官网旧页面，可能不准，请以实物为准。</div>
             <div v-if="b.limited" class="mb-alert">仅查到官网旧产品页，未找到可确认的实物图片，市面上可能很少见。</div>
             <div v-if="missing(b)" class="mb-alert">图片检索不到：{{ missing(b) }}</div>
             <button v-if="boards.length > 1" @click="$emit('remove', b.id)">移除</button>

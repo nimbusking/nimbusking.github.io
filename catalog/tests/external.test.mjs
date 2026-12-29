@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { addExternal, buildData } from '../tools/data.mjs'
-import { show, project, csv, valid, val, thirdParty } from '../src/catalog.ts'
+import { engine, show, project, csv, valid, val, thirdParty } from '../src/catalog.ts'
 
 const item = { id: 'lga1200-000001', key: 'pwm_controller', value: 'IR35201', basis: 'teardown', source: '某评测站', url: 'https://example.com/a' }
 const base = () => JSON.parse(buildData('lga1200'))
@@ -30,6 +30,18 @@ test('不覆盖已有数据，拒绝重复和异常来源', () => {
   assert.throws(() => valid(bad, 'lga1200'))
 })
 test('正式数据里的补充全部通过校验', () => {
-  for (const slug of ['lga1200', 'lga1700', 'am5', 'lga1851']) valid(JSON.parse(buildData(slug)), slug)
+  for (const slug of ['lga1200', 'lga1700', 'am5', 'lga1851', 'lga1155', 'lga1150']) valid(JSON.parse(buildData(slug)), slug)
   assert.ok(project(JSON.parse(buildData('am5')), 'raphael').boards.some(b => b.external))
+})
+test('LGA1155、LGA1150 的补充都会显示，存档来源有注明', () => {
+  for (const slug of ['lga1155', 'lga1150']) {
+    const api = engine(valid(JSON.parse(buildData(slug)), slug, true))
+    let n = 0
+    for (const b of api.data?.boards ?? JSON.parse(buildData(slug)).boards) for (const [k, e] of Object.entries(b.external ?? {})) {
+      n++
+      assert.ok(api.fields.has(k) && !api.omitted.some(f => f.key === k), b.id + ' ' + k)
+      assert.equal(e.url.includes('web.archive.org'), (e.note ?? '').includes('取自官网旧页面存档。'), b.id + ' ' + k)
+    }
+    assert.ok(n > 600)
+  }
 })
