@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildData, buildOriginal, read, platformJsonLimit } from '../tools/data.mjs'
+import { existsSync } from 'node:fs'
+import { buildData, buildOriginal, read, root, platformJsonLimit } from '../tools/data.mjs'
 import { project, valid, engine, initial, csv } from '../src/catalog.ts'
 import { info } from '../src/platforms.ts'
 
@@ -19,8 +20,11 @@ for (const [slug, total] of Object.entries({ am5: 616, lga1700: 747, lga1851: 23
       lga1851: ['000046', '000050', '000063', '000096', '000307', '000319', '000322'],
     }
     assert.deepEqual([...later], (expected[slug] ?? []).map((n) => slug + '-' + n))
-    // 另行补充的参数单独存放，由 external、split 两个测试核对，这里只比原始数据。
-    const plain = ({ external, split, ...b }) => (later.has(b.id) ? { ...b, media: undefined } : b)
+    // 另行补充的参数单独存放，由 external、split、facts 三个测试核对，这里只比原始数据。
+    const touched = new Set((existsSync(root + 'facts/' + slug + '.json') ? read('facts/' + slug) : []).map((f) => f.id))
+    const plain = ({ external, split, cpuFacts, unconfirmed, ...b }) => ({
+      ...b, ...(later.has(b.id) && { media: undefined }), ...(touched.has(b.id) && { normalized: undefined }),
+    })
     assert.deepEqual(data.boards.slice(0, old.boards.length).map(plain), old.boards.map(plain))
     assert.equal(Object.keys(records).length, total)
     assert.equal(byId.size, extra.length)
@@ -52,9 +56,9 @@ for (const [slug, total] of Object.entries({ am5: 616, lga1700: 747, lga1851: 23
         assert.equal(b.profile ?? '', profile)
         assert(b.added && info[slug].tiers.flat().includes(b.normalized.chipset))
         assert.equal(b.normalized.brand, brand)
-        assert.equal(b.normalized.wifi, r.core.wifi ?? 'unknown')
+        if (!b.external?.wifi) assert.equal(b.normalized.wifi, r.core.wifi ?? 'unknown')
         for (const [k, c] of Object.entries({ m2_count: 'm2', pcie_x16_count: 'x16', sata_count: 'sata' }))
-          assert.equal(b.normalized[k].value, r.core[c])
+          if (!b.external?.[k]) assert.equal(b.normalized[k].value, r.core[c])
         for (const [k, v] of Object.entries(values)) {
           if (['notes', 'sources', 'cpu_support'].includes(k)) continue
           if (

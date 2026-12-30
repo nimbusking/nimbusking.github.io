@@ -42,10 +42,8 @@ export function normalizeAM5(r, aliases) {
     : first(r.wifi) === 'OPT' ? 'optional'
       : r.wifi === 'NONE' ? 'none' : /\bWi-Fi\b/.test(r.wifi) ? 'onboard' : 'unknown'
   const usb = /^(\d+)A(?:(\d+)C)?$/.exec(clean(r.rear_usb_total))
-  const clock = first(r.bclk_generator)
   return {
     brand, form: aliases.forms[r.form_factor], chipset: r.chipset, slots: String(r.dimm_slots), wifi,
-    bclk: clock === 'YES' ? 'yes' : clock === 'NO' ? 'no' : 'unknown',
     usb4: usb4(r.rear_usb_c),
     pcb_layers: Number.isSafeInteger(r.pcb_layers) && r.pcb_layers > 0 ? qty(r.pcb_layers) : unknown(),
     m2_count: count(r.m2_count, 'm2_count'),

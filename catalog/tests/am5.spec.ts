@@ -133,10 +133,8 @@ for (const name of ['raphael', 'phoenix1', 'phoenix2']) {
       .toEqual(first ? [75,76,117] : [44,45,79])
     await page.getByText('重置筛选').click()
     await filter(page,'usb4-listed').click()
-    await count(page,first ? 37 : 7)
+    await count(page,first ? 140 : 110)
     await page.getByText('重置筛选').click()
-    await filter(page,'bclk-yes').click()
-    await count(page, first ? 18 : 12)
     await q.evaluate((el: HTMLInputElement) => {
       el.value = 'never-apply'
       el.dispatchEvent(new InputEvent('input'))

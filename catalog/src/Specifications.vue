@@ -2,7 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import noImage from './no-image.json'
-import { hasSplit, splitText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { cpuFactText, hasSplit, splitText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 type Split = Parameters<typeof splitText>[0] & { source: string; url: string }
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
@@ -308,6 +308,12 @@ function shortcuts(e: KeyboardEvent) {
             </template>
             <span v-else class="mb-value">{{ val(b, f.key) ?? (b.cpu ? '未确认' : '未提供') }}</span>
             <div v-if="quantityNote(b, f.key)" class="mb-alert">{{ quantityNote(b, f.key) }}</div>
+            <div v-for="reason in b.unconfirmed?.[f.key]" :key="reason" class="mb-alert">已逐款查过，仍未确认：{{ reason }}</div>
+            <template v-if="f.key === 'cpu_support'">
+              <div v-for="(x, i) in b.cpuFacts" :key="i" class="mb-value">
+                {{ cpuFactText(b, x) }}<a :href="x.url" target="_blank" rel="noopener noreferrer">{{ x.source }} ↗</a>
+              </div>
+            </template>
             <details v-if="b.runs?.[f.key]">
               <summary>{{ f.col }}{{ b.row }} 原表已划除</summary>
               <div class="mb-value">
@@ -327,6 +333,7 @@ function shortcuts(e: KeyboardEvent) {
             </details>
             <template v-if="b.external?.[f.key]">
               <div v-if="thirdParty(b, f.key)" class="mb-alert">{{ sourceNote(b.external[f.key]) }}</div>
+              <div v-if="b.external[f.key].before" class="mb-value">原资料写作 · {{ b.external[f.key].before }}</div>
               <div v-if="b.external[f.key].note" class="mb-value">{{ b.external[f.key].note }}</div>
               <div><a :href="b.external[f.key].url" target="_blank" rel="noopener noreferrer">查看来源 ↗</a></div>
             </template>

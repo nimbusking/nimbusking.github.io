@@ -51,7 +51,6 @@ test('数量和阈值严格区分板载、背面、扩展卡和未知', () => {
   assert.equal(sample({ rear_usb_c: 'X', front_usb_c: '2xUSB4' }).usb4, 'unlisted')
   assert.equal(sample({ rear_usb_c: 'USB4?' }).usb4, 'unknown')
   assert.equal(sample({ rear_usb_c: '1x20G\n2xUSB4*' }).usb4, 'listed')
-  assert.equal(sample({ bclk_generator: 'Maybe\nYES' }).bclk, 'unknown')
   assert.equal(sample({ wifi:'OPT\nWi-Fi 7' }).wifi, 'optional')
   assert.equal(sample({ wifi:'2 versions\nWi-Fi 7' }).wifi, 'versions')
   assert.equal(sample({ wifi:'-' }).wifi, 'unknown')

@@ -89,8 +89,7 @@ function validateRow(b: Board, p: ProfileInfo, columns: Map<string, Field>, keys
   check(Object.hasOwn(aliases.brands, String(n.brand)) && Object.values(aliases.forms).includes(String(n.form)) &&
     string(n.chipset) && ['2', '4'].includes(String(n.slots)) &&
     ['onboard', 'optional', 'none', 'unknown', 'versions'].includes(String(n.wifi)) &&
-    ['listed', 'unlisted', 'unknown'].includes(String(n.usb4)) &&
-    ['yes', 'no', 'unknown'].includes(String(n.bclk)), '筛选选项 ' + b.id)
+    ['listed', 'unlisted', 'unknown'].includes(String(n.usb4)), '筛选选项 ' + b.id)
   for (const key of ['m2_count', 'sata_count', 'pcb_layers', 'pcie_x16_count']) {
     const q = n[key]
     check(q && typeof q === 'object' && (q.status === 'unknown' ? q.value === null :

@@ -108,13 +108,13 @@ test('保留标签的校订必须明确提供替代地址，依据须与手册�
 test('LGA1851 厂商记录的补充进入检索、筛选、计数与导出，原始记录保留空值', () => {
   const d = JSON.parse(buildData('lga1851'))
   const { query, fields, byId } = engine(d)
-  assert.deepEqual(query(initial()).counts.wifi, { none: 78, optional: 64, onboard: 199, unknown: 14, versions: 21 })
+  assert.deepEqual(query(initial()).counts.wifi, { none: 88, optional: 64, onboard: 199, unknown: 4, versions: 21 })
   const b = byId.get('lga1851-000070')
   assert.equal(b.raw.spdif, null)
   assert(query({ ...initial(), q: '板载输出接针' }).result.includes(b))
   assert.match(csv([b], [fields.get('spdif')], d.source), /板载输出接针.*SPDIF_OUT/)
   const noWifi = query({ ...initial(), filters: { wifi: ['none'] } }).result
-  assert.equal(noWifi.filter(b => b.raw.wifi === null).length, 39)
+  assert.equal(noWifi.filter(b => b.raw.wifi === null && !b.external?.wifi).length, 39)
   assert.deepEqual(byId.get('lga1851-000296').normalized.rear_usb_total, { a: 9, c: 2 })
   assert.equal(byId.get('lga1851-000315').normalized.rear_usb_total, undefined)
 })

@@ -57,13 +57,20 @@ export type Notes = Record<string, { text: string; cell: string }[]>
 export const bases = {
   official: '厂商资料',
   teardown: '第三方拆解评测',
+  photo: '产品图',
   spec: '第三方转述的标称值',
   list: '社区整理的供电表',
 }
-export type External = { value: string; basis: keyof typeof bases; source: string; url: string; note?: string }
+export type External = { value: string; basis: keyof typeof bases; source: string; url: string; note?: string; before?: string }
+// 处理器支持的补充依据。series 为涉及的系列，note 写明条件。
+export type CpuFact = { series: string[]; basis: keyof typeof bases; source: string; url: string; note: string }
 export const thirdParty = (b: Board, k: string) => {
   const e = b.external?.[k]
   return e && e.basis !== 'official' ? e : undefined
+}
+export const cpuFactText = (b: Board, f: CpuFact) => {
+  const names = info[b.id.slice(0, -7)].processors!
+  return f.series.map(s => names[s]).join('、') + '：' + f.note.replace(/。$/, '') + '。' + (f.basis === 'official' ? '' : '官方未提供，仅供参考。')
 }
 export const sourceNote = (e: External) => '官方未提供，数据来源于' + e.source + '（' + bases[e.basis] + '），仅供参考。'
 // 官方写明的 PCIe 通道拆分。no 表示官方写明不支持。
@@ -98,6 +105,9 @@ export type Board = {
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean; note?: string }>
   // 原资料没有、后来从别处补到的参数。official 为厂商自己的资料，其余须在页面注明来源。
   external?: Record<string, External>
+  cpuFacts?: CpuFact[]
+  // 逐款查过仍定不了的参数，按字段写明原因。
+  unconfirmed?: Record<string, string[]>
   media?: Record<string, Picture>
   normalized: Record<string, string | { value: number | null; status: string; onCard?: number }>
 }
@@ -149,7 +159,6 @@ export const labels: Record<string, string> = {
   btf: '接线',
   images: '图片',
   usb4: '后置 USB4',
-  bclk: '外置时钟',
   coreMin: '核心供电',
   m2Min: '板载 M.2',
   sataMin: 'SATA',
@@ -224,14 +233,12 @@ export function publicQuery(params: URLSearchParams) {
   return ['cpu', 'v', 'rev', 'id', 'view', 'gallery', 'q', 'sort', 'dir', 'size', 'page', 'cols',
     'ids', 'diff', ...Object.keys(labels)].some(k => params.has(k))
 }
-const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'split', 'btf', 'usb4', 'bclk']
+const am5Facets = ['chipset', 'form', 'slots', 'brand', 'wifi', 'lan', 'pcie5', 'split', 'btf', 'usb4']
 const am5Cols = ['brand', 'model', 'chipset', 'form_factor', 'dimm_slots', 'actual_phases', 'pcie_x16_generations', 'pcie_x16_bandwidth', 'm2_count', 'wifi']
 const states: Record<string, string> = {
   listed: '列有',
   unlisted: '未列',
   unknown: '未确认',
-  yes: '有',
-  no: '无',
 }
 export const short: Record<string, string> = {
   actual_phases: '总相数',
@@ -439,9 +446,17 @@ export function checkExternal(b: Board, fields: Field[]) {
     if (!['single', 'dual'].includes(s.kind) || !s.slot || !s.source || !!s.no === !!s.modes?.length || (s.modes ?? []).some(m => !/^x[48](\+x[48]){1,3}$/.test(m)) ||
       u.protocol !== 'https:' || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(s.url)) throw Error('通道拆分异常 ' + b.id)
   }
+  for (const f of b.cpuFacts ?? []) {
+    const u = new URL(f.url)
+    if (!f.series.length || f.series.some(s => !b.cpu || !Object.hasOwn(b.cpu, s) || b.cpu[s] === 'unknown') || !f.note.trim() || !f.source.trim() ||
+      !Object.hasOwn(bases, f.basis) || !['https:', 'http:'].includes(u.protocol) || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(f.url))
+      throw Error('处理器依据异常 ' + b.id)
+  }
+  for (const [k, reasons] of Object.entries(b.unconfirmed ?? {}))
+    if (!fields.some(f => f.key === k) || !reasons.length || reasons.some(r => !r.trim())) throw Error('未确认说明异常 ' + b.id + ' ' + k)
   for (const [k, e] of Object.entries(b.external ?? {})) {
     const u = new URL(e.url)
-    if (!fields.some(f => f.key === k && f.role === 'value') || (b.raw[k] ?? null) !== null || b.edits?.[k] || b.issues[k] ||
+    if (!fields.some(f => f.key === k && f.role === 'value') || ((b.edits?.[k] ? b.edits[k].value : b.raw[k]) ?? null) !== (e.before ?? null) || (b.edits?.[k] && !e.before) || b.issues[k] ||
       !e.value?.trim() || !e.source?.trim() || !Object.hasOwn(bases, e.basis) ||
       !['https:', 'http:'].includes(u.protocol) || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(e.url))
       throw Error('补充来源异常 ' + b.id + ' ' + k)
@@ -606,7 +621,6 @@ export function engine(data: Data) {
         return compact ? speed : '网口 ' + speed
       }
       case 'usb4':
-      case 'bclk':
         return compact ? states[x] : labels[k] + ' ' + states[x]
       case 'form':
         return Object.keys(data.aliases.forms).find((a) => data.aliases.forms[a] === x)!
@@ -777,6 +791,8 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     if (k === 'pcie_x16_bandwidth' && b.split) details.push(...b.split.map(s => '通道拆分 ' + splitText(s) + s.url))
     const e = b.external?.[k]
     if (e) details.push(thirdParty(b, k) ? sourceNote(e).slice(0, -1) : '', e.note ?? '', e.url)
+    if (k === 'cpu_support') details.push(...(b.cpuFacts ?? []).map(f => cpuFactText(b, f) + f.url))
+    details.push(...(b.unconfirmed?.[k] ?? []).map(r => '已逐款查过，仍未确认：' + r))
     if (b.added || source?.sheet || source?.kind === 'vendor') {
       details.push(...(b.notes[k] || []).map(n => n.text), ...supplements(b, k).map(s => s.text))
       const edit = b.edits?.[k]

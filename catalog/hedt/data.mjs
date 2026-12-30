@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { info, brands } from './src/platforms.ts'
 import { valid, engine } from './src/catalog.ts'
+import { addCpuFacts, addUnconfirmed } from '../tools/facts.mjs'
 
 export const here = new URL('.', import.meta.url).pathname
 export const sha = (x) => createHash('sha256').update(x).digest('hex')
@@ -72,6 +73,10 @@ export function pageData(slug) {
       }])) }),
     }
   })
+  const byId = new Map(boards.map((b) => [b.id, b]))
+  const facts = '../facts/' + slug + '.json'
+  if (fs.existsSync(here + facts)) addCpuFacts(byId, read(facts))
+  addUnconfirmed(byId, slug, read('../facts/unconfirmed.json').ids[slug] ?? {})
   const used = new Set(boards.map((b) => b.normalized.brand))
   return valid({
     schemaVersion: 1, platform: slug, name: p.name,

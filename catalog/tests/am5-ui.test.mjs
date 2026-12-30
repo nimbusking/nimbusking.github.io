@@ -28,7 +28,6 @@ test('AM5 三个独立视图按字段、坐标、用途和数量校验，并保�
     d => delete d.boards[0].raw.memory_frequency,
     d => d.boards[0].normalized.pcb_layers.value = -1,
     d => d.boards[0].normalized.sata_count.onCard = '2',
-    d => d.boards[0].normalized.bclk = 'Maybe',
     d => d.boards[0].normalized.usb4 = 'yes',
     d => d.boards.find(b => b.notes.rear_usb_c).notes.rear_usb_c[0].cell = 'AF1',
     d => d.boards.find(b => b.runs?.pcie_x16_bandwidth).runs.pcie_x16_bandwidth[1].strike = false,
@@ -79,7 +78,6 @@ for (const data of [raphael, phoenix1, phoenix2]) {
     assert(rows({}, '华硕 B650').length > 0)
     assert.equal(rows({ chipset: ['B650', 'X670E'] }).length, first ? 90 : 69)
     assert.equal(rows({ usb4: ['listed'] }).length, first ? 37 : 7)
-    assert.deepEqual(['yes', 'no', 'unknown'].map(v => rows({ bclk: [v] }).length), first ? [18, 128, 3] : [12, 83, 0])
     for (const desc of [true, false]) {
       const sorted = query({ ...base, sort:'pcb_layers', desc }).result
       const valid = sorted.filter(b => b.normalized.pcb_layers.value !== null)

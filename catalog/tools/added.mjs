@@ -32,7 +32,6 @@ function normalize(brand, c, r, notes, profile) {
   if (card) Object.assign(n.m2_count, { status: 'conditional', withCard: Number(card[1]) })
   if (c.usb_a != null && c.usb_c != null) n.rear_usb_total = { a: c.usb_a, c: c.usb_c }
   if (profile) {
-    n.bclk = { YES: 'yes', NO: 'no' }[r.bclk_generator] ?? 'unknown'
     n.usb4 = /USB\s*4\b/i.test(r.rear_usb_c)
       ? 'listed'
       : r.rear_usb_c === 'X' || /^\d+x (5|10|20)G$/.test(r.rear_usb_c)

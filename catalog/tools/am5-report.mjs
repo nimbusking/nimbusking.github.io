@@ -28,13 +28,13 @@ export function report() {
       approved, omitted, edits.filter(e => e.profile === key).length]))
     const count = (k,...values) => values.map(x => rows.filter(b => match(b,k,x)).length).join(' / ')
     filters.push(tableRow([p.sheet, count('wifi','onboard','optional','none','versions','unknown'),
-      count('usb4','listed','unlisted','unknown'), count('bclk','yes','no','unknown'),
+      count('usb4','listed','unlisted','unknown'),
       rows.filter(b => b.normalized.m2_count.value >= 3).length,
       rows.filter(b => b.normalized.pcb_layers.value === null).length]))
   }
   lines.push('', '## 按当前查询规则统计', '',
-    '| 工作表 | 无线自带 / 预留 / 无 / 多版本 / 未确认 | 后置 USB4 列有 / 未列 / 未确认 | 外置时钟有 / 无 / 未确认 | 原表 M.2 基础数 ≥ 3 | PCB 层数未知 |',
-    '| --- | --- | --- | --- | ---: | ---: |', ...filters, '',
+    '| 工作表 | 无线自带 / 预留 / 无 / 多版本 / 未确认 | 后置 USB4 列有 / 未列 / 未确认 | 原表 M.2 基础数 ≥ 3 | PCB 层数未知 |',
+    '| --- | --- | --- | ---: | ---: |', ...filters, '',
     '## 有证校订', '')
   if (!edits.length) lines.push('本版未覆盖原表参数。以下审核决定保留原文、说明疑点或隔离不适用的跳转。')
   if (edits.length) lines.push('隔离地址仍按原表统计。校订采用已核实的替代手册，保留原始审核决定供追溯。', '',

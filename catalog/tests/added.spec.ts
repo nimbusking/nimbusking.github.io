@@ -101,7 +101,7 @@ test('网口按最高速率筛选，可多选、可叠加、可分享', async ({
   await page.locator('[data-filter="btf-yes"]').click()
   await expect(count).toContainText(/共 [0-2] /)
   await page.goto('/motherboard/lga1151/?v=1')
-  await expect(page.locator('[data-filter^="lan-"]')).toHaveText(['10G 1', '5G 2', '千兆 775', '百兆 50', '未确认 6'])
+  await expect(page.locator('[data-filter^="lan-"]')).toHaveText(['10G 1', '5G 2', '千兆 780', '百兆 50', '未确认 1'])
 })
 
 test('PCIe 5.0 按通道筛选，切到 8000G 视图时不残留', async ({ page }) => {
@@ -110,7 +110,7 @@ test('PCIe 5.0 按通道筛选，切到 8000G 视图时不残留', async ({ page
   const buttons = page.locator('[data-filter^="pcie5-"]')
   const count = page.locator('[data-count]')
   await page.goto('/motherboard/am5/?v=1&cpu=raphael')
-  await expect(buttons).toHaveText(['单槽 x16 360', '双槽 45', '通道待确认 25', '不支持 331', '未确认 4'])
+  await expect(buttons).toHaveText(['单槽 x16 369', '双槽 45', '通道待确认 16', '不支持 332', '未确认 3'])
   await page.locator('[data-filter="pcie5-dual"]').click()
   await expect(count).toContainText('共 45 ')
   await page.reload()

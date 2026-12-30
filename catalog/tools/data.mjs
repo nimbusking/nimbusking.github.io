@@ -1,4 +1,5 @@
 import {appendAdded} from "./added.mjs"
+import { addCpuFacts, addUnconfirmed } from './facts.mjs'
 import { applyReviewed } from './reviewed.mjs'
 import { evidenceHosts, lga1700LinkHosts } from '../src/review-hosts.ts'
 import { buildAM5, checkAM5Images } from './am5-data.mjs'
@@ -283,12 +284,13 @@ function addPictures(items, boards, imageHashes, external) {
 // 供电参数的第三方补充，每条都写明来源。只填空格，不覆盖厂商资料、原表和校订。
 export function addExternal(data,slug,items=existsSync(root+'power/'+slug+'.json')?read('power/'+slug):[]){
   const boards=new Map(data.boards.map(b=>[b.id,b]))
-  for(const {id,key,value,basis,source,url,note} of items){
+  for(const {id,key,value,basis,source,url,note,before} of items){
     const b=boards.get(id)
     assert(b && !b.external?.[key],'补充身份不符或重复 '+id+' '+key)
-    assert((b.raw[key] ?? null)===null && !b.edits?.[key] && !b.issues[key],'该项已有数据，请删去补充 '+id+' '+key)
+    const now=(b.edits?.[key] ? b.edits[key].value : b.raw[key]) ?? null
+    assert((now===null ? !b.edits?.[key] : now===before) && !b.issues[key],'该项已有数据，请删去补充 '+id+' '+key)
     b.external??={}
-    b.external[key]={value,basis,source,url,...(note&&{note})}
+    b.external[key]={value,basis,source,url,...(note&&{note}),...(before&&{before})}
   }
   // 含第三方数据后，相数不再都是厂商标称。
   if(items.some(i=>i.key==='actual_phases' && i.basis!=='official'))
@@ -296,6 +298,31 @@ export function addExternal(data,slug,items=existsSync(root+'power/'+slug+'.json
   // AM4 沿用 Intel 的字段表，核显供电两栏在 AMD 主板上是 SoC 供电。
   const soc={vccgt_phases:'SoC 供电相',vccgt_mosfet:'SoC 每相 MOSFET'}
   if(slug==='am4')data.fields=data.fields?.map(f=>soc[f.key]?{...f,label:soc[f.key]}:f)
+  return data
+}
+
+// 筛选条件用到的参数，后来逐款补查的结果。key 为字段名，或 cpu.<系列>。
+// 只填空白和原资料没写清的格子，before 是原来的写法。
+const filterKeys={chipset:'chipset',form_factor:'form',memory_type:'memory',dimm_slots:'slots',wifi:'wifi'}
+export function addFacts(data,slug,items=existsSync(root+'facts/'+slug+'.json')?read('facts/'+slug):[],open=existsSync(root+'facts/unconfirmed.json')?read('facts/unconfirmed').ids[slug]??{}:{}){
+  const boards=new Map(data.boards.map(b=>[b.id,b]))
+  for(const x of items)assert(x.quote?.trim(),'缺少依据原文 '+x.id+' '+x.key)
+  addExternal(data,slug,items.filter(x=>!x.key.startsWith('cpu.')))
+  for(const {id,key,value} of items){
+    const b=boards.get(id),n=b.normalized
+    if(key.startsWith('cpu.'))continue
+    if(filterKeys[key])assert(['unknown','null',undefined].includes(n[filterKeys[key]]),'该筛选项已有结论 '+id+' '+key)
+    if(key==='wifi')n.wifi=value==='NONE'?'none':value.startsWith('OPT')?'optional':'onboard'
+    else if(key==='form_factor')n.form=data.aliases.forms[value]??=value
+    else if(filterKeys[key])n[filterKeys[key]]=value
+    else if(['m2_count','sata_count','pcie_x16_count'].includes(key)){
+      assert((n[key]?.value ?? null)===null && /^\d+x$/.test(value),'数量写法不符 '+id+' '+key)
+      n[key]={value:parseInt(value,10),status:'known'}
+    }
+    else if(key==='rear_usb_c' && n.usb4!==undefined)n.usb4=/USB4/.test(value)?'listed':'unlisted'
+  }
+  addCpuFacts(boards,items)
+  addUnconfirmed(boards,slug,open)
   return data
 }
 
@@ -313,7 +340,7 @@ export function addSplit(data,slug,items=existsSync(root+'split/'+slug+'.json')?
 export function buildData(slug,media=false,hashes=new Map(),delivery=media?'local':'none'){
   const content=buildOriginal(slug,media,hashes,delivery)
   const data=JSON.parse(content)
-  if(!['lga1700','am5','lga1851'].includes(slug))return serialize(addSplit(addExternal(data,slug),slug))
+  if(!['lga1700','am5','lga1851'].includes(slug))return serialize(addSplit(addFacts(addExternal(data,slug),slug),slug))
   const get=name=>read('platforms/'+slug+'/'+name)
   const originals=new Map(data.boards.map(b=>[b.id,b]))
   const {boards,targets}=appendAdded(data,get)
@@ -336,15 +363,15 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }
-  return serialize(addSplit(addExternal(data,slug),slug))
+  return serialize(addSplit(addFacts(addExternal(data,slug),slug),slug))
 }
 
 // Raw JSON budgets include the vendor additions, before HTTP compression.
 export function platformJsonLimit(file) {
   const slug = file.split('/').pop().split('.')[0]
-  if (slug === 'am5') return 8300000
+  if (slug === 'am5') return 8500000
   if (slug === 'lga1700') return 4250000
-  if (slug === 'am4') return 3300000
-  if (slug === 'lga1151') return 2800000
+  if (slug === 'am4') return 3600000
+  if (slug === 'lga1151') return 3000000
   return 2600000
 }

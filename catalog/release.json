@@ -102,43 +102,43 @@
   "current": {
     "am4/index.md": {
       "bytes": 731,
-      "sha256": "78a5dc6bfeb2a198eb525b182ee2e70ddf7b8b8c1e6fb5837461a6a56bfc4126"
+      "sha256": "353a6f06023c6796a09ee507374eee3e911eb747225c200785663c529ecf0b3d"
     },
     "am5/index.md": {
       "bytes": 824,
-      "sha256": "9c74e07b657a5def00a669ac41059a17d7a0e9571cd0a3db19e70a2793257e32"
+      "sha256": "64d4e29c886350347398bbb0b2b2bff38eebc35f7c66aa3d60e7569f49c851c2"
     },
     "index.md": {
       "bytes": 36404,
-      "sha256": "766ddc76beaed29c0443820f73fc423fde7171183ed55c7559408fb53fde943b"
+      "sha256": "04ec87b558d3c6a06fd8a79073af0ecef0d07decb037246ebae218afe1df3083"
     },
     "lga1150/index.md": {
       "bytes": 751,
-      "sha256": "d2f4b40c7537fd034597602758943a7713b96bba9719d40e963694ebd6c28195"
+      "sha256": "da7d8451b82d51878c8c51167e894d15aa45fca7c58ea24b2a726d70c14c04ec"
     },
     "lga1151-300/index.md": {
       "bytes": 785,
-      "sha256": "b89a095718ec072104e9f0317fdc58fbacab67e17002ae90953ad050d3ccaf84"
+      "sha256": "cfd6f7e179a247ed18dbf618412a6d8359d7e59db1264934c1d9d6d3e0223b45"
     },
     "lga1151/index.md": {
       "bytes": 789,
-      "sha256": "1abbd60d51a2f43b64098126ba5ea8fd40508518bb1e435ff8106470c9579994"
+      "sha256": "de18ec3358a044d18adf5a58fc2c5e55f90911d8c5ee37ab9e506d8b11fd64c7"
     },
     "lga1155/index.md": {
       "bytes": 751,
-      "sha256": "07ba6dbae7688b9b272ea9cf7272c50134bb62aa0ca751971d96f780164c6472"
+      "sha256": "bc71db2e457c607400de799533cc362280bee4578eef3c2265bd72f3a3765b2a"
     },
     "lga1200/index.md": {
       "bytes": 751,
-      "sha256": "600cad736ae5220cac7117e3d77ef0015acb83d2f5f1075a8cd6fdb7e4362b30"
+      "sha256": "b341b0257eec9acd6404cb83434a145aa49d0c68207586bd5c593d2052337727"
     },
     "lga1700/index.md": {
       "bytes": 826,
-      "sha256": "9fbd01abc316d234d312378c28245799c42eaf9818e3f70eb8f22ab62b573be3"
+      "sha256": "3bda1119bf08747845211d593a787ce90a9b7ca857f4c91c7a7d54e6be7877cc"
     },
     "lga1851/index.md": {
       "bytes": 826,
-      "sha256": "184cfe964e0d467b59b24534fd6e2521bf531a39aa324f99be464a83b69bc786"
+      "sha256": "ce4d490ce91fba340f0020bcec56431ad5996a8afb270849a69e63b2301526bf"
     },
     "lga1954/index.md": {
       "bytes": 10036,
@@ -148,49 +148,49 @@
       "bytes": 12348,
       "sha256": "19f9a06c25c8a562be04a4c5c7e7b80dee874addd4840101fa93ad35f3cbd58c"
     },
-    "static/assets/main-DUgrqQbD.js": {
-      "bytes": 175389,
-      "sha256": "59a38c28250982a57357425e00afcca93dda9beaf16e344f93b7c34db383d173"
+    "static/assets/main-ZFm-V48i.js": {
+      "bytes": 176723,
+      "sha256": "d5135fb70ed3fe340e33fb032048c4026a876da013e2fb5554fc3be420443230"
     },
     "static/assets/vue-license.txt": {
       "bytes": 1091,
       "sha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
     },
-    "static/data/am4.db379bd337ca17c9.json": {
-      "bytes": 3275089,
-      "sha256": "db379bd337ca17c97716ef5ce43c74231cdd1b0368f6e56920cb30c3656c1e62"
+    "static/data/am4.b96f97306d568bf0.json": {
+      "bytes": 3409130,
+      "sha256": "b96f97306d568bf0c3f081918bf0411cb0b7b29901a0b49b5b5d50a972e1aa30"
     },
-    "static/data/am5.241bfdf0442a7ed7.json": {
-      "bytes": 8245519,
-      "sha256": "241bfdf0442a7ed7db454f4ed9c3ca822f2d9c66a8fbbbb01d33fac3697f69e3"
+    "static/data/am5.8901122e7ed45ccf.json": {
+      "bytes": 8312079,
+      "sha256": "8901122e7ed45ccf69572f35a8c31583975327e813070216449acb7b896dc67a"
     },
-    "static/data/lga1150.79802dc48aa8951b.json": {
-      "bytes": 2158542,
-      "sha256": "79802dc48aa8951baeea0e163b15be2847bda90c67180d0697e1431a5f3c64e6"
+    "static/data/lga1150.16e3a08cf3390de2.json": {
+      "bytes": 2183171,
+      "sha256": "16e3a08cf3390de22a16fd6d5f1ef81670e1dc79c9c329854f444f65bc5ee82a"
     },
-    "static/data/lga1151-300.5dad75d6a7dea86d.json": {
-      "bytes": 2207996,
-      "sha256": "5dad75d6a7dea86de617b3ca1132892520d1978217a1464dc681a89b00b8e904"
+    "static/data/lga1151-300.b9ee55c7bef8af40.json": {
+      "bytes": 2237619,
+      "sha256": "b9ee55c7bef8af40575b2a58a9aa173713643c1ab7497a558873720d06d2af8e"
     },
-    "static/data/lga1151.1ce1b86786511f9e.json": {
-      "bytes": 2733951,
-      "sha256": "1ce1b86786511f9e88c6cfdd21dcc26774fe70d7d78352715003c38c09ec2cb0"
+    "static/data/lga1151.a0b0b4076971209f.json": {
+      "bytes": 2812904,
+      "sha256": "a0b0b4076971209f71d05c46f74406e80c28a381730e4412495f1199afb6f18e"
     },
-    "static/data/lga1155.64aa6d8cf9bfd1a6.json": {
-      "bytes": 1084520,
-      "sha256": "64aa6d8cf9bfd1a6d1cdd617e6405ede7d2bb844473d88321564d249d83094f5"
+    "static/data/lga1155.0ac608c47bd2da0a.json": {
+      "bytes": 1101983,
+      "sha256": "0ac608c47bd2da0af0a0600a817e483f0c61032fd6fd0d4aa721160bfe87fe4a"
     },
-    "static/data/lga1200.3f025a590005db55.json": {
-      "bytes": 2347172,
-      "sha256": "3f025a590005db555ee80a3d0c8455cde9a4cf6da90f5691466c12027a87f0fc"
+    "static/data/lga1200.c52e48a1cacc0632.json": {
+      "bytes": 2353611,
+      "sha256": "c52e48a1cacc06320af19da6006174cf5f7b38a16abae1c233ff089226a8382c"
     },
-    "static/data/lga1700.ca9f2b5959da25bf.json": {
-      "bytes": 3923714,
-      "sha256": "ca9f2b5959da25bfaef4af64fa25cf036e274193f133fdd777cb4b6c977e3d1e"
+    "static/data/lga1700.b6775472b03818a0.json": {
+      "bytes": 3961906,
+      "sha256": "b6775472b03818a046416f970f73e7b83333a6a4b7c56cfdc5e6e6f73f497b69"
     },
-    "static/data/lga1851.070edea1c33f3491.json": {
-      "bytes": 1685503,
-      "sha256": "070edea1c33f34914fa1e99af6776cea239db19c87dfc5ad7b4caceb5b1a3fd5"
+    "static/data/lga1851.c0f967ca549bfb5c.json": {
+      "bytes": 1689463,
+      "sha256": "c0f967ca549bfb5c1cea26dd29269a091eaa9e2bde0d0d07de2a17636d48a093"
     },
     "static/images/00167f36ffdfd7b370494f43.webp": {
       "bytes": 30140,
@@ -46045,18 +46045,54 @@
       "sha256": "ffeee862381fa0d736fcb02b2245bf97789ad0c1e85f0f9db02d8a46b3c3bec8"
     }
   },
-  "parentReleaseSha256": "0002b0a906f6a3a75ec178283e6163209d72cc98c1364be53f1cd0d561ab7e2d",
+  "parentReleaseSha256": "813c9f2c193843d96d0e98cf777890259b52f18b5a920324b6ddc1ea7b6209ad",
   "previous": {
-    "static/assets/main-Dt2QZIkw.js": {
-      "bytes": 175329,
-      "sha256": "dc91aa519f0a73da758f5a9da173ed8d7c2ccc0fe2ec90e98c920d6f6a4a8a05"
+    "static/assets/main-DUgrqQbD.js": {
+      "bytes": 175389,
+      "sha256": "59a38c28250982a57357425e00afcca93dda9beaf16e344f93b7c34db383d173"
+    },
+    "static/data/am4.db379bd337ca17c9.json": {
+      "bytes": 3275089,
+      "sha256": "db379bd337ca17c97716ef5ce43c74231cdd1b0368f6e56920cb30c3656c1e62"
+    },
+    "static/data/am5.241bfdf0442a7ed7.json": {
+      "bytes": 8245519,
+      "sha256": "241bfdf0442a7ed7db454f4ed9c3ca822f2d9c66a8fbbbb01d33fac3697f69e3"
+    },
+    "static/data/lga1150.79802dc48aa8951b.json": {
+      "bytes": 2158542,
+      "sha256": "79802dc48aa8951baeea0e163b15be2847bda90c67180d0697e1431a5f3c64e6"
+    },
+    "static/data/lga1151-300.5dad75d6a7dea86d.json": {
+      "bytes": 2207996,
+      "sha256": "5dad75d6a7dea86de617b3ca1132892520d1978217a1464dc681a89b00b8e904"
+    },
+    "static/data/lga1151.1ce1b86786511f9e.json": {
+      "bytes": 2733951,
+      "sha256": "1ce1b86786511f9e88c6cfdd21dcc26774fe70d7d78352715003c38c09ec2cb0"
+    },
+    "static/data/lga1155.64aa6d8cf9bfd1a6.json": {
+      "bytes": 1084520,
+      "sha256": "64aa6d8cf9bfd1a6d1cdd617e6405ede7d2bb844473d88321564d249d83094f5"
+    },
+    "static/data/lga1200.3f025a590005db55.json": {
+      "bytes": 2347172,
+      "sha256": "3f025a590005db555ee80a3d0c8455cde9a4cf6da90f5691466c12027a87f0fc"
+    },
+    "static/data/lga1700.ca9f2b5959da25bf.json": {
+      "bytes": 3923714,
+      "sha256": "ca9f2b5959da25bfaef4af64fa25cf036e274193f133fdd777cb4b6c977e3d1e"
+    },
+    "static/data/lga1851.070edea1c33f3491.json": {
+      "bytes": 1685503,
+      "sha256": "070edea1c33f34914fa1e99af6776cea239db19c87dfc5ad7b4caceb5b1a3fd5"
     }
   },
   "legacy": {},
   "previousDependencies": {
     "files": [
       "static/assets/main-C92pTaWm.css",
-      "static/assets/main-Dt2QZIkw.js",
+      "static/assets/main-DUgrqQbD.js",
       "static/assets/vue-license.txt",
       "static/data/am4.db379bd337ca17c9.json",
       "static/data/am5.241bfdf0442a7ed7.json",

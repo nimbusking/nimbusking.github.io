@@ -19,7 +19,12 @@ export type Board = {
   edits?: Record<string, { value: Value; reason: string; evidence: string; changed: boolean; fill?: boolean }>
   runs?: Record<string, { text: string; strike: boolean }[]>
   media?: Record<string, Picture>
+  cpuFacts?: CpuFact[]
+  unconfirmed?: Record<string, string[]>
 }
+export type CpuFact = { series: string[]; basis: string; source: string; url: string; note: string }
+export const cpuFactText = (b: Board, f: CpuFact) => f.series.map((s) => platformOf(b).processors[s]).join('、') + '：' +
+  f.note.replace(/。$/, '') + '。' + (f.basis === 'official' ? '' : '官方未提供，仅供参考。')
 export type Data = {
   schemaVersion: number; platform: string; name: string; profile?: undefined
   source: { attribution: string; asOf: string; kind: 'vendor'; sheet?: undefined }
