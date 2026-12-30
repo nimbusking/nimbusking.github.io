@@ -5611,6 +5611,50 @@
       "evidence": "https://www.asrock.com/mb/Intel/Z270%20Killer%20SLIBR/index.br.asp",
       "confidence": "confirmed",
       "reviewed": "2026-12-28"
+    },
+    {
+      "id": "lga1151-000862",
+      "key": "vga",
+      "type": "error",
+      "before": "1× VGA + 1× DVI",
+      "after": "1× VGA",
+      "reason": "官网规格表列 VGA 和 DVI。官网后置接口图和整板图一致，为 VGA 和 HDMI，没有 DVI。",
+      "evidence": "https://www.soyocn.net/2018/0911/2582.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
+    },
+    {
+      "id": "lga1151-000862",
+      "key": "hdmi",
+      "type": "error",
+      "before": 0,
+      "after": 1,
+      "reason": "官网规格表列 VGA 和 DVI。官网后置接口图和整板图一致，为 VGA 和 HDMI，没有 DVI。",
+      "evidence": "https://www.soyocn.net/2018/0911/2582.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
+    },
+    {
+      "id": "lga1151-000331",
+      "key": "hdmi",
+      "type": "error",
+      "before": 0,
+      "after": 1,
+      "reason": "官网规格列 0 个 HDMI。七彩虹越南站的后置接口图和整板图均有 1 个 HDMI 接口。",
+      "evidence": "https://colorful.vn/san-pham/battle-axe-c-b150ak-v20/",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
+    },
+    {
+      "id": "lga1151-000394",
+      "key": "rear_usb_total",
+      "type": "error",
+      "before": "4× USB 3.0 + 2× USB 3.1（形态未注明）",
+      "after": "8A0C",
+      "reason": "官网规格列 4 个 USB 3.0 和 2 个 USB 3.1。中关村在线刊登的厂商后置接口图为 8 个 USB-A，其中 6 个蓝色、2 个黑色，没有 USB-C。",
+      "evidence": "https://diy.zol.com.cn/578/5782629.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
     }
   ]
 }

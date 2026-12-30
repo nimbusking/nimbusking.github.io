@@ -12,7 +12,7 @@ export const evidenceHosts: Record<string,string[]> = {
   am4: ['www.biostar.com.tw', 'www.onda.cn', 'jginyue.com', 'storage-asset.msi.com'],
   lga1200: ['test.colorful.cn', 'rog.asus.com', 'storage-asset.msi.com', 'nzxt.com', 'www.onda.cn',
     'jginyue.com'],
-  lga1151: ['www.onda.cn', 'storage-asset.msi.com'],
+  lga1151: ['www.onda.cn', 'storage-asset.msi.com', 'colorful.vn', 'diy.zol.com.cn'],
   'lga1151-300': ['www.onda.cn', 'storage-asset.msi.com'],
 }
 

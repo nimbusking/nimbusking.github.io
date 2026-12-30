@@ -10239,6 +10239,17 @@
       "evidence": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM4/Pro_B550M-C/E17301_Pro_B550M-C_UM_web.pdf",
       "confidence": "confirmed",
       "reviewed": "2026-12-28"
+    },
+    {
+      "id": "am4-000813",
+      "key": "hdmi",
+      "type": "error",
+      "before": 1,
+      "after": 2,
+      "reason": "官网规格列 1 个 HDMI。同一产品页的后置接口图有 1 个 DisplayPort 和 2 个 HDMI。",
+      "evidence": "https://www.soyocn.net/2025/1106/2925.html",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
     }
   ]
 }
