@@ -6941,6 +6941,32 @@
       "evidence": "https://download.msi.com/archive/mnu_exe/mb/MPGZ790CARBONMAXWIFIII_SC.pdf",
       "confidence": "confirmed",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "lga1700-000420",
+      "cell": "BV431",
+      "key": "manual_en",
+      "type": "error",
+      "before": "Version 2.3a Sep 2023",
+      "after": "Version 2.1 Mar 2024",
+      "link": "https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf",
+      "evidence": "https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf",
+      "reason": "原链接指向 B760M BOMBER WIFI 的手册，封面没有本款。改用微星 PRO B760M-G 与 B760M BOMBER 的共用手册，含英文和简体中文正文。",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
+    },
+    {
+      "id": "lga1700-000420",
+      "cell": "BW431",
+      "key": "manual_zh_cn",
+      "type": "error",
+      "before": "第4版 2023年9月",
+      "after": "2.1 版 2024年3月",
+      "link": "https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf",
+      "evidence": "https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf",
+      "reason": "原链接指向 B760M BOMBER WIFI 的手册，封面没有本款。改用微星 PRO B760M-G 与 B760M BOMBER 的共用手册，含英文和简体中文正文。",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-29"
     }
   ]
 }

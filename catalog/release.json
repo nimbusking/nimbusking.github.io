@@ -134,7 +134,7 @@
     },
     "lga1700/index.md": {
       "bytes": 826,
-      "sha256": "3bda1119bf08747845211d593a787ce90a9b7ca857f4c91c7a7d54e6be7877cc"
+      "sha256": "8021693c4120a073a64eb7dac58ac879da579be06d963a50f01cfe6419ee676b"
     },
     "lga1851/index.md": {
       "bytes": 826,
@@ -184,9 +184,9 @@
       "bytes": 2353611,
       "sha256": "c52e48a1cacc06320af19da6006174cf5f7b38a16abae1c233ff089226a8382c"
     },
-    "static/data/lga1700.b6775472b03818a0.json": {
-      "bytes": 3961906,
-      "sha256": "b6775472b03818a046416f970f73e7b83333a6a4b7c56cfdc5e6e6f73f497b69"
+    "static/data/lga1700.074d0ef3c72a68b6.json": {
+      "bytes": 3962560,
+      "sha256": "074d0ef3c72a68b607f4f90096c943177e30e65fa08551a5690bdf087d039b8f"
     },
     "static/data/lga1851.c0f967ca549bfb5c.json": {
       "bytes": 1689463,
@@ -46045,64 +46045,28 @@
       "sha256": "ffeee862381fa0d736fcb02b2245bf97789ad0c1e85f0f9db02d8a46b3c3bec8"
     }
   },
-  "parentReleaseSha256": "813c9f2c193843d96d0e98cf777890259b52f18b5a920324b6ddc1ea7b6209ad",
+  "parentReleaseSha256": "d62612abf775920e233010d0523a5cc4701cb8ac5696f4dece117ff214ea1861",
   "previous": {
-    "static/assets/main-DUgrqQbD.js": {
-      "bytes": 175389,
-      "sha256": "59a38c28250982a57357425e00afcca93dda9beaf16e344f93b7c34db383d173"
-    },
-    "static/data/am4.db379bd337ca17c9.json": {
-      "bytes": 3275089,
-      "sha256": "db379bd337ca17c97716ef5ce43c74231cdd1b0368f6e56920cb30c3656c1e62"
-    },
-    "static/data/am5.241bfdf0442a7ed7.json": {
-      "bytes": 8245519,
-      "sha256": "241bfdf0442a7ed7db454f4ed9c3ca822f2d9c66a8fbbbb01d33fac3697f69e3"
-    },
-    "static/data/lga1150.79802dc48aa8951b.json": {
-      "bytes": 2158542,
-      "sha256": "79802dc48aa8951baeea0e163b15be2847bda90c67180d0697e1431a5f3c64e6"
-    },
-    "static/data/lga1151-300.5dad75d6a7dea86d.json": {
-      "bytes": 2207996,
-      "sha256": "5dad75d6a7dea86de617b3ca1132892520d1978217a1464dc681a89b00b8e904"
-    },
-    "static/data/lga1151.1ce1b86786511f9e.json": {
-      "bytes": 2733951,
-      "sha256": "1ce1b86786511f9e88c6cfdd21dcc26774fe70d7d78352715003c38c09ec2cb0"
-    },
-    "static/data/lga1155.64aa6d8cf9bfd1a6.json": {
-      "bytes": 1084520,
-      "sha256": "64aa6d8cf9bfd1a6d1cdd617e6405ede7d2bb844473d88321564d249d83094f5"
-    },
-    "static/data/lga1200.3f025a590005db55.json": {
-      "bytes": 2347172,
-      "sha256": "3f025a590005db555ee80a3d0c8455cde9a4cf6da90f5691466c12027a87f0fc"
-    },
-    "static/data/lga1700.ca9f2b5959da25bf.json": {
-      "bytes": 3923714,
-      "sha256": "ca9f2b5959da25bfaef4af64fa25cf036e274193f133fdd777cb4b6c977e3d1e"
-    },
-    "static/data/lga1851.070edea1c33f3491.json": {
-      "bytes": 1685503,
-      "sha256": "070edea1c33f34914fa1e99af6776cea239db19c87dfc5ad7b4caceb5b1a3fd5"
+    "static/data/lga1700.b6775472b03818a0.json": {
+      "bytes": 3961906,
+      "sha256": "b6775472b03818a046416f970f73e7b83333a6a4b7c56cfdc5e6e6f73f497b69"
     }
   },
   "legacy": {},
   "previousDependencies": {
     "files": [
       "static/assets/main-C92pTaWm.css",
-      "static/assets/main-DUgrqQbD.js",
+      "static/assets/main-ZFm-V48i.js",
       "static/assets/vue-license.txt",
-      "static/data/am4.db379bd337ca17c9.json",
-      "static/data/am5.241bfdf0442a7ed7.json",
-      "static/data/lga1150.79802dc48aa8951b.json",
-      "static/data/lga1151-300.5dad75d6a7dea86d.json",
-      "static/data/lga1151.1ce1b86786511f9e.json",
-      "static/data/lga1155.64aa6d8cf9bfd1a6.json",
-      "static/data/lga1200.3f025a590005db55.json",
-      "static/data/lga1700.ca9f2b5959da25bf.json",
-      "static/data/lga1851.070edea1c33f3491.json"
+      "static/data/am4.b96f97306d568bf0.json",
+      "static/data/am5.8901122e7ed45ccf.json",
+      "static/data/lga1150.16e3a08cf3390de2.json",
+      "static/data/lga1151-300.b9ee55c7bef8af40.json",
+      "static/data/lga1151.a0b0b4076971209f.json",
+      "static/data/lga1155.0ac608c47bd2da0a.json",
+      "static/data/lga1200.c52e48a1cacc0632.json",
+      "static/data/lga1700.b6775472b03818a0.json",
+      "static/data/lga1851.c0f967ca549bfb5c.json"
     ],
     "bindings": {
       "am4": {
