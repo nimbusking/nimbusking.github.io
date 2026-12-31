@@ -2,7 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import noImage from './no-image.json'
-import { cpuFactText, hasSplit, splitText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { cpuFactText, hasSplit, splitText, nominalText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 type Split = Parameters<typeof splitText>[0] & { source: string; url: string }
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
@@ -19,11 +19,14 @@ const splits = (b: Board) => ('split' in b ? b.split as Split[] : [])
 const showSplit = computed(() => props.boards.some(hasSplit) && (!props.diff ||
   new Set(props.boards.map(b => splits(b).map(splitText).join('\n'))).size > 1))
 const splitGroup = computed(() => showSplit.value ? props.fields.find(f => f.key === 'pcie_layout')?.group : undefined)
+const showNominal = computed(() => props.boards.some(b => b.nominal) && (!props.diff ||
+  new Set(props.boards.map(nominalText)).size > 1))
+const nominalGroup = computed(() => showNominal.value ? props.fields.find(f => f.key === 'actual_phases')?.group : undefined)
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
   for (const f of props.fields) {
-    // “只看差异”时，参数都相同但拆分不同，也保留这一组。
-    if (f.group === splitGroup.value && !groups.has(f.group)) groups.set(f.group, [])
+    // “只看差异”时，参数都相同但拆分或标称不同，也保留这一组。
+    if ([splitGroup.value, nominalGroup.value].includes(f.group) && !groups.has(f.group)) groups.set(f.group, [])
     if (props.diff && equal(props.boards, f.key)) continue
     if (!groups.has(f.group)) groups.set(f.group, [])
     groups.get(f.group)!.push(f)
@@ -279,6 +282,18 @@ function shortcuts(e: KeyboardEvent) {
               {{ note.cell }} 原表说明 · {{ note.text }}
             </div>
           </th>
+        </tr>
+        <tr v-if="name === nominalGroup" data-nominal>
+          <th scope="row">
+            厂商标称相数
+            <div class="mb-muted">常计入辅助供电和并联的路数，可能多于总相数</div>
+          </th>
+          <td v-for="b in boards" :key="b.id">
+            <div v-if="b.nominal" class="mb-value">
+              {{ nominalText(b) }} · <a :href="b.nominal.url" target="_blank" rel="noopener noreferrer">{{ b.nominal.source }} ↗</a>
+            </div>
+            <span v-else class="mb-muted">未收录</span>
+          </td>
         </tr>
         <tr v-for="f in group" :key="f.key" :data-field="f.key">
           <th scope="row">

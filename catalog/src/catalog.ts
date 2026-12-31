@@ -84,8 +84,15 @@ const splitKeys = (b: Board) => [...new Set((b.split ?? []).flatMap(s => (s.mode
   s.kind === 'dual' ? m === 'x8+x8' ? 'dual' : '' : m.replaceAll('+', ''))))].filter(Boolean)
 export const splitText = (s: Split) => (s.kind === 'dual' ? '双槽 ' : '单槽 ') + s.slot + ' · ' +
   (s.no ? '官方写明不支持' : s.modes!.join('、') + (s.cpu ? '（' + s.cpu + '）' : '') + (s.need ? '。' + s.need : '')) + '。'
+// 厂商标称的供电相数，常把辅助供电和并联的路数一并计入。
+export type Nominal = { value: string; source: string; url: string }
+export const nominalText = (b: Board) => {
+  const n = b.nominal
+  return n ? n.value + (n.value.includes('+') ? '' : ' 相') : ''
+}
 export type Board = {
   split?: Split[]
+  nominal?: Nominal
   added?: boolean
   id: string
   cpu?: Record<string, string>
@@ -446,6 +453,11 @@ export function checkExternal(b: Board, fields: Field[]) {
     if (!['single', 'dual'].includes(s.kind) || !s.slot || !s.source || !!s.no === !!s.modes?.length || (s.modes ?? []).some(m => !/^x[48](\+x[48]){1,3}$/.test(m)) ||
       u.protocol !== 'https:' || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(s.url)) throw Error('通道拆分异常 ' + b.id)
   }
+  if (b.nominal) {
+    const { value, source, url } = b.nominal, u = new URL(url)
+    if (!/^\d+(\+\d+){0,3}$/.test(value) || !source.trim() || !['https:', 'http:'].includes(u.protocol) || u.username || u.password ||
+      /[\s\\<>"\x00-\x1f]/.test(url)) throw Error('标称相数异常 ' + b.id)
+  }
   for (const f of b.cpuFacts ?? []) {
     const u = new URL(f.url)
     if (!f.series.length || f.series.some(s => !b.cpu || !Object.hasOwn(b.cpu, s) || b.cpu[s] === 'unknown') || !f.note.trim() || !f.source.trim() ||
@@ -791,6 +803,7 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     if (k === 'pcie_x16_bandwidth' && b.split) details.push(...b.split.map(s => '通道拆分 ' + splitText(s) + s.url))
     const e = b.external?.[k]
     if (e) details.push(thirdParty(b, k) ? sourceNote(e).slice(0, -1) : '', e.note ?? '', e.url)
+    if (k === 'actual_phases' && b.nominal) details.push('厂商标称 ' + nominalText(b) + '，' + b.nominal.source + ' ' + b.nominal.url)
     if (k === 'cpu_support') details.push(...(b.cpuFacts ?? []).map(f => cpuFactText(b, f) + f.url))
     details.push(...(b.unconfirmed?.[k] ?? []).map(r => '已逐款查过，仍未确认：' + r))
     if (b.added || source?.sheet || source?.kind === 'vendor') {

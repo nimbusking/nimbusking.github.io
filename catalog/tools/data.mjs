@@ -168,7 +168,7 @@ export function buildOriginal(slug, media = false, imageHashes = new Map(), deli
       dated.add(e.cell)
       safe(e.evidence, [...base.hosts, ...evidenceHosts.lga1700])
       // An earlier undated correction remains in the receipt and the report.
-      applyReviewed(b, f, e, url => safe(url, lga1700LinkHosts(base.hosts, e.key)), true)
+      applyReviewed(b, f, e, url => safe(url, lga1700LinkHosts(base.hosts, e.key)), true, ['www.onda.cn'])
       continue
     }
     safe(e.evidence, base.hosts)
@@ -337,6 +337,17 @@ export function addSplit(data,slug,items=existsSync(root+'split/'+slug+'.json')?
   return data
 }
 
+// 厂商标称的供电相数，与原表的总相数口径不同，单独列出，不改原数字。
+export function addNominal(data,slug,items=existsSync(root+'nominal/'+slug+'.json')?read('nominal/'+slug):[]){
+  const boards=new Map(data.boards.map(b=>[b.id,b]))
+  for(const {id,value,source,url,quote} of items){
+    const b=boards.get(id)
+    assert(b && !b.nominal && quote?.trim(),'标称相数记录异常 '+id)
+    b.nominal={value,source,url}
+  }
+  return data
+}
+
 export function buildData(slug,media=false,hashes=new Map(),delivery=media?'local':'none'){
   const content=buildOriginal(slug,media,hashes,delivery)
   const data=JSON.parse(content)
@@ -363,7 +374,7 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }
-  return serialize(addSplit(addFacts(addExternal(data,slug),slug),slug))
+  return serialize(addNominal(addSplit(addFacts(addExternal(data,slug),slug),slug),slug))
 }
 
 // Raw JSON budgets include the vendor additions, before HTTP compression.

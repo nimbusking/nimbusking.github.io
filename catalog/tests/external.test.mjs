@@ -51,3 +51,22 @@ test('AM4 的核显供电两栏显示为 SoC 供电，Intel 平台不变', () =>
   assert.equal(label('am4').vccgt_mosfet, 'SoC 每相 MOSFET')
   assert.equal(label('lga1200').vccgt_phases, 'Vccgt 核显供电相')
 })
+test('厂商标称相数单独列出，不改原表总相数', () => {
+  for (const slug of ['lga1700', 'am5']) {
+    const data = JSON.parse(buildData(slug))
+    valid(data, slug)
+    assert.ok(data.boards.filter(b => b.nominal).length > 200)
+  }
+  const data = JSON.parse(buildData('lga1700')), b = data.boards.find(b => b.id === 'lga1700-000004')
+  assert.equal(b.nominal.value, '10+1+1')
+  assert.equal(val(b, 'actual_phases'), '11x')
+  assert.ok(csv([b], data.fields, data.source).includes('厂商标称 10+1+1，'))
+  b.nominal.value = '十相'
+  assert.throws(() => valid(data, 'lga1700'))
+})
+test('供电更正保留原值并写明来源', () => {
+  const b = JSON.parse(buildData('lga1700')).boards.find(b => b.id === 'lga1700-000398')
+  assert.equal(val(b, 'actual_phases'), '9x')
+  assert.equal(b.external.actual_phases.before, '17x')
+  assert.ok(thirdParty(b, 'actual_phases'))
+})

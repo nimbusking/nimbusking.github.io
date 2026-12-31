@@ -6967,6 +6967,30 @@
       "reason": "原链接指向 B760M BOMBER WIFI 的手册，封面没有本款。改用微星 PRO B760M-G 与 B760M BOMBER 的共用手册，含英文和简体中文正文。",
       "confidence": "confirmed",
       "reviewed": "2026-12-29"
+    },
+    {
+      "id": "lga1700-000307",
+      "cell": "M318",
+      "key": "actual_phases",
+      "type": "error",
+      "before": "9x",
+      "after": "8+1+1",
+      "evidence": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=529",
+      "reason": "官网标明 10 相数字供电，未写分组。原表的 9 相只计 RT3628AE 控制的 8 相核心和 1 相核显。实拍图中另有 1 相由单独的芯片控制，据此判断为辅助供电。",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-31"
+    },
+    {
+      "id": "lga1700-000307",
+      "cell": "AR318",
+      "key": "m2_layout",
+      "type": "error",
+      "before": "M2_1 [by CPU]: PCIe4.0 x4 (64Gb)\nM2_2 [by PCH]: PCIe4.0 x4 (64Gb)",
+      "after": "M2_1 [by CPU]: PCIe4.0 x4 (64Gb)\nM2_2 [by PCH]: PCIe4.0 x4 (64Gb)\n官方规格称两个 M.2 均兼容 SATA 固态硬盘",
+      "evidence": "http://www.onda.cn/MotherBoard_Specifications.aspx?id=529",
+      "reason": "官网规格写明两个 M.2 支持 PCIe 4.0 x4 固态硬盘和 SATA 固态硬盘，自动识别。原表漏记 SATA。",
+      "confidence": "confirmed",
+      "reviewed": "2026-12-31"
     }
   ]
 }

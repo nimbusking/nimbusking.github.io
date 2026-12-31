@@ -1,10 +1,10 @@
 # LGA1700 数据校订记录
 
-复核日期 2026-12-13。2026-12-25 增补 525 项。2026-12-27 增补 2 项。2026-12-29 增补 2 项。原表由 Andyskiwis 整理，停更于 2024-10-09。原文件未修改。
+复核日期 2026-12-13。2026-12-25 增补 525 项。2026-12-27 增补 2 项。2026-12-29 增补 2 项。2026-12-31 增补 2 项。原表由 Andyskiwis 整理，停更于 2024-10-09。原文件未修改。
 
 工作簿 SHA-256 为 `863123f899701e6958ecfabaf76c0ab89ab61118b7136176c8882ff9324b30df`。
 
-累计复核 568 项。559 项确定改值，1 项为有标识的推定值，8 项核对后保留原值。公开页显示校订值，展开对应单元格的“校订”“补充”或“已核对”可查依据。旧错误地址仅作文本留档。
+累计复核 570 项。561 项确定改值，1 项为有标识的推定值，8 项核对后保留原值。公开页显示校订值，展开对应单元格的“校订”“补充”或“已核对”可查依据。旧错误地址仅作文本留档。
 
 A51 从 Z690 归入 Z790。原表中两组各有 98 和 110 款，校订后为 97 和 111 款。B760 与 Z790 的并集合计由 235 款变为 236 款。D337 校订型号后仍归 B760。原表的四组同名记录均保留独立 ID。
 
@@ -580,6 +580,8 @@ A51 从 Z690 归入 Z790。原表中两组各有 98 和 110 款，校订后为 9
 | AR86 | Msi Mpg Z790 Carbon Max WiFi II · lga1700-000075 | `M2_1 [by CPU]: PCIe5.0 x4 (128Gb)* / M2_2 [by CPU]: PCIe4.0 x4 (64Gb) / M2_3 [by PCH]: PCIe4.0 x4 (64Gb) / M2_4 [by PCH]: PCIe4.0 x4 (64Gb) / M2_5 [by PCH]: PCIe4.0 x4 (64Gb) or SATA (6Gb) / Bandwidth Shared: / *使用M2_2会导致PCIEX16插槽降为x8模式` | `M2_1 [by CPU]: PCIe4.0 x4 (64Gb) / M2_2 [by CPU]: PCIe5.0 x4 (128Gb)* / M2_3 [by PCH]: PCIe4.0 x4 (64Gb) / M2_4 [by PCH]: PCIe4.0 x4 (64Gb) / M2_5 [by PCH]: PCIe4.0 x4 (64Gb) or SATA (6Gb) / Bandwidth Shared: / *使用M2_2会导致PCIEX16插槽降为x8模式` | 手册规格页和架构图均为 M2_1 走 PCIe 4.0 x4、M2_2 走 PCIe 5.0 x4，原表把两槽的代数写反。占用 M2_2 时显卡插槽降为 x8，这条共享说明不变。[依据](https://download.msi.com/archive/mnu_exe/mb/MPGZ790CARBONMAXWIFIII_SC.pdf) |
 | BV431 | Msi Pro B760M-G · lga1700-000420 | `Version 2.3a Sep 2023` | [`Version 2.1 Mar 2024`](<https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf>) | 原链接指向 B760M BOMBER WIFI 的手册，封面没有本款。改用微星 PRO B760M-G 与 B760M BOMBER 的共用手册，含英文和简体中文正文。 |
 | BW431 | Msi Pro B760M-G · lga1700-000420 | `第4版 2023年9月` | [`2.1 版 2024年3月`](<https://download.msi.com/archive/mnu_exe/mb/PROB760M-G_B760MBOMBER.pdf>) | 原链接指向 B760M BOMBER WIFI 的手册，封面没有本款。改用微星 PRO B760M-G 与 B760M BOMBER 的共用手册，含英文和简体中文正文。 |
+| M318 | Onda Z690 Magic Blade (魔剑) · lga1700-000307 | `9x` | `8+1+1` | 官网标明 10 相数字供电，未写分组。原表的 9 相只计 RT3628AE 控制的 8 相核心和 1 相核显。实拍图中另有 1 相由单独的芯片控制，据此判断为辅助供电。[依据](http://www.onda.cn/MotherBoard_Specifications.aspx?id=529) |
+| AR318 | Onda Z690 Magic Blade (魔剑) · lga1700-000307 | `M2_1 [by CPU]: PCIe4.0 x4 (64Gb) / M2_2 [by PCH]: PCIe4.0 x4 (64Gb)` | `M2_1 [by CPU]: PCIe4.0 x4 (64Gb) / M2_2 [by PCH]: PCIe4.0 x4 (64Gb) / 官方规格称两个 M.2 均兼容 SATA 固态硬盘` | 官网规格写明两个 M.2 支持 PCIe 4.0 x4 固态硬盘和 SATA 固态硬盘，自动识别。原表漏记 SATA。[依据](http://www.onda.cn/MotherBoard_Specifications.aspx?id=529) |
 
 ## 未决与不提供跳转的项目
 
