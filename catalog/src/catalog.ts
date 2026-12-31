@@ -366,7 +366,10 @@ export function generations(b: Board) {
   return Object.keys(sum).sort().reverse().map(gen => sum[gen] + '×' + gen).join(' + ') || text
 }
 export function show(b: Board, k: string) {
-  if (k === 'pcie_x16_generations' && generations(b)) return generations(b)
+  if (k === 'pcie_x16_generations') {
+    const label = generations(b)
+    if (label) return label + (thirdParty(b, k) ? '*' : '')
+  }
   if (k === 'cpu_support' && b.cpu) {
     const series = info[b.id.slice(0,-7)].processors!
     if (Object.keys(series).length > 4) return processorSummary(b.cpu,series)

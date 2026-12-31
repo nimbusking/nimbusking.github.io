@@ -23,7 +23,7 @@ test('PCIe 5.0 只算显卡长槽，区分单槽、双槽、通道不明和资�
 })
 
 for (const [slug, cpu, want] of [
-  ['lga1700', , { x16: 445, dual: 54, unsure: 10, none: 637, unknown: 80 }],
+  ['lga1700', , { x16: 445, dual: 54, unsure: 11, none: 643, unknown: 73 }],
   ['am5', 'raphael', { x16: 369, dual: 45, unsure: 16, none: 332, unknown: 3 }],
   ['lga1851', , { x16: 301, dual: 29, none: 44, unknown: 2 }],
 ]) test([slug, cpu].filter(Boolean).join(' ') + ' PCIe 5.0 筛选、计数和分享链接', () => {
@@ -59,6 +59,22 @@ test('补录资料里的 PCIe 代数和通道与官方原文一致', () => {
     assert.equal(pcie5(found[0]), want, model)
     assert.equal(val(found[0], 'pcie_x16_bandwidth'), width, model)
   }
+})
+
+test('LGA1700 第三方长槽规格标星，保留其他插槽，未证实的电气位宽留空', () => {
+  const boards = new Map(load('lga1700').boards.map(b => [Number(b.id.slice(-6)), b]))
+  for (const id of [853, 919, 927, 948, 987, 990, 996]) {
+    const b = boards.get(id)
+    const gen = id === 853 ? '5.0' : '4.0'
+    assert.equal(pcie5(b), id === 853 ? 'unsure' : 'none', b.raw.model)
+    assert.equal(show(b, 'pcie_x16_generations'), '1×' + gen + '*')
+    assert.equal(val(b, 'pcie_x16_bandwidth'), null)
+    const rest = b.raw.pcie_layout?.split('\n').slice(1) ?? []
+    assert.deepEqual(val(b, 'pcie_layout').split('\n'), [`PCIe ${gen} x16（实际带宽未注明）`, ...rest])
+    assert.equal(b.external.pcie_layout.url, b.external.pcie_x16_generations.url)
+  }
+  // H610E-B 的相邻修订版、HD/W V2.11 和只试了第二槽的 VDH 仍待核。
+  for (const id of [918, 863, 983, 997]) assert.equal(pcie5(boards.get(id)), 'unknown')
 })
 
 test('长槽代数的各种写法在列表里统一，没有长槽的写无', () => {
