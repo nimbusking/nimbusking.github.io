@@ -22,7 +22,7 @@ for (const [slug, total] of Object.entries({ am5: 616, lga1700: 747, lga1851: 23
     assert.deepEqual([...later], (expected[slug] ?? []).map((n) => slug + '-' + n))
     // 另行补充的参数单独存放，由 external、split、facts 三个测试核对，标称相数在 external 里，这里只比原始数据。
     const touched = new Set((existsSync(root + 'facts/' + slug + '.json') ? read('facts/' + slug) : []).map((f) => f.id))
-    const plain = ({ external, split, nominal, cpuFacts, unconfirmed, ...b }) => ({
+    const plain = ({ external, split, cpuFacts, unconfirmed, ...b }) => ({
       ...b, ...(later.has(b.id) && { media: undefined }), ...(touched.has(b.id) && { normalized: undefined }),
     })
     assert.deepEqual(data.boards.slice(0, old.boards.length).map(plain), old.boards.map(plain))

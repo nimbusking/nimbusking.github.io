@@ -1,0 +1,373 @@
+平台	记录编号	来源	品牌	型号	当前总相数	保留原因	参考页面	补充核对依据
+lga1700	lga1700-000008	Andy	Biostar	Biostar Racing B760M-Silver	12 相	UNIKO 拆解为 11+1+1，产品发布报道为 10+1+1，核心数量冲突，保留目录总数	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=5	https://unikoshardware.com/2023/01/biostar-b760m-silver-review.html https://www.techpowerup.com/303729/biostar-outs-the-b760m-silver-motherboard
+lga1700	lga1700-000015	Andy	Biostar	Biostar Racing B660GTQ	12 相	同页列出多款产品，B660GTQ 仅列 12 相，不能采用邻近型号的 10+1+1	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=9	https://www.ark-pc.co.jp/search/?category=c13&eol=1&label_code=BIOSTAR&p1=b13010&p3=h13020&weight=1
+lga1700	lga1700-000024	Andy	Galaxy	Galaxy Z690 金属大师D4 白金版 Wi-Fi	15 相	评测有 12+2+1，普通版与白金版均有 Wi-Fi 型号，未确认样板颜色版本	https://news.mydrivers.com/1/920/920394.htm	https://www.sohu.com/a/563688895_616364
+lga1700	lga1700-000027	Andy	Asus	Asus Rog Maximus Z690 Extreme	24+1	仅能确认两项	https://rog.asus.com.cn/motherboards/rog-maximus/rog-maximus-z690-extreme-model	—
+lga1700	lga1700-000035	Andy	Asrock	Asrock Z690 Extreme WiFi (非WiFi板型略)	13 相	HKEPC 写 13+1+1，核心与核显合计已超官网 13 相，统计范围待核	https://www.asrockchina.com.cn/mb/Intel/Z690%20Extreme%20WiFi%206E/index.cn.asp	https://www.hkepc.com/20738/%E6%94%AF%E6%8F%B4_DDR4%E5%8A%9F%E8%83%BD%E9%BD%8A%E5%85%A8_ASRock_Z690_Extreme_WiFi_6E_%E4%B8%BB%E6%A9%9F%E6%9D%BF
+lga1700	lga1700-000036	Andy	Asus	Asus Rog Maximus Z690 Formula	20+1	评测核心数与厂商首项不符，保留厂商两项	https://rog.asus.com.cn/motherboards/rog-maximus/rog-maximus-z690-formula-model/	https://pcnews.ru/articles/materinskaa_plata_asus_rog_maximus_z690_formula_na_cipsete_intel_z690_igrovoe_resenie_flagmanskogo_urovna_s_vozmoznostu_ustanovki_kastomnoj_svo-1175491.html
+lga1700	lga1700-000038	Andy	Evga	Evga Z790 Classified	19 相	已查同型号，未检得同版可靠分项	https://www.evga.com/support/manuals/files/121-RL-E798-KR.pdf	—
+lga1700	lga1700-000052	Andy	Evga	Evga Z690 Classified	19 相	已查同型号，未检得同版可靠分项	https://www.evga.com/support/manuals/files/121-AL-E698.pdf	—
+lga1700	lga1700-000061	Andy	Biostar	Biostar Racing Z690GTA (B660GTA换芯)	17 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=8	—
+lga1700	lga1700-000062	Andy	Biostar	Biostar Racing Z690A-Silver	17 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=8	—
+lga1700	lga1700-000066	Andy	Evga	Evga Z790 Dark K|NGP|N	21 相	已查同型号，未检得同版可靠分项	https://www.evga.com/support/manuals/files/121-RL-E799-KR.pdf	—
+lga1700	lga1700-000073	Andy	Colorful	Colorful iGame Z690D5 Ultra	18+1	仅能确认两项	https://www.colorful.cn/home/Product?id=905&mid=84	—
+lga1700	lga1700-000079	Andy	Maxsun	Maxsun MS-iCraft Z790 WiFi AX (电竞之心)	19+1	仅能确认两项	https://www.maxsun.com.cn/2023/0901/6058.html	—
+lga1700	lga1700-000087	Andy	Maxsun	Maxsun MS-iCraft Z690 WiFi (电竞之心)	19+1	仅能确认两项	https://www.maxsun.com.cn/2021/1103/5619.html	—
+lga1700	lga1700-000094	Andy	Asus	Asus Prime H610M-R D4	4 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-r-d4/	—
+lga1700	lga1700-000095	Andy	Asus	Asus Prime H610M-F D4	4 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-f-d4/	—
+lga1700	lga1700-000096	Andy	Asus	Asus Prime H610M-R	4 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-r/	—
+lga1700	lga1700-000098	Andy	Biostar	Biostar H610MHC-E	5 相	沿用原表总数，未检得同版可靠分项	http://www.biostar.com.cn/app/en-us/mb/introduction.php?S_ID=994	—
+lga1700	lga1700-000099	Andy	Asrock	Asrock B660M-HDVP/D5	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/B660M-HDVPD5/index.cn.asp	—
+lga1700	lga1700-000100	Andy	Asrock	Asrock B660M-HDVP/D5 R2.0	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/B660M-HDVPD5%20R2.0/index.cn.asp	—
+lga1700	lga1700-000101	Andy	Asrock	Asrock H610M-HVS	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/H610M-HVS/index.cn.asp	—
+lga1700	lga1700-000102	Andy	Asrock	Asrock H610M-HDV/M.2	6 相	Geizhals 仅列 5+1，核心与原表不一致，不采用 D5 或 R2.0 资料	https://www.asrockchina.com.cn/mb/Intel/H610M-HDVM.2/index.cn.asp	https://geizhals.de/asrock-h610m-hdv-m-2-90-mxbh60-a0uayz-a2661044.html
+lga1700	lga1700-000103	Andy	Asrock	Asrock H610M-HDV	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/H610M-HDV/index.cn.asp	—
+lga1700	lga1700-000104	Andy	Asrock	Asrock H610M-HDVP/D5	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/H610M-HDVPD5/index.cn.asp	—
+lga1700	lga1700-000105	Andy	Asrock	Asrock H610M-HDVP/D5 R2.0	5 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/H610M-HDVPD5%20R2.0/index.cn.asp	—
+lga1700	lga1700-000106	Andy	Asus	Asus B760M-AYW WiFi (淮洋易通定制 版同)	6 相	DDR5 版 XFastest 写 6+1+1，另一篇拆解写 5+1+1，暂不定案	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-ayw-wifi/	https://news.xfastest.com/139427/%E9%98%BF%E5%91%A6%E5%96%82-asus-b760m-ayw-wifi-%E4%B8%BB%E6%A9%9F%E6%9D%BF%E9%96%8B%E7%AE%B1/ https://www.10100.com/article/46342161
+lga1700	lga1700-000107	Andy	Asus	Asus Pro B760M-C-CSM	6 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/business/pro-b760m-c-csm/	—
+lga1700	lga1700-000109	Andy	Asus	Asus Pro B660M-C2 D4-CSM	6 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/business/pro-b660m-c2-d4-csm/	—
+lga1700	lga1700-000110	Andy	Asus	Asus Pro B660M-C D4-CSM	7 相	已查同型号，未检得同版可靠分项	https://overclockers.ru/lab/show/116850/obzor-i-testirovanie-materinskoj-platy-asus-pro-b660m-c-d4-csm	—
+lga1700	lga1700-000112	Andy	Asus	Asus H610M-AYW D4	6 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/others/h610m-ayw-d4/	—
+lga1700	lga1700-000114	Andy	Asrock	Asrock H610M-ITX/eDP	6 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/H610M-ITXeDP.pdf	—
+lga1700	lga1700-000115	Andy	Asrock	Asrock H610M-ITX/ac	6 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/H610M-ITXac.pdf	—
+lga1700	lga1700-000119	Andy	Asrock	Asrock B660M-ITX/eDP	6 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/B660M-ITXeDP.pdf	—
+lga1700	lga1700-000120	Andy	Asrock	Asrock B660M-ITX/ac	6 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/B660M-ITXac.pdf	—
+lga1700	lga1700-000121	Andy	Asrock	Asrock B660M-HDV	6 相	Geizhals 只列 5+1，未明确第三项	https://www.asrockchina.com.cn/mb/Intel/B660M-HDV/index.cn.asp	https://geizhals.de/asrock-b660m-hdv-90-mxbh40-a0uayz-a2661034.html?hloc=at&hloc=de
+lga1700	lga1700-000122	Andy	Onda	Onda Z790Plus-W	10+2	仅能确认两项	http://www.onda.cn/motherboard_Specifications.aspx?Id=559	—
+lga1700	lga1700-000123	Andy	Onda	Onda Z790Plus-B	10+2	仅能确认两项	http://www.onda.cn/motherboard_Specifications.aspx?Id=558	—
+lga1700	lga1700-000126	Andy	Onda	Onda Z790Plus-W5	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=612	—
+lga1700	lga1700-000128	Andy	Asus	Asus Tuf Gaming B660M-Plus WiFi	10+1	所查三项资料对应 D4，不能套用到 DDR5 版	https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b660m-plus-wifi/	https://www.ixbt.com/platform/asus-tuf-gaming-b660m-plus-wifi-d4-review.html
+lga1700	lga1700-000129	Andy	Asus	Asus Tuf Gaming B760M-E D4	10+1	仅能确认两项	https://www.asus.com.cn/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-e-d4/	—
+lga1700	lga1700-000133	Andy	Asus	Asus Prime Z690M-Plus D4	10+1	仅能确认两项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-z690m-plus-d4/	—
+lga1700	lga1700-000134	Andy	Asus	Asus Prime B760M-A	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760m-a/	—
+lga1700	lga1700-000135	Andy	Asus	Asus EX-B760M-V5 Plus	8 相	已查同型号，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/expedition/ex-b760m-v5-plus/	—
+lga1700	lga1700-000136	Andy	Asus	Asus B760M-AYW WiFi D4	7 相	促销资料列 6+1+1，找到的拆解为 DDR5 版，未核实初版 D4	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-ayw-wifi-d4/	https://www.smzdm.com/p/72065055/
+lga1700	lga1700-000138	Andy	Asus	Asus EX-B760M-V5	8 相	QuasarZone 的 6+1+1 对应 D4 版，此条为 DDR5	https://www.asus.com/motherboards-components/motherboards/expedition/ex-b760m-v5/	https://quasarzone.com/bbs/qc_qsz/views/1460097?page=150
+lga1700	lga1700-000139	Andy	Asus	Asus B760M-T	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t/	—
+lga1700	lga1700-000140	Andy	Asus	Asus B760M-P	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p/	—
+lga1700	lga1700-000141	Andy	Asus	Asus B760M-P D4	7 相	厂商 6+1+1 对应 R3.0，未核实早期版	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4/	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-p-d4-r3-0/
+lga1700	lga1700-000142	Andy	Gigabyte	Gigabyte B760M YT Pioneer WiFi (易通开拓者) (Rev 1.1)	8 相	沿用原表总数，未检得同版可靠分项	https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-rev-11	—
+lga1700	lga1700-000143	Andy	Gigabyte	Gigabyte B760M YT Pioneer WiFi (易通开拓者) (Rev 1.0)	8 相	沿用原表总数，未检得同版可靠分项	https://www.gigabyte.cn/Motherboard/B760M-YT-PIONEER-WIFI-rev-10	—
+lga1700	lga1700-000150	Andy	Gigabyte	Gigabyte UD B760M D2HX SI	8 相	沿用原表总数，未检得同版可靠分项	https://www.gigabyte.cn/Motherboard/B760M-D2HX-SI-rev-10	—
+lga1700	lga1700-000170	Andy	Biostar	Biostar H610MHP 2.0	8 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=12	—
+lga1700	lga1700-000171	Andy	Biostar	Biostar H610MHP	8 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=11	—
+lga1700	lga1700-000172	Andy	Asus	Asus Pro H610M-C D4-CSM	6 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/business/pro-h610m-c-d4-csm/	—
+lga1700	lga1700-000181	Andy	Asus	Asus Prime B760M-K D4	7 相	Geizhals 只列 6+1，未明确第三项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760m-k-d4/	https://geizhals.de/asus-prime-b760m-k-d4-90mb1ds0-m0eay0-a2872237.html
+lga1700	lga1700-000182	Andy	Asus	Asus Prime B760M-A D4	7 相	Geizhals 只列 6+1，未明确第三项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760m-a-d4/	https://geizhals.de/asus-prime-b760m-a-d4-90mb1d00-m0eay0-a2872230.html
+lga1700	lga1700-000183	Andy	Asus	Asus Prime B760-Plus D4	7 相	Geizhals 只列 6+1，未明确第三项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760-plus-d4/	https://geizhals.de/asus-prime-b760-plus-d4-90mb1cw0-m0eay0-a2872236.html
+lga1700	lga1700-000188	Andy	Asus	Asus EX-H610M-V3 D4	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/expedition/ex-h610m-v3-d4/	—
+lga1700	lga1700-000190	Andy	Asus	Asus EX-B660M-V5 Pro D4	8 相	已查同型号，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/expedition/ex-b660m-v5-pro-d4/	—
+lga1700	lga1700-000191	Andy	Asus	Asus EX-B660M-V5 D4	8 相	已查同型号，未检得同版可靠分项	https://www.asus.com/motherboards-components/motherboards/expedition/ex-b660m-v5-d4/	—
+lga1700	lga1700-000192	Andy	Asus	Asus B760M-T D4	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/others/b760m-t-d4/	—
+lga1700	lga1700-000196	Andy	Asus	Asus Prime H610M-A WiFi (非Wi-Fi板型略)	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-a-wifi/	—
+lga1700	lga1700-000197	Andy	Asus	Asus Prime H610M-E	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-e/	—
+lga1700	lga1700-000199	Andy	Asus	Asus Prime H610M-D	7 相	iXBT 的 6+1+1 对应 D4 版，此条为 DDR5	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-h610m-d/	https://www.ixbt.com/platform/asus-prime-h610m-d-d4-review.html
+lga1700	lga1700-000200	Andy	Asus	Asus Pro H610M-C-CSM	7 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com/motherboards-components/motherboards/csm/pro-h610m-c-csm/	—
+lga1700	lga1700-000201	Andy	Asrock	Asrock Z690M Phantom Gaming 4	7 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/Z690M%20Phantom%20Gaming%204.pdf	—
+lga1700	lga1700-000202	Andy	Asrock	Asrock H670M Pro RS	7 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/H670M%20Pro%20RS.pdf	—
+lga1700	lga1700-000214	Andy	Asus	Asus Tx Gaming B760-Btf Wi-Fi (背插)	12+1	仅能确认两项	https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b760-btf-wifi/	—
+lga1700	lga1700-000218	Andy	Asus	Asus Tx Gaming B760M Wi-Fi (Tuf 换皮)	12+1	仅能确认两项	https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b760m-wifi/	—
+lga1700	lga1700-000237	Andy	Asrock	Asrock Z690 Steel Legend WiFi/D5 (非WiFi板型略)	15 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/Z690%20Steel%20Legend%20WiFi%206ED5/index.cn.asp	—
+lga1700	lga1700-000240	Andy	Asrock	Asrock Z690M PG Riptide/D5	13 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/Z690M%20PG%20RiptideD5.pdf	—
+lga1700	lga1700-000243	Andy	Asus	Asus Rog Strix B660-A Gaming WiFi	12+1	仅能确认两项	https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-b660-a-gaming-wifi-model/	—
+lga1700	lga1700-000248	Andy	Asus	Asus TX Gaming B760M WiFi D4	7 相	仅见榜单称 12+1+1，未检得同款供电图或拆解	https://www.asus.com.cn/motherboards-components/motherboards/others/tx-gaming-b760m-wifi-d4/	https://diy.zol.com.cn/1201/12015818_all.html
+lga1700	lga1700-000259	Andy	Asrock	Asrock Z690 PG Riptide	13 相	Geizhals 只列 12+1，未明确第三项	https://download.asrock.com/Manual/Z690%20PG%20Riptide.pdf	https://geizhals.de/asrock-z690-pg-riptide-90-mxbhq0-a0uayz-a2624944.html
+lga1700	lga1700-000265	Andy	Biostar	Biostar B760NH-E	9 相	7+1+1 是评论中的推测，未找到完整分项依据	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=7	https://club.dns-shop.ru/review/t-102-materinskie-platyi/178308-obzor-materinskoi-platyi-biostar-b760nh-e/
+lga1700	lga1700-000266	Andy	Asrock	Asrock Z690M-ITX/ax	8 相	Geizhals 只列 7+1，未明确第三项	https://download.asrock.com/Manual/Z690M-ITXax.pdf	https://geizhals.de/asrock-z690m-itx-ax-a2625001.html
+lga1700	lga1700-000267	Andy	Asrock	Asrock H670M-ITX/ax	8 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/H670M-ITXax.pdf	—
+lga1700	lga1700-000271	Andy	Asrock	Asrock B660M Pro RS/ax (非Wi-Fi板型略)	8 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/B660M%20Pro%20RSax/index.cn.asp	—
+lga1700	lga1700-000272	Andy	Asrock	Asrock B660M Phantom Gaming 4	8 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/B660M%20Phantom%20Gaming%204.pdf	—
+lga1700	lga1700-000273	Andy	Asrock	Asrock B660 Pro RS	8 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/B660%20Pro%20RS/index.cn.asp	—
+lga1700	lga1700-000283	Andy	Jingyue	Jingyue Z790M Snow Dream V1.1	8 相	沿用原表总数，未检得同版可靠分项	http://jginyue.com.cn/index.php?m=content&c=index&a=show&catid=6&id=221	—
+lga1700	lga1700-000288	Andy	Asus	Asus Rog Strix Z690-G Gaming WiFi	14+1	仅能确认两项	https://rog.asus.com.cn/motherboards/rog-strix/rog-strix-z690-g-gaming-wifi-model/	—
+lga1700	lga1700-000289	Andy	Asus	Asus Tuf Gaming Z690-Plus WiFi (非WiFi板型略)	14+1	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z690-plus-wifi/	—
+lga1700	lga1700-000290	Andy	Asus	Asus Prime Z690-P WiFi (非WiFi板型略)	14+1	仅能确认两项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-z690-p-wifi/	—
+lga1700	lga1700-000292	Andy	Colorful	Colorful CVN Z690 Gaming Pro V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=875&mid=84	—
+lga1700	lga1700-000293	Andy	Colorful	Colorful CVN Z690M Gaming Pro V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=889&mid=84	—
+lga1700	lga1700-000294	Andy	Colorful	Colorful CVN Z690D5 Gaming Frozen V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=883&mid=84	—
+lga1700	lga1700-000295	Andy	Colorful	Colorful CVN Z690D5 Gaming Pro V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=882&mid=84	—
+lga1700	lga1700-000296	Andy	Colorful	Colorful CVN Z690 Gaming Frozen V21	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=901&mid=84	—
+lga1700	lga1700-000297	Andy	Colorful	Colorful CVN Z690 Gaming Frozen V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=876&mid=84	—
+lga1700	lga1700-000298	Andy	Colorful	Colorful CVN Z690M Gaming Frozen V20	8 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=887&mid=84	—
+lga1700	lga1700-000300	Andy	Asus	Asus Tuf Gaming H670-Pro WiFi D4	14+1	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-h670-pro-wifi-d4/	—
+lga1700	lga1700-000303	Andy	Asus	Asus Prime Z690-P WiFi D4 (非WiFi板型略)	14+1	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/prime/prime-z690-p-wifi-d4/	—
+lga1700	lga1700-000310	Andy	Maxsun	Maxsun MS-iCraft Z790ITX WiFi (电竞之心)	9 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2023/0331/5953.html	—
+lga1700	lga1700-000311	Andy	Asus	Asus Prime H770-Plus	9 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com/motherboards-components/motherboards/prime/prime-h770-plus/	—
+lga1700	lga1700-000313	Andy	Asus	Asus Prime B760M-A WiFi	9 相	ALKtech 的 8+1+1 对应 WiFi D4 版，未核实 DDR5 版	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760m-a-wifi/	https://www.alktech.co/articles/review-asus-prime-b760m-a-wifi-d4-motherboard
+lga1700	lga1700-000323	Andy	Biostar	Biostar B760MX2-E	10 相	韩国渠道列 8+1+1，Geizhals 仅列 6+2，核心数量冲突	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=6	https://www.redbitmall.com/goods/goods_view.php?goodsNo=1000002158 https://geizhals.de/biostar-b760mx2-e-a2979663.html
+lga1700	lga1700-000324	Andy	Biostar	Biostar B760MX-E	10 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=7	—
+lga1700	lga1700-000334	Andy	Asrock	Asrock Z690 Phantom Gaming 4/D5	9 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/Z690%20Phantom%20Gaming%204D5.pdf	—
+lga1700	lga1700-000336	Andy	Maxsun	Maxsun MS-iCraft Z690ITX WiFi (电竞之心)	8+1	仅能确认两项	https://www.maxsun.com.cn/2022/0419/5696.html	—
+lga1700	lga1700-000337	Andy	Biostar	Biostar Racing B660T-Silver	9 相	Geizhals 只列 8+1，未明确第三项	https://www.biostar.com.tw/app/en/news/news.php?S_ID=523	https://geizhals.de/biostar-b660t-silver-a2751131.html?hloc=at&hloc=de
+lga1700	lga1700-000339	Andy	Biostar	Biostar H610MX-E	10 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=11	—
+lga1700	lga1700-000340	Andy	Biostar	Biostar H610MH	10 相	HW Legend 的 8+1+1 对应 H610MH D5，不能移用到 DDR4 版	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=11	https://www.hwlegend.tech/recensioni/schede-madri/biostar-h610mh-d5-intel-h610-chipset-lga-1700/
+lga1700	lga1700-000342	Andy	Biostar	Biostar B760MXC PRO	10 相	Enuri 的 8+1+1 对应 PRO 2.0，未核实初版	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=6	https://price.enuri.com/catalog/104977429
+lga1700	lga1700-000343	Andy	Biostar	Biostar B760MX2-E PRO D4	10 相	Geizhals 只列 6+2，与目录的 10 相统计存在差异	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=7	https://geizhals.de/biostar-b760mx2-e-pro-d4-a2979672.html
+lga1700	lga1700-000344	Andy	Biostar	Biostar B760MX2-E D4	10 相	Geizhals 只列 6+2，与目录的 10 相统计存在差异	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=8	https://geizhals.de/biostar-b760mx2-e-d4-a2886267.html
+lga1700	lga1700-000345	Andy	Biostar	Biostar B760MX-E D4	9 相	沿用原表总数，未检得同版可靠分项	https://www.biostar.com.tw/app/en/mb/introduction.php?S_ID=1098	—
+lga1700	lga1700-000346	Andy	Biostar	Biostar B760MH D4	9 相	沿用原表总数，未检得同版可靠分项	https://www.biostar.com.tw/app/en/mb/introduction.php?S_ID=1099	—
+lga1700	lga1700-000347	Andy	Biostar	Biostar B660MXC PRO	10 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=10	—
+lga1700	lga1700-000348	Andy	Biostar	Biostar B660MX-E PRO	10 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=9	—
+lga1700	lga1700-000349	Andy	Biostar	Biostar B660MX-E (H610换芯)	10 相	已查同型号，未检得同版可靠分项	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=10	—
+lga1700	lga1700-000356	Andy	Asus	Asus Prime B760-Plus	9 相	沿用原表总数，未检得同版可靠分项	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b760-plus/	—
+lga1700	lga1700-000357	Andy	Asrock	Asrock B660M Pro RS/D5	9 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/B660M%20Pro%20RSD5/index.cn.asp	—
+lga1700	lga1700-000359	Andy	Asrock	Asrock H670 Steel Legend	9 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/QIG/H670%20Steel%20Legend_multiQIG.pdf	—
+lga1700	lga1700-000360	Andy	Asrock	Asrock H670 PG Riptide	9 相	已查同型号，未检得同版可靠分项	https://download.asrock.com/Manual/H670%20PG%20Riptide.pdf	—
+lga1700	lga1700-000382	Andy	Asus	Asus ProArt Z690-Creator WiFi	16+1	评测核心数与厂商首项不符，保留厂商两项	https://www.asus.com/motherboards-components/motherboards/proart/proart-z690-creator-wifi/	https://www.ixbt.com/platform/asus-proart-z690-creator-wifi-review.html
+lga1700	lga1700-000401	Andy	Msi	Msi Pro B660M-P WiFi DDR4 (非WiFi板型略)	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B660M-P-WIFI-DDR4	—
+lga1700	lga1700-000404	Andy	Msi	Msi Pro B660M-G DDR4	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B660M-G-DDR4	—
+lga1700	lga1700-000405	Andy	Msi	Msi Pro B660M-E DDR4 (H610换芯)	5 相	单个零售页面列 8+1+1，缺少同版拆解或可靠规格库佐证	https://www.msi.cn/Motherboard/PRO-B660M-E-DDR4	https://dropzona.com.ua/product/msi-pro-b660m-e-ddr4
+lga1700	lga1700-000407	Andy	Msi	Msi H610M Bomber DDR4	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/H610M-BOMBER-DDR4	—
+lga1700	lga1700-000408	Andy	Msi	Msi B660M Plus DDR4	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/B660M-PLUS-DDR4	—
+lga1700	lga1700-000409	Andy	Msi	Msi B660M Bomber DDR4 (H610换芯)	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/B660M-BOMBER-DDR4	—
+lga1700	lga1700-000410	Andy	Msi	Msi Pro B660M-G	5 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B660M-G	—
+lga1700	lga1700-000411	Andy	Msi	Msi Pro H610M-G	5 相	Geizhals 只列 8+2，未确认末两项分配	https://www.msi.cn/Motherboard/PRO-H610M-G	https://geizhals.de/msi-pro-h610m-g-7d46-075r-a3059426.html
+lga1700	lga1700-000414	Andy	Msi	Msi Pro B760M-G DDR4	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B760M-G-DDR4	—
+lga1700	lga1700-000416	Andy	Msi	Msi Pro B760M-B DDR4	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B760M-B-DDR4	—
+lga1700	lga1700-000417	Andy	Msi	Msi B760M-X DDR4	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/B760M-X-DDR4	—
+lga1700	lga1700-000419	Andy	Msi	Msi B760M Bomber DDR4	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/B760M-BOMBER-DDR4	—
+lga1700	lga1700-000420	Andy	Msi	Msi Pro B760M-G	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B760M-G	—
+lga1700	lga1700-000421	Andy	Msi	Msi Pro B760M-B	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-B760M-B	—
+lga1700	lga1700-000422	Andy	Msi	Msi B760M-X	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/B760M-X	—
+lga1700	lga1700-000423	Andy	Msi	Msi Pro B760M-E	7 相	DNS Club 的 6+1+1 对应 DDR4 版，此条为 DDR5	https://www.msi.cn/Motherboard/PRO-B760M-E	https://club.dns-shop.ru/amp/review/t-102-materinskie-platyi/170831-obzor-materinskoi-platyi-msi-pro-b760m-e-ddr4-budjetnyii-vyibor/
+lga1700	lga1700-000449	Andy	Msi	Msi Pro Z690-P WiFi	7 相	沿用原表总数，未检得同版可靠分项	https://www.msi.cn/Motherboard/PRO-Z690-P-WIFI/Overview	—
+lga1700	lga1700-000450	Andy	Msi	Msi Pro B660-A	7 相	产品报道的 12+1+1 对应 DDR4 版，此条为 DDR5	https://www.msi.cn/Motherboard/PRO-B660-A	https://www.gdm.or.jp/pressrelease/2022/0204/426530
+lga1700	lga1700-000452	Andy	Msi	Msi Pro B660M-A WiFi (非WiFi板型略)	7 相	DNS Club 拆解为非 WiFi DDR4 版，不能移用到 WiFi DDR5 版	https://www.msi.cn/Motherboard/PRO-B660M-A-WIFI	https://club.dns-shop.ru/review/t-102-materinskie-platyi/75903-obzor-materinskoi-platyi-msi-pro-b660m-a-ddr4/
+lga1700	lga1700-000482	补录	ASRock	B660M Pro RS	8 相	对比文章写 6+1+1，另一篇硬件分析写 7+1+1，保留官网总数	https://www.asrockchina.com.cn/mb/Intel/B660M%20Pro%20RS/index.cn.asp	https://overclockers.ru/blog/Overdose_blog/show/91896/intel-b660-ili-b760-razbiraemsya-na-primere-asrock-b660m-pro-rs-i-b760m-pro-rs-s-i5-13400 https://andiriney.ru/vybor-materinskoj-platy-na-chipsete-intel-b660/
+lga1700	lga1700-000484	补录	ASRock	Z690 Extreme	13 相	评测样板是 WiFi 6E 版，且其分项与厂商统计存在差异	https://www.asrockchina.com.cn/mb/Intel/Z690%20Extreme/index.cn.asp	https://www.hkepc.com/20738/%E6%94%AF%E6%8F%B4_DDR4%E5%8A%9F%E8%83%BD%E9%BD%8A%E5%85%A8_ASRock_Z690_Extreme_WiFi_6E_%E4%B8%BB%E6%A9%9F%E6%9D%BF
+lga1700	lga1700-000496	补录	ASRock	Z690 Steel Legend/D5	15 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/Z690%20Steel%20LegendD5/index.cn.asp	—
+lga1700	lga1700-000497	补录	ASRock	Z690 Steel Legend	13 相	拆解样板为 WiFi 6E 版，未核实无 WiFi 版	https://www.asrockchina.com.cn/mb/Intel/Z690%20Steel%20Legend/index.cn.asp	https://www.hardwareluxx.ru/index.php/artikel/hardware/mainboards/52429-test-i-obzor-asrock-z690-steel-legend-wifi-6e-khoroshij-razgon-nesmotrya-na-50-a-mosfet.html?start=1
+lga1700	lga1700-000504	补录	ASRock	Z690 AQUA	20 相	HKEPC 的 19+1+2 对应 AQUA OC，未核实普通版	https://www.asrockchina.com.cn/mb/Intel/Z690%20AQUA/index.cn.asp	https://www.hkepc.com/20910/%E6%9C%80%E5%BC%B7%E6%B0%B4%E5%86%B7_OC_%E6%9D%BF%E7%99%BB%E5%A0%B4__ASRock_Z690_AQUA_OC_%E4%B8%BB%E6%A9%9F%E6%9D%BF
+lga1700	lga1700-000505	补录	ASRock	Z690 Taichi Razer Edition	20 相	HKEPC 的 19+1+2 对应普通太极，未核实雷蛇版	https://asrock.com/mb/intel/Z690%20Taichi%20Razer%20Edition/Specification.asp	https://www.hkepc.com/20693/%E6%9C%83%E5%8B%95%E7%9A%84_Z690_%E5%A4%AA%E6%A5%B5%E5%B7%A8%E8%BC%AA__ASRock_Z690_TAICHI_%E5%A4%AA%E6%A5%B5%E4%B8%BB%E6%A9%9F%E6%9D%BF
+lga1700	lga1700-000523	补录	ASRock	H610TM-ITX	4 相	已查同型号，未检得同版可靠分项	https://www.asrockchina.com.cn/mb/Intel/H610TM-ITX/index.cn.asp	—
+lga1700	lga1700-000537	补录	Colorful	iGame Z690D5 ULTRA V20	18+1	仅能确认两项	https://www.colorfulgroup.com/en/home/product?mid=84&id=955	—
+lga1700	lga1700-000539	补录	Colorful	CVN B660M GAMING PRO V20	15+1	仅能确认两项	https://diy.zol.com.cn/799/7998009.html	—
+lga1700	lga1700-000541	补录	Colorful	CVN B660I GAMING V20	8+1	仅能确认两项	https://detail.zol.com.cn/2107/2106572/param.shtml	—
+lga1700	lga1700-000542	补录	Colorful	CVN B660I GAMING FROZEN V20	8+1	仅能确认两项	https://news.mydrivers.com/1/842/842904_all.htm	—
+lga1700	lga1700-000544	补录	Colorful	BATTLE-AX B660M-HD DELUXE V20	8+1	仅能确认两项	https://diy.zol.com.cn/784/7844702_all.html	—
+lga1700	lga1700-000584	补录	Colorful	BATTLE-AX B760M-F PRO V20	8+1	仅能确认两项	https://test.colorful.cn/en/home/new?id=650f1cdf-b57a-45cb-9f04-6b37b1ddb360	—
+lga1700	lga1700-000610	补录	Maxsun	MS-Q670M vPro	10 相	已查同型号，未检得同版可靠分项	https://news.mydrivers.com/1/970/970596_all.htm	—
+lga1700	lga1700-000613	补录	Maxsun	MS-挑战者 B660M-F V2	6 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2023/0104/5872.html	—
+lga1700	lga1700-000614	补录	Maxsun	MS-Challenger B660M 2.5G	6+1	仅能确认两项	https://www.maxsun.com.cn/2024/0516/6190.html	—
+lga1700	lga1700-000618	补录	Maxsun	MS-里程碑 B660M	10 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2022/0422/5697.html	—
+lga1700	lga1700-000619	补录	Maxsun	MS-挑战者 B660M-K	6+1	仅能确认两项	https://www.maxsun.com.cn/2022/0402/5668.html	—
+lga1700	lga1700-000620	补录	Maxsun	MS-挑战者 B660M-K V2.0	6+1	仅能确认两项	https://www.maxsun.com.cn/2022/0812/5777.html	—
+lga1700	lga1700-000621	补录	Maxsun	MS-挑战者 B660M-F	6 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2022/0520/5745.html	—
+lga1700	lga1700-000632	补录	Maxsun	MS-Milestone B760M D5P	10 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2024/0615/6216.html	—
+lga1700	lga1700-000649	补录	Maxsun	MS-B760M GAMING WIFI D5	8 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2023/0308/5922.html	—
+lga1700	lga1700-000650	补录	Maxsun	MS-B760M GAMING WIFI D5 W	8 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2023/0308/5923.html	—
+lga1700	lga1700-000655	补录	Maxsun	MS-iCraft Z790 WIFI V2	19+1	仅能确认两项	https://www.maxsun.com.cn/2024/0408/6178.html	—
+lga1700	lga1700-000659	补录	Maxsun	MS-挑战者 H610M-A	6 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2022/0627/5757.html	—
+lga1700	lga1700-000680	补录	Maxsun	MS-Challenger H610M-H	5 相	已确认 V1 和 WiFi 版的分项，缺少本版凭据	https://www.maxsun.com.cn/2025/0226/6416.html	https://www.regard.ru/product/749656/materinskaia-plata-maxsun-challenger-h610m-h-v1
+lga1700	lga1700-000689	补录	Maxsun	MS-挑战者 H610M-R	6 相	已查同型号，未检得同版可靠分项	https://www.maxsun.com.cn/2023/0406/5958.html	—
+lga1700	lga1700-000699	补录	ECS	Q670H7-M9	9 相	已查同型号，未检得同版可靠分项	https://campaign.ecs.com.tw/document/productguide2026.pdf	—
+lga1700	lga1700-000700	补录	ECS	H610H7-M7 (Rev. V5.0)	7+1	仅能确认两项	https://campaign.ecs.com.tw/document/productguide2026.pdf	—
+lga1700	lga1700-000709	补录	Biostar	H610MT-E D5 (Rev. 6.0)	8 相	已查同型号，未检得同版可靠分项	https://www.mediapic.co.kr/news/articleView.html?idxno=2009	—
+lga1700	lga1700-000715	补录	Biostar	B660M-SILVER (Rev. 5.0)	13 相	已查同型号，未检得同版可靠分项	https://www.tomshardware.com/reviews/biostar-b660m-silver-review	—
+lga1700	lga1700-000717	补录	Supermicro	X13SAE	5 相	已查同型号，未检得同版可靠分项	https://www.supermicro.com/en/products/motherboard/X13SAE	—
+lga1700	lga1700-000718	补录	Supermicro	X13SAE-F	5 相	已查同型号，未检得同版可靠分项	https://www.supermicro.com/en/products/motherboard/X13SAE-F	—
+lga1700	lga1700-000719	补录	Supermicro	C9Z790-CGW	5 相	已查同型号，未检得同版可靠分项	https://www.supermicro.com/en/products/motherboard/C9Z790-CGW	—
+lga1700	lga1700-000720	补录	Supermicro	C9Z790-CG	5 相	已查同型号，未检得同版可靠分项	https://www.supermicro.com/en/products/motherboard/c9z790-cg	—
+lga1700	lga1700-000842	补录	Onda	H610E-B (Rev. 2.0W)	6 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=704	—
+lga1700	lga1700-000843	补录	Onda	魔固B760M-W4 (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=702	—
+lga1700	lga1700-000844	补录	Onda	B760B4 (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=714	—
+lga1700	lga1700-000845	补录	Onda	魔固B760M-W4 (Rev. 4.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=718	—
+lga1700	lga1700-000846	补录	Onda	魔固B760PRO-W (Rev. 2.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=719	—
+lga1700	lga1700-000847	补录	Onda	B760W4 (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=723	—
+lga1700	lga1700-000848	补录	Onda	B760-VH4-B (Rev. 4.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=727	—
+lga1700	lga1700-000849	补录	Onda	魔固B760PRO-B (Rev. 2.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=728	—
+lga1700	lga1700-000850	补录	Onda	魔固B760PRO-B5 (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=737	—
+lga1700	lga1700-000851	补录	Onda	魔固B760PRO-W5 (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=738	—
+lga1700	lga1700-000852	补录	Onda	B760ITX-B4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=740	—
+lga1700	lga1700-000853	补录	Onda	Z790PRO WiFi B5 (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=768	—
+lga1700	lga1700-000854	补录	Onda	Z790PRO WiFi B4 (Rev. 1.0)	12 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=784	—
+lga1700	lga1700-000855	补录	Onda	H610-VH4-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=573	—
+lga1700	lga1700-000856	补录	Onda	H610M+ (Rev. 1.0)	8 相	中关村在线列 6+1+1，但仅写 DDR4，未核实 DDR4 与 DDR5 混合版	http://www.onda.cn/MotherBoard_Specifications.aspx?id=544	https://detail.zol.com.cn/1403/1402929/param.shtml
+lga1700	lga1700-000857	补录	Onda	H610M (Rev. 2.0)	8 相	6+1+1 评测样板为 218 × 170 mm，与此版 220 × 180 mm 不符	http://www.onda.cn/MotherBoard_Specifications.aspx?id=539	https://www.dnzp.com/m/jy/202309/211990.html
+lga1700	lga1700-000859	补录	Onda	H610W4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=712	—
+lga1700	lga1700-000860	补录	Onda	H610E-V (Rev. 1.0)	5 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=713	—
+lga1700	lga1700-000862	补录	Onda	H610E-V (Rev. 2.0)	5 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=734	—
+lga1700	lga1700-000863	补录	Onda	H610E-B (Rev. 5.0)	6 相	已查同型号，未检得同版可靠分项	https://detail.zol.com.cn/2100/2099235/param.shtml	—
+lga1700	lga1700-000864	补录	Onda	H610E-W (Rev. 2.01)	4+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=739	—
+lga1700	lga1700-000865	补录	Onda	H610M WIFI 5G-B4 (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=611	—
+lga1700	lga1700-000866	补录	Onda	H610E-V (Rev. 2.01)	4+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=749	—
+lga1700	lga1700-000867	补录	Onda	H610-VH4-B (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=622	—
+lga1700	lga1700-000869	补录	Onda	魔剑B660 (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=536	—
+lga1700	lga1700-000870	补录	Onda	B660M (Rev. 2.0)	8 相	6+1+1 评测样板为 218 × 170 mm，与此版 220 × 180 mm 不符	http://www.onda.cn/MotherBoard_Specifications.aspx?id=540	https://mb.yesky.com/27/725849027.shtml
+lga1700	lga1700-000871	补录	Onda	B660SD4-W (Rev. 1.0)	8+1	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=549	—
+lga1700	lga1700-000872	补录	Onda	B660SD4-B (Rev. 1.0)	8+1	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=550	—
+lga1700	lga1700-000873	补录	Onda	B660-VH-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=551	—
+lga1700	lga1700-000874	补录	Onda	B660-VH-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=552	—
+lga1700	lga1700-000875	补录	Onda	B660PLUS-W (Rev. 1.0)	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=555	—
+lga1700	lga1700-000876	补录	Onda	B660PLUS-B (Rev. 1.0)	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=556	—
+lga1700	lga1700-000877	补录	Onda	B660-VH4-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=593	—
+lga1700	lga1700-000878	补录	Onda	B660-VH4-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=602	—
+lga1700	lga1700-000879	补录	Onda	B660-VH4-B (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=644	—
+lga1700	lga1700-000880	补录	Onda	B760-VH4-W (Rev. 6.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=772	—
+lga1700	lga1700-000881	补录	Onda	魔固B760WiFi-B (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=773	—
+lga1700	lga1700-000882	补录	Onda	B760ITX-B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=624	—
+lga1700	lga1700-000883	补录	Onda	B760SD4-ITX-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=577	—
+lga1700	lga1700-000884	补录	Onda	B760-VH4-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=566	—
+lga1700	lga1700-000885	补录	Onda	B760-VH5-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=567	—
+lga1700	lga1700-000886	补录	Onda	B760-VH4-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=570	—
+lga1700	lga1700-000887	补录	Onda	B760-VH5-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=571	—
+lga1700	lga1700-000888	补录	Onda	魔固B760M-B4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=643	—
+lga1700	lga1700-000889	补录	Onda	B760B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=652	—
+lga1700	lga1700-000890	补录	Onda	H610W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=693	—
+lga1700	lga1700-000891	补录	Onda	B760ITX-W4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=742	—
+lga1700	lga1700-000892	补录	Onda	B760-VH4-B (Rev. 5.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=752	—
+lga1700	lga1700-000893	补录	Onda	B760-VH4-W (Rev. 5.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=753	—
+lga1700	lga1700-000894	补录	Onda	B760B4 (Rev. 4.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=762	—
+lga1700	lga1700-000895	补录	Onda	魔固B760PRO-B (Rev. 3.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=763	—
+lga1700	lga1700-000896	补录	Onda	B760B5 (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=769	—
+lga1700	lga1700-000897	补录	Onda	B760-VH4-B (Rev. 6.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=771	—
+lga1700	lga1700-000898	补录	Onda	B760E-B (Rev. 2.02)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=795	—
+lga1700	lga1700-000899	补录	Onda	B760-VH4-B (Rev. 7.00)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=801	—
+lga1700	lga1700-000900	补录	Onda	魔固B760M-B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=626	—
+lga1700	lga1700-000901	补录	Onda	魔固B760M WiFi 5G-B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=636	—
+lga1700	lga1700-000902	补录	Onda	B760PLUS-B (Rev. 1.0)	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=575	—
+lga1700	lga1700-000903	补录	Onda	B760PLUS-W (Rev. 1.0)	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=578	—
+lga1700	lga1700-000904	补录	Onda	B760M WIFI 5G-B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=614	—
+lga1700	lga1700-000905	补录	Onda	魔固B760PLUS-B5 (Rev. 1.0)	15 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=665	—
+lga1700	lga1700-000906	补录	Onda	魔固B760PLUS WiFi 6G-B5 (Rev. 1.0)	15 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=668	—
+lga1700	lga1700-000907	补录	Onda	魔固B760M-B4 (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=690	—
+lga1700	lga1700-000908	补录	Onda	魔固B760PRO-B (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=692	—
+lga1700	lga1700-000909	补录	Onda	魔固B760PRO-W (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=694	—
+lga1700	lga1700-000910	补录	Onda	H610-VH5-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=574	—
+lga1700	lga1700-000911	补录	Onda	H610-VH5-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=582	—
+lga1700	lga1700-000912	补录	Onda	魔固H610M-B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=627	—
+lga1700	lga1700-000913	补录	Onda	H610W4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=647	—
+lga1700	lga1700-000914	补录	Onda	H610B4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=651	—
+lga1700	lga1700-000915	补录	Onda	魔固H610M-B4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=656	—
+lga1700	lga1700-000916	补录	Onda	H610E-B (Rev. 1.0)	6 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=672	—
+lga1700	lga1700-000917	补录	Onda	H610E-B (Rev. 2.0)	6 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=681	—
+lga1700	lga1700-000920	补录	Onda	H610E-W (Rev. 2.0)	4+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=700	—
+lga1700	lga1700-000921	补录	Onda	H610B4 (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=706	—
+lga1700	lga1700-000922	补录	Onda	B760-VH4-W (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=655	—
+lga1700	lga1700-000923	补录	Onda	B760W4 (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=662	—
+lga1700	lga1700-000924	补录	Onda	B760-VH4-B (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=629	—
+lga1700	lga1700-000925	补录	Onda	B760-VH5-W (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=631	—
+lga1700	lga1700-000926	补录	Onda	H610-VH4-W (Rev. 3.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=625	—
+lga1700	lga1700-000927	补录	Onda	H610SD4-ITX-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=595	—
+lga1700	lga1700-000928	补录	Onda	H610-VH4-B (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=605	—
+lga1700	lga1700-000929	补录	Onda	H610-VH4-B (Rev. 5.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=743	—
+lga1700	lga1700-000930	补录	Onda	H610-VH4-W (Rev. 5.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=744	—
+lga1700	lga1700-000931	补录	Onda	H610SD4-ITX-W (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=747	—
+lga1700	lga1700-000932	补录	Onda	H610SD4-ITX-B (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=748	—
+lga1700	lga1700-000933	补录	Onda	H610-VH4-B (Rev. 4.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=709	—
+lga1700	lga1700-000934	补录	Onda	H610-VH-W (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=553	—
+lga1700	lga1700-000935	补录	Onda	H610-VH-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=554	—
+lga1700	lga1700-000936	补录	Onda	H610-VH4-B (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=572	—
+lga1700	lga1700-000937	补录	Jingyue	H610M GAMING D5	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/18	—
+lga1700	lga1700-000938	补录	Jingyue	H610M-HD	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/19	—
+lga1700	lga1700-000939	补录	Jingyue	H610M-D PLUS	6 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/172	—
+lga1700	lga1700-000940	补录	Jingyue	H610M-VDH	9 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/24	—
+lga1700	lga1700-000941	补录	Jingyue	B660M-GAMING	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/210	—
+lga1700	lga1700-000943	补录	Jingyue	H610M-K	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/247	—
+lga1700	lga1700-000944	补录	Jingyue	H610M-GAMING	10 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com/index/Article/show/cat_id/22/id/224	—
+lga1700	lga1700-000945	补录	Jingyue	H610M-D PLUS WIFI	6 相	论坛按 6 相总数推测 4+1+1，未见拆解	https://jginyue.com/index/Article/show/cat_id/22/id/164	https://www.v2ex.com/amp/t/1107987
+lga1700	lga1700-000947	补录	Jingyue	H610M-D	6 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/16	—
+lga1700	lga1700-000949	补录	Jingyue	B760M-K WIFI/B	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/192	—
+lga1700	lga1700-000953	补录	Jingyue	B760M-K WIFI	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/180	—
+lga1700	lga1700-000955	补录	Jingyue	H610I GAMING (Rev. V1.4)	8 相	V1.4 双 M.2 资料仅列 8 相，单 M.2 样板的拆解不适用	https://jginyue.com/index/Article/show/cat_id/22/id/22	https://www.vgover.com/news/81467
+lga1700	lga1700-000956	补录	Jingyue	H610I GAMING (Rev. V1.2)	8 相	单 M.2 样板写 6+1+1，未标 V1.2	https://jginyue.com/index/Article/show/cat_id/22/id/23	https://www.bilibili.com/opus/674248842827268114
+lga1700	lga1700-000957	补录	Jingyue	H610M GAMING D4	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/21	—
+lga1700	lga1700-000959	补录	Jingyue	H610M-GAMING WIFI	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/166	—
+lga1700	lga1700-000969	补录	Jingyue	B760EM HD-B	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/308	—
+lga1700	lga1700-000970	补录	Jingyue	B760EM AURORA-W WIFI	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/307	—
+lga1700	lga1700-000975	补录	Jingyue	B760EM AURORA-B WIFI	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/282	—
+lga1700	lga1700-000979	补录	Jingyue	B760M-HD D5	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/250	—
+lga1700	lga1700-000980	补录	Jingyue	B760E-VN	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/244	—
+lga1700	lga1700-000981	补录	Jingyue	B660M-HD	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/242	—
+lga1700	lga1700-000982	补录	Jingyue	B760M-HD (Rev. V2.1)	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/231	—
+lga1700	lga1700-000983	补录	Jingyue	B760M-HD/W (Rev. V2.11)	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/232	—
+lga1700	lga1700-000984	补录	Jingyue	H610M-E	6 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/229	—
+lga1700	lga1700-000985	补录	Jingyue	B760M-HD WIFI	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/228	—
+lga1700	lga1700-000986	补录	Jingyue	H610M-GAMING (Rev. V1.12)	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/224	—
+lga1700	lga1700-000989	补录	Jingyue	H610M-GAMING WIFI (Rev. V1.11)	10 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/217	—
+lga1700	lga1700-000990	补录	Jingyue	B760M-HD/W	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/215	—
+lga1700	lga1700-000991	补录	Jingyue	H610M-D PLUS WIFI (Rev. V1.12)	6 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/211	—
+lga1700	lga1700-000994	补录	Jingyue	H610M-D PLUS (Rev. V1.11)	6 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/201	—
+lga1700	lga1700-000997	补录	Jingyue	B760M-VDH	8+1	仅能确认两项	https://jginyue.com/index/Article/show/cat_id/22/id/15	—
+lga1700	lga1700-000998	补录	Jingyue	B760M-HD	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/9	—
+lga1700	lga1700-000999	补录	Jingyue	B760M-HD version without WiFi interface	8 相	已查同型号，未检得同版可靠分项	https://jginyue.com/index/Article/show/cat_id/22/id/6	—
+lga1700	lga1700-001001	补录	Jingyue	B660M-VDH (Rev. V1.02)	8+1	仅能确认两项	https://jginyue.com/index/Article/show/cat_id/22/id/26	—
+lga1700	lga1700-001002	补录	Jingyue	B660M-VDH	8+1	仅能确认两项	https://jginyue.com/index/Article/show/cat_id/22/id/28	—
+lga1700	lga1700-001011	补录	Galaxy	B760金属大师D5 Wi-Fi白金版	14 相	已查同型号，未检得同版可靠分项	https://www.pcpop.com/article/6813901.shtml	—
+lga1700	lga1700-001012	补录	Galaxy	B760金属大师D4 Wi-Fi白金版	14 相	已查同型号，未检得同版可靠分项	https://www.szgalaxy.com/goods/detail?id=411937572642754560	—
+lga1700	lga1700-001013	补录	Galaxy	B760金属大师D4 Wi-Fi黑金版	14 相	已查同型号，未检得同版可靠分项	https://www.3elife.net/Art/trends/202301/03/79510.html	—
+lga1700	lga1700-001017	补录	Galaxy	B660M光影/B660M-G	8+1	仅能确认两项	https://diy.zol.com.cn/785/7855637.html	—
+lga1700	lga1700-001018	补录	Galaxy	B660金属大师D4	14 相	图赏为 D4 Wi-Fi 白金版，未确认普通 D4 版	https://www.szgalaxy.com/goods/detail?id=357503622847795200	https://www.sohu.com/a/576323793_121124379
+lga1700	lga1700-001020	补录	Galaxy	B660M-G V2	8+1	仅能确认两项	https://www.szgalaxy.com/goods/detail?id=527428231540903936	—
+lga1700	lga1700-001022	补录	Galaxy	H610M-K Wi-Fi	8 相	已查同型号，未检得同版可靠分项	https://www.szgalaxy.com/goods/detail?id=570552507688947712	—
+lga1700	lga1700-001024	补录	Galaxy	H610M-A	5+1	仅能确认两项	https://www.szgalaxy.com/goods/detail?id=420965973168885760	—
+lga1700	lga1700-001026	补录	Galaxy	H610M-G	6+1	仅能确认两项	https://www.szgalaxy.com/goods/detail?id=420965972602654720	—
+lga1700	lga1700-001028	补录	Galaxy	H610M-E	4+1	仅能确认两项	https://www.szgalaxy.com/goods/detail?id=638755433737228288	—
+lga1700	lga1700-001029	补录	Soyo	SY-焱龙 B760M D4 WIFI	14 相	已查同型号，未检得同版可靠分项	https://www.soyocn.net/2025/1223/2930.html	—
+lga1700	lga1700-001030	补录	Soyo	SY-焱龙 B760M D5 WIFI	14 相	已查同型号，未检得同版可靠分项	https://www.soyocn.net/2025/0905/2907.html	—
+lga1700	lga1700-001054	补录	ASUS	EX-B760M-V7 II	10 相	已查同型号，未检得同版可靠分项	https://www.asus.com/uk/motherboards-components/motherboards/expedition/ex-b760m-v7-ii/techspec/	—
+lga1700	lga1700-001060	补录	ASUS	Pro B760M-CT-CSM	7 相	已查同型号，未检得同版可靠分项	https://www.tomshardware.com/pc-components/motherboards/asus-pro-b760m-ct-csm-motherboard-review	—
+lga1700	lga1700-001063	补录	ASUS	Pro H610T D4-CSM	6 相	已查同型号，未检得同版可靠分项	https://www.tomshardware.com/news/asus-launches-thin-mini-itx-motherboard-for-alder-lake	—
+lga1700	lga1700-001065	补录	ASUS	PRIME Z690-P D4	14+1	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/prime/prime-z690-p-d4/techspec/	—
+lga1700	lga1700-001082	补录	ASUS	TUF GAMING Z690-PLUS	14+1	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z690-plus/techspec/	—
+lga1700	lga1700-001091	补录	ASUS	ROG MAXIMUS Z690 HERO EVA EDITION	20+1	仅能确认两项	https://elchapuzasinformatico.com/2022/07/asus-rog-maximus-z690-hero-eva-edition-review/	—
+lga1700	lga1700-001120	补录	MSI	PRO B760-VC	12+1	仅能确认两项	https://www.msi.com/Motherboard/PRO-B760-VC/Specification	—
+lga1700	lga1700-001144	补录	MSI	PRO B760M-A WIFI DDR4 II	12+1	仅能确认两项	https://tr.msi.com/Motherboard/PRO-B760M-A-WIFI-DDR4-II/Specification	—
+lga1700	lga1700-001157	补录	MSI	PRO B760-VC WIFI II	12+1	仅能确认两项	https://www.msi.com/Motherboard/PRO-B760-VC-WIFI-II/Specification	—
+lga1700	lga1700-001170	补录	MSI	PRO B760-VC WIFI GEN5 BULK	12+1	仅能确认两项	https://us.msi.com/Motherboard/PRO-B760-VC-WIFI-GEN5-BULK	—
+lga1700	lga1700-001171	补录	MSI	PRO B760-VC WIFI HS BULK	12+1	仅能确认两项	https://us.msi.com/Motherboard/PRO-B760-VC-WIFI-HS-BULK	—
+lga1700	lga1700-001173	补录	Jingyue	Z690M KING WIFI	10 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/22/id/232	—
+lga1700	lga1700-001175	补录	Jingyue	H610I GAMING（Rev. V1.4，白色散热片）	8 相	双 M.2 版仅列 8 相，未确认白色散热片版本分项	https://jginyue.com/index/Article/show/cat_id/22/id/17	https://www.vgover.com/news/81467
+lga1700	lga1700-001179	补录	ASUS	EX-B760M-V7	10 相	已查同型号，未检得同版可靠分项	https://www.asus.com/motherboards-components/motherboards/expedition/ex-b760m-v7/techspec/	—
+lga1700	lga1700-001190	补录	Colorful	BATTLE-AX B660M-F PRO V20	8+1	仅能确认两项	https://www.colorful.cn/home/product?mid=84&id=886	—
+lga1700	lga1700-001191	补录	Colorful	BATTLE-AX B660M-HD GAMING V20	8+1	仅能确认两项	https://www.colorful.cn/home/product?mid=84&id=894	—
+lga1700	lga1700-001194	补录	Colorful	BATTLE-AX H610M-M.2 PRO V20	8+1	仅能确认两项	https://www.colorful.cn/home/product?mid=84&id=898	—
+lga1700	lga1700-001203	补录	Colorful	网驰 B660M-G DELUXE V20	8+1	仅能确认两项	https://www.colorful.cn/home/product?mid=84&id=903	—
+lga1700	lga1700-001207	补录	Colorful	网驰 B760M-PLUS MAX D5 V20	14 相	已查同型号，未检得同版可靠分项	https://i.ifeng.com/c/8aZcMT56Ku7	—
+lga1700	lga1700-001209	补录	Colorful	CVN B660I FROZEN V20	8+1	仅能确认两项	https://detail.zol.com.cn/2107/2106571/param.shtml	—
+lga1700	lga1700-001222	补录	ASRock	H610M/ac	6 相	已查同型号，未检得同版可靠分项	https://www.asrock.com/MB/Intel/H610Mac/	—
+am5	am5-000063,am5-000181,am5-000276	Andy	Asus	Asus Prime B650-Plus	12+2	仅能确认两项	https://www.asus.com/motherboards-components/motherboards/prime/prime-b650-plus/	—
+am5	am5-000105	Andy	Asus	Asus B650M-AYW WiFi	6 相	RUHardware 列 8+2+1 但标注四条内存槽，与本型号两槽不符	https://www.asus.com/motherboards-components/motherboards/others/b650m-ayw-wifi/	https://adm.ruhardware.ru/blog/sovmestimost-materinskikh-plat-po-vrm/sovmestimost-vrm-amd-am5/
+am5	am5-000106,am5-000217,am5-000312	Andy	Asus	Asus Prime B650M-A WiFi (B650M-A II略)	6 相	Geizhals 列 8+4，RUHardware 为 8+2+1，SoC 计数不一致	https://www.asus.com.cn/motherboards-components/motherboards/prime/prime-b650m-a-wifi/	https://geizhals.de/asus-prime-b650m-a-wifi-a2825938.html https://adm.ruhardware.ru/blog/sovmestimost-materinskikh-plat-po-vrm/sovmestimost-vrm-amd-am5/
+am5	am5-000126,am5-000231,am5-000326	Andy	Biostar	Biostar B650MT	8 相	PCinq 拆解写 6+2+1，另有资料写 5+2+1，目录列 8 相，核心数量冲突	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=16	https://pcinq.com/biostar-b650mt-motherboard-review/ https://distrinode.lt/pagrindine-plokste-biostar-b650mt-micro-atx-amd-b650-lizdas-am5-ddr5-2x-dimm-96gb-1x-m-2-4x-sata-iii-gigabit-lan
+am5	am5-000129	Andy	Colorful	Colorful 网驰B650M-G Deluxe V14 (B650M-D Pro换皮)	9 相	沿用原表总数，未检得同版可靠分项	https://www.colorful.cn/home/Product?id=4ff15841-3f02-470e-88d6-aba83a5fc461&mid=84	—
+am5	am5-000134,am5-000232,am5-000327	Andy	Onda	魔固B650 Plus (WiFi板型略)	10 相	沿用原表总数，未检得同版可靠分项	—	—
+am5	am5-000136,am5-000233,am5-000328	Andy	Asus	Asus Tuf Gaming A620M-Plus WiFi (非Wi-Fi板型略)	6 相	Geizhals 列 8+4，RUHardware 为 8+2+1，SoC 计数不一致	https://www.asus.com.cn/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620m-plus-wifi/	https://geizhals.de/asus-tuf-gaming-a620m-plus-wifi-a2924722.html https://adm.ruhardware.ru/blog/sovmestimost-materinskikh-plat-po-vrm/sovmestimost-vrm-amd-am5/
+am5	am5-000145,am5-000242,am5-000337	Andy	Asrock	Asrock A620M-H/M.2	5 相	供电表的 4+1+1 对应 HDV/M.2，未核实 H/M.2	—	https://adm.ruhardware.ru/blog/sovmestimost-materinskikh-plat-po-vrm/sovmestimost-vrm-amd-am5/
+am5	am5-000146,am5-000243,am5-000338	Andy	Biostar	Biostar A620MP-E Pro	10 相	Razorman 评测为 6+2+1，RUHardware 列 7+2+1，目录为 10 相，暂不定案	https://www.biostar-usa.com/e-catalouge/2024_menu/2024_BIOSTAR_catalog.pdf#page=16	https://www.razorman.net/reviewshardware/review-biostar-a620mp-e-pro/ https://adm.ruhardware.ru/blog/sovmestimost-materinskikh-plat-po-vrm/sovmestimost-vrm-amd-am5/
+am5	am5-000149,am5-000244,am5-000339	Andy	Asrock	Asrock X600-ITX	6+2	仅能确认两项	https://download.asrock.com/Manual/X600-ITX.pdf	—
+am5	am5-000950,am5-000951,am5-000952	补录	Jingyue	B650E Snow Dream	19 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/247	—
+am5	am5-000957,am5-000958,am5-000959	补录	Jingyue	B650M-D	9 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/214	—
+am5	am5-000961,am5-000962,am5-000963	补录	Jingyue	B650M GAMING PLUS	11 相	评测为 GAMING，未核实 PLUS 版	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/133	https://zhongce.sina.com.cn/article/view/182427
+am5	am5-000964,am5-000965,am5-000966	补录	Jingyue	B650M GAMING PLUS (Rev. V2.51)	11 相	评测为 GAMING，未核实 PLUS V2.51 版	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/197	https://zhongce.sina.com.cn/article/view/182427
+am5	am5-000970,am5-000971,am5-000972	补录	Jingyue	B650M Night Devil WIFI	19 相	IT之家所列 16+2+1 未指明 WiFi 版	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/264	https://m.ithome.com/mip/html/878931.htm
+am5	am5-000973,am5-000974,am5-000975	补录	Jingyue	B650M PRO	9 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/191	—
+am5	am5-000976,am5-000977,am5-000978	补录	Jingyue	B650M PRO V2	9 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/259	—
+am5	am5-000979,am5-000980,am5-000981	补录	Jingyue	B650M Snow Dream	19 相	零售页面列 16+2+1，缺少同版拆解或可靠规格库佐证	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/233	https://hard.rozetka.com.ua/639143390/p639143390/
+am5	am5-000982,am5-000983,am5-000984	补录	Jingyue	B650M Snow Dream WIFI	19 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/244	—
+am5	am5-000997,am5-000998,am5-000999	补录	Jingyue	B850M PRO	9 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/237	—
+am5	am5-001000,am5-001001,am5-001002	补录	Jingyue	B850M PRO (Rev. V1.11)	9 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/281	—
+am5	am5-001003,am5-001004,am5-001005	补录	Jingyue	B850M Snow Dream WIFI	19 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/245	—
+am5	am5-001006,am5-001007,am5-001008	补录	Jingyue	B850M Snow Dream WIFI (Rev. V1.12)	19 相	已查同型号，未检得同版可靠分项	https://www.jginyue.com.cn/index/Article/show/cat_id/25/id/324	—
+am5	am5-001009,am5-001010,am5-001011	补录	Onda	B650M-B（Ver1.0） (Rev. 1.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=658	—
+am5	am5-001012,am5-001013,am5-001014	补录	Onda	B650M-B（Ver2.0） (Rev. 2.0)	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=673	—
+am5	am5-001015,am5-001016,am5-001017	补录	Onda	B650M-B（Ver3.0） (Rev. 3.0)	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=726	—
+am5	am5-001018,am5-001019,am5-001020	补录	Onda	B650M-W（Ver1.0）	8 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=659	—
+am5	am5-001021,am5-001022,am5-001023	补录	Onda	B650M-W（Ver2.0）	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=736	—
+am5	am5-001024,am5-001025,am5-001026	补录	Onda	B650M-W（Ver3.0）	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=751	—
+am5	am5-001027,am5-001028,am5-001029	补录	Onda	B650PLUS-ITX-W（Ver1.0） (Rev. 1.0)	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=686	—
+am5	am5-001030,am5-001031,am5-001032	补录	Onda	魔固B650PLUS-B（Ver2.0） (Rev. 2.0)	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=663	—
+am5	am5-001033,am5-001034,am5-001035	补录	Onda	魔固B650PLUS WiFi 6G-B	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=645	—
+am5	am5-001036,am5-001037,am5-001038	补录	Onda	魔固B650PLUS-W（Ver2.0）	10+2	仅能确认两项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=664	—
+am5	am5-001039,am5-001040,am5-001041	补录	Onda	魔固B650PRO-B（Ver3.0） (Rev. 3.0)	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=675	—
+am5	am5-001042,am5-001043,am5-001044	补录	Onda	魔固B650PRO（Ver1.0） (Rev. 1.0)	10 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=646	—
+am5	am5-001045,am5-001046,am5-001047	补录	Onda	魔固B650PRO-W（Ver3.0）	9 相	已查同型号，未检得同版可靠分项	http://www.onda.cn/MotherBoard_Specifications.aspx?id=676	—
+am5	am5-001048,am5-001049,am5-001050	补录	Soyo	SY-永恒 B650ITX WIFI	10+1	仅能确认两项	https://www.soyocn.net/2025/0902/2903.html	—
+am5	am5-001051,am5-001052,am5-001053	补录	Soyo	SY-永恒 B850ITX WIFI	10+1	仅能确认两项	https://www.soyocn.net/2025/0902/2904.html	—
+am5	am5-001054,am5-001055,am5-001056	补录	Soyo	SY-焱龙 B650MATX WIFI	10+2	仅能确认两项	https://www.soyocn.net/2025/1124/2927.html	—
+am5	am5-001066,am5-001067,am5-001068	补录	Biostar	A620MS-E	8 相	已查同型号，未检得同版可靠分项	https://www.mediapic.co.kr/news/articleView.html?idxno=1213	—
+am5	am5-001096	补录	Galaxy	B650M-A	7 相	已查同型号，未检得同版可靠分项	https://www.szgalaxy.com/goods/detail?id=586588387885060096	—
+am5	am5-002102	补录	Sapphire	NITRO+ B650I WIFI	8 相	已查同型号，未检得同版可靠分项	https://www.sapphiretech.com/zh-cn/consumer/mb_nitro_b650	—
+am5	am5-002145,am5-002146,am5-002147	补录	Biostar	B850MS-E	8 相	已查同型号，未检得同版可靠分项	https://www.ithome.com/0/965/740.htm	—
+am5	am5-000285	Andy	Gigabyte	Gigabyte B650 Gaming X Ax(Rev 1.0-1.5) (非Wi-Fi板型略)	10 相	同一行包含多版，1.0–1.2 为 8+2+1，1.5 为 8+2+2，保留原表总数	https://download.gigabyte.com/FileList/Manual/mb_manual_b650-gaming-x-series_1502_e.pdf	https://www.aorus.com/motherboards/b650-gaming-x-ax-rev-10-11-12/key-features https://www.aorus.com/bz/motherboards/B650-GAMING-X-AX-rev-15/key-features

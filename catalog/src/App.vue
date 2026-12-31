@@ -408,7 +408,7 @@ function download() {
           通道拆分只列官方写明支持的型号，还要看处理器和 BIOS 设置，条件见型号详情。<template v-if="filtered.noSplit">另有 {{ filtered.noSplit }} 款官方未注明，不代表不支持。</template>
         </p>
         <p v-if="state.filters.coreMin?.length" class="mb-core" role="note">
-          核心供电按标称相数计算，倍相、并联后的组数也计入。相数多不等于供电强，还要看 MOSFET 规格。<template v-if="filtered.noCore">另有 {{ filtered.noCore }} 款没有核心相数资料，未参与筛选。</template>
+          核心供电按标称相数计算。<template v-if="['lga1700', 'am5'].includes(data.platform)">分项取首项，只有总数时查核心供电栏。</template><template v-else>倍相、并联后的组数也计入。</template>相数多不等于供电强，还要看 MOSFET 规格。<template v-if="filtered.noCore">另有 {{ filtered.noCore }} 款没有核心相数资料，未参与筛选。</template>
         </p>
       </div>
     </div>

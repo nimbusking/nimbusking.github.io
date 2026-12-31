@@ -250,6 +250,7 @@
 {"id":"lga1700-000353","value":"8+2+1","source":"技嘉官网规格页","url":"https://www.gigabyte.com/Motherboard/B660-DS3H-AC-rev-10/sp","quote":"8+2+1 Phases Hybrid Digital VRM with MOS Heatsink","reviewed":"2026-12-31"},
 {"id":"lga1700-000354","value":"8+1+1","source":"技嘉官网规格页","url":"https://www.gigabyte.com/Motherboard/B660M-GAMING-X-AX-rev-10/sp","quote":"8+1+1 Hybrid Digital VRM Design with DrMOS*","reviewed":"2026-12-31"},
 {"id":"lga1700-000357","value":"9","source":"华擎中国官网","url":"https://www.asrockchina.com.cn/mb/Intel/B660M%20Pro%20RSD5/index.cn.asp","quote":"9 相供电设计","reviewed":"2026-12-31"},
+{"id":"lga1700-000358","value":"9","source":"华擎官网","url":"https://www.asrock.com/MB/overview.asp?Model=Z690+Phantom+Gaming+4","quote":"9 Phase Dr.MOS Power Design","reviewed":"2026-12-31"},
 {"id":"lga1700-000359","value":"9","source":"华擎快速安装指南","url":"https://download.asrock.com/Manual/QIG/H670%20Steel%20Legend_multiQIG.pdf","quote":"9 Power Phase design","reviewed":"2026-12-31"},
 {"id":"lga1700-000360","value":"9","source":"华擎用户手册","url":"https://download.asrock.com/Manual/H670%20PG%20Riptide.pdf","quote":"9 Power Phase design","reviewed":"2026-12-31"},
 {"id":"lga1700-000361","value":"9","source":"华擎中国官网","url":"https://www.asrockchina.com.cn/mb/Intel/B660M%20Steel%20Legend/index.cn.asp","quote":"9 相供电设计","reviewed":"2026-12-31"},

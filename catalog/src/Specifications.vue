@@ -2,7 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { vThumbnail } from './thumbnail.ts'
 import noImage from './no-image.json'
-import { cpuFactText, hasSplit, splitText, nominalText, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
+import { cpuFactText, hasSplit, splitText, unifiedPower, phaseNote, thirdParty, sourceNote, doubt, equal, val, fieldNotes, groupNotes, imageUrl, largeImageUrl, pictureRoles as roles, quantityNote, supplements, type Board, type Data, type Field } from './catalog.ts'
 type Split = Parameters<typeof splitText>[0] & { source: string; url: string }
 const props = defineProps<{ boards: Board[]; fields: Field[]; diff: boolean; source: Data['source'] }>()
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
@@ -19,14 +19,13 @@ const splits = (b: Board) => ('split' in b ? b.split as Split[] : [])
 const showSplit = computed(() => props.boards.some(hasSplit) && (!props.diff ||
   new Set(props.boards.map(b => splits(b).map(splitText).join('\n'))).size > 1))
 const splitGroup = computed(() => showSplit.value ? props.fields.find(f => f.key === 'pcie_layout')?.group : undefined)
-const showNominal = computed(() => props.boards.some(b => b.nominal) && (!props.diff ||
-  new Set(props.boards.map(nominalText)).size > 1))
-const nominalGroup = computed(() => showNominal.value ? props.fields.find(f => f.key === 'actual_phases')?.group : undefined)
+const total = (b: Board, f: Field) => f.key === 'actual_phases' && unifiedPower(b)
+const phaseField = (b: Board, f: Field) => total(b, f) || (f.key === 'virtual_phases' && unifiedPower(b))
 const groups = computed(() => {
   const groups = new Map<string, Field[]>()
   for (const f of props.fields) {
-    // “只看差异”时，参数都相同但拆分或标称不同，也保留这一组。
-    if ([splitGroup.value, nominalGroup.value].includes(f.group) && !groups.has(f.group)) groups.set(f.group, [])
+    // “只看差异”时，参数都相同但通道拆分不同，也保留这一组。
+    if (splitGroup.value === f.group && !groups.has(f.group)) groups.set(f.group, [])
     if (props.diff && equal(props.boards, f.key)) continue
     if (!groups.has(f.group)) groups.set(f.group, [])
     groups.get(f.group)!.push(f)
@@ -283,21 +282,10 @@ function shortcuts(e: KeyboardEvent) {
             </div>
           </th>
         </tr>
-        <tr v-if="name === nominalGroup" data-nominal>
-          <th scope="row">
-            厂商标称相数
-            <div class="mb-muted">常计入辅助供电和并联的路数，可能多于总相数</div>
-          </th>
-          <td v-for="b in boards" :key="b.id">
-            <div v-if="b.nominal" class="mb-value">
-              {{ nominalText(b) }} · <a :href="b.nominal.url" target="_blank" rel="noopener noreferrer">{{ b.nominal.source }} ↗</a>
-            </div>
-            <span v-else class="mb-muted">未收录</span>
-          </td>
-        </tr>
         <tr v-for="f in group" :key="f.key" :data-field="f.key">
           <th scope="row">
             {{ f.label }}
+            <div v-if="total(boards[0], f)" class="mb-muted">分组首项为核心供电，单个数字为总数。</div>
             <details v-for="n in fieldNotes(source, f.key)" :key="n.cell">
               <summary>原表说明</summary>
               <span class="mb-value">{{ n.cell }} · {{ n.text }}</span>
@@ -322,6 +310,7 @@ function shortcuts(e: KeyboardEvent) {
               </template>
             </template>
             <span v-else class="mb-value">{{ val(b, f.key) ?? (b.cpu ? '未确认' : '未提供') }}</span>
+            <div v-if="total(b, f) && phaseNote(b)" class="mb-muted">{{ phaseNote(b) }}</div>
             <div v-if="quantityNote(b, f.key)" class="mb-alert">{{ quantityNote(b, f.key) }}</div>
             <div v-for="reason in b.unconfirmed?.[f.key]" :key="reason" class="mb-alert">已逐款查过，仍未确认：{{ reason }}</div>
             <template v-if="f.key === 'cpu_support'">
@@ -342,19 +331,19 @@ function shortcuts(e: KeyboardEvent) {
               {{ s.cell }} 原表附注，待核对 · {{ s.text }}
             </div>
             <div v-if="b.issues[f.key]" class="mb-alert">{{ doubt(b, f.key) }}</div>
-            <details v-for="n in b.notes[f.key]" :key="n.cell" :open="b.added || source.kind === 'vendor'">
+            <details v-for="n in b.notes[f.key]" :key="n.cell" :open="!total(b, f) && (b.added || source.kind === 'vendor')">
               <summary>{{ n.cell }} 批注</summary>
               <span class="mb-value">{{ n.text || '原批注为空' }}</span>
             </details>
             <template v-if="b.external?.[f.key]">
-              <div v-if="thirdParty(b, f.key)" class="mb-alert">{{ sourceNote(b.external[f.key]) }}</div>
-              <div v-if="b.external[f.key].before" class="mb-value">原资料写作 · {{ b.external[f.key].before }}</div>
+              <div v-if="thirdParty(b, f.key)" class="mb-alert">{{ sourceNote(b.external[f.key], total(b, f) && b.external[f.key].value.includes('+')) }}</div>
+              <div v-if="b.external[f.key].before && !phaseField(b, f)" class="mb-value">原资料写作 · {{ b.external[f.key].before }}</div>
               <div v-if="b.external[f.key].note" class="mb-value">{{ b.external[f.key].note }}</div>
-              <div><a :href="b.external[f.key].url" target="_blank" rel="noopener noreferrer">查看来源 ↗</a></div>
+              <div><a :href="b.external[f.key].url" target="_blank" rel="noopener noreferrer">{{ total(b, f) && b.external[f.key].basis === 'official' ? b.external[f.key].source : '查看来源' }} ↗</a></div>
             </template>
             <details v-if="b.edits?.[f.key]">
               <summary>{{ reviewLabel(b, f) }}</summary>
-              <div class="mb-value">原值 · {{ b.raw[f.key] ?? '空白' }}</div>
+              <div v-if="!phaseField(b, f)" class="mb-value">原值 · {{ b.raw[f.key] ?? '空白' }}</div>
               {{ b.edits[f.key].reason }}
               <a :href="b.edits[f.key].evidence" target="_blank" rel="noopener noreferrer">核对依据 ↗</a>
             </details>

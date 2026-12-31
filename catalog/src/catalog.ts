@@ -72,7 +72,8 @@ export const cpuFactText = (b: Board, f: CpuFact) => {
   const names = info[b.id.slice(0, -7)].processors!
   return f.series.map(s => names[s]).join('、') + '：' + f.note.replace(/。$/, '') + '。' + (f.basis === 'official' ? '' : '官方未提供，仅供参考。')
 }
-export const sourceNote = (e: External) => '官方未提供，数据来源于' + e.source + '（' + bases[e.basis] + '），仅供参考。'
+export const sourceNote = (e: External, phaseDetails = false) =>
+  (phaseDetails ? '厂商未提供完整分项，数据来源于' : '官方未提供，数据来源于') + e.source + '（' + bases[e.basis] + '），仅供参考。'
 // 官方写明的 PCIe 通道拆分。no 表示官方写明不支持。
 export type Split = { kind: 'single' | 'dual'; slot: string; modes?: string[]; cpu?: string; need?: string; no?: boolean; source: string; url: string }
 export const splitNames: Record<string, string> = {
@@ -84,15 +85,8 @@ const splitKeys = (b: Board) => [...new Set((b.split ?? []).flatMap(s => (s.mode
   s.kind === 'dual' ? m === 'x8+x8' ? 'dual' : '' : m.replaceAll('+', ''))))].filter(Boolean)
 export const splitText = (s: Split) => (s.kind === 'dual' ? '双槽 ' : '单槽 ') + s.slot + ' · ' +
   (s.no ? '官方写明不支持' : s.modes!.join('、') + (s.cpu ? '（' + s.cpu + '）' : '') + (s.need ? '。' + s.need : '')) + '。'
-// 厂商标称的供电相数，常把辅助供电和并联的路数一并计入。
-export type Nominal = { value: string; source: string; url: string }
-export const nominalText = (b: Board) => {
-  const n = b.nominal
-  return n ? n.value + (n.value.includes('+') ? '' : ' 相') : ''
-}
 export type Board = {
   split?: Split[]
-  nominal?: Nominal
   added?: boolean
   id: string
   cpu?: Record<string, string>
@@ -298,7 +292,24 @@ const cpuStatus: Record<string,string> = { yes:'支持', partial:'有条件', no
 // 存疑的值不对外提供，详情页只写明原因。型号是身份，照常显示。
 export const doubt = (b: Board, k: string) =>
   !b.issues?.[k] ? '' : (k === 'model' ? '存疑，本款参数仅供参考。' : b.raw[k] == null ? '' : '存疑，仅供参考。') + b.issues[k]
+export const unifiedPower = (b: Board) => /^(am5|lga1700)-/.test(b.id)
 export function val(b: Board, k: string) {
+  const value = effectiveValue(b, k)
+  if ((k !== 'actual_phases' && k !== 'virtual_phases') || typeof value !== 'string' || !unifiedPower(b)) return value
+  if (k === 'actual_phases') return value.replace(/^(\d+)x?$/, '$1 相')
+  if (/^ALL\s+TRUE\s+PHASE$/.test(value)) return '全部直出'
+  return value.replace(/^"(\d+)x"$/, '$1 组')
+}
+export function phaseNote(b: Board) {
+  if (!unifiedPower(b)) return ''
+  const value = String(val(b, 'actual_phases') ?? '')
+  if (/^\d+ 相$/.test(value)) {
+    return b.added || b.external?.actual_phases ? '仅确认总数，分项未确认' : '沿用原表总数，厂商分项未确认'
+  }
+  if (/^\d+\+\d+$/.test(value)) return '资料仅列两项，未确认其他分项'
+  return ''
+}
+function effectiveValue(b: Board, k: string) {
   if (k !== 'model' && doubt(b, k)) return null
   if (b.cpu && k === 'cpu_support') {
     const series = info[b.id.slice(0,-7)].processors!
@@ -456,11 +467,6 @@ export function checkExternal(b: Board, fields: Field[]) {
     if (!['single', 'dual'].includes(s.kind) || !s.slot || !s.source || !!s.no === !!s.modes?.length || (s.modes ?? []).some(m => !/^x[48](\+x[48]){1,3}$/.test(m)) ||
       u.protocol !== 'https:' || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(s.url)) throw Error('通道拆分异常 ' + b.id)
   }
-  if (b.nominal) {
-    const { value, source, url } = b.nominal, u = new URL(url)
-    if (!/^\d+(\+\d+){0,3}$/.test(value) || !source.trim() || !['https:', 'http:'].includes(u.protocol) || u.username || u.password ||
-      /[\s\\<>"\x00-\x1f]/.test(url)) throw Error('标称相数异常 ' + b.id)
-  }
   for (const f of b.cpuFacts ?? []) {
     const u = new URL(f.url)
     if (!f.series.length || f.series.some(s => !b.cpu || !Object.hasOwn(b.cpu, s) || b.cpu[s] === 'unknown') || !f.note.trim() || !f.source.trim() ||
@@ -471,6 +477,8 @@ export function checkExternal(b: Board, fields: Field[]) {
     if (!fields.some(f => f.key === k) || !reasons.length || reasons.some(r => !r.trim())) throw Error('未确认说明异常 ' + b.id + ' ' + k)
   for (const [k, e] of Object.entries(b.external ?? {})) {
     const u = new URL(e.url)
+    if (k === 'actual_phases' && unifiedPower(b) && !/^\d+(?:x|(?:\+\d+){1,3})?$/.test(e.value))
+      throw Error('总相数格式异常 ' + b.id)
     if (!fields.some(f => f.key === k && f.role === 'value') || ((b.edits?.[k] ? b.edits[k].value : b.raw[k]) ?? null) !== (e.before ?? null) || (b.edits?.[k] && !e.before) || b.issues[k] ||
       !e.value?.trim() || !e.source?.trim() || !Object.hasOwn(bases, e.basis) ||
       !['https:', 'http:'].includes(u.protocol) || u.username || u.password || /[\s\\<>"\x00-\x1f]/.test(e.url))
@@ -521,9 +529,11 @@ function validateBoards(data: Data, hosts: string[]) {
 const corePlatforms = ['am5', 'am4', 'lga1851', 'lga1700', 'lga1200', 'lga1155']
 // 核心供电相数，按厂商常用的标称算，倍相和并联后的组数都计入。
 // 总相数分组写的（16+2+1）首位是核心。只有一个总数的可能含核显或 SoC，不采用。
-// 拆解写真实相数、核心一栏写组数的（6+2 与 12（6+6 并联）），取较大的组数。
+// 其他平台拆解写真实相数、核心一栏写组数的（6+2 与 12（6+6 并联）），取较大的组数。
 export function corePhases(b: Board) {
   const total = +(String(val(b, 'actual_phases') ?? '').match(/^\s*(\d+)\+\d/)?.[1] ?? 0)
+  // 两个平台已有统一分项，优先采用首项，避免用旧表中更大的并联组数覆盖。
+  if (total && unifiedPower(b)) return total
   const core = String(val(b, 'vcore_phases') ?? '')
   const pair = core.match(/\[(\d+)([x+])(\d+)\]/)
   const own = pair ? (pair[2] === 'x' ? +pair[1] * +pair[3] : +pair[1] + +pair[3])
@@ -805,8 +815,12 @@ export function csv(boards: Board[], columns: Field[], source?: Data['source']) 
     const details = [doubt(b, k), quantityNote(b, k)]
     if (k === 'pcie_x16_bandwidth' && b.split) details.push(...b.split.map(s => '通道拆分 ' + splitText(s) + s.url))
     const e = b.external?.[k]
-    if (e) details.push(thirdParty(b, k) ? sourceNote(e).slice(0, -1) : '', e.note ?? '', e.url)
-    if (k === 'actual_phases' && b.nominal) details.push('厂商标称 ' + nominalText(b) + '，' + b.nominal.source + ' ' + b.nominal.url)
+    const total = k === 'actual_phases' && unifiedPower(b)
+    if (total) details.push(phaseNote(b))
+    if (e) {
+      const origin = thirdParty(b, k) ? sourceNote(e, total && e.value.includes('+')).slice(0, -1) : total ? e.source : ''
+      details.push(origin, (total ? e.note?.replace(/。$/, '') : e.note) ?? '', e.url)
+    }
     if (k === 'cpu_support') details.push(...(b.cpuFacts ?? []).map(f => cpuFactText(b, f) + f.url))
     details.push(...(b.unconfirmed?.[k] ?? []).map(r => '已逐款查过，仍未确认：' + r))
     if (b.added || source?.sheet || source?.kind === 'vendor') {

@@ -337,13 +337,32 @@ export function addSplit(data,slug,items=existsSync(root+'split/'+slug+'.json')?
   return data
 }
 
-// 厂商标称的供电相数，与原表的总相数口径不同，单独列出，不改原数字。
-export function addNominal(data,slug,items=existsSync(root+'nominal/'+slug+'.json')?read('nominal/'+slug):[]){
-  const boards=new Map(data.boards.map(b=>[b.id,b]))
-  for(const {id,value,source,url,quote} of items){
-    const b=boards.get(id)
-    assert(b && !b.nominal && quote?.trim(),'标称相数记录异常 '+id)
-    b.nominal={value,source,url}
+// 保留原表和历次核查记录。对外只提供一个总相数，优先用厂商分项。
+export function addPhaseRatings(data, slug, ratings = read('nominal/' + slug), reviews = read('nominal/' + slug + '-reviews')) {
+  const boards = new Map(data.boards.map(b => [b.id, b]))
+  const key = 'actual_phases'
+  const original = b => b.edits?.[key]?.value ?? b.raw[key]
+  const seen = new Set()
+  function apply(id, { value, source, url, quote, basis = 'official', note }) {
+    const b = boards.get(id)
+    assert(b && !seen.has(id) && !b.issues[key] && quote?.trim() && /^\d+(\+\d+){0,3}$/.test(value), '供电标注异常 ' + id)
+    seen.add(id)
+    const before = original(b)
+    // 已有分项校订（如魔剑 Z690），不被同一厂商只写总数的摘要覆盖。
+    if (before?.includes('+') && !value.includes('+')) return
+    b.external ??= {}
+    b.external[key] = { value, basis, source, url, ...(before && { before }), ...(note && { note }) }
+  }
+  for (const item of ratings) apply(item.id, item)
+  seen.clear()
+  for (const item of reviews) {
+    assert(item.ids.length && /^\d+(\+\d+){2,3}$/.test(item.value) && item.note?.trim(), '供电复核缺少分项或说明')
+    for (const id of item.ids) {
+      const b = boards.get(id)
+      const previous = b.external?.[key]?.value ?? original(b)
+      assert.equal(previous, item.from, '复核前相数不符 ' + id)
+      apply(id, item)
+    }
   }
   return data
 }
@@ -374,7 +393,9 @@ export function buildData(slug,media=false,hashes=new Map(),delivery=media?'loca
     })
     addPictures(items,boards,hashes,['remote','dual'].includes(delivery))
   }
-  return serialize(addNominal(addSplit(addFacts(addExternal(data,slug),slug),slug),slug))
+  addSplit(addFacts(addExternal(data,slug),slug),slug)
+  if (slug === 'lga1700' || slug === 'am5') addPhaseRatings(data, slug)
+  return serialize(data)
 }
 
 // Raw JSON budgets include the vendor additions, before HTTP compression.

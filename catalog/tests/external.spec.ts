@@ -18,13 +18,17 @@ for (const [name, item] of [['第三方', third], ['厂商', official]] as const
     else await expect(warning).toHaveCount(0)
   })
 }
-test('详情写明厂商标称相数，更正保留原值', async ({ page }) => {
+test('供电只显示一栏，分项校订附带核对依据', async ({ page }) => {
   await page.route('**/*', r => new URL(r.request().url()).hostname === '127.0.0.1' ? r.continue() : r.abort())
-  await page.goto('/motherboard/lga1700/?v=1&view=compare&ids=lga1700-000307&ids=lga1700-000398')
-  const row = page.locator('[data-nominal]')
-  await expect(row).toContainText('10 相')
-  await expect(row.getByRole('link', { name: /昂达官网/ })).toBeVisible()
-  await expect(page.locator('tr[data-field="actual_phases"] td').nth(1)).toContainText('原资料写作 · 17x')
-  await row.scrollIntoViewIfNeeded()
-  await page.screenshot({ path: '.work/nominal.png' })
+  await page.goto('/motherboard/lga1700/?v=1&view=compare&ids=lga1700-000004&ids=lga1700-000086&ids=lga1700-000398')
+  const row = page.locator('tr[data-field="actual_phases"]')
+  await expect(row).toHaveCount(1)
+  await expect(page.getByText('厂商标称相数')).toHaveCount(0)
+  for (const [index, value] of ['10+1+1', '19+0+2', '16+1+2'].entries()) {
+    const cell = row.locator('td').nth(index)
+    await expect(cell.locator('.mb-value').first()).toHaveText(value)
+    await expect(cell.getByRole('link').first()).toBeVisible()
+    if (index > 0) await expect(cell).toContainText('校订')
+  }
+  await expect(row).not.toContainText(/\d+x/)
 })
